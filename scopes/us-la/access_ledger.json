@@ -1,0 +1,2704 @@
+{
+ "scope": "us-la",
+ "generated": "2026-12-10T13:46:18",
+ "sources_listed": 19,
+ "summary": {
+  "opened": 18,
+  "partial": 1,
+  "could_not_open": 14,
+  "incomplete_give_ups": 0,
+  "other_cited_pages_that_load": 3
+ },
+ "opened": [
+  {
+   "source_id": "ldeq-edms-ai",
+   "source_name": "LDEQ Electronic Document Management System, agency interest (AI) search by facility name",
+   "address": "https://edms.deq.louisiana.gov/edmsv2/aiSearch/filter",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 147,
+    "bytes_saved": 1497219,
+    "items_listed_as_read": 1,
+    "proof_bytes": 122251,
+    "saved_copy": "scopes/us-la/work/access/ldeq-edms-ai.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://edms.deq.louisiana.gov/edmsv2/aiSearch/filter",
+     "date": "2026-12-10T11:21:37",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route direct_post",
+     "origin": "access_proof",
+     "source_id": "ldeq-edms-ai"
+    },
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15203393",
+     "date": "2026-12-10T13:25:24",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://edms.deq.louisiana.gov/edmsv2/aiSearch/filter",
+     "date": "2026-12-10T11:21:37",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "route direct_post",
+     "origin": "access_proof",
+     "source_id": "ldeq-edms-ai"
+    },
+    {
+     "url": "edms.deq.louisiana.gov/edmsv2/aisearch/filter",
+     "date": "2026-12-10T13:36:51",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "147 documents saved; harvest_permits: tesseract text of the first 2 page images",
+     "origin": "downloads",
+     "source_id": "ldeq-edms-ai"
+    }
+   ],
+   "worked_via": "a harvester script (147 documents saved; harvest_permits: tesseract text of the first 2 page images)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:36:51"
+  },
+  {
+   "source_id": "ldeq-edms-docs",
+   "source_name": "LDEQ EDMS document search and document viewer",
+   "address": "https://edms.deq.louisiana.gov/edmsv2/documentSearch/filter",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 3,
+    "bytes_saved": 12000,
+    "items_listed_as_read": 2,
+    "proof_bytes": 18414,
+    "saved_copy": "scopes/us-la/work/access/ldeq-edms-docs.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15443798",
+     "date": "2026-12-10T10:16:28-05:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "The viewer page opens as the public user and holds a document token.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "ldeq-edms-docs"
+    },
+    {
+     "url": "https://edms.deq.louisiana.gov/edmsv2/documentSearch/filter",
+     "date": "2026-12-10T11:21:37",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route direct_post",
+     "origin": "access_proof",
+     "source_id": "ldeq-edms-docs"
+    },
+    {
+     "url": "https://edms.deq.louisiana.gov/app/ImageProvider.ashx?action=getPage",
+     "date": "2026-12-10T10:16:28-05:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "Page images download with the token and tesseract reads the text; ten permit documents were read this way.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "ldeq-edms-docs"
+    },
+    {
+     "url": "https://edms.deq.louisiana.gov/edmsv2/doc/download",
+     "date": "2026-12-10T10:16:28-05:00",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "The whole-PDF download asks for a Google reCAPTCHA check, so no script can use it.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "ldeq-edms-docs"
+    },
+    {
+     "url": "https://edms.deq.louisiana.gov/edmsv2/documentSearch/filter",
+     "date": "2026-12-10T11:21:37",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "route direct_post",
+     "origin": "access_proof",
+     "source_id": "ldeq-edms-docs"
+    },
+    {
+     "url": "edms.deq.louisiana.gov/edmsv2/documentsearch/filter",
+     "date": "2026-12-10T11:21:37",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "3 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "ldeq-edms-docs"
+    },
+    {
+     "url": "https://web.archive.org/web/2026/https://edms.deq.louisiana.gov/app/doc/view?doc=15443798",
+     "date": "2026-12-10T10:16:28-05:00",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "The saved copy holds only the viewer shell, not the document pages.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "ldeq-edms-docs"
+    }
+   ],
+   "worked_via": "a harvester script (3 documents saved; access_check: access proof sample)",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10T10:16:28-05:00",
+     "detail": "The saved copy holds only the viewer shell, not the document pages."
+    }
+   },
+   "other_copies": [],
+   "human_wall": "The Download Document button for a whole PDF asks for a Google reCAPTCHA check. A person who needs the original PDF opens the viewer address, passes the check and saves it. The page images the harvester reads carry the same text.",
+   "depends_on": [],
+   "date": "2026-12-10T11:21:37"
+  },
+  {
+   "source_id": "ldeq-air-issued",
+   "source_name": "LDEQ Air Permits Issued by calendar quarter (Excel lists of every air permit decision)",
+   "address": "https://www.deq.louisiana.gov/page/permits-issued-by-calendar-quarter",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 37,
+    "bytes_saved": 1030870,
+    "items_listed_as_read": 2,
+    "proof_bytes": 99637,
+    "saved_copy": "scopes/us-la/work/access/ldeq-air-issued.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.deq.louisiana.gov/page/air-permits",
+     "date": "2026-12-10T10:15:47",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 404",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.deq.louisiana.gov/page/permits-issued-by-calendar-quarter",
+     "date": "2026-12-10T11:21:37",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "ldeq-air-issued"
+    },
+    {
+     "url": "https://www.deq.louisiana.gov/assets/docs/Air/PermitsIssuedByCalendarQuarter/3Q_26.xlsx",
+     "date": "2026-12-10T10:16:28-05:00",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "The quarterly workbook downloads anonymously and has 350 rows for the third quarter of 2026.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "ldeq-air-issued"
+    },
+    {
+     "url": "deq.louisiana.gov/page/permits-issued-by-calendar-quarter",
+     "date": "2026-12-10T11:21:37",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "37 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "ldeq-air-issued"
+    }
+   ],
+   "worked_via": "a harvester script (37 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T11:21:37"
+  },
+  {
+   "source_id": "ldeq-public-notices",
+   "source_name": "LDEQ public notices (air, water and waste permit notices with attached applications)",
+   "address": "https://www.deq.louisiana.gov/public-notices",
+   "role": "permit_notices",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 8,
+    "bytes_saved": 32000,
+    "items_listed_as_read": 2,
+    "proof_bytes": 105473,
+    "saved_copy": "scopes/us-la/work/access/ldeq-public-notices.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.deq.louisiana.gov/public-notices",
+     "date": "2026-12-10T11:21:37",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "ldeq-public-notices"
+    },
+    {
+     "url": "deq.louisiana.gov/public-notices",
+     "date": "2026-12-10T11:21:53",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "8 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "ldeq-public-notices"
+    }
+   ],
+   "worked_via": "a harvester script (8 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T11:21:53"
+  },
+  {
+   "source_id": "ldeq-permit-status",
+   "source_name": "LDEQ Check Permit Status (applications received and in review)",
+   "address": "https://internet.deq.louisiana.gov/portal/ONLINESERVICES/CHECK-PERMIT-STATUS",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 1,
+    "proof_bytes": 18262,
+    "saved_copy": "scopes/us-la/work/access/ldeq-permit-status.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://internet.deq.louisiana.gov/portal/ONLINESERVICES/CHECK-PERMIT-STATUS",
+     "date": "2026-12-10T11:21:38",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "ldeq-permit-status"
+    },
+    {
+     "url": "internet.deq.louisiana.gov/portal/onlineservices/check-permit-status",
+     "date": "2026-12-10T11:21:41",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "ldeq-permit-status"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "Not scripted. A person opens the page, types the AI number of a lead (found in EDMS) and reads the status. The same applications also appear in EDMS under the AI number.",
+   "depends_on": [],
+   "date": "2026-12-10T11:21:41"
+  },
+  {
+   "source_id": "lpsc-valence",
+   "source_name": "Louisiana Public Service Commission docket portal (Valence): dockets, filings, orders and bulletins",
+   "address": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/DocketDetails?docketId=33041",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 490,
+    "bytes_saved": 1160341124,
+    "items_listed_as_read": 6,
+    "proof_bytes": 41634,
+    "saved_copy": "scopes/us-la/work/access/lpsc-valence.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=SGcx%2BxjnvZI%3D",
+     "date": "2026-12-10T10:15:49",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 500",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/DocketDetails?docketId=33041",
+     "date": "2026-12-10T11:21:41",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "lpsc-valence"
+    },
+    {
+     "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/DocketDetails?docketId=32834",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "Docket_Documents form post lists all filings of U-37963; order of 2026-11-24 read",
+     "origin": "attempt:hand",
+     "source_id": "lpsc-valence"
+    },
+    {
+     "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/DocketSearch",
+     "date": "2026-12-10T10:16:28-05:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "The docket, document and order searches answer anonymous form posts when the sort field is not empty.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "lpsc-valence"
+    },
+    {
+     "url": "lpscpubvalence.lpsc.louisiana.gov/portal/psc/docketdetails?docketid=33041",
+     "date": "2026-12-10T11:21:41",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "490 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "lpsc-valence"
+    }
+   ],
+   "worked_via": "a harvester script (490 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T11:21:41"
+  },
+  {
+   "source_id": "lpsc-pdf",
+   "source_name": "LPSC filed document PDFs",
+   "address": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=wRqOIg83mOg%3D",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 3,
+    "bytes_saved": 1075926,
+    "items_listed_as_read": 4,
+    "proof_bytes": 358642,
+    "saved_copy": "scopes/us-la/work/access/lpsc-pdf.pdf"
+   },
+   "routes_tried": [
+    {
+     "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile",
+     "date": "2026-12-10T10:16:28-05:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "A filed PDF downloads anonymously by file id.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "lpsc-pdf"
+    },
+    {
+     "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=wRqOIg83mOg%3D",
+     "date": "2026-12-10T11:21:41",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "lpsc-pdf"
+    },
+    {
+     "url": "lpscpubvalence.lpsc.louisiana.gov/portal/psc/viewfile?fileid=wrqoig83mog%3d",
+     "date": "2026-12-10T11:21:42",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "3 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "lpsc-pdf"
+    }
+   ],
+   "worked_via": "a harvester script (3 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T11:21:42"
+  },
+  {
+   "source_id": "nola-council-utility",
+   "source_name": "New Orleans City Council utility dockets (Entergy New Orleans certification, IRP and power station dockets)",
+   "address": "https://council.nola.gov/committees/utility-cable-telecommunications-and-technology/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 72,
+    "bytes_saved": 85909964,
+    "items_listed_as_read": 3,
+    "proof_bytes": 138361,
+    "saved_copy": "scopes/us-la/work/access/nola-council-utility.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://council.nola.gov/committees/utility-cable-telecommunications-and-technology/",
+     "date": "2026-12-10T11:21:42",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "nola-council-utility"
+    },
+    {
+     "url": "council.nola.gov/committees/utility-cable-telecommunications-and-technology",
+     "date": "2026-12-10T11:21:42",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "72 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "nola-council-utility"
+    }
+   ],
+   "worked_via": "a harvester script (72 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T11:21:42"
+  },
+  {
+   "source_id": "queues-miso",
+   "source_name": "MISO generator interconnection queue (Entergy Louisiana, Cleco and the cooperatives are in MISO South)",
+   "address": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+   "role": "",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 2,
+    "proof_bytes": 2399767,
+    "saved_copy": "scopes/us-la/work/access/queues-miso.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "2 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "queues-miso"
+    },
+    {
+     "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+     "date": "2026-12-10T11:21:42",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "queues-miso"
+    },
+    {
+     "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+     "date": "2026-12-10T10:16:28-05:00",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "pull_queues.py read 4,124 rows, 405 for Louisiana.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "queues-miso"
+    },
+    {
+     "url": "misoenergy.org/planning/resource-utilization/gi_queue/gi-interactive-queue",
+     "date": "2026-12-10T11:21:43",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "queues-miso"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T11:21:43"
+  },
+  {
+   "source_id": "queues-spp",
+   "source_name": "SPP generator interconnection active queue (SWEPCO and part of northwest Louisiana)",
+   "address": "https://opsportal.spp.org/Studies/GIActive",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 1,
+    "proof_bytes": 772992,
+    "saved_copy": "scopes/us-la/work/access/queues-spp.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://opsportal.spp.org/Studies/GIActive",
+     "date": "2026-12-10T11:21:43",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "queues-spp"
+    },
+    {
+     "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+     "date": "2026-12-10T10:16:28-05:00",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "pull_queues.py read 1,018 rows, 12 for Louisiana.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "queues-spp"
+    },
+    {
+     "url": "opsportal.spp.org/studies/giactive",
+     "date": "2026-12-10T11:21:44",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "queues-spp"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T11:21:44"
+  },
+  {
+   "source_id": "irp-plans",
+   "source_name": "Resource plans: Entergy Louisiana, Entergy New Orleans, Cleco, SWEPCO, the cooperatives and Lafayette Utilities System",
+   "address": "scopes/us-la/irp_plans.json",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16032,
+    "items_listed_as_read": 7,
+    "proof_bytes": 83688,
+    "saved_copy": "scopes/us-la/work/access/irp-plans.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "scopes/us-la/irp_plans.json",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "7 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "irp-plans"
+    },
+    {
+     "url": "https://www.entergylouisiana.com/irp",
+     "date": "2026-12-10T11:21:44",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route disk_cache",
+     "origin": "access_proof",
+     "source_id": "irp-plans"
+    },
+    {
+     "url": "https://www.entergylouisiana.com/irp",
+     "date": "2026-12-10T10:14:39-05:00",
+     "route": "render",
+     "result": "ok",
+     "detail": "status 200, 83688 bytes, browser_render",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "entergy-la-irp"
+    },
+    {
+     "url": "https://www.entergylouisiana.com/irp",
+     "date": "2026-12-10T10:16:28-05:00",
+     "route": "host_variant",
+     "result": "ok",
+     "detail": "The plain request is blocked; the fetch ladder and the browser render both return the plan page.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "irp-plans"
+    },
+    {
+     "url": "entergylouisiana.com/irp",
+     "date": "2026-12-10T11:21:44",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "irp-plans"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T11:21:44"
+  },
+  {
+   "source_id": "itep-board",
+   "source_name": "Louisiana Board of Commerce and Industry agendas and minutes (Industrial Tax Exemption Program applications)",
+   "address": "https://www.opportunitylouisiana.gov/boards-reports-and-rules/louisiana-board-of-commerce-and-industry",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 2,
+    "proof_bytes": 649347,
+    "saved_copy": "scopes/us-la/work/access/itep-board.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.opportunitylouisiana.gov/about-led/advisory-boards/louisiana-board-of-commerce-and-industry",
+     "date": "2026-12-10T11:21:44",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "itep-board"
+    },
+    {
+     "url": "https://www.opportunitylouisiana.gov/boards-reports-and-rules/louisiana-board-of-commerce-and-industry",
+     "date": "2026-12-10T11:21:44",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "itep-board"
+    },
+    {
+     "url": "https://www.opportunitylouisiana.gov/boards-reports-and-rules/louisiana-board-of-commerce-and-industry",
+     "date": "2026-12-10T10:16:28-05:00",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "152 agenda and minutes links found; agendas download as PDFs.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "itep-board"
+    },
+    {
+     "url": "opportunitylouisiana.gov/about-led/advisory-boards/louisiana-board-of-commerce-and-industry",
+     "date": "2026-12-10T11:21:50",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "itep-board"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T11:21:50"
+  },
+  {
+   "source_id": "local-ascension",
+   "source_name": "Ascension Parish Council agendas and minutes (CivicClerk)",
+   "address": "https://ascensionparishla.api.civicclerk.com/v1/Events?$top=5",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 64,
+    "bytes_saved": 360339699,
+    "items_listed_as_read": 2,
+    "proof_bytes": 17743,
+    "saved_copy": "scopes/us-la/work/access/local-ascension.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://ascensionparishla.api.civicclerk.com/v1/Events?$top=5",
+     "date": "2026-12-10T11:21:50",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "local-ascension"
+    },
+    {
+     "url": "https://ascensionparishla.api.civicclerk.com/v1/Events",
+     "date": "2026-12-10T10:16:28-05:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "The CivicClerk events call returns meetings with agenda file ids; six agendas were read.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "local-ascension"
+    },
+    {
+     "url": "ascensionparishla.api.civicclerk.com/v1/events?$top=5",
+     "date": "2026-12-10T11:21:51",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "64 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-ascension"
+    }
+   ],
+   "worked_via": "a harvester script (64 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T11:21:51"
+  },
+  {
+   "source_id": "local-ebr",
+   "source_name": "East Baton Rouge Parish Metro Council and Planning Commission (CivicPlus Agenda Center)",
+   "address": "https://www.brla.gov/AgendaCenter",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 58,
+    "bytes_saved": 4812090,
+    "items_listed_as_read": 1,
+    "proof_bytes": 611419,
+    "saved_copy": "scopes/us-la/work/access/local-ebr.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.brla.gov/AgendaCenter",
+     "date": "2026-12-10T11:21:51",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "local-ebr"
+    },
+    {
+     "url": "brla.gov/agendacenter",
+     "date": "2026-12-10T11:21:51",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "58 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-ebr"
+    }
+   ],
+   "worked_via": "a harvester script (58 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T11:21:51"
+  },
+  {
+   "source_id": "local-index-parishes",
+   "source_name": "Parish councils and police juries with agenda indexes: Plaquemines, St. James, Jefferson, Lafayette, Cameron, Bossier, St. Charles, Terrebonne, Caddo, New Orleans council",
+   "address": "https://www.plaqueminesparish.gov/AgendaCenter",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 53,
+    "bytes_saved": 2188011,
+    "items_listed_as_read": 4,
+    "proof_bytes": 262649,
+    "saved_copy": "scopes/us-la/work/access/local-index-parishes.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.stcharlesparish.gov/government/parish-council/agenda-minutes-archives",
+     "date": "2026-12-10T10:16:28-05:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "The plain request is blocked and the browser-fingerprint step returns the page.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "local-index-parishes"
+    },
+    {
+     "url": "https://apps.lafayettela.gov/obcouncil/index.html",
+     "date": "2026-12-10T10:39:51-05:00",
+     "route": "fetch_ladder",
+     "result": "partial",
+     "detail": "The page opens (200) but is a script application with no file links in the HTML; not scripted.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "local-index-parishes"
+    },
+    {
+     "url": "https://council.nola.gov/meetings/",
+     "date": "2026-12-10T10:49:53-05:00",
+     "route": "fetch_ladder",
+     "result": "partial",
+     "detail": "The meetings page opens and lists meeting pages, but their documents sit on sub pages with no file list; the council dockets are read through the commission harvester instead.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "local-index-parishes"
+    },
+    {
+     "url": "https://www.plaqueminesparish.gov/AgendaCenter",
+     "date": "2026-12-10T11:21:51",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "local-index-parishes"
+    },
+    {
+     "url": "https://stcharlesgov.legistar.com/Calendar.aspx",
+     "date": "2026-12-10T10:49:53-05:00",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "The parish council site redirects to a Legistar calendar and the web API at webapi.legistar.com/v1/stcharlesgov/events answers JSON with agenda and minutes files; 66 meetings listed since 2024.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "local-index-parishes"
+    },
+    {
+     "url": "plaqueminesparish.gov/agendacenter",
+     "date": "2026-12-10T11:21:52",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "53 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-index-parishes"
+    }
+   ],
+   "worked_via": "a harvester script (53 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T11:21:52"
+  },
+  {
+   "source_id": "local-richland",
+   "source_name": "Richland Parish Police Jury (Meta Hyperion data center and Entergy combined cycle units)",
+   "address": "https://www.richlandparish.org/",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 456,
+    "items_listed_as_read": 1,
+    "proof_bytes": 114,
+    "saved_copy": "scopes/us-la/work/access/local-richland.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.richlandparish.org/",
+     "date": "2026-12-10T11:21:52",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 200",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "richlandparish.org",
+     "date": "2026-12-10T11:21:52",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-richland"
+    },
+    {
+     "url": "https://web.archive.org/web/2022/https://www.richlandparish.org/",
+     "date": "2026-12-10T10:16:28-05:00",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "No useful saved copy of an agenda page was listed.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "local-richland"
+    },
+    {
+     "url": "https://www.wafb.com/2026/05/12/metas-27-billion-ai-data-center-is-transforming-rural-louisiana/",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Local news reports police jury actions (noise limit for Entergy plants, zoning study); no agenda or minutes online",
+     "origin": "attempt:hand",
+     "source_id": "local-richland"
+    },
+    {
+     "url": "https://www.google.com/search?q=richland+parish+police+jury+agenda",
+     "date": "2026-12-10T10:16:28-05:00",
+     "route": "search",
+     "result": "partial",
+     "detail": "A web search found no working police jury site with agendas.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "local-richland"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10T10:16:28-05:00",
+     "detail": "No useful saved copy of an agenda page was listed."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www.wafb.com/2026/05/12/metas-27-billion-ai-data-center-is-transforming-rural-louisiana/",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Local news reports police jury actions (noise limit for Entergy plants, zoning study); no agenda or minutes online",
+     "origin": "attempt:hand",
+     "source_id": "local-richland"
+    }
+   ],
+   "human_wall": "No working Richland Parish site was found. A person asks the Richland Parish Police Jury clerk or reads the Richland Parish Journal for the zoning and servitude actions for the Hyperion campus and the Entergy plants.",
+   "depends_on": [],
+   "date": "2026-12-10T11:21:52"
+  },
+  {
+   "source_id": "eia-860m",
+   "source_name": "EIA-860M monthly generator inventory",
+   "address": "https://www.eia.gov/electricity/data/eia860m/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 1,
+    "proof_bytes": 93649,
+    "saved_copy": "scopes/us-la/work/access/eia-860m.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/",
+     "date": "2026-12-10T11:21:52",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "eia-860m"
+    },
+    {
+     "url": "eia.gov/electricity/data/eia860m",
+     "date": "2026-12-10T11:21:53",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "eia-860m"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T11:21:53"
+  },
+  {
+   "source_id": "data-centers",
+   "source_name": "Data center sites: scopes/us-la/work/permits/_data_centers.md from data_center_fleets.py",
+   "address": "scopes/us-la/work/permits/_data_centers.md",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 2,
+    "proof_bytes": 105473,
+    "saved_copy": "scopes/us-la/work/access/data-centers.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.deq.louisiana.gov/public-notices",
+     "date": "2026-12-10T11:21:53",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "data-centers"
+    },
+    {
+     "url": "scopes/us-la/work/permits/_data_centers.md",
+     "date": "2026-12-10",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "2 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "data-centers"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T11:21:53"
+  }
+ ],
+ "partial": [
+  {
+   "source_id": "local-calcasieu",
+   "source_name": "Calcasieu Parish Police Jury agendas and minutes (Lake Charles area LNG and industrial plants)",
+   "address": "https://www.calcasieu.gov/AgendaCenter",
+   "role": "local_records",
+   "portal": true,
+   "section": "partial",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 2,
+    "proof_bytes": 0,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "http://www.mccinnovations.com/weblink/login.aspx?LogName=Calcasieu+Parish",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "Weblink redirects to a login form; showpublishedimage files return 403 Access Denied",
+     "origin": "attempt:hand",
+     "source_id": "local-calcasieu"
+    },
+    {
+     "url": "https://www.calcasieuparish.gov/AgendaCenter",
+     "date": "2026-12-10T11:21:52",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 000",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calcasieu.gov/government/police-jury/pj-minutes-and-agendas",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "partial",
+     "detail": "Real site is calcasieu.gov. Its agenda archive lists only 2012 to 2014 files; current minutes sit behind an MCC Weblink login page",
+     "origin": "attempt:hand",
+     "source_id": "local-calcasieu"
+    },
+    {
+     "url": "https://www.calcasieuparish.gov/",
+     "date": "2026-12-10T10:16:28-05:00",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "The bare host and the http address both give no connection.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "local-calcasieu"
+    },
+    {
+     "url": "https://archive.ph/newest/https://www.calcasieuparish.gov/AgendaCenter",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today and Wayback hold no copy of calcasieuparish.gov",
+     "origin": "attempt:hand",
+     "source_id": "local-calcasieu"
+    },
+    {
+     "url": "https://app.govly.com/public/meetings/72139",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Govly summaries of nine 2026 police jury and zoning meetings read; none names a power plant, generator fleet, LNG or data center",
+     "origin": "attempt:hand",
+     "source_id": "local-calcasieu"
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today and Wayback hold no copy of calcasieuparish.gov"
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://app.govly.com/public/meetings/72139",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Govly summaries of nine 2026 police jury and zoning meetings read; none names a power plant, generator fleet, LNG or data center",
+     "origin": "attempt:hand",
+     "source_id": "local-calcasieu"
+    }
+   ],
+   "human_wall": "The Calcasieu Parish site gives no answer from this machine by any route tried (see access_attempts.jsonl). A person opens calcasieu.gov in a browser, reads the police jury agendas since 2024 and searches them for LNG, power plant, generator and data center.",
+   "depends_on": [],
+   "date": "2026-12-10T11:21:52"
+  }
+ ],
+ "could_not_open": [
+  {
+   "source_id": "",
+   "source_name": "cited page on calcasieu.granicus.com",
+   "address": "https://calcasieu.granicus.com/ViewPublisher.php?view_id=1",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://calcasieu.granicus.com/ViewPublisher.php?view_id=1",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "the fetch ladder ended with status 404",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://calcasieu.granicus.com/ViewPublisher.php?view_id=1",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 404 with 901 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://calcasieu.granicus.com/ViewPublisher.php?view_id=1",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://calcasieu.granicus.com/ViewPublisher.php/?view_id=1: 404; https://www.calcasieu.granicus.com/ViewPublisher.php?view_id=1: 404; https://www.calcasieu.granicus.com/ViewPublisher.php/?view_id=1: 404; http://calcasieu.granicus.com/ViewPublisher.php?view_id=1: 404; http://calcasieu.granicus.com/ViewPublisher.php/?view_id=1: 404; http://www.calcasieu.granicus.com/ViewPublisher.php?view_id=1: 404; http://www.calcasieu.granicus.com/ViewPublisher.php/?view_id=1: 404",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://calcasieu.granicus.com/ViewPublisher.php?view_id=1",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "Tried the Granicus listing endpoints on the same host, ViewPublisherRSS.php and JSON.php for view 1. Both answered 404 page not found, and the view page itself also answers 404, so the site has no working listing for this view.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://calcasieu.granicus.com/ViewPublisher.php?view_id=1",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index did not answer (lookup failed, try again later)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://calcasieu.granicus.com/ViewPublisher.php?view_id=1",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://calcasieu.granicus.com/ViewPublisher.php?view_id=1",
+     "date": "2026-12-10T10:14:57-05:00",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "status 404, 949 bytes",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "calcasieu-pj"
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index did not answer (lookup failed, try again later)"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://calcasieu.granicus.com/ViewPublisher.php?view_id=1",
+     "date": "2026-12-10T10:14:57-05:00",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "status 404, 949 bytes",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "calcasieu-pj"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T10:14:57-05:00",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on calcasieuparish.gov",
+   "address": "https://calcasieuparish.gov/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://calcasieuparish.gov/",
+     "date": "2026-12-10T10:14:40-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 000, 0 bytes",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "calcasieu-pj"
+    },
+    {
+     "url": "https://calcasieuparish.gov/",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 000 with 185443 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://calcasieuparish.gov/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://calcasieuparish.gov: 000; https://www.calcasieuparish.gov: 000; https://www.calcasieuparish.gov/: 000; http://calcasieuparish.gov: 000; http://calcasieuparish.gov/: 000; http://www.calcasieuparish.gov: 000; http://www.calcasieuparish.gov/: 000",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://calcasieuparish.gov/",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "Tried the WordPress JSON address calcasieuparish.gov/wp-json/. The host gave no answer (status 000), so there is no site listing to read.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "calcasieuparish.gov",
+     "date": "2026-12-10T10:14:56-05:00",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "HTTPConnectionPool(host='web.archive.org', port=80): Max retries exceeded with url: /web/20221118210",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "calcasieu-pj"
+    },
+    {
+     "url": "https://calcasieuparish.gov/",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://calcasieuparish.gov/",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "ok",
+     "detail": "The parish's real site is calcasieu.gov. Its Police Jury page opens at https://www.calcasieu.gov/government/police-jury and its agendas page opens at https://www.calcasieu.gov/government/police-jury/pj-minutes-and-agendas.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10T10:14:56-05:00",
+     "detail": "HTTPConnectionPool(host='web.archive.org', port=80): Max retries exceeded with url: /web/20221118210"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://calcasieuparish.gov/",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "ok",
+     "detail": "The parish's real site is calcasieu.gov. Its Police Jury page opens at https://www.calcasieu.gov/government/police-jury and its agendas page opens at https://www.calcasieu.gov/government/police-jury/pj-minutes-and-agendas.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T10:14:40-05:00",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on calcasieuparish.gov",
+   "address": "https://www.calcasieuparish.gov/government/police-jury",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.calcasieuparish.gov/government/police-jury",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "the fetch ladder ended with status 000",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calcasieuparish.gov/government/police-jury",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 000 with 185515 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calcasieuparish.gov/government/police-jury",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://calcasieuparish.gov/government/police-jury: 000; https://calcasieuparish.gov/government/police-jury/: 000; https://www.calcasieuparish.gov/government/police-jury/: 000; http://calcasieuparish.gov/government/police-jury: 000; http://calcasieuparish.gov/government/police-jury/: 000; http://www.calcasieuparish.gov/government/police-jury: 000; http://www.calcasieuparish.gov/government/police-jury/: 000",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calcasieuparish.gov/government/police-jury",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "Tried the WordPress JSON address calcasieuparish.gov/wp-json/. The host gave no answer (status 000), and the site that now serves this content (calcasieu.gov) is not a WordPress site.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://www.calcasieuparish.gov/government/police-jury",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "saved copy https://web.archive.org/web/20220929064834/https://www.calcasieuparish.gov/government/police-jury",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calcasieuparish.gov/government/police-jury",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.calcasieuparish.gov/government/police-jury",
+     "date": "2026-12-10T10:14:58-05:00",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "ConnectionError: HTTPSConnectionPool(host='www.calcasieuparish.gov', port=443): Max retries excee",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "calcasieu-pj"
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-10",
+     "detail": "saved copy https://web.archive.org/web/20220929064834/https://www.calcasieuparish.gov/government/police-jury"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www.calcasieuparish.gov/government/police-jury",
+     "date": "2026-12-10T10:14:58-05:00",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "ConnectionError: HTTPSConnectionPool(host='www.calcasieuparish.gov', port=443): Max retries excee",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "calcasieu-pj"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T10:14:58-05:00",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on calcasieuparish.novusagenda.com",
+   "address": "https://calcasieuparish.novusagenda.com/agendapublic",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://calcasieuparish.novusagenda.com/agendapublic",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "the fetch ladder ended with status 000",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://calcasieuparish.novusagenda.com/agendapublic",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 000 with 187951 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://calcasieuparish.novusagenda.com/agendapublic",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://calcasieuparish.novusagenda.com/agendapublic/: 000; https://www.calcasieuparish.novusagenda.com/agendapublic: 000; https://www.calcasieuparish.novusagenda.com/agendapublic/: 000; http://calcasieuparish.novusagenda.com/agendapublic: 000; http://calcasieuparish.novusagenda.com/agendapublic/: 000; http://www.calcasieuparish.novusagenda.com/agendapublic: 000; http://www.calcasieuparish.novusagenda.com/agendapublic/: 000",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://calcasieuparish.novusagenda.com/agendapublic",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "Tried the NovusAgenda RSS feed at /agendapublic/rss.aspx. The host gave no answer (status 000).",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://calcasieuparish.novusagenda.com/agendapublic",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://calcasieuparish.novusagenda.com/agendapublic",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://calcasieuparish.novusagenda.com/agendapublic",
+     "date": "2026-12-10T10:14:58-05:00",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "status 200, 1453 bytes",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "calcasieu-pj"
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://calcasieuparish.novusagenda.com/agendapublic",
+     "date": "2026-12-10T10:14:58-05:00",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "status 200, 1453 bytes",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "calcasieu-pj"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T10:14:58-05:00",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on cleco.com",
+   "address": "https://www.cleco.com/about/generation-assets/unregulated-facilities/bayou-cover-power-station",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/bayou-cover-power-station",
+     "date": "2026-12-10T13:25:24",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/bayou-cover-power-station",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded the page in a real Chrome with the render option. Cleco answered with its own 404 page, so the page is gone from the live site.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/bayou-cover-power-station",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "ok",
+     "detail": "https://cleco.com/about/generation-assets/unregulated-facilities/bayou-cover-power-station answered 200",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/bayou-cover-power-station",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "Tried the site's JSON address cleco.com/wp-json/. It answered 404 because the site is not WordPress, and I found no other listing the site uses.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/bayou-cover-power-station",
+     "date": "2026-12-10T13:25:24",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "8 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/bayou-cover-power-station",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "Asked archive.ph for the newest saved copy of this address. It returned only its own front page of about 59,000 bytes, with no saved copy of the Cleco page.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/bayou-cover-power-station",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Cleco's Generation Assets page opens at https://www.cleco.com/about/generation-assets, but the unregulated facilities page and the spelled-out Bayou Cove address both answer 404, and I found no Bayou Cove facts on the page text.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/bayou-cover-power-station",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: HTTP 404 live; saved copy verified.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-10T13:25:24",
+     "detail": "8 saved copies"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "Asked archive.ph for the newest saved copy of this address. It returned only its own front page of about 59,000 bytes, with no saved copy of the Cleco page."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/bayou-cover-power-station",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Cleco's Generation Assets page opens at https://www.cleco.com/about/generation-assets, but the unregulated facilities page and the spelled-out Bayou Cove address both answer 404, and I found no Bayou Cove facts on the page text.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:25:24",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on cleco.com",
+   "address": "https://www.cleco.com/about/generation-assets/unregulated-facilities/big-cajun-ii",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/big-cajun-ii",
+     "date": "2026-12-10T13:25:24",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/big-cajun-ii",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Loaded the page in a real Chrome with the render option. Cleco answered with its own 404 page, so the page is gone from the live site.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/big-cajun-ii",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "ok",
+     "detail": "https://cleco.com/about/generation-assets/unregulated-facilities/big-cajun-ii answered 200",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/big-cajun-ii",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "Tried the site's JSON address cleco.com/wp-json/. It answered 404 because the site is not WordPress, and I found no other listing the site uses.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/big-cajun-ii",
+     "date": "2026-12-10T13:25:24",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "1 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/big-cajun-ii",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "Asked archive.ph for the newest saved copy of this address. It returned only its own front page of about 59,000 bytes, with no saved copy of the Cleco page.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/big-cajun-ii",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Kindle Energy's Big Cajun II case study opens at https://kindle-energy.com/case-studies/big-cajun-2, and Cleco's Generation Assets page opens at https://www.cleco.com/about/generation-assets. Neither gave unit figures in the text I read, and the Cleco unregulated pages answer 404.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/big-cajun-ii",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: The live page is gone (HTTP 404). A saved copy from May 26, 2024 exists and I read it; see the next entry.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-10T13:25:24",
+     "detail": "1 saved copies"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "Asked archive.ph for the newest saved copy of this address. It returned only its own front page of about 59,000 bytes, with no saved copy of the Cleco page."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/big-cajun-ii",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Kindle Energy's Big Cajun II case study opens at https://kindle-energy.com/case-studies/big-cajun-2, and Cleco's Generation Assets page opens at https://www.cleco.com/about/generation-assets. Neither gave unit figures in the text I read, and the Cleco unregulated pages answer 404.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:25:24",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on cpgov.org",
+   "address": "https://www.cpgov.org/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.cpgov.org/",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "the fetch ladder ended with status 000",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cpgov.org/",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 000 with 185401 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cpgov.org/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://cpgov.org: 000; https://cpgov.org/: 000; https://www.cpgov.org: 000; http://cpgov.org: 000; http://cpgov.org/: 000; http://www.cpgov.org: 000; http://www.cpgov.org/: 000",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cpgov.org/",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "Tried the WordPress JSON address cpgov.org/wp-json/. The host gave no answer (status 000).",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://www.cpgov.org/",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cpgov.org/",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.cpgov.org/",
+     "date": "2026-12-10T10:14:57-05:00",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "ConnectionError: HTTPSConnectionPool(host='www.cpgov.org', port=443): Max retries exceeded with u",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "calcasieu-pj"
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www.cpgov.org/",
+     "date": "2026-12-10T10:14:57-05:00",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "ConnectionError: HTTPSConnectionPool(host='www.cpgov.org', port=443): Max retries exceeded with u",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "calcasieu-pj"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T10:14:57-05:00",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on kindle-energy.com",
+   "address": "https://kindle-energy.com/about-us/about-kindle-energy/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://kindle-energy.com/about-us/about-kindle-energy/",
+     "date": "2026-12-10T13:25:24",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://kindle-energy.com/about-us/about-kindle-energy/",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 404 with 5717 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://kindle-energy.com/about-us/about-kindle-energy/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://kindle-energy.com/about-us/about-kindle-energy: 404; https://www.kindle-energy.com/about-us/about-kindle-energy: 404; https://www.kindle-energy.com/about-us/about-kindle-energy/: 404; http://kindle-energy.com/about-us/about-kindle-energy: 404; http://kindle-energy.com/about-us/about-kindle-energy/: 404; http://www.kindle-energy.com/about-us/about-kindle-energy: 404; http://www.kindle-energy.com/about-us/about-kindle-energy/: 404",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://kindle-energy.com/about-us/about-kindle-energy/",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "Tried kindle-energy.com/wp-json. The site is built with Next.js, not WordPress, and answered a 404 page.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://kindle-energy.com/about-us/about-kindle-energy/",
+     "date": "2026-12-10T13:25:24",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "26 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://kindle-energy.com/about-us/about-kindle-energy/",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://kindle-energy.com/about-us/about-kindle-energy/",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Kindle Energy's home page opens at https://kindle-energy.com/ and its Big Cajun II case study opens at https://kindle-energy.com/case-studies/big-cajun-2. The about page itself still answers 404.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://kindle-energy.com/about-us/about-kindle-energy/",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: The live page is gone. A saved copy from April 12, 2026 exists and I read it; see the next entry.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-10T13:25:24",
+     "detail": "26 saved copies"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://kindle-energy.com/about-us/about-kindle-energy/",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "Kindle Energy's home page opens at https://kindle-energy.com/ and its Big Cajun II case study opens at https://kindle-energy.com/case-studies/big-cajun-2. The about page itself still answers 404.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:25:24",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on lpsc.louisiana.gov",
+   "address": "https://www.lpsc.louisiana.gov/OfficialBulletin.aspx",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.lpsc.louisiana.gov/OfficialBulletin.aspx",
+     "date": "2026-12-10T10:15:50",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 404",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.lpsc.louisiana.gov/OfficialBulletin.aspx",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 404 with 185631 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.lpsc.louisiana.gov/OfficialBulletin.aspx",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://lpsc.louisiana.gov/OfficialBulletin.aspx: 404; https://lpsc.louisiana.gov/OfficialBulletin.aspx/: 404; https://www.lpsc.louisiana.gov/OfficialBulletin.aspx/: 404; http://lpsc.louisiana.gov/OfficialBulletin.aspx: 404; http://lpsc.louisiana.gov/OfficialBulletin.aspx/: 404; http://www.lpsc.louisiana.gov/OfficialBulletin.aspx: 404; http://www.lpsc.louisiana.gov/OfficialBulletin.aspx/: 404",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.lpsc.louisiana.gov/OfficialBulletin.aspx",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "Tried lpsc.louisiana.gov/wp-json/. It answered 404 because the site is not WordPress, and I found no other listing the site uses.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://www.lpsc.louisiana.gov/OfficialBulletin.aspx",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "partial",
+     "detail": "no copy of the exact address; a copy under the same path: https://web.archive.org/web/20050816141124/http://www.lpsc.louisiana.gov:80/whatsnew.htm",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.lpsc.louisiana.gov/OfficialBulletin.aspx",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.lpsc.louisiana.gov/OfficialBulletin.aspx",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "The commission's home page opens at https://www.lpsc.louisiana.gov/ but the bulletin page address still answers 404. I did not find a second copy of the bulletin.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "partial",
+     "date": "2026-12-10",
+     "detail": "no copy of the exact address; a copy under the same path: https://web.archive.org/web/20050816141124/http://www.lpsc.louisiana.gov:80/whatsnew.htm"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www.lpsc.louisiana.gov/OfficialBulletin.aspx",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "The commission's home page opens at https://www.lpsc.louisiana.gov/ but the bulletin page address still answers 404. I did not find a second copy of the bulletin.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T10:15:50",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on lus.org",
+   "address": "https://www.lus.org/?p=21787",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.lus.org/?p=21787",
+     "date": "2026-12-10T13:25:24",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.lus.org/?p=21787",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 404 with 334029 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.lus.org/?p=21787",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://lus.org?p=21787: 404; https://lus.org/?p=21787: 404; https://www.lus.org?p=21787: 404; http://lus.org?p=21787: 404; http://lus.org/?p=21787: 404; http://www.lus.org?p=21787: 404; http://www.lus.org/?p=21787: 404",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.lus.org/?p=21787",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "Tried the WordPress JSON address lus.org/wp-json/wp/v2/posts/21787. It answered 'Invalid post ID' (404), so the post no longer exists.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://www.lus.org/?p=21787",
+     "date": "2026-12-10T13:25:24",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "no saved copy",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.lus.org/?p=21787",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.lus.org/?p=21787",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "The utility's home page opens at https://lus.org/, but I found no second copy of post 21787.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://www.lus.org/?p=21787",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Returned 404 on the live site.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10T13:25:24",
+     "detail": "no saved copy"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www.lus.org/?p=21787",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "The utility's home page opens at https://lus.org/, but I found no second copy of post 21787.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:25:24",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on richlandpj.org",
+   "address": "https://richlandpj.org/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://richlandpj.org/",
+     "date": "2026-12-10T10:14:40-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 000, 0 bytes",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "richland-pj"
+    },
+    {
+     "url": "https://richlandpj.org/",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 000 with 185408 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://richlandpj.org/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://richlandpj.org: 000; https://www.richlandpj.org: 000; https://www.richlandpj.org/: 000; http://richlandpj.org: 000; http://richlandpj.org/: 000; http://www.richlandpj.org: 000; http://www.richlandpj.org/: 000",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://richlandpj.org/",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "Tried the WordPress JSON address richlandpj.org/wp-json/. The host gave no answer (status 000).",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://richlandpj.org/",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://richlandpj.org/",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://richlandpj.org/",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "Tried richlandpj.com and richlandparishla.gov as other addresses for the Richland Parish Police Jury. Neither answered (status 000).",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://richlandpj.org/",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "Tried richlandpj.com and richlandparishla.gov as other addresses for the Richland Parish Police Jury. Neither answered (status 000).",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T10:14:40-05:00",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on solarturbines.com",
+   "address": "https://www.solarturbines.com/en_US/products/power-generation/titan-350-gas-turbine.html",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.solarturbines.com/en_US/products/power-generation/titan-350-gas-turbine.html",
+     "date": "2026-12-10T13:25:24",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.solarturbines.com/en_US/products/power-generation/titan-350-gas-turbine.html",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 404 with 402088 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.solarturbines.com/en_US/products/power-generation/titan-350-gas-turbine.html",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://solarturbines.com/en_US/products/power-generation/titan-350-gas-turbine.html: 404; https://solarturbines.com/en_US/products/power-generation/titan-350-gas-turbine.html/: 404; https://www.solarturbines.com/en_US/products/power-generation/titan-350-gas-turbine.html/: 404; http://solarturbines.com/en_US/products/power-generation/titan-350-gas-turbine.html: 404; http://solarturbines.com/en_US/products/power-generation/titan-350-gas-turbine.html/: 404; http://www.solarturbines.com/en_US/products/power-generation/titan-350-gas-turbine.html: 404; http://www.solarturbines.com/en_US/products/power-generation/titan-350-gas-turbine.html/: 404",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.solarturbines.com/en_US/products/power-generation/titan-350-gas-turbine.html",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "na",
+     "detail": "Solar Turbines serves this page from Adobe Experience Manager, and I found no public listing or JSON feed for product pages.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://www.solarturbines.com/en_US/products/power-generation/titan-350-gas-turbine.html",
+     "date": "2026-12-10T13:25:24",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "no saved copy",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.solarturbines.com/en_US/products/power-generation/titan-350-gas-turbine.html",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.solarturbines.com/en_US/products/power-generation/titan-350-gas-turbine.html",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "Tried the same address with a query string and the power generation product listing page. Both answer 404 Page Not Found, so I found no copy of the Titan 350 page.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://www.solarturbines.com/en_US/products/power-generation/titan-350-gas-turbine.html",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Page not found on the live site and no saved copy. Replaced by the working Solar page above.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10T13:25:24",
+     "detail": "no saved copy"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www.solarturbines.com/en_US/products/power-generation/titan-350-gas-turbine.html",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "Tried the same address with a query string and the power generation product listing page. Both answer 404 Page Not Found, so I found no copy of the Titan 350 page.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T13:25:24",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on sonris-www.dnr.louisiana.gov",
+   "address": "https://sonris-www.dnr.louisiana.gov/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://sonris-www.dnr.louisiana.gov/",
+     "date": "2026-12-10T10:15:56",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 000",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://sonris-www.dnr.louisiana.gov/",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 000 with 185506 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://sonris-www.dnr.louisiana.gov/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://sonris-www.dnr.louisiana.gov: 000; https://www.sonris-www.dnr.louisiana.gov: 000; https://www.sonris-www.dnr.louisiana.gov/: 000; http://sonris-www.dnr.louisiana.gov: 000; http://sonris-www.dnr.louisiana.gov/: 000; http://www.sonris-www.dnr.louisiana.gov: 000; http://www.sonris-www.dnr.louisiana.gov/: 000",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://sonris-www.dnr.louisiana.gov/",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "na",
+     "detail": "SONRIS is an Oracle application with search forms, and I found no listing or JSON feed on the host, which gives no answer (status 000).",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://sonris-www.dnr.louisiana.gov/",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://sonris-www.dnr.louisiana.gov/",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://sonris-www.dnr.louisiana.gov/",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "sonris.com opens and redirects to the SONRIS public home at sonlite.dnr.state.la.us (https://sonlite.dnr.state.la.us/ords/r/sonris_pub/sonris_public/home). I did not read a specific document there.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://sonris-www.dnr.louisiana.gov/",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "partial",
+     "detail": "sonris.com opens and redirects to the SONRIS public home at sonlite.dnr.state.la.us (https://sonlite.dnr.state.la.us/ords/r/sonris_pub/sonris_public/home). I did not read a specific document there.",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T10:15:56",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on webapi.legistar.com",
+   "address": "https://webapi.legistar.com/v1/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://webapi.legistar.com/v1/",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "the fetch ladder ended with status 403",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome load answered 403 with 298 characters",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "no variant opened: https://webapi.legistar.com/v1: 403; https://www.webapi.legistar.com/v1: 000; https://www.webapi.legistar.com/v1/: 000; http://webapi.legistar.com/v1: 403; http://webapi.legistar.com/v1/: 403; http://www.webapi.legistar.com/v1: 301; http://www.webapi.legistar.com/v1/: 301",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "Tried the Legistar web API with a client name, webapi.legistar.com/v1/calcasieu/events. It answered Access Denied (403).",
+     "origin": "attempt:agent",
+     "source_id": "cited-page"
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "the Wayback index has no copy of the address or of its path",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)",
+     "origin": "attempt:access_ledger --chase",
+     "source_id": ""
+    },
+    {
+     "url": "https://webapi.legistar.com/v1/",
+     "date": "2026-12-10T10:16:28-05:00",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "Probes for Louisiana parish and city tenants all returned access denied, so no body there uses Legistar.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "legistar-all"
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "the Wayback index has no copy of the address or of its path"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.today answered 200 and gave no copy (it often asks a script for a puzzle)"
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://webapi.legistar.com/v1/",
+     "date": "2026-12-10T10:16:28-05:00",
+     "route": "other_copy",
+     "result": "fail",
+     "detail": "Probes for Louisiana parish and city tenants all returned access denied, so no body there uses Legistar.",
+     "origin": "attempt:stage-a us-la",
+     "source_id": "legistar-all"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T10:16:28-05:00",
+   "missing_routes": [],
+   "complete": true
+  }
+ ],
+ "staging_newest": "2026-12-10T13:38:28"
+}

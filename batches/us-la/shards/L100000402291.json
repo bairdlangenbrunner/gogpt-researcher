@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "plant_id": "L100000402291",
+  "plant_name": "Arsenal Hill power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:21:28-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403540",
+   "unit_name": "5",
+   "findings": {
+    "Planned retire": {
+     "value": "2035",
+     "refs": [
+      "https://www.swepco.com/lib/docs/community/projects/202602_SWEPCO-LA_IRP_Stakeholder_Meeting_1_Final.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.swepco.com/lib/docs/community/projects/202602_SWEPCO-LA_IRP_Stakeholder_Meeting_1_Final.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Planned retirement of Arsenal Hill Unit 5.\n\n- Open the Southwestern Electric Power Company Louisiana resource plan stakeholder meeting deck from February 2026 at https://www.swepco.com/lib/docs/community/projects/202602_SWEPCO-LA_IRP_Stakeholder_Meeting_1_Final.pdf. In the action item list, the line that starts 'Complete. Both Lieberman Units 3 and 4 were extended to November 30, 2032 and Arsenal Hill Unit 5' says Arsenal Hill Unit 5 was extended to November 30, 2035.\n- The generator table in the same deck lists Arsenal Hill 5, Louisiana, gas, built 1960, retirement 2035.\n- The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) still shows a planned retirement in May 2029. The two sources differ. The utility's own plan is newer and more specific, so 2035 is proposed.\n- This is a change of a scheduled retirement date. The person entering it should add a new scheduled event with Event Year 2035 and Source Year 2026, and not change the old one."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power for this unit.\n\n- The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating, lists Plant 1416, generator 5, status OP, nameplate 125.0 MW, operating year 1960, planned retirement May 2029. It is listed as a regular generating unit of the plant, not as a standby or emergency unit.\n- No document in the table or elsewhere says the unit is a backup unit, so the current value no stays.\n- The table does not use the words backup power, so this is implied, not stated."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating, plant 1416, generator 5: status OP, nameplate 125.0 MW, operating year 1960. This re-confirms the status, which is unchanged."
+    }
+   },
+   "not_found": [],
+   "notes": "Unit 5 is still operating in the EIA-860M table for October 2026. Retirement date moved from 2029 to 2035 in the utility's February 2026 plan. No sale or mothballing found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403540",
+   "concern_type": "Planned retire",
+   "question": "Should Arsenal Hill Unit 5 planned retirement change from 2029 to 2035?",
+   "finding": "The Southwestern Electric Power Company Louisiana plan deck from February 2026 says Unit 5 was extended to November 30, 2035. The EIA-860M table for October 2026 still says May 2029.",
+   "recommendation": "Change the planned retirement to 2035 and add a new scheduled event with the utility's deck as the source. Check the next EIA release for the same change.",
+   "note": "Deck: https://www.swepco.com/lib/docs/community/projects/202602_SWEPCO-LA_IRP_Stakeholder_Meeting_1_Final.pdf. Table: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 1416, generator 5.",
+   "refs": [
+    "https://www.swepco.com/lib/docs/community/projects/202602_SWEPCO-LA_IRP_Stakeholder_Meeting_1_Final.pdf"
+   ],
+   "proposed_value": {
+    "Planned retire": "2035"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 1416 generator 5 from the downloaded file. Operating."
+  },
+  {
+   "url": "https://www.swepco.com/lib/docs/community/projects/202602_SWEPCO-LA_IRP_Stakeholder_Meeting_1_Final.pdf",
+   "used_for": [
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Contains Arsenal Hill 5 and 2035."
+  }
+ ]
+}

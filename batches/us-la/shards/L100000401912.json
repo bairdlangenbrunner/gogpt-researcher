@@ -1,0 +1,127 @@
+{
+ "meta": {
+  "plant_id": "L100000401912",
+  "plant_name": "Calcasieu power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:23:12-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402838",
+   "unit_name": "G101",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx Operating sheet. Plant 55165, generator G101, 'Natural Gas Fired Combustion Turbine', status '(OP) Operating', nameplate 174.3 MW, operating year 2000. Owner in the table is Entergy Louisiana LLC. An April 2026 Entergy letter to the state agency also describes a turbine upgrade at the plant, so there is no retirement."
+    }
+   },
+   "not_found": [
+    "Planned retire"
+   ],
+   "notes": "Operating. Backup Power is answered in a question."
+  },
+  {
+   "gem_unit_id": "G100000402839",
+   "unit_name": "G102",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx Operating sheet. Plant 55165, generator G102, 'Natural Gas Fired Combustion Turbine', status '(OP) Operating', nameplate 184.5 MW, operating year 2001."
+    }
+   },
+   "not_found": [
+    "Planned retire"
+   ],
+   "notes": "Operating. Backup Power is answered in a question."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402838",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is Backup Power no for Calcasieu unit G101?",
+   "finding": "I searched for a document that states whether this unit is a backup unit, and none says so either way.",
+   "recommendation": "Leave Backup Power as no.",
+   "note": "Where I looked:\n- The air permit documents for the plant in the Louisiana Department of Environmental Quality records.\n- The EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx which has no backup power field.\nNothing states backup power for this unit. The unit is a normal generating unit, so leave Backup Power as no.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Backup Power": "no"
+   }
+  },
+  {
+   "gem_unit_id": "G100000402839",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is Backup Power no for Calcasieu unit G102?",
+   "finding": "I searched for a document that states whether this unit is a backup unit, and none says so either way.",
+   "recommendation": "Leave Backup Power as no.",
+   "note": "Where I looked:\n- The air permit documents for the plant in the Louisiana Department of Environmental Quality records.\n- The EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx which has no backup power field.\nNothing states backup power for this unit. The unit is a normal generating unit, so leave Backup Power as no.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Backup Power": "no"
+   }
+  }
+ ],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Rows read from the file."
+  },
+  {
+   "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15200470",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "April 2026 Entergy letter, read from harvest text; scan page not run through the link checker."
+  }
+ ],
+ "monitor": [],
+ "newunits": []
+}

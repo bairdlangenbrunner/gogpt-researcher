@@ -1,0 +1,104 @@
+{
+ "meta": {
+  "plant_id": "L100000402293",
+  "plant_name": "J Lamar Stall Unit power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:24:21-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402028",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2010,
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The table gives the operating month and year as June 2010."
+      }
+     ],
+     "note": "Status re-checked and unchanged.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 56565, generators 6A, 6B and 6STG (unit code CC1), Natural Gas Fired Combined Cycle, status (OP) Operating, nameplate 184.0, 184.0 and 256.0 MW, operating June 2010.\n- No planned retirement year or month is filled in. The plant is not on the Retired sheet.\n\nOwner and retirement news:\n- I found no announcement of a retirement, mothballing or owner change in the search I ran."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.aep.com/news/stories/view/1134"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.aep.com/news/stories/view/1134",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power stays no.\n\nWhere to look:\n- Open the American Electric Power story at https://www.aep.com/news/stories/view/1134 . Its title is 'SWEPCO's J. Lamar Stall Unit at Arsenal Hill Now Online in Northwest Louisiana'. It describes a utility combined cycle unit that came online in 2010 for Southwestern Electric Power Company.\n\nWhat this means:\n- This is a utility plant selling power into the grid, not a backup supply for one site. The page title names the plant, but I did not find a sentence that says the word backup or the opposite, so the source only implies the value.\n- The three EIA generators add to 624.0 MW, which matches GEM."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire",
+    "Operator(s)",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "CC1 is still operating in the October 2026 EIA table. A web search found no retirement, mothballing or owner change."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.aep.com/news/stories/view/1134",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.swepco.com/community/projects/generation",
+   "used_for": [
+    "not used"
+   ],
+   "outcome": "verified",
+   "note": ""
+  }
+ ]
+}

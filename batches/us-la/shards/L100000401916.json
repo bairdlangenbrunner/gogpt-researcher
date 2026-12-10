@@ -1,0 +1,122 @@
+{
+ "meta": {
+  "plant_id": "L100000401916",
+  "plant_name": "Perryville power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:24:11-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402847",
+   "unit_name": "2-CT",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M generator table for October 2026, released November 24, 2026, is at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. On the Operating sheet, plant 55620, generator 2-CT show status '(OP) Operating' with the Planned Retirement Year blank. The plant has no rows on the Planned, Retired or Canceled sheets. So the unit is still operating."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table with no retirement, mothballing or planned retirement. A document that states the Backup Power value was not found, see the question on this unit."
+  },
+  {
+   "gem_unit_id": "G100000401957",
+   "unit_name": "PB01",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M generator table for October 2026, released November 24, 2026, is at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. On the Operating sheet, plant 55620, generators CT-1, CT-2 and ST-1 show status '(OP) Operating' with the Planned Retirement Year blank. The plant has no rows on the Planned, Retired or Canceled sheets. So the unit is still operating."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table with no retirement, mothballing or planned retirement. A document that states the Backup Power value was not found, see the question on this unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402847",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Does any document state the Backup Power value for unit 2-CT?",
+   "finding": "I searched for a document that states whether unit 2-CT is a backup unit. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup power column. The harvested Louisiana air permit index for the plant lists Title V permit renewals and name changes but no page that calls the unit backup power.",
+   "recommendation": "Leave Backup Power as no. A document stating it was not found in the EIA table or the permit index, so no source can be added for now.",
+   "note": "Where I looked:\n\n- The EIA-860M Operating sheet at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx for plant 55620. It lists no backup field.\n- The harvested air permit index for the plant. I did not open each scanned permit page.\n- The plant is a utility-scale grid plant, so no backup role is implied.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401957",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Does any document state the Backup Power value for unit PB01?",
+   "finding": "I searched for a document that states whether unit PB01 is a backup unit. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup power column. The harvested Louisiana air permit index for the plant lists Title V permit renewals and name changes but no page that calls the unit backup power.",
+   "recommendation": "Leave Backup Power as no. A document stating it was not found in the EIA table or the permit index, so no source can be added for now.",
+   "note": "Where I looked:\n\n- The EIA-860M Operating sheet at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx for plant 55620. It lists no backup field.\n- The harvested air permit index for the plant. I did not open each scanned permit page.\n- The plant is a utility-scale grid plant, so no backup role is implied.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401957",
+   "concern_type": "existence",
+   "question": "Is the withdrawn MISO request J4141 at Perryville a new unit to add?",
+   "finding": "The MISO queue data read on December 10, 2026 lists J4141 as a 650 MW gas combined cycle request in Morehouse Parish, queued October 7, 2025, with its interconnection at the Perryville 500 kV switchyard. The queue lists it as Withdrawn.",
+   "recommendation": "Do not add a unit now, because a withdrawn request is not a live project. Add it only if a live request appears.",
+   "note": "The queue page is https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/ and the entry is row J4141. I read the page's open JSON data in the scope-wide queue step, which saved the row in its queue file. The page checker cannot read that data, so the page is not cited as proof.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file loaded and read with python. Plant 55620 rows read."
+  }
+ ]
+}

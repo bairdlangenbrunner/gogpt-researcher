@@ -1,0 +1,214 @@
+{
+ "meta": {
+  "plant_id": "L100000401915",
+  "plant_name": "Nine Mile Point power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:20:15-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402845",
+   "unit_name": "5",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, Operating sheet, Plant ID 1403, shows this unit with status OP, so it is still operating. Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and filter on Plant ID 1403 and generator 5."
+    },
+    "Planned retire": {
+     "value": "2033",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same EIA-860M table, Operating sheet, Plant ID 1403, generator 5, shows Planned Retirement Year 2033 and month 6. So the plan still holds. The existing planned retirement scheduled event stays as it is."
+    }
+   },
+   "not_found": [
+    "Backup Power source"
+   ],
+   "notes": "Still operating in the EIA table for October 2026. No retirement, mothballing or owner change was found beyond the dates already in the database. No document stating Backup Power was found."
+  },
+  {
+   "gem_unit_id": "G100000402846",
+   "unit_name": "6(4)",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, Operating sheet, Plant ID 1403, shows this unit with status OP, so it is still operating. Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and filter on Plant ID 1403 and generator 6(4)."
+    },
+    "Planned retire": {
+     "value": "2031",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same EIA-860M table, Operating sheet, Plant ID 1403, generator 6(4), shows Planned Retirement Year 2031 and month 6. So the plan still holds. The existing planned retirement scheduled event stays as it is."
+    }
+   },
+   "not_found": [
+    "Backup Power source"
+   ],
+   "notes": "Still operating in the EIA table for October 2026. No retirement, mothballing or owner change was found beyond the dates already in the database. No document stating Backup Power was found."
+  },
+  {
+   "gem_unit_id": "G100000401623",
+   "unit_name": "PB01",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, Operating sheet, Plant ID 1403, shows this unit with status OP, so it is still operating. Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and filter on Plant ID 1403 and generator PB01."
+    }
+   },
+   "not_found": [
+    "Backup Power source"
+   ],
+   "notes": "Still operating in the EIA table for October 2026. No retirement, mothballing or owner change was found beyond the dates already in the database. No document stating Backup Power was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402845",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is Backup Power correctly 'no' for this unit?",
+   "finding": "I searched the EIA-860M table for October 2026, the Louisiana air permit index for this plant and the owner's pages. None of them states a Backup Power value for this unit.",
+   "recommendation": "Leave Backup Power at 'no', because this is a grid power plant and no document calls it a backup unit. No source link can be added.",
+   "note": "Opened the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the plant's rows in the Operating sheet. It lists the unit as operating with no backup flag. The Louisiana air permit index for Nine Mile Point lists only pipeline agency interests. Nothing was found that states the value.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000402846",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is Backup Power correctly 'no' for this unit?",
+   "finding": "I searched the EIA-860M table for October 2026, the Louisiana air permit index for this plant and the owner's pages. None of them states a Backup Power value for this unit.",
+   "recommendation": "Leave Backup Power at 'no', because this is a grid power plant and no document calls it a backup unit. No source link can be added.",
+   "note": "Opened the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the plant's rows in the Operating sheet. It lists the unit as operating with no backup flag. The Louisiana air permit index for Nine Mile Point lists only pipeline agency interests. Nothing was found that states the value.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401623",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is Backup Power correctly 'no' for this unit?",
+   "finding": "I searched the EIA-860M table for October 2026, the Louisiana air permit index for this plant and the owner's pages. None of them states a Backup Power value for this unit.",
+   "recommendation": "Leave Backup Power at 'no', because this is a grid power plant and no document calls it a backup unit. No source link can be added.",
+   "note": "Opened the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the plant's rows in the Operating sheet. It lists the unit as operating with no backup flag. The Louisiana air permit index for Nine Mile Point lists only pipeline agency interests. Nothing was found that states the value.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000402845",
+   "concern_type": "existence",
+   "question": "Do the Louisiana plan leads apply to Nine Mile Point power station?",
+   "finding": "The scope-wide queue search of December 10, 2026 matched no MISO request to this plant. The Jefferson Parish Council agendas read in the same search show no work at the plant.",
+   "recommendation": "No change is proposed for this plant, because no lead from the statewide search points to it.",
+   "note": "The queue result is in the scope-wide queue file for the Nine Mile Point plant, which reads 'No queue entry matched'. The Jefferson Parish Council agendas are in the local records file for the same plant. The Cleco sale does not touch this Entergy plant.",
+   "refs": [
+    "https://www.entergylouisiana.com/irp"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Read Operating sheet, Plant ID 1403: generators 5, 6(4), 6A, 6B, 6C operating, owner Entergy Louisiana LLC, planned retirement 2033 and 2031 for units 5 and 6(4)."
+  },
+  {
+   "url": "https://www.entergylouisiana.com/irp",
+   "used_for": [
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Page loads. The plan documents were not read in full within the budget, so the retirement dates rest on the EIA table only."
+  },
+  {
+   "url": "https://d3n9y02raazwpg.cloudfront.net/tpcg/f3c8d43c-c0de-11f0-a7da-005056a89546-6e462980-9ca3-4940-92a7-416149aad970-1796317294.pdf",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Terrebonne Parish packet text in the brief is about hydro substation engineering experience, not this plant. Not opened further."
+  }
+ ]
+}

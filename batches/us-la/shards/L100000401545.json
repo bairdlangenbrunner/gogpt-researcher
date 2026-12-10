@@ -1,0 +1,170 @@
+{
+ "meta": {
+  "plant_id": "L100000401545",
+  "plant_name": "Acadia energy center",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:20:15-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401825",
+   "unit_name": "PB01",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, Operating sheet, Plant ID 55173, shows unit code PB01 generators with status OP. Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx."
+    }
+   },
+   "not_found": [
+    "Backup Power source"
+   ],
+   "notes": "Still operating in the EIA table for October 2026. No retirement or mothballing found. No document stating Backup Power was found."
+  },
+  {
+   "gem_unit_id": "G100000401826",
+   "unit_name": "PB02",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, Operating sheet, Plant ID 55173, shows unit code PB02 generators with status OP. Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx."
+    }
+   },
+   "not_found": [
+    "Backup Power source"
+   ],
+   "notes": "Still operating in the EIA table for October 2026. No retirement or mothballing found. No document stating Backup Power was found."
+  }
+ ],
+ "plant_findings": {},
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Entergy Louisiana LLC",
+   "role": "owner",
+   "lookup_result": "Not run; no owner change staged. Raised as a question only."
+  }
+ ],
+ "qa": [
+  {
+   "gem_unit_id": "G100000401825",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is Backup Power correctly 'no' for this unit?",
+   "finding": "I searched the EIA-860M table for October 2026, the Louisiana air permit index for this plant and the owner's pages. None of them states a Backup Power value for this unit.",
+   "recommendation": "Leave Backup Power at 'no', because this is a grid power plant and no document calls it a backup unit. No source link can be added.",
+   "note": "Opened the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the plant's rows in the Operating sheet. It lists the unit as operating with no backup flag. The Louisiana air permit index for Acadia lists AI 83623 under Cleco Power with no backup flag. Nothing was found that states the value.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401826",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is Backup Power correctly 'no' for this unit?",
+   "finding": "I searched the EIA-860M table for October 2026, the Louisiana air permit index for this plant and the owner's pages. None of them states a Backup Power value for this unit.",
+   "recommendation": "Leave Backup Power at 'no', because this is a grid power plant and no document calls it a backup unit. No source link can be added.",
+   "note": "Opened the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the plant's rows in the Operating sheet. It lists the unit as operating with no backup flag. The Louisiana air permit index for Acadia lists AI 83623 under Cleco Power with no backup flag. Nothing was found that states the value.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401826",
+   "concern_type": "Owner(s)",
+   "question": "Should unit PB02 be owned by Entergy Louisiana LLC rather than Entergy Corp?",
+   "finding": "An Entergy press release says Entergy Louisiana, LLC completed the purchase of Acadia power block 2 in April 2011. The database shows Entergy Corp [100%].",
+   "recommendation": "Change PB02 owner to Entergy Louisiana LLC [100%] after checking the release.",
+   "note": "Open https://www.entergy.com/news/entergy-louisiana-completes-purchase-acadia-energy-center-power-block-2 for the purchase. Cleco's page https://www.cleco.com/about/generation-assets/regulated-facilities/acadia-power-station says Cleco Power owns Unit 1 and operates the whole plant, so Operator(s) could be Cleco Power LLC. The EIA table for October 2026 lists all six generators under Cleco Power LLC, which conflicts with the Entergy release. I did not stage the change because EIA disagrees and only one publisher was checked.",
+   "refs": [
+    "https://www.entergy.com/news/entergy-louisiana-completes-purchase-acadia-energy-center-power-block-2",
+    "https://www.cleco.com/about/generation-assets/regulated-facilities/acadia-power-station"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Entergy Louisiana LLC [100%]"
+   }
+  },
+  {
+   "gem_unit_id": "G100000401825",
+   "concern_type": "Owner(s)",
+   "question": "Has the Stonepeak and Bernhard purchase of Cleco closed?",
+   "finding": "A Macquarie press release from April 2026 at https://www.macquarie.com/about/news/2026/macquarie-asset-management-led-consortium-to-sell-cleco-to-stonepeak-and-bernhard-capital-partners.html announces the agreement. I found no closing announcement.",
+   "recommendation": "Do not change the Cleco owner. Add a Notes line that the sale is pending and flag it for the possible-updates sheet.",
+   "note": "The sale is subject to regulatory approvals. Cleco Power LLC would remain the plant owner after closing, so the owner name may not change even then.",
+   "refs": [
+    "https://www.macquarie.com/about/news/2026/macquarie-asset-management-led-consortium-to-sell-cleco-to-stonepeak-and-bernhard-capital-partners.html"
+   ]
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant ID 55173, six generators operating, entity Cleco Power LLC."
+  },
+  {
+   "url": "https://www.entergy.com/news/entergy-louisiana-completes-purchase-acadia-energy-center-power-block-2",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Owner question."
+  },
+  {
+   "url": "https://www.cleco.com/about/generation-assets/regulated-facilities/acadia-power-station",
+   "used_for": [
+    "Owner(s)",
+    "Operator(s)"
+   ],
+   "outcome": "verified",
+   "note": "Owner question."
+  },
+  {
+   "url": "https://www.macquarie.com/about/news/2026/macquarie-asset-management-led-consortium-to-sell-cleco-to-stonepeak-and-bernhard-capital-partners.html",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Sale announced, not closed."
+  }
+ ]
+}

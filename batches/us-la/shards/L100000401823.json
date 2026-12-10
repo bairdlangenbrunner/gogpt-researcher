@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "plant_id": "L100000401823",
+  "plant_name": "Teche power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:25:24-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402632",
+   "unit_name": "3",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit as retired. The Retired sheet shows plant 1400 generator 3, Cleco Power LLC, natural gas steam turbine, nameplate 348.5 MW, operating 1971, retired June 2024. The Sale of Cleco to Stonepeak and Bernhard Capital Partners is not closed, so the owner stays Cleco Power LLC. The air permit index lists Title V permit 2660-00007-V5 from January 2026 for the site. This matches the retired status already in the database, so nothing was changed. I found no document that states whether this unit was backup power."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402632",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there any document that states the Backup Power value for Teche power station?",
+   "finding": "I opened the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and searched for a statement about backup power for this unit. The table has no backup power field, and I found no other document that states it.",
+   "recommendation": "Leave Backup Power as no. I looked in the EIA-860M table and the air permit index for this plant and found nothing that states it, so no Data Source link can be added.",
+   "note": "Louisiana-wide leads in the plan (Meta Hyperion, Franklin Farms, Pointe Coupee, queue entries, data centers, LNG) were not worked in this shard because they do not concern a retired plant. The MISO entries J4109, J4166 and J4190 are withdrawn and the brief does not tie them to this site by name.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Retired year"
+   ],
+   "outcome": "verified",
+   "note": "Loaded with the verifier. Row read from the Retired sheet."
+  },
+  {
+   "url": "https://stonepeak.com/news/stonepeak-and-bernhard-capital-partners-to-acquire-cleco",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "not relevant",
+   "note": "A Stonepeak press release dated April 2026 says the sale of Cleco is subject to regulatory approvals. A web search found no closing announcement as of December 2026, so no owner change."
+  }
+ ]
+}

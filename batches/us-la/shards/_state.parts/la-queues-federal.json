@@ -1,0 +1,670 @@
+{
+ "meta": {
+  "task": "la-queues-federal",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-10T12:36:42-05:00",
+  "done": true,
+  "urls_attempted": 28,
+  "urls_verified": 28,
+  "searched": [
+   "Read the MISO generator interconnection queue file in full (4,124 projects) and pulled the raw row for each of the 26 MISO requests that needed an answer.",
+   "Read the SPP active queue CSV and the row for GEN-2024-379, then searched for a developer and found none.",
+   "Read the EIA-860M October 2026 workbook (sheets Operating, Planned, Retired) for all nine plants and checked each against the unfiltered database export by name, parish and EIA number.",
+   "Searched news and company pages for Entergy, Cleco, SWEPCO and Lafayette Utilities System gas plants announced in Louisiana since 2024, and read Cleco's commission application and the Dauphinais testimony in docket U-38035.",
+   "Read the IEEFA November 2026 report on Entergy's gas buildout for any MISO request numbers; it names none.",
+   "Checked that Entergy's seven new Meta plants (four in Richland Parish, three in Pointe Coupee Parish) are already in the database as Richland Parish power station and Pointe Coupee power station, and that the Magnolia and Westlake plants are also already there.",
+   "Opened the Cleco press release of May 26, 2026 through the browser-fingerprint step; the page text did not show the plant details, so the news article and the commission papers carry the facts."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Cleco Delta Forge power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Louisiana",
+    "Local area (taluk, county)": "Rapides",
+    "City": "Boyce",
+    "Other Name(s)": "Cleco Power 756 MW combined cycle for Applied Digital Delta Forge 1",
+    "Latitude": "31.3885",
+    "Longitude": "-92.6718",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Cleco Power LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.bicmagazine.com/industry/powergen/cleco-advances-756-mw-power-plant-louisiana/"
+    ],
+    "Owners Data Source": [
+     "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=i0LkBf6bqsU%3D"
+    ],
+    "links": [
+     "https://www.bicmagazine.com/industry/powergen/cleco-advances-756-mw-power-plant-louisiana/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.bicmagazine.com/industry/powergen/cleco-advances-756-mw-power-plant-louisiana/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "News article of December 8, 2026. It says Cleco Power is advancing a 756 MW natural gas plant near Boyce in Rapides Parish for the Applied Digital Delta Forge 1 campus, under Public Service Commission docket U-38035, with a decision sought by March 2027."
+    },
+    {
+     "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=i0LkBf6bqsU%3D",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Cleco Power's application filed July 1, 2026 in docket U-38035. It asks the commission to certify a new combined cycle gas turbine generator to serve existing customers and the Applied Digital data center in Rapides Parish."
+    },
+    {
+     "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=CtaDTTp9I8o%3D",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Direct testimony of James Dauphinais filed November 20, 2026 in docket U-38035. It describes a new 756 MW combined cycle plant near Applied Digital's project with commercial operation expected as early as March 2033, and a mid-2034 date in Cleco's revenue modeling."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "July",
+     "sources": [
+      "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=i0LkBf6bqsU%3D"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "Cleco Power asked the Louisiana Public Service Commission on July 1, 2026 to certify one new combined cycle gas plant of 756 MW. The news article of December 8, 2026 says it will be built near Boyce in Rapides Parish, and that Cleco wants a decision by March 2027. The plant serves all Cleco customers and is tied to the Applied Digital Delta Forge 1 data center, but Cleco says it is needed whether or not the data center is built, so it is not marked as a captive plant. Where the values sit: the 756 MW and the site are in the first paragraphs of the news article. The application says a new combined cycle gas turbine generator. The Dauphinais testimony, page text for the commission request, says commercial operation could be as early as March 2033. Cleco's cost modeling assumes mid-2034. The point is approximate. A queue request J4299 of 770 MW from Cleco in the MISO queue may be this plant, but nothing public ties them, so that link is not made here. This plant could overlap one of the four Cleco plan placeholder plants in the database, which are 665, 665, 230 and 230 MW; none matches 756 MW, so it is staged as a new plant.",
+   "action": "Create the plant Cleco Delta Forge power station in Rapides Parish with one combined cycle unit of 756 MW, status pre-construction, owner Cleco Power LLC.",
+   "units": [
+    {
+     "unit_name": "CC1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "756.0",
+      "Start year": "2033"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=i0LkBf6bqsU%3D"
+      ],
+      "Status Data Source": [
+       "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=i0LkBf6bqsU%3D"
+      ],
+      "Capacity Data Source": [
+       "https://www.bicmagazine.com/industry/powergen/cleco-advances-756-mw-power-plant-louisiana/"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=i0LkBf6bqsU%3D"
+      ],
+      "Start Year Data Source": [
+       "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=CtaDTTp9I8o%3D"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.bicmagazine.com/industry/powergen/cleco-advances-756-mw-power-plant-louisiana/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "News article of December 8, 2026. It says Cleco Power is advancing a 756 MW natural gas plant near Boyce in Rapides Parish for the Applied Digital Delta Forge 1 campus, under Public Service Commission docket U-38035, with a decision sought by March 2027."
+      },
+      {
+       "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=i0LkBf6bqsU%3D",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Cleco Power's application filed July 1, 2026 in docket U-38035. It asks the commission to certify a new combined cycle gas turbine generator to serve existing customers and the Applied Digital data center in Rapides Parish."
+      },
+      {
+       "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=CtaDTTp9I8o%3D",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Direct testimony of James Dauphinais filed November 20, 2026 in docket U-38035. It describes a new 756 MW combined cycle plant near Applied Digital's project with commercial operation expected as early as March 2033, and a mid-2034 date in Cleco's revenue modeling."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=i0LkBf6bqsU%3D"
+       ]
+      }
+     ],
+     "researcher_notes": "Capacity: the news article says a 756 MW natural gas plant, and the testimony says a new 756 MW combined cycle plant. Technology and fuel: the application says a new combined cycle gas turbine generator. Status: the application was filed July 1, 2026 asking for certification, which is a prior approval docket. Start year: the testimony says commercial operation as early as March 2033; Cleco's modeling uses mid-2034, so 2033 is the earliest date and may move."
+    }
+   ],
+   "record_id": "us-la:new:cleco-delta-forge-power-station"
+  },
+  {
+   "plant_name": "Cleco Lafayette Rork-Sellers Road power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Louisiana",
+    "Local area (taluk, county)": "Lafayette",
+    "Other Name(s)": "MISO J4110",
+    "Latitude": "30.2241",
+    "Longitude": "-92.0198",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Cleco Power LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.misoenergy.org/api/giqueue/getprojects"
+    ],
+    "Owners Data Source": [
+     "https://www.misoenergy.org/api/giqueue/getprojects"
+    ],
+    "links": [
+     "https://www.misoenergy.org/api/giqueue/getprojects"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "MISO interconnection queue file. Row for project J4110: Cleco Power LLC, Lafayette County, LA, fuel Gas, Combustion Turbine (Simple Cycle), 400 MW, point of interconnection Rork - Sellers Road 230.0kV, queued 2025-10-07, in service date 2030-06-30, cycle DPP-2026, status Active."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2025",
+     "period": "October",
+     "sources": [
+      "https://www.misoenergy.org/api/giqueue/getprojects"
+     ]
+    }
+   ],
+   "not_found": {
+    "City": "The queue row gives a county and a line, not a town.",
+    "Start year": "Searched the queue row, Cleco's interim resource plan list and news; the queue gives an in-service date of June 30, 2030 but it is a study date, not a plan, so no start year is entered."
+   },
+   "researcher_notes": "A queue request in the MISO file, number J4110, filed October 7, 2025, lists a new 400 MW simple cycle gas turbine in Lafayette County with the point of interconnection at the Rork to Sellers Road 230 kV line and the transmission owner Cleco Power. The row is the only source. No Cleco filing or news item found names the project. The owner is Cleco because the queue names Cleco as the transmission owner; the real developer is not stated. It is not Lafayette Utilities System's Bonin or Labbe plants, which have their own queue rows with a different owner. It may be one of the four Cleco plan placeholder plants in the database, but those are 665, 665, 230 and 230 MW, so none fits 400 MW.",
+   "action": "Create the plant Cleco Lafayette Rork-Sellers Road power station in Lafayette Parish with one gas turbine unit of 400 MW, status announced.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "400.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Status Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Capacity Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "MISO interconnection queue file. Row for project J4110: Cleco Power LLC, Lafayette County, LA, fuel Gas, Combustion Turbine (Simple Cycle), 400 MW, point of interconnection Rork - Sellers Road 230.0kV, queued 2025-10-07, in service date 2030-06-30, cycle DPP-2026, status Active."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2025",
+       "period": "October",
+       "sources": [
+        "https://www.misoenergy.org/api/giqueue/getprojects"
+       ]
+      }
+     ],
+     "researcher_notes": "In the MISO queue file, the row for J4110 gives summer net MW 400, fuel Gas, facility type Combustion Turbine (Simple Cycle), queue date 2025-10-07."
+    }
+   ],
+   "record_id": "us-la:new:cleco-lafayette-rork-sellers-road-power-station"
+  },
+  {
+   "plant_name": "Bossier Parish Longwood power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Louisiana",
+    "Local area (taluk, county)": "Bossier",
+    "Other Name(s)": "SPP GEN-2024-379",
+    "Latitude": "32.65",
+    "Longitude": "-93.55",
+    "Location accuracy": "approximate"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ],
+    "links": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "SPP active interconnection queue CSV, updated 2026-12-09. Row GEN-2024-379: Bossier Parish, LA, fuel Gas, type Thermal, nameplate 1694.135 MW with capacity 1350 MW, point of interconnection Longwood - El Dorado 345 kV Line, owner AEP, study DISIS-2024-001, queued 2025-03-01, commercial operation 2031-12-15, status DISIS STAGE."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2025",
+     "period": "March",
+     "sources": [
+      "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+     ]
+    }
+   ],
+   "not_found": {
+    "Owner(s)": "Searched the queue row, AEP and SWEPCO pages, the Louisiana commission list and news for a company behind the request; the queue names only AEP as the transmission owner, and no developer is public.",
+    "Turbine/Engine Technology": "The queue calls the project Thermal; searched the row and news for a turbine type and found none.",
+    "Start year": "The queue gives a commercial operation date of December 15, 2031 as a study assumption; no plan document confirms a start year."
+   },
+   "researcher_notes": "The Southwest Power Pool active queue lists request GEN-2024-379 in Bossier Parish: a gas fired thermal project with nameplate 1694.135 MW and capacity 1350 MW, connecting to the Longwood to El Dorado 345 kV line. It entered the study group DISIS-2024-001 on March 1, 2025. The nameplate is used for capacity because the manual asks for nameplate. No company is named, so the owner is blank. It is not one of the SWEPCO plan placeholder plants (240, 240 and 480 MW), which have no site. Third party trackers list the same row with no developer.",
+   "action": "Create the plant Bossier Parish Longwood power station in Bossier Parish with one unit of 1694.1 MW, status announced, owner blank.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "1694.1"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+      ],
+      "Status Data Source": [
+       "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+      ],
+      "Capacity Data Source": [
+       "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "SPP active interconnection queue CSV, updated 2026-12-09. Row GEN-2024-379: Bossier Parish, LA, fuel Gas, type Thermal, nameplate 1694.135 MW with capacity 1350 MW, point of interconnection Longwood - El Dorado 345 kV Line, owner AEP, study DISIS-2024-001, queued 2025-03-01, commercial operation 2031-12-15, status DISIS STAGE."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2025",
+       "period": "March",
+       "sources": [
+        "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+       ]
+      }
+     ],
+     "researcher_notes": "In the SPP queue file the row GEN-2024-379 has fuel Gas, generation type Thermal, a note reading Nameplate 1694.135 MW, capacity 1350 MW, and queue date 2025-03-01."
+    }
+   ],
+   "record_id": "us-la:new:bossier-parish-longwood-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [],
+ "qa": [],
+ "coverage": {
+  "sources": {
+   "queues-miso": {
+    "status": "searched",
+    "how": "Opened the open JSON file https://www.misoenergy.org/api/giqueue/getprojects with a plain request, 4,124 projects, and matched every key in needs_answer by project number.",
+    "found": "26 requests needed an answer: 1 add (J4110), 4 already in the database (J1246, J2791, J4205, R1048), 1 in another state (S1133), 3 zero megawatt rows below threshold (R5079, R5095, R5091) and 17 that show no fuel, closed as fuel not published with evidence.",
+    "read": [
+     "https://www.misoenergy.org/api/giqueue/getprojects",
+     "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/"
+    ],
+    "date": "2026-12-10"
+   },
+   "queues-spp": {
+    "status": "searched",
+    "how": "Opened the CSV https://opsportal.spp.org/Studies/GenerateActiveCSV with a plain request, updated 2026-12-09, 1,018 requests, 12 in Louisiana.",
+    "found": "One request needed an answer, GEN-2024-379 in Bossier Parish at 1,694 MW nameplate; it is staged as a new announced plant. The other three gas requests are already matched to Arsenal Hill.",
+    "read": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ],
+    "date": "2026-12-10"
+   },
+   "eia-860m": {
+    "status": "searched",
+    "how": "Downloaded the October 2026 EIA-860M workbook (released November 24, 2026) and read the Operating, Planned and Retired sheets for the nine plant numbers.",
+    "found": "Six industrial or municipal plants have no unit at 50 MW, so they are below the threshold; the three Richland Parish plant numbers are already in the database as Richland Parish power station, units 1 to 4.",
+    "read": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "date": "2026-12-10"
+   }
+  },
+  "queues": {
+   "MISO J4175": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. The transmission owner is Entergy Louisiana, so the site is in Louisiana. Row J4175: 770 MW, DPP-2026 study cycle, queued 2025-10-07, in service 2029-09-01. A size this large fits a combined cycle plant, and Entergy has seven Meta data center plants that the database already holds as Richland Parish (4 units) and Pointe Coupee (3 units), but no public document ties this request to one of them. Searched Entergy news, the IEEFA November 2026 report and the commission list; none names MISO request numbers. No new plant is staged because the fuel is not shown."
+   },
+   "MISO J4178": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. The transmission owner is Entergy Louisiana, so the site is in Louisiana. Row J4178: 755 MW, DPP-2026, queued 2025-10-07, in service 2030-01-02. Entergy's combined cycle blocks are about 754 MW, so it may be one of the Meta plants already in the database, but no public document says so. No new plant is staged because the fuel is not shown."
+   },
+   "MISO J4185": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. The transmission owner is Entergy Louisiana, so the site is in Louisiana. Row J4185: 755 MW, DPP-2026, queued 2025-10-07, in service 2030-01-02. Same size and dates as J4178, so the pair may be two Meta plant units already in the database; no public document confirms it. No new plant is staged because the fuel is not shown."
+   },
+   "MISO J4302": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row J4302: 300 MW, DPP-2026, queued 2026-09-08, in service 2030-10-01, transmission owner Cleco Power, so the site is in Cleco's Louisiana area. Searched Cleco's press releases and the commission docket U-38035; they name only the 756 MW Delta Forge plant. No new plant is staged because the fuel is not shown."
+   },
+   "MISO J4312": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row J4312: 200 MW, DPP-2026, queued 2026-09-05, in service 2030-10-01, transmission owner Cleco Power. Same date as J4302, so possibly a pair of one project, but no public document names either. No new plant is staged because the fuel is not shown."
+   },
+   "MISO J4308": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row J4308: 185 MW, DPP-2026, queued 2026-09-09, in service 2030-05-31, transmission owner Cleco Power. No public document names it. No new plant is staged because the fuel is not shown."
+   },
+   "MISO J4299": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row J4299: 770 MW, DPP-2026, queued 2026-09-09, in service 2031-05-02, transmission owner Cleco Power. This may be the 756 MW Cleco plant for Applied Digital that is staged as record us-la:new:cleco-delta-forge-power-station, since the size is close and the date range overlaps, but the commission papers give an in-service date of 2033 to 2034 and never cite a MISO number, so the link is not made. No separate plant is staged."
+   },
+   "MISO J4506": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. The transmission owner is Entergy Louisiana, so the site is in Louisiana. Row J4506: 450 MW, DPP-2026, queued 2026-09-09, in service 2028-02-01. An in-service date only 15 months after the queue date is too short for a new gas plant, so it is more likely a battery, solar or a unit addition. No fuel is shown and no public document names it."
+   },
+   "MISO J4320": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row J4320: 300 MW, DPP-2026, queued 2026-09-09, in service 2029-03-01, transmission owner Cleco Power. No public document names it. No new plant is staged because the fuel is not shown."
+   },
+   "MISO J4110": {
+    "decision": "add",
+    "record_id": "us-la:new:cleco-lafayette-rork-sellers-road-power-station",
+    "plant_id": "",
+    "evidence": "Row J4110: Gas, Combustion Turbine (Simple Cycle), 400 MW, Lafayette County, point of interconnection Rork - Sellers Road 230.0kV, Cleco Power, queued 2025-10-07, in service 2030-06-30, status Active. It is not the Lafayette Utilities System plants the harvest listed as near matches, because their owner differs and they have their own rows. Staged as a new announced plant."
+   },
+   "MISO J1246": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000407863",
+    "evidence": "Row J1246: Gas, Combined Cycle, 725.2 MW, Iberville Parish, point of interconnection Bayou Labutte 500kV Substation, status Done with a signed interconnection agreement of 2022-04-06, queued 2019-04-29. The same parish, size, technology and timing match the Magnolia combined cycle plant of Kindle Energy, which the database holds as unit 1 of the Kindle Energy-Magnolia Power LLC Project at 694 MW, operating. A trade press report says the plant was completed in 2026. The match rests on those facts, not on a document that names both."
+   },
+   "MISO J4307": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. The transmission owner is Entergy Louisiana, so the site is in Louisiana. Row J4307: 720 MW, DPP-2026, queued 2026-09-09, in service 2031-12-01. No public document names it. No new plant is staged because the fuel is not shown."
+   },
+   "MISO J4205": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402420",
+    "evidence": "Row J4205: Hybrid fuel, Combustion Turbine (Simple Cycle), 0 MW, Orleans Parish, Entergy New Orleans, point of interconnection Sullivan Station, a zero megawatt interconnection agreement. Sullivan Station is the site of the New Orleans power station, which the database holds as unit 1 of 129.5 MW. The row adds no gas capacity, so there is nothing to stage."
+   },
+   "MISO R5079": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row R5079: 0 MW, Entergy Louisiana, queued 2025-11-25, in service 2027-04-01, no study cycle. A zero megawatt request adds no capacity, so nothing reaches 50 MW."
+   },
+   "MISO R5095": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row R5095: 0 MW, Entergy Louisiana, queued 2026-01-03, no cycle (NO_CYCLE). A zero megawatt request adds no capacity."
+   },
+   "MISO S1137": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row S1137: 150 MW, Louisiana, Entergy Louisiana, surplus interconnection service study, queued 2025-12-05, in service 2028-06-01. Surplus service lets an existing site use spare grid capacity, so it is usually not a new plant. No public document names the site. No new plant is staged."
+   },
+   "MISO J2791": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001023566",
+    "evidence": "Row J2791: Gas, Combustion Turbine (Simple Cycle), Lafayette Utilities System, Lafayette County, point of interconnection Doc Bonin 69kV, phase 1 study 243.1 MW. This is the Bonin Generating Station expansion, which the database holds as unit 4, 240 MW, pre-construction, owner Lafayette Utilities System."
+   },
+   "MISO R1004": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row R1004: 0 MW, De Soto Parish, Cleco Power, point of interconnection Dolet Hills 345 kV, status Done, queued 2020-12-30. The Dolet Hills lignite plant is retired in the database, so this is a reuse of its grid connection. It shows no capacity and no fuel, so no plant is staged."
+   },
+   "MISO R5091": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row R5091: 0 MW, Entergy Louisiana, queued 2026-01-09, in service 2027-11-14. A zero megawatt request adds no capacity."
+   },
+   "MISO S1133": {
+    "decision": "other_state",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row S1133: 0 MW surplus service request whose county is Sangamon and whose point of interconnection is the Chatham Main to North Auburn 138 kV line of Ameren, which is in Illinois. The owner field says Entergy Louisiana, which looks like a data entry mix up. It is not a Louisiana plant."
+   },
+   "MISO R5097": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "L100000401919",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row R5097: 0 MW, Morehouse Parish, Entergy Louisiana, point of interconnection Sterlington - Bastrop 115 kV, queued 2026-02-04, in service 2027-12-01. It sits at the Sterlington power station, which the database holds as unit PB01-7A, 59 MW, operating. A zero megawatt request adds no capacity, so nothing is staged. A person who knows MISO could say if it is a change to the existing unit."
+   },
+   "MISO J4236": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row J4236: 400 MW, DPP-2026, queued 2026-03-20, in service 2031-06-30, transmission owner Cleco Power. No public document names it. No new plant is staged because the fuel is not shown."
+   },
+   "MISO J4219": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. The transmission owner is Entergy Louisiana, so the site is in Louisiana. Row J4219: 1,500 MW, DPP-2026, queued 2026-02-24, in service 2031-06-30. The size could be two large combined cycle blocks, but no public document names it, so no plant is staged."
+   },
+   "MISO R1048": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402525",
+    "evidence": "Row R1048: 1,231.73 MW winter capacity, Iberville County, Entergy Louisiana, point of interconnection Dow Meter Point, queued 2024-05-13. It is the grid connection of a Dow plant, most likely the Plaquemine cogeneration plant, which the database holds as unit CC2, 1,084.8 MW, operating, owner The Dow Chemical Co. The row is a replacement or service request for an existing connection. This match is a best reading of the point name and size; no document names both."
+   },
+   "MISO S1076": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO's queue file shows no fuel and hides the state for this row. Row S1076: 80 MW, Tangipahoa Parish, Entergy Louisiana, surplus interconnection service study, point of interconnection Amite 115kV, queued 2025-01-07, in service 2027-08-31. Surplus service lets an existing site use spare grid capacity. No database plant sits in Tangipahoa Parish and no public document names a project. No plant is staged."
+   },
+   "MISO J544": {
+    "decision": "fuel_not_published",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Row J544: 98.1 MW, Louisiana, legacy request with status LEGACY: Done and a post agreement status of In Service, in service 2018-09-01, no owner and no fuel shown. It is an old completed request, so any plant is already running; MISO gives no name to match with a database plant. Searched the other MISO fields and found nothing that names the plant."
+   },
+   "SPP GEN-2024-379": {
+    "decision": "add",
+    "record_id": "us-la:new:bossier-parish-longwood-power-station",
+    "plant_id": "",
+    "evidence": "Row GEN-2024-379: Bossier Parish, LA, Gas, Thermal, nameplate 1694.135 MW, capacity 1350 MW, point of interconnection Longwood - El Dorado 345 kV Line, owner AEP (transmission owner), DISIS-2024-001, queued 2025-03-01, commercial operation 2031-12-15, status DISIS STAGE. Staged as a new announced plant with the owner blank."
+   }
+  },
+  "ids_followup": {
+   "10319": {
+    "decision": "below_threshold",
+    "gem_plant_id": "",
+    "evidence": "EIA-860M October 2026 file, sheet Operating, rows 8478 to 8480: BASF Corporation, Geismar, Ascension. GEN1 gas combustion turbine 35.7 MW (1985), GEN2 gas combustion turbine 41.2 MW (1998), GEN3 gas steam turbine 7.2 MW (2005), all operating. The plant adds to 84.1 MW but no unit reaches 50 MW, and the manual's threshold is per unit. The database has no BASF plant; the Geismar cogeneration power station in the database is the Air Liquide plant, EIA plant 56787. If the team counts a gas turbine and its steam turbine as one combined block, the three units would be an add, so the reviewer should confirm how the team counts CHP blocks."
+   },
+   "1439": {
+    "decision": "below_threshold",
+    "gem_plant_id": "",
+    "evidence": "EIA-860M October 2026 file, sheet Operating, rows 2336 to 2338: Terrebonne Parish Consolidated Government, Houma, units 14 (12.6 MW, 1967), 15 (25.5 MW, 1972) and 16 (40.8 MW, 1977), natural gas steam turbines, all out of service and not expected to return in the next calendar year. Together 78.9 MW but no unit reaches 50 MW. The seven small engines on sheet Retired, rows 5130 to 5136, are all under 5 MW. No database plant matches."
+   },
+   "50846": {
+    "decision": "below_threshold",
+    "gem_plant_id": "",
+    "evidence": "EIA-860M October 2026 file, sheet Operating, rows 9815 to 9819: Atalco Gramercy LLC, Atlantic Alumina Gramercy, St. James. GT3 16 MW, GT4 24.7 MW, ST1 18.7 MW, ST2 18.7 MW, ST3 7.2 MW, all gas and operating. Total 85.3 MW but the largest unit is 24.7 MW. Three older turbines are retired on sheet Retired. No database plant matches."
+   },
+   "52175": {
+    "decision": "below_threshold",
+    "gem_plant_id": "",
+    "evidence": "EIA-860M October 2026 file, sheet Operating, rows 10141 to 10143: CITGO Petroleum Corp, refinery powerhouse, Calcasieu. GEN1 25 MW (out of service), GEN2 25 MW and GEN3 25 MW, steam turbines burning other gases, which means refinery gas. Total 75 MW, each unit 25 MW, so no unit reaches 50 MW. No database plant matches."
+   },
+   "54518": {
+    "decision": "below_threshold",
+    "gem_plant_id": "",
+    "evidence": "EIA-860M October 2026 file, sheet Operating, rows 10532 to 10535: Formosa Plastics Corp, East Baton Rouge. GT2 38 MW (standby), GT3 38.8 MW, ST1 12 MW and ST2 12 MW, gas fired. Total 100.8 MW but the largest unit is 38.8 MW. GT1 38.2 MW is retired on sheet Retired, row 5366. If the team counts a gas turbine with its steam turbine as one block, the sets could pass 50 MW, so the reviewer should confirm how the team counts CHP blocks. No database plant matches."
+   },
+   "56248": {
+    "decision": "below_threshold",
+    "gem_plant_id": "",
+    "evidence": "EIA-860M October 2026 file, sheet Operating, rows 12907 and 12908: Shell Chemical LP - Geismar, Ascension. Units 101G and 201G, gas combustion turbines of 40 MW each, operating since 2002. Total 80 MW, no unit reaches 50 MW. No database plant matches."
+   },
+   "69449": {
+    "decision": "already_in_gem",
+    "gem_plant_id": "L100001083551",
+    "evidence": "EIA-860M October 2026 file, sheet Planned, rows 2061 to 2064: Entergy Louisiana, Richland Parish Power Station 1&2, combined cycle blocks 1A 469.3 MW plus 1B 311 MW and 2A 469.3 MW plus 2B 311 MW, planned operation March 2030, so 780.3 MW per block and 1,560.6 MW in total. The database holds this as Richland Parish power station units 1 and 2, 780.3 MW each, pre-construction."
+   },
+   "69649": {
+    "decision": "already_in_gem",
+    "gem_plant_id": "L100001083551",
+    "evidence": "EIA-860M October 2026 file, sheet Planned, rows 2104 and 2105: Richland Parish Power Station 3, 3A 469.3 MW plus 3B 311 MW, planned October 2030. The database holds this as Richland Parish power station unit 3, 780.3 MW, pre-construction."
+   },
+   "69650": {
+    "decision": "already_in_gem",
+    "gem_plant_id": "L100001083551",
+    "evidence": "EIA-860M October 2026 file, sheet Planned, rows 2106 and 2107: Richland Parish Power Station 4, 4A 469.3 MW plus 4B 311 MW, planned October 2030. The database holds this as Richland Parish power station unit 4, 780.3 MW, pre-construction."
+   }
+  },
+  "dedup": {
+   "us-la:new:cleco-delta-forge-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked the unfiltered export for Rapides Parish plants and for Cleco plants. The nearest are Brame Energy power station (Rapides Parish, units of 445.5 to 704 MW at the Lena site, a different site) and the four Cleco 2025 IRP placeholder plants of 665, 665, 230 and 230 MW that have no site. None is 756 MW. No other add in this part file is in Rapides Parish."
+   },
+   "us-la:new:cleco-lafayette-rork-sellers-road-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked Lafayette Parish plants in the export: Bonin (unit 4, 240 MW, Lafayette Utilities System), Hargis-Hebert and T J Labbe (two 50 MW units each). All are owned by Lafayette Utilities System, not Cleco, and Bonin has its own queue row J2791. The Cleco placeholder plants have no site and different sizes. No other add here is in Lafayette Parish."
+   },
+   "us-la:new:bossier-parish-longwood-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked the export for Bossier and Caddo Parish plants: Arsenal Hill (125 MW unit and queue rows GEN-2006-008 and GEN-2008-006), J Lamar Stall and Lieberman, all operating and all matched to other queue rows. The SWEPCO 2024 IRP placeholder plants (240, 240, 480 MW) have no site. No other add here is in Bossier Parish."
+   }
+  },
+  "data_centers": {},
+  "irp_plans": {}
+ },
+ "source_log": [
+  {
+   "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+   "used_for": [
+    "queue answers"
+   ],
+   "outcome": "verified",
+   "note": "Open JSON, plain request."
+  },
+  {
+   "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+   "used_for": [
+    "GEN-2024-379"
+   ],
+   "outcome": "verified",
+   "note": "Open CSV."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "EIA answers"
+   ],
+   "outcome": "verified",
+   "note": "October 2026 workbook."
+  },
+  {
+   "url": "https://www.bicmagazine.com/industry/powergen/cleco-advances-756-mw-power-plant-louisiana/",
+   "used_for": [
+    "Cleco Delta Forge"
+   ],
+   "outcome": "verified",
+   "note": "News article of December 8, 2026."
+  },
+  {
+   "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=i0LkBf6bqsU%3D",
+   "used_for": [
+    "Cleco Delta Forge status"
+   ],
+   "outcome": "verified",
+   "note": "Application filed July 1, 2026."
+  },
+  {
+   "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=CtaDTTp9I8o%3D",
+   "used_for": [
+    "Cleco Delta Forge start year"
+   ],
+   "outcome": "verified",
+   "note": "Testimony filed November 20, 2026."
+  },
+  {
+   "url": "https://www.cleco.com/media/press-releases/detail/2026/05/26/cleco-to-power-data-center-planned-for-rapides-parish",
+   "used_for": [
+    "Cleco Delta Forge"
+   ],
+   "outcome": "verified",
+   "note": "Loaded through the browser-fingerprint step; the plant details were not in the text read, so it is background only and not cited."
+  },
+  {
+   "url": "https://ieefa.org/sites/default/files/2026-11/Entergy%27s%20Natural%20Gas%20Buildout_November%202026.pdf",
+   "used_for": [
+    "Entergy Meta plants"
+   ],
+   "outcome": "verified",
+   "note": "Read; names no MISO request numbers."
+  }
+ ]
+}

@@ -1,0 +1,366 @@
+{
+ "meta": {
+  "plant_id": "L100000103957",
+  "plant_name": "Brame Energy power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:21:34-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402631",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Still operating.\n\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 6190, generator 1. The row reads status OP, nameplate 445.5 MW, natural gas steam turbine, operating since June 1975. EIP's 'proposed' label does not match this, so the status stays operating."
+    },
+    "Planned retire": {
+     "value": "2035",
+     "refs": [
+      "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d"
+     ],
+     "verifications": [
+      {
+       "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The retirement plan still holds.\n\n- Open the Cleco 2025 Interim Integrated Resource Plan at https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d and go to PDF page 26, the Nesbitt Unit 1 section. It says 'Nesbitt 1 is projected to retire in 2035 when it reaches 60 years of operational age'. Table rows on page 58 list 'NPS1 and RPS2 Retire' in 2035.\n- Nesbitt 1 is the unit GEM calls Unit 1.",
+     "irp": true
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is operating and the plan to retire it in 2035 is unchanged. I found no document stating whether it has backup power."
+  },
+  {
+   "gem_unit_id": "G100001073132",
+   "unit_name": "Unit 2, timepoint 2",
+   "findings": {
+    "Owner(s)": {
+     "value": "Cleco Power LLC [30%]; Louisiana Energy & Power Authority [20%]; Lafayette Utilities System LLC [50%]",
+     "refs": [
+      "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d"
+     ],
+     "verifications": [
+      {
+       "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The shares match but the 50% owner is named differently.\n\n- Open the plan at https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d, PDF page 5, footnote 3 and the table on page 24. They say Cleco Power owns 30 percent of Rodemacher 2, and the other 70 percent is held by the Lafayette Public Power Authority at 50 percent and the Louisiana Energy and Power Authority at 20 percent.\n- GEM names Lafayette Utilities System LLC for the 50 percent. This is raised as a question.",
+     "irp": true
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d"
+     ],
+     "verifications": [
+      {
+       "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The plan describes a conversion.\n\n- On PDF page 8 of https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d the action plan says Cleco will convert Rodemacher 2 from coal to 100 percent natural gas by the end of 2027.",
+     "irp": true
+    },
+    "Start year": {
+     "value": "2027",
+     "refs": [
+      "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d"
+     ],
+     "verifications": [
+      {
+       "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The conversion start year is 2027.\n\n- PDF page 8 of https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d says the conversion to natural gas happens 'by the end of 2027'. This matches GEM. The human adds a new scheduled event with Event Year 2027 and Source Year 2025.",
+     "irp": true
+    },
+    "Planned retire": {
+     "value": "2035",
+     "refs": [
+      "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d"
+     ],
+     "verifications": [
+      {
+       "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The retirement year holds if the unit is converted.\n\n- PDF page 55 of https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d says that if Rodemacher 2 is repowered to natural gas it retires at the end of 2035. Page 58 lists 'NPS1 and RPS2 Retire' in 2035.",
+     "irp": true
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Status stays announced because the plan schedules the gas conversion for the end of 2027. I found no document stating whether it has backup power. The project is moving, so Latest Activity is left alone."
+  },
+  {
+   "gem_unit_id": "G100001073977",
+   "unit_name": "Unit 3, timepoint 2",
+   "findings": {
+    "Owner(s)": {
+     "value": "Cleco Power LLC [100%]",
+     "refs": [
+      "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d"
+     ],
+     "verifications": [
+      {
+       "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Owner matches.\n\n- PDF page 25 of https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d, the Madison 3 resource table, row Ownership: 'Cleco Power 100%'.",
+     "irp": true
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d"
+     ],
+     "verifications": [
+      {
+       "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The plan describes a conversion to co-firing.\n\n- On PDF page 8 of https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d the action plan says Madison 3 will fire 55 percent natural gas and 45 percent solid fuel by January 1, 2030.",
+     "irp": true
+    },
+    "Fuel": {
+     "value": "fossil gas: natural gas [55%], fossil liquids: petroleum coke [45%]",
+     "refs": [
+      "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d"
+     ],
+     "verifications": [
+      {
+       "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The fuel split matches.\n\n- PDF page 8 of https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d says co-firing generation using 55 percent natural gas and 45 percent solid fuel.",
+     "irp": true
+    },
+    "Planned retire": {
+     "value": "2038",
+     "refs": [
+      "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d"
+     ],
+     "verifications": [
+      {
+       "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The retirement year holds.\n\n- PDF page 55 of https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d says Madison 3 must be co-fired with natural gas and retire by the end of year 2038. The preferred portfolio keeps that date.",
+     "irp": true
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Status stays announced. The EIA row for plant 6190 generator 3 describes the existing petroleum coke unit, which GEM keeps as its own operating unit. I found no document stating whether it has backup power."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Lena",
+   "refs": [
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15308577",
+    "https://www.google.com/maps/search/?api=1&query=31.39500,-92.71667"
+   ],
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15308577",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=31.39500,-92.71667",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The plant's nearest city.\n\n- Open the state air permit at https://edms.deq.louisiana.gov/app/doc/view?doc=15308577. Its cover pages say 'Lena, Rapides Parish, Louisiana'. The viewer serves scans, so I read the saved scan text. The state's facility record gives the address 275 Rodemacher Rd, Lena, LA 71447."
+  },
+  "Local area (taluk, county)": {
+   "value": "Rapides Parish",
+   "refs": [
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15308577",
+    "https://www.google.com/maps/search/?api=1&query=31.39500,-92.71667"
+   ],
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15308577",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=31.39500,-92.71667",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Same permit pages as above name Rapides Parish. The EIA-860M table also lists county Rapides."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001073132",
+   "concern_type": "Owner(s)",
+   "question": "Is the 50% owner of Unit 2 Lafayette Utilities System LLC or the Lafayette Public Power Authority?",
+   "finding": "Cleco's 2025 Interim Integrated Resource Plan names the Lafayette Public Power Authority as the 50 percent owner of Rodemacher 2. GEM names Lafayette Utilities System LLC.",
+   "recommendation": "Run an entity lookup for the Lafayette Public Power Authority, and change the 50 percent owner to it if it exists. If it does not exist, leave the owner as is and ask the project manager.",
+   "note": "Source: open https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d and go to PDF page 24, the Rodemacher 2 table, row Ownership: 'Lafayette Public Power Authority 50%, Cleco Power 30%, Louisiana Energy & Power Authority 20%'. I did not run the entity lookup tool in this pass.",
+   "refs": [
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Cleco Power LLC [30%]; Louisiana Energy & Power Authority [20%]; Lafayette Public Power Authority [50%]"
+   }
+  },
+  {
+   "gem_unit_id": "G100001073977",
+   "concern_type": "Status",
+   "question": "Is the October 2026 EIA row for generator 3 the existing coal unit or this announced unit?",
+   "finding": "EIA lists plant 6190 generator 3 as operating petroleum coke, 703.8 MW, operating since February 2010. That is the existing Madison 3 unit, which GEM carries as G100000108610. This announced unit is the later co-firing conversion, and the plan says it starts by January 1, 2030.",
+   "recommendation": "Leave the status as announced. No change is needed.",
+   "note": "Source: EIA-860M for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 6190, generator 3. The Cleco plan at https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d PDF page 8 sets the co-firing date. EIA reports no planned conversion row, so only the existing unit shows.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001073977",
+   "concern_type": "Start year",
+   "question": "Should the Unit 3 conversion start year be 2029 or 2030?",
+   "finding": "The plan says Madison 3 must be co-fired with gas by January 1, 2030. GEM shows 2029.",
+   "recommendation": "Leave 2029 for now. Ask the project manager whether a January 1, 2030 deadline means a 2029 or 2030 start.",
+   "note": "Source: PDF page 8 of https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d, action plan item about co-firing 'by January 1, 2030'.",
+   "refs": [
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d"
+   ],
+   "proposed_value": {
+    "Start year": "2030"
+   }
+  },
+  {
+   "gem_unit_id": "G100000402631",
+   "concern_type": "Owner(s)",
+   "question": "Has the sale of Cleco to Stonepeak and Bernhard Capital Partners closed?",
+   "finding": "The buyers and sellers announced the agreement on April 27, 2026. I found no closing announcement, so no owner change is made.",
+   "recommendation": "Leave the owners as they are and add a line to the Notes on every Cleco plant. Add the sale to the possible-updates sheet and check again in 2027.",
+   "note": "Source: Macquarie press release at https://www.macquarie.com/about/news/2026/macquarie-asset-management-led-consortium-to-sell-cleco-to-stonepeak-and-bernhard-capital-partners.html says the deal is subject to customary regulatory approvals. Also, I did not read docket U-38035 in this pass.",
+   "refs": [
+    "https://www.macquarie.com/about/news/2026/macquarie-asset-management-led-consortium-to-sell-cleco-to-stonepeak-and-bernhard-capital-partners.html"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d",
+   "used_for": [
+    "Planned retire",
+    "Owner(s)",
+    "Start year",
+    "Conversion/replacement?",
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Cleco 2025 Interim IRP; scanned pages read with some garbled text."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 6190 in the Operating sheet."
+  },
+  {
+   "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15308577",
+   "used_for": [
+    "City",
+    "Local area (taluk, county)"
+   ],
+   "outcome": "verified",
+   "note": "Scanned permit; read the saved text."
+  },
+  {
+   "url": "https://www.macquarie.com/about/news/2026/macquarie-asset-management-led-consortium-to-sell-cleco-to-stonepeak-and-bernhard-capital-partners.html",
+   "used_for": [],
+   "outcome": "verified",
+   "note": "Sale announcement."
+  }
+ ]
+}

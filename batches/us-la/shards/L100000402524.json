@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "plant_id": "L100000402524",
+  "plant_name": "Carville energy center",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:23:13-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401913",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026) at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit as operating. Plant 55404, generators CTG1 187.0 MW, CTG2 187.0 MW and STG 181.0 MW, all status OP, operating year 2003. No retirement, mothballing or planned retirement date is shown in the Operating sheet."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "I could not find a document that states Backup Power for this unit that the repo's checker could read. The state air permit viewer pages at https://edms.deq.louisiana.gov are drawn by scripts and the checker could not match text on them, and the EIA monthly table has no backup power column. The current value of no is left as it is. The unit is still listed as operating, with no planned retirement."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read from the saved file with python. The plant total is 555 MW, which matches GEM."
+  },
+  {
+   "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The three queue entries in the brief (J4109, J4166, J4190) are withdrawn requests with other points of interconnection and no confirmed link to this plant. They were not used."
+  }
+ ]
+}

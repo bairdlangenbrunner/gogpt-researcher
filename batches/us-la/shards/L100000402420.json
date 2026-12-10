@@ -1,0 +1,95 @@
+{
+ "meta": {
+  "plant_id": "L100000402420",
+  "plant_name": "New Orleans power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:24:32-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403826",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, Operating sheet, plant 60928 New Orleans Power, generators RICE1 to RICE7, all '(OP) Operating', operating since May 2020. The retired row in the task is plant 1449, Morgan City, a different plant."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating. The MISO queue entry J4205 was not opened in this pass. I found no document that states Backup Power."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403826",
+   "concern_type": "Status",
+   "proposed_value": {
+    "Status": "operating"
+   },
+   "question": "Is New Orleans power station unit 1 still operating despite the 2012 retirement the task cites?",
+   "finding": "Yes. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 60928 New Orleans Power, lists RICE1 to RICE7 as '(OP) Operating' since May 2020. The retired 6 MW generator with a 1963 start is at plant 1449, Morgan City, a different plant.",
+   "recommendation": "Leave the status as operating. Ignore the Morgan City row and the terminated flag from the Sierra Club list, which looks matched to the wrong plant.",
+   "note": "I did not find a second independent publisher for the status because no change is proposed.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000403826",
+   "concern_type": "Capacity (MW)",
+   "proposed_value": {
+    "Capacity (MW)": "131.6"
+   },
+   "question": "Should capacity be 131.6 MW from the EIA table instead of 129.5 MW?",
+   "finding": "The EIA table for October 2026 lists seven engines at 18.8 MW each, which is 131.6 MW. GEM shows 7 engines at 18.5 MW, 129.5 MW. A web search shows Entergy and Burns and McDonnell citing 128 MW and 18.8 MW engines.",
+   "recommendation": "Open the Entergy page at https://entergy.com/brightfuturenola/new-orleans-power-station: if it says 128 MW, keep 129.5 MW, otherwise change to 131.6 MW with the EIA source.",
+   "note": "I did not stage this as an edit because the sources disagree and the brief did not ask for a capacity check.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Read plants 60928 and 1449."
+  },
+  {
+   "url": "https://entergy.com/brightfuturenola/new-orleans-power-station",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "failed",
+   "note": "Verifier did not find the phrase May 31, 2020 and the page text was mostly site code. Not cited."
+  }
+ ]
+}

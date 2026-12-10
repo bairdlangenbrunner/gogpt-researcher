@@ -1,0 +1,155 @@
+{
+ "_about": "Queue settings for pull_queues.py --state LA. name is the State/Province value in the GEM export. Markets are MISO (Entergy Louisiana, Entergy New Orleans, Cleco and Lafayette Utilities System sit in MISO South, about 370 Louisiana rows, 15 of them gas) and SPP (SWEPCO's Louisiana territory in Caddo, Bossier and DeSoto parishes; SPP lists are read by state). owner is the transmission owner text MISO shows (ENTERGY LOUISIANA, LLC ELTO, CLECO POWER LLC CLEC, ENTERGY NEW ORLEANS ENTO, LAFAYETTE UTILITIES SYSTEM) so state-blank MISO rows of those owners are kept as leads, fuel unknown. shared_owner holds the generic Entergy label and Entergy Services, whose blank rows can belong to Arkansas, Mississippi or Texas, so they are counted and not kept. pjm_states is empty. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer. Every match still says check. A county-only match is never a known match. Louisiana LNG terminals and refineries with on-site generation often ask Entergy Louisiana for a connection in the MISO list under a point of interconnection name only; read the whole Louisiana gas list by hand against the LNG team's sheet.",
+ "state": "LA",
+ "name": "Louisiana",
+ "markets": [
+  "MISO",
+  "SPP"
+ ],
+ "owner": "louisiana|\\belto\\b|cleco|\\bclec\\b|entergy new orleans|\\bento\\b|lafayette utilities|\\bluS\\b|dixie electric|\\bdemco\\b|louisiana generating|\\blepa\\b",
+ "shared_owner": "^entergy$|entergy services|^entergy,? llc$",
+ "pjm_states": [],
+ "known": {
+  "L100000401545": [
+   "acadia"
+  ],
+  "L100000402291": [
+   "arsenal hill"
+  ],
+  "L100000401544": [
+   "bayou cove"
+  ],
+  "L100000103954": [
+   "big cajun"
+  ],
+  "L100000103955": [
+   "big cajun"
+  ],
+  "L100001023566": [
+   "\\bbonin\\b"
+  ],
+  "L100000103957": [
+   "\\bbrame\\b",
+   "rodemacher"
+  ],
+  "L100000401912": [
+   "calcasieu"
+  ],
+  "L100000402524": [
+   "carville"
+  ],
+  "L100000401822": [
+   "coughlin"
+  ],
+  "L100001042995": [
+   "franklin farms"
+  ],
+  "L100000402293": [
+   "\\bstall\\b"
+  ],
+  "L100000402295": [
+   "lieberman"
+  ],
+  "L100000401913": [
+   "little gypsy"
+  ],
+  "L100000401914": [
+   "louisiana 2",
+   "\\bla 2\\b"
+  ],
+  "L100000401915": [
+   "nine mile"
+  ],
+  "L100000401556": [
+   "ouachita"
+  ],
+  "L100000401916": [
+   "perryville"
+  ],
+  "L100001083552": [
+   "pointe coupee"
+  ],
+  "L100001083551": [
+   "richland",
+   "hyperion",
+   "rayville"
+  ],
+  "L100000103958": [
+   "\\bnelson\\b"
+  ],
+  "L100000401918": [
+   "st\\.? charles"
+  ],
+  "L100000401919": [
+   "sterlington"
+  ],
+  "L100000402041": [
+   "labbe"
+  ],
+  "L100000402040": [
+   "hargis"
+  ],
+  "L100000401920": [
+   "waterford"
+  ],
+  "L100001080978": [
+   "westlake"
+  ],
+  "L100000407372": [
+   "washington parish",
+   "bogalusa"
+  ],
+  "L100000402415": [
+   "lake charles"
+  ],
+  "L100001063717": [
+   "plaquemines"
+  ],
+  "L100001063643": [
+   "calcasieu pass"
+  ],
+  "L100001048547": [
+   "\\bcp2\\b"
+  ],
+  "L100001064065": [
+   "driftwood",
+   "woodside"
+  ]
+ },
+ "known_set": "2026-12-10, patterns written from the scoped export names; the MISO list was read that day (368 Louisiana rows, 15 gas, 46 hybrid); SPP Louisiana rows not yet checked by hand",
+ "known_names": {
+  "L100000401545": "Acadia energy center",
+  "L100000402291": "Arsenal Hill power station",
+  "L100000401544": "Bayou Cove Peaking power",
+  "L100000103954": "Big Cajun I",
+  "L100000103955": "Big Cajun II Power Plant",
+  "L100001023566": "Bonin Generating Station power station",
+  "L100000103957": "Brame Energy power station",
+  "L100001048547": "CP2 LNG Terminal power station",
+  "L100001063643": "Calcasieu Pass LNG Terminal power station",
+  "L100000401912": "Calcasieu power station",
+  "L100000402524": "Carville energy center",
+  "L100000401822": "Coughlin power station",
+  "L100001042995": "Franklin Farms power station",
+  "L100000402040": "Hargis-Hebert Electric Generating power station",
+  "L100000402293": "J Lamar Stall Unit power station",
+  "L100000402415": "Lake Charles power station",
+  "L100000402295": "Lieberman power station",
+  "L100000401913": "Little Gypsy power station",
+  "L100000401914": "Louisiana 2 power station",
+  "L100000401915": "Nine Mile Point power station",
+  "L100000401556": "Ouachita power station",
+  "L100000401916": "Perryville power station",
+  "L100001063717": "Plaquemines LNG Terminal power station",
+  "L100001083552": "Pointe Coupee power station",
+  "L100001083551": "Richland Parish power station",
+  "L100000103958": "Roy S. Nelson Generating Plant",
+  "L100000401918": "St. Charles power station (LA)",
+  "L100000401919": "Sterlington power station",
+  "L100000402041": "T J Labbe Electric Generating power station",
+  "L100000407372": "Washington Parish energy center",
+  "L100000401920": "Waterford 1 & 2 power station",
+  "L100001080978": "Westlake Advanced Power Station",
+  "L100001064065": "Woodside Louisiana LNG Terminal power station"
+ }
+}

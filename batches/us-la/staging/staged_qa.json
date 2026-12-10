@@ -1,0 +1,2375 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "Louisiana",
+      "postal": "la",
+      "kind": "state",
+      "slug": "louisiana",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-10T13:38:27-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 100
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100001073516",
+      "concern_type": "Capacity (MW)",
+      "question": "Is the power plant 375 MW or about 350 MW?",
+      "finding": "The company's March 2026 Department of Energy application describes an approximately 350 MW simple-cycle gas turbine power generation facility. GEM shows 375.0 MW from the FERC resource report, and five LM9000 plus one LM2500 add up to 382 MW.",
+      "recommendation": "Leave 375.0 as it is for now, because it comes from the FERC filing and matches the equipment list. Ask the project manager whether the nameplate sum of 382 MW should replace it.",
+      "refs": {
+        "links": [
+          "https://www.energy.gov/sites/default/files/2026-03/Argent%20LNG%20LLC%20-%20DOE%20FTA%20and%20Non-FTA%20Final%20Application%20-%203.10.2026_.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "382"
+      },
+      "gem_plant_id": "L100001063931",
+      "plant_name": "Argent LNG Terminal power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Source:\n- Open the application at https://www.energy.gov/sites/default/files/2026-03/Argent%20LNG%20LLC%20-%20DOE%20FTA%20and%20Non-FTA%20Final%20Application%20-%203.10.2026_.pdf and read the project description sentence that includes 'an approximately 350-MW simple-cycle gas turbine power generation facility'.\n\nThe existing Status Detail already records the 375 MW and 382 MW figures. The application figure is a rounded description, so it is a lower-confidence number.",
+      "record_id": "L100001063931:G100001073516:qa-capacity-mw-1",
+      "checks": [
+        6,
+        10,
+        44
+      ]
+    },
+    {
+      "gem_unit_id": "G100001028142",
+      "concern_type": "Start year",
+      "question": "Is the start year 2028 or 2029 for Bonin 4?",
+      "finding": "LUS's own 2024 consultant report says operation in 2028, and the nonprofit EIP data says 2028. A grid queue entry for the project shows an in-service date of September 28, 2029. GEM shows 2029.",
+      "recommendation": "Leave 2029 as it is, because the queue entry is the newest schedule. Check the Lafayette council or LUS budget papers for 2026 before changing it.",
+      "refs": {
+        "links": [
+          "https://www.lus.org/wp-content/uploads/2024/08/2024-CER-Final-Report-04.25.24_Redacted.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2029"
+      },
+      "gem_plant_id": "L100001023566",
+      "plant_name": "Bonin Generating Station power station",
+      "country": "United States",
+      "unit_name": "4",
+      "fields": {},
+      "researcher_notes": "Sources:\n- Open the consultant report at https://www.lus.org/wp-content/uploads/2024/08/2024-CER-Final-Report-04.25.24_Redacted.pdf and find the sentence 'The plant is expected to begin operation in 2028'.\n- The EIP page is https://oilandgaswatch.org/facility/rec_d4f1u58q7easr8ra1ef0 and expects operation in 2028.\n- The MISO queue page at https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/ lists entry J2791, 243.1 MW, gas, queued September 13, 2022, in service September 28, 2029, interconnection at Doc Bonin 69 kV. The page draws its table by script, so I could not check it with the automatic tool and I used the pre-sweep harvest.\n\nThe human adds a new scheduled event for the year chosen.",
+      "record_id": "L100001023566:G100001028142:qa-start-year-1",
+      "checks": [
+        10,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001028142",
+      "concern_type": "identity",
+      "question": "Is EIA plant 1443 Louis Doc Bonin the same site as this plant?",
+      "finding": "The EIA-860M table for October 2026 lists plant 1443 Louis Doc Bonin in Lafayette Parish with three retired natural gas steam units. They are generator 1 at 53.9 MW from 1965, generator 2 at 100 MW from 1970 and generator 3 at 187 MW from 1977, all retired in 2017. The coordinates are 0.0 km from GEM's point, and the state permit record also lists EIA ID 1443 for the site.",
+      "recommendation": "Treat it as the same site and add EIA 1443 to Other IDs for the plant. The new unit has no EIA generator ID yet.",
+      "refs": {},
+      "gem_plant_id": "L100001023566",
+      "plant_name": "Bonin Generating Station power station",
+      "country": "United States",
+      "unit_name": "4",
+      "fields": {},
+      "researcher_notes": "Source:\n- The EIA table is at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Retired, plant 1443.\n- The state air permit list for agency interest 31135 also names 1443 among its other IDs.",
+      "record_id": "L100001023566:G100001028142:qa-identity-2"
+    },
+    {
+      "gem_unit_id": "G100001028142",
+      "concern_type": "existence",
+      "question": "Is MISO request J4110 a second Bonin unit?",
+      "finding": "MISO request J4110 is a 400 MW gas request queued October 7, 2025 with in-service June 30, 2030 and interconnection at Rork to Sellers Road 230 kV. I found no document linking it to LUS or to Bonin.",
+      "recommendation": "Do not add it. Ask the project manager to recheck once LUS or MISO names the developer.",
+      "refs": {},
+      "gem_plant_id": "L100001023566",
+      "plant_name": "Bonin Generating Station power station",
+      "country": "United States",
+      "unit_name": "4",
+      "fields": {},
+      "researcher_notes": "Source: the MISO queue page at https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/ as read by the pre-sweep harvest. The page is drawn by script and I could not check it myself.",
+      "record_id": "L100001023566:G100001028142:qa-existence-3"
+    },
+    {
+      "gem_unit_id": "G100001073132",
+      "concern_type": "Owner(s)",
+      "question": "Is the 50% owner of Unit 2 Lafayette Utilities System LLC or the Lafayette Public Power Authority?",
+      "finding": "Cleco's 2025 Interim Integrated Resource Plan names the Lafayette Public Power Authority as the 50 percent owner of Rodemacher 2. GEM names Lafayette Utilities System LLC.",
+      "recommendation": "Run an entity lookup for the Lafayette Public Power Authority, and change the 50 percent owner to it if it exists. If it does not exist, leave the owner as is and ask the project manager.",
+      "refs": {
+        "links": [
+          "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Cleco Power LLC [30%]; Louisiana Energy & Power Authority [20%]; Lafayette Public Power Authority [50%]"
+      },
+      "gem_plant_id": "L100000103957",
+      "plant_name": "Brame Energy power station",
+      "country": "United States",
+      "unit_name": "Unit 2, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Source: open https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d and go to PDF page 24, the Rodemacher 2 table, row Ownership: 'Lafayette Public Power Authority 50%, Cleco Power 30%, Louisiana Energy & Power Authority 20%'. I did not run the entity lookup tool in this pass.",
+      "record_id": "L100000103957:G100001073132:qa-owner-s-1",
+      "checks": [
+        10
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001073977",
+      "concern_type": "Status",
+      "question": "Is the October 2026 EIA row for generator 3 the existing coal unit or this announced unit?",
+      "finding": "EIA lists plant 6190 generator 3 as operating petroleum coke, 703.8 MW, operating since February 2010. That is the existing Madison 3 unit, which GEM carries as G100000108610. This announced unit is the later co-firing conversion, and the plan says it starts by January 1, 2030.",
+      "recommendation": "Leave the status as announced. No change is needed.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000103957",
+      "plant_name": "Brame Energy power station",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Source: EIA-860M for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 6190, generator 3. The Cleco plan at https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d PDF page 8 sets the co-firing date. EIA reports no planned conversion row, so only the existing unit shows.",
+      "record_id": "L100000103957:G100001073977:qa-status-2",
+      "checks": [
+        10,
+        37,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001073977",
+      "concern_type": "Start year",
+      "question": "Should the Unit 3 conversion start year be 2029 or 2030?",
+      "finding": "The plan says Madison 3 must be co-fired with gas by January 1, 2030. GEM shows 2029.",
+      "recommendation": "Leave 2029 for now. Ask the project manager whether a January 1, 2030 deadline means a 2029 or 2030 start.",
+      "refs": {
+        "links": [
+          "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2030"
+      },
+      "gem_plant_id": "L100000103957",
+      "plant_name": "Brame Energy power station",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Source: PDF page 8 of https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d, action plan item about co-firing 'by January 1, 2030'.",
+      "record_id": "L100000103957:G100001073977:qa-start-year-3",
+      "checks": [
+        10,
+        37,
+        38
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000402631",
+      "concern_type": "Owner(s)",
+      "question": "Has the sale of Cleco to Stonepeak and Bernhard Capital Partners closed?",
+      "finding": "The buyers and sellers announced the agreement on April 27, 2026. I found no closing announcement, so no owner change is made.",
+      "recommendation": "Leave the owners as they are and add a line to the Notes on every Cleco plant. Add the sale to the possible-updates sheet and check again in 2027.",
+      "refs": {
+        "links": [
+          "https://www.macquarie.com/about/news/2026/macquarie-asset-management-led-consortium-to-sell-cleco-to-stonepeak-and-bernhard-capital-partners.html"
+        ]
+      },
+      "gem_plant_id": "L100000103957",
+      "plant_name": "Brame Energy power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Source: Macquarie press release at https://www.macquarie.com/about/news/2026/macquarie-asset-management-led-consortium-to-sell-cleco-to-stonepeak-and-bernhard-capital-partners.html says the deal is subject to customary regulatory approvals. Also, I did not read docket U-38035 in this pass.",
+      "record_id": "L100000103957:G100000402631:qa-owner-s-4",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001091009",
+      "concern_type": "location",
+      "question": "Should the plant point stay at 30.13400, -91.03280?",
+      "finding": "The Louisiana Department of Environmental Quality record for agency interest number 249214 gives the address 4519 Hwy 405 Donaldsonville and a point at 30.14417, -91.02333. That point is 1.4 km from GEM's and is almost the same as the point on the sister project LA-1. The census geocoder puts the same street address at 30.13460, -91.03242, which is GEM's point.",
+      "recommendation": "Leave the point and the approximate accuracy as they are. Nothing is built yet, and the two sources disagree.",
+      "refs": {
+        "links": [
+          "https://edms.deq.louisiana.gov/app/doc/view?doc=15002539"
+        ]
+      },
+      "gem_plant_id": "L100001080974",
+      "plant_name": "Clean Hydrogen Works LA-2 Facility",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The permit index is at https://edms.deq.louisiana.gov/edmsv2/advanced-search (type 249214). A satellite picture at the agency point shows crop fields and the levee road, with no site work. The imagery date is unknown.",
+      "record_id": "L100001080974:G100001091009:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100001091009",
+      "concern_type": "Capacity (MW)",
+      "question": "Should capacity change from 2740 MW to 3100 MW?",
+      "finding": "The November 2025 application says 2.7 gigawatts of net nominal output. The June 2026 modeling report says 3.1 gigawatts at full build-out.",
+      "recommendation": "Leave 2740 MW until the permit is issued, then use the permitted turbine ratings. Ask the project manager if the larger figure should be used now.",
+      "refs": {
+        "links": [
+          "https://edms.deq.louisiana.gov/app/doc/view?doc=15002539",
+          "https://edms.deq.louisiana.gov/app/doc/view?doc=15237007"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "3100"
+      },
+      "gem_plant_id": "L100001080974",
+      "plant_name": "Clean Hydrogen Works LA-2 Facility",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open https://edms.deq.louisiana.gov/app/doc/view?doc=15237007 page 6, section 1.0 'Introduction', and read the sentence that starts 'At complete build-out'. Open https://edms.deq.louisiana.gov/app/doc/view?doc=15002539 page 10, section 1.1, for the 2.7 gigawatt sentence.",
+      "record_id": "L100001080974:G100001091009:qa-capacity-mw-2",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001073961",
+      "concern_type": "location",
+      "question": "Should this placeholder plant's coordinates be left as they are?",
+      "finding": "The plan gives no street address or parcel for this unit. It says only that the unit follows retirements at the Brame Energy Center.",
+      "recommendation": "Leave the coordinates and the approximate accuracy as they are until Cleco names a site in a filing.",
+      "refs": {},
+      "gem_plant_id": "L100001064292",
+      "plant_name": "Cleco Power 2025 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I searched the plan at https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d for an address, parcel or site name. I also tried geocoding the Brame Energy Center, but the geocoder returned no match. The satellite step was skipped because there is no named site to look at.",
+      "record_id": "L100001064292:G100001073961:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100001073961",
+      "concern_type": "attribution",
+      "question": "Has Cleco's sale to Stonepeak and Bernhard closed?",
+      "finding": "Stonepeak and Bernhard Capital Partners agreed in April 2026 to buy Cleco. A Cleco 8-K from April 2026 says the sale still needs Louisiana Public Service Commission approval and federal antitrust clearance. A web search found no closing announcement.",
+      "recommendation": "Leave the owner as Cleco Power LLC. Add the pending sale to the possible-updates sheet and add a line to Notes above the existing text.",
+      "refs": {
+        "links": [
+          "https://www.sec.gov/Archives/edgar/data/0001089819/000108981926000004/cnl-20260424.htm"
+        ]
+      },
+      "gem_plant_id": "L100001064292",
+      "plant_name": "Cleco Power 2025 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open the 8-K at https://www.sec.gov/Archives/edgar/data/0001089819/000108981926000004/cnl-20260424.htm and look for the paragraph that lists the conditions to completion.",
+      "record_id": "L100001064292:G100001073961:qa-attribution-2"
+    },
+    {
+      "gem_unit_id": "G100001073970",
+      "concern_type": "location",
+      "question": "Should this placeholder plant's coordinates be left as they are?",
+      "finding": "The plan gives no street address or parcel for this unit. It says only that the unit follows retirements at the Brame Energy Center.",
+      "recommendation": "Leave the coordinates and the approximate accuracy as they are until Cleco names a site in a filing.",
+      "refs": {},
+      "gem_plant_id": "L100001064301",
+      "plant_name": "Cleco Power 2025 IRP power station 2",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I searched the plan at https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d for an address, parcel or site name. I also tried geocoding the Brame Energy Center, but the geocoder returned no match. The satellite step was skipped because there is no named site to look at.",
+      "record_id": "L100001064301:G100001073970:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100001073970",
+      "concern_type": "attribution",
+      "question": "Has Cleco's sale to Stonepeak and Bernhard closed?",
+      "finding": "Stonepeak and Bernhard Capital Partners agreed in April 2026 to buy Cleco. A Cleco 8-K from April 2026 says the sale still needs Louisiana Public Service Commission approval and federal antitrust clearance. A web search found no closing announcement.",
+      "recommendation": "Leave the owner as Cleco Power LLC. Add the pending sale to the possible-updates sheet and add a line to Notes above the existing text.",
+      "refs": {
+        "links": [
+          "https://www.sec.gov/Archives/edgar/data/0001089819/000108981926000004/cnl-20260424.htm"
+        ]
+      },
+      "gem_plant_id": "L100001064301",
+      "plant_name": "Cleco Power 2025 IRP power station 2",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open the 8-K at https://www.sec.gov/Archives/edgar/data/0001089819/000108981926000004/cnl-20260424.htm and look for the paragraph that lists the conditions to completion.",
+      "record_id": "L100001064301:G100001073970:qa-attribution-2"
+    },
+    {
+      "gem_unit_id": "G100001073971",
+      "concern_type": "location",
+      "question": "Should this placeholder plant's coordinates be left as they are?",
+      "finding": "The plan gives no street address or parcel for this unit or site at all.",
+      "recommendation": "Leave the coordinates and the approximate accuracy as they are until Cleco names a site in a filing.",
+      "refs": {},
+      "gem_plant_id": "L100001064302",
+      "plant_name": "Cleco Power 2025 IRP power station 3",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I searched the plan at https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d for an address, parcel or site name. I also tried geocoding the Brame Energy Center, but the geocoder returned no match. The satellite step was skipped because there is no named site to look at.",
+      "record_id": "L100001064302:G100001073971:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100001073971",
+      "concern_type": "attribution",
+      "question": "Has Cleco's sale to Stonepeak and Bernhard closed?",
+      "finding": "Stonepeak and Bernhard Capital Partners agreed in April 2026 to buy Cleco. A Cleco 8-K from April 2026 says the sale still needs Louisiana Public Service Commission approval and federal antitrust clearance. A web search found no closing announcement.",
+      "recommendation": "Leave the owner as Cleco Power LLC. Add the pending sale to the possible-updates sheet and add a line to Notes above the existing text.",
+      "refs": {
+        "links": [
+          "https://www.sec.gov/Archives/edgar/data/0001089819/000108981926000004/cnl-20260424.htm"
+        ]
+      },
+      "gem_plant_id": "L100001064302",
+      "plant_name": "Cleco Power 2025 IRP power station 3",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open the 8-K at https://www.sec.gov/Archives/edgar/data/0001089819/000108981926000004/cnl-20260424.htm and look for the paragraph that lists the conditions to completion.",
+      "record_id": "L100001064302:G100001073971:qa-attribution-2"
+    },
+    {
+      "gem_unit_id": "G100001094560",
+      "concern_type": "duplicate",
+      "question": "Is power station 4 a duplicate of power station 3?",
+      "finding": "Both are 230 MW combustion turbines. Table 8.5 on PDF page 62 of Cleco's interim plan lists only one combustion turbine in the preferred portfolio, in 2046. I found no combustion turbine in 2038 in any of the four portfolios.",
+      "recommendation": "Ask the project manager whether the unit came from another document. If not, merge it into power station 3 or cancel it.",
+      "refs": {
+        "links": [
+          "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2046"
+      },
+      "gem_plant_id": "L100001083561",
+      "plant_name": "Cleco Power 2025 IRP power station 4",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open the plan at https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d. Tables 8.4, 8.5, 8.7 and 8.8 on PDF pages 61, 62, 66 and 67 list the portfolios. The Status Detail text points at page 59, which is the table for the preferred portfolio. The page reads CT 2046 only.",
+      "record_id": "L100001083561:G100001094560:qa-duplicate-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094560",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Which document dates the announced step of Cleco Power 2025 IRP power station 4?",
+      "finding": "I searched the four portfolio tables of Cleco's interim plan (Tables 8.4, 8.5, 8.7 and 8.8 on PDF pages 61, 62, 66 and 67) and found no combustion turbine in 2038. Nothing I found gives a date for this unit's announced step.",
+      "recommendation": "Leave the announced step undated until the duplicate question is settled. If the unit is merged into power station 3, use that plant's September 2025 plan entry for the date.",
+      "refs": {
+        "links": [
+          "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d"
+        ]
+      },
+      "gem_plant_id": "L100001083561",
+      "plant_name": "Cleco Power 2025 IRP power station 4",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked: the plan at https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=zxo9WKfxANE%3d, Table 7.1 on PDF page 52 (a 230 MW combustion turbine size) and the four portfolio tables. The only combustion turbine in a portfolio is in 2046, which is power station 3.",
+      "record_id": "L100001083561:G100001094560:qa-validation-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001073510",
+      "concern_type": "Capacity (MW)",
+      "question": "Is 438.6 MW wrong because six LM9000 turbines drive compressors?",
+      "finding": "GEM counts six LM9000 turbines at 73.1 MW each. Two published articles say those six turbines drive the liquefaction compressors. The electricity comes from four Solar Turbines Titan 350 generator sets.",
+      "recommendation": "Replace the capacity with the electrical total of four Titan 350 generator sets once the owner or an air permit gives the rating, and clear Number Of Engines and Capacity Per Engine. Ask the project manager if you want a figure sooner.",
+      "refs": {
+        "links": [
+          "https://www.ogj.com/pipelines-transportation/lng/news/55378105/caturus-reaches-fid-on-commonwealth-lng-export-plant",
+          "https://www.offshore-energy.biz/us-lng-project-edging-closer-to-fid-with-key-equipment-orders-to-baker-hughes-honeywell-and-solar-turbines/",
+          "https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "152"
+      },
+      "gem_plant_id": "L100001063923",
+      "plant_name": "Commonwealth LNG Terminal power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Equipment:\n- Open the Oil and Gas Journal article at https://www.ogj.com/pipelines-transportation/lng/news/55378105/caturus-reaches-fid-on-commonwealth-lng-export-plant. The sentence that starts 'The plant will include six Baker Hughes mixed-refrigerant compressors driven by LM9000 gas turbines' also lists 'four Titan 350 gas turbine-generators from Solar Turbines'.\n- An offshore industry news story at https://www.offshore-energy.biz/us-lng-project-edging-closer-to-fid-with-key-equipment-orders-to-baker-hughes-honeywell-and-solar-turbines/ repeats the same equipment list.\n\nWhat a Titan 350 generator set produces:\n- Solar Turbines lists the Titan 350 generator set at 38 MW at https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html. Solar also lists a 34 MW variant. Four sets would be about 136 to 152 MW.\n- I did not stage that figure because no document names the exact variant, and the two ratings differ.\n\nWhat I could not find:\n- The state air permit pages I could read did not list the generator ratings. The permit documents were scans and the engine list was not legible in the pages I read.",
+      "record_id": "L100001063923:G100001073510:qa-capacity-mw-1",
+      "checks": [
+        6,
+        10,
+        44,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001048481",
+      "concern_type": "location",
+      "question": "Is there any source that puts this plant in Louisiana?",
+      "finding": "News stories say only that the plant will be in the Southeast, near an ExxonMobil carbon dioxide pipeline, on about 2,500 acres. None names Louisiana or a parish. The Louisiana air permit search shows no record for it.",
+      "recommendation": "Keep the plant as pre-construction and leave the point alone for now. Ask the project manager whether the state should be changed or left as a placeholder until the partners name a site.",
+      "refs": {
+        "links": [
+          "https://www.datacenterdynamics.com/en/news/nextera-teams-up-with-exxonmobil-to-develop-12gw-natural-gas-plant-to-power-us-data-center-sector/"
+        ]
+      },
+      "gem_plant_id": "L100001043010",
+      "plant_name": "ExxonMobil-NextEra power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Location and status:\n- A trade news story at https://www.datacenterdynamics.com/en/news/nextera-teams-up-with-exxonmobil-to-develop-12gw-natural-gas-plant-to-power-us-data-center-sector/ says the plant would be in the Southeast near the company's carbon dioxide pipeline and that the partners planned to market the site to data center developers. I could not find a newer report of a site, a tenant, a permit or a start of work, so the status stays pre-construction.\n- The newest report I found is from December 2025 to March 2026, which is under a year old, so Latest Activity is left blank.\n- Louisiana Department of Environmental Quality records, the permit notices and the quarterly permit lists have nothing under ExxonMobil or NextEra for this project.\n- Equipment: I found no turbine maker or model in any news story or in the NextEra investor presentation.",
+      "record_id": "L100001043010:G100001048481:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100001048426",
+      "concern_type": "other",
+      "question": "Should Backup Power stay no for the Franklin Farms plant?",
+      "finding": "This is a utility owned plant that serves a data center campaign by routine power. I did not find a document that states Backup Power. I did not read the engine list in the December 2025 air permit.",
+      "recommendation": "Leave Backup Power as no. Ask the project manager whether the permit's emergency generators at https://edms.deq.louisiana.gov/app/doc/view?doc=15038893 (PSD-LA-862) need a separate backup entry.",
+      "refs": {},
+      "gem_plant_id": "L100001042995",
+      "plant_name": "Franklin Farms power station",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "The permit file is a scan and the viewer text was not readable by the fetch tool. I did not read the 2023 resource plan at https://www.entergylouisiana.com/irp/2023-irp in full. The tab note says the plants were announced after that plan was submitted, so I expect no value there.",
+      "record_id": "L100001042995:G100001048426:qa-backup-power-1",
+      "concern_type_raw": "Backup Power"
+    },
+    {
+      "gem_unit_id": "G100001048426",
+      "concern_type": "Status",
+      "question": "Is the EIA status 'not under construction' for Franklin Farms outdated?",
+      "finding": "EIA's October 2026 table lists all four generators as regulatory approvals pending, not under construction, planned December 2028. Entergy's December 1, 2025 release says construction started.",
+      "recommendation": "Leave status as construction. Check the EIA table again after the December 23, 2026 release.",
+      "refs": {
+        "links": [
+          "https://www.entergy.com/news/entergy-louisiana-breaks-ground-on-new-state-of-the-art-generation-facilities-to-power-reliability-growth-and-innovation",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100001042995",
+      "plant_name": "Franklin Farms power station",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "The final air permit PSD-LA-862 was issued December 23, 2025 per the harvested permit index.",
+      "record_id": "L100001042995:G100001048426:qa-status-2",
+      "checks": [
+        10,
+        37,
+        38,
+        39,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001073501",
+      "concern_type": "location",
+      "question": "Can the Gulfstream LNG site point be made exact?",
+      "finding": "GEM's point is approximate at 29.55335, -89.78264. I did not complete the location ladder or find an address in a primary document.",
+      "recommendation": "Leave the point as is. Read the site description in the resource reports under docket CP25-519 at https://www.ferc.gov/gulfstream-lng-terminal-project and place the point in Plaquemines Parish.",
+      "refs": {},
+      "gem_plant_id": "L100001063919",
+      "plant_name": "Gulfstream LNG power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "No city was found, so City is left blank. The air permit harvest found nothing for this project.",
+      "record_id": "L100001063919:G100001073501:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100000410520",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Magnolia unit 1 capacity be 722.9 MW instead of 694 MW?",
+      "finding": "The owner's release says 694 MW. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists nameplate 722.9 MW for generator MAGU1.",
+      "recommendation": "Keep 694.0 MW as the owner states it, or change to 722.9 MW if the team prefers the EIA nameplate. Ask the project manager.",
+      "refs": {
+        "links": [
+          "https://www.businesswire.com/news/home/20260225463871/en/Blackstone-Energy-Transition-Partners-Announces-Completion-of-694MW-Magnolia-Power-Generating-Station-in-Louisiana",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000407863",
+      "plant_name": "Kindle Energy-Magnolia Power LLC Project",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Kindle's own pages are dead, so the owner's figure rests on the Blackstone release.",
+      "record_id": "L100000407863:G100000410520:qa-capacity-mw-1",
+      "checks": [
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001073253",
+      "concern_type": "Status",
+      "question": "Is Plaquemines expansion Phase I still pre-construction, not canceled as EIP lists?",
+      "finding": "I could not open the EIP Oil and Gas Watch page at https://oilandgaswatch.org/facility/7372 because it is drawn by scripts. A web search found the Department of Energy export order for the expansion dated 6 May 2026 and a federal siting application in docket CP26-27, so the project appears active.",
+      "recommendation": "Leave the status as pre-construction. Ask the project manager to open the EIP page in a browser and note its source documents.",
+      "refs": {},
+      "gem_plant_id": "L100001063717",
+      "plant_name": "Plaquemines LNG Terminal power station",
+      "country": "United States",
+      "unit_name": "Expansion Phase I",
+      "fields": {},
+      "researcher_notes": "I did not read the federal docket itself. No document found says the expansion generation was canceled. The Department of Energy docket page is https://www.energy.gov/hgeo/articles/plaquemines-expansion-llc-plaquemines-expansion-fecm-docket-no-25-143-lng but I did not run it through the checker.",
+      "record_id": "L100001063717:G100001073253:qa-status-1",
+      "checks": [
+        6,
+        10,
+        38,
+        44
+      ]
+    },
+    {
+      "gem_unit_id": "G100001073246",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Which documents give dates for the undated status steps and Backup Power?",
+      "finding": "I searched the Venture Global facility page, a trade article from October 2026 and a web search for the expansion. None gave a month for the pre-construction or construction steps, or a Backup Power statement.",
+      "recommendation": "Leave the status steps and Backup Power as they are. Search the federal docket CP17-66 notices of construction start by hand.",
+      "refs": {},
+      "gem_plant_id": "L100001063717",
+      "plant_name": "Plaquemines LNG Terminal power station",
+      "country": "United States",
+      "unit_name": "Phase II",
+      "fields": {},
+      "researcher_notes": "Louisiana air permit documents for the terminal are at https://edms.deq.louisiana.gov/app/doc/view?doc=15330350 but the checker could not read the scanned text, and I did not read them in full. The City is Port Sulphur according to the permit index address 20200 Hwy 23 Port Sulphur, but I could not verify that on a page.",
+      "record_id": "L100001063717:G100001073246:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100001094546",
+      "concern_type": "Capacity (MW)",
+      "question": "Should unit capacity be 780.3 MW instead of 613.8 MW?",
+      "finding": "The EIA-860M table for October 2026 lists plant 69944 with a combustion turbine of 469.3 MW and a steam turbine of 311.0 MW for each of units PC01, PC02 and PC03. That is 780.3 MW nameplate per unit and 2,340.9 MW for the plant. GEM shows 613.8 MW per unit.",
+      "recommendation": "Check the Louisiana Public Service Commission docket U-37882 filing for the per-unit figure. If it states net output near 613.8 MW keep GEM as is, otherwise change each unit to 780.3 MW.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "780.3"
+      },
+      "gem_plant_id": "L100001083552",
+      "plant_name": "Pointe Coupee power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Source: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx , sheet Planned, plant 69944, generators PC1A and PC1B nameplate 469.3 and 311.0 MW. I did not open the commission filing because the docket documents were not reachable in this run.",
+      "record_id": "L100001083552:G100001094546:qa-capacity-mw-1",
+      "checks": [
+        10,
+        37,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094546",
+      "concern_type": "location",
+      "question": "Is the permit address a better point than GEM's exact point?",
+      "finding": "The Louisiana air permit record for agency interest 250611 gives the point 30.72615, -91.366636 on Cajun II Road. GEM and EIA both use 30.739, -91.377, about 1.7 km away. A July 2026 email from the permit consultant says the site is a greenfield site on LA-981 just past the Big Cajun II power station.",
+      "recommendation": "Leave GEM's point alone for now. Ask the project manager whether to move it to the permit point once the permit is final.",
+      "refs": {
+        "links": [
+          "https://edms.deq.louisiana.gov/app/doc/view?doc=15331147"
+        ]
+      },
+      "gem_plant_id": "L100001083552",
+      "plant_name": "Pointe Coupee power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Email at https://edms.deq.louisiana.gov/app/doc/view?doc=15331147 page 1. Permit index list is in the harvest for this plant. I did not run the satellite look.",
+      "record_id": "L100001083552:G100001094546:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001094546",
+      "concern_type": "Status",
+      "question": "Is the Pointe Coupee air permit application recent enough to note in Status Detail?",
+      "finding": "Entergy Louisiana filed a Title V air permit initial application on April 7, 2026 for agency interest 250611, and added modeling information in August 2026. The IEEFA report of November 2026 says the commission case U-37882 filed March 25, 2026 was still pending.",
+      "recommendation": "Add a Status Detail line on top for each unit noting the April 2026 air permit application and the pending commission case, with the links in the note.",
+      "refs": {
+        "links": [
+          "https://ieefa.org/sites/default/files/2026-11/Entergy%27s%20Natural%20Gas%20Buildout_November%202026.pdf",
+          "https://edms.deq.louisiana.gov/app/doc/view?doc=15325201"
+        ]
+      },
+      "gem_plant_id": "L100001083552",
+      "plant_name": "Pointe Coupee power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Permit list: https://edms.deq.louisiana.gov/app/doc/view?doc=15179153 (390 pages, not read in full). IEEFA report: https://ieefa.org/sites/default/files/2026-11/Entergy%27s%20Natural%20Gas%20Buildout_November%202026.pdf page 5, paragraph starting 'In March 2026, Entergy filed another application'. This is not a status change.",
+      "record_id": "L100001083552:G100001094546:qa-status-3",
+      "checks": [
+        10,
+        37,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094541",
+      "concern_type": "Start year",
+      "question": "Should the start year for the four Richland Parish units move from 2028 to 2030?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the units under plant codes 69449 (units 1 and 2, planned March 2030) and 69649 and 69650 (units 3 and 4, planned October 2030), all owned by Entergy Louisiana LLC. GEM shows 2028, taken from the MISO fast-track interconnection list. The Status Detail text already notes the two dates differ.",
+      "recommendation": "Add a scheduled event with an Event Year of 2030 for units 1 and 2 and for units 3 and 4, with the EIA table as the source, or ask the project manager which date GEM prefers when the two disagree.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2030"
+      },
+      "gem_plant_id": "L100001083551",
+      "plant_name": "Richland Parish power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open the Planned sheet of the file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and filter on Plant State LA and County Richland. The rows with plant names 'Richland Parish Power Station 1&2', '3' and '4' show the Planned Operation Month and Year of 3/2030, 10/2030 and 10/2030. The Franklin Farms plants in the same county are a separate record. I did not find a regulator filing that gives a start date for these four units, because the application is pending and its documents were not reached.",
+      "record_id": "L100001083551:G100001094541:qa-start-year-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001091087",
+      "concern_type": "Start year",
+      "question": "Should Train 7's start year of 2030 be revisited after the final investment decision?",
+      "finding": "Cheniere took the final investment decision on Phase 1 in November 2026. Industry reports say the first phase is expected to start in the early 2030s. I found no document giving a year for Train 7.",
+      "recommendation": "Leave 2030 as is and check Cheniere's next quarterly report for a first LNG date.",
+      "refs": {
+        "links": [
+          "https://www.cheniere.com/about/where-we-work/sabine-pass"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001063737",
+      "plant_name": "Sabine Pass LNG Terminal power station",
+      "country": "United States",
+      "unit_name": "Stage 5 Expansion Project Phase 1 (7)",
+      "fields": {},
+      "researcher_notes": "See https://www.cheniere.com/about/where-we-work/sabine-pass which says production grows by the early 2030s. No year specific to Train 7 was found.",
+      "record_id": "L100001063737:G100001091087:qa-start-year-1",
+      "checks": [
+        6,
+        10,
+        44
+      ]
+    },
+    {
+      "gem_unit_id": "G100001073014",
+      "concern_type": "existence",
+      "question": "Is this generic plan turbine really in Louisiana?",
+      "finding": "The 2024 SWEPCO plan lists new 240 MW gas turbines by year but names no site or state. The US IRPs tab note says the researcher spread the units across Arkansas, Louisiana and Texas.",
+      "recommendation": "Keep this placeholder unless a Louisiana filing names a real site. If none appears, ask the project manager whether placeholder plants with no site should stay in the tracker.",
+      "refs": {
+        "links": [
+          "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001063526",
+      "plant_name": "SWEPCO 2024 IRP power station 4",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Source: https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf, page 121, Table 41 and page 66, section 6.1.2.1. Table 41 has no state column. The Louisiana version of the plan was not searched this pass.\n\nWhat was not found:\n- No site, parish or address for this unit.",
+      "record_id": "L100001063526:G100001073014:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001073014",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there any document that states Backup Power or the turbine maker?",
+      "finding": "I read the plan's resource assumptions on pages 66 and 121 and searched the full text for backup, black start and turbine makers. It describes a generic 240 MW F-Class unit only. It names no maker or model, and no backup power role.",
+      "recommendation": "Leave Backup Power as no and Equipment Manufacturer/Model as not found until a filing names a real project.",
+      "refs": {
+        "links": [
+          "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001063526",
+      "plant_name": "SWEPCO 2024 IRP power station 4",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Opened https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf and searched the text for the words backup, black start, GE, Siemens and Mitsubishi. The only matches for backup were backup contracts with Eastman and Domtar, which are not turbines. Nothing was found for a maker.",
+      "record_id": "L100001063526:G100001073014:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100001073014",
+      "concern_type": "location",
+      "question": "Can City be filled for a unit with no named site?",
+      "finding": "The plan gives no site, so no city, parish or address can be sourced. The coordinates in GEM were set by a researcher as an approximate spread, not by a document.",
+      "recommendation": "Leave City blank and the location approximate until a filing names a site.",
+      "refs": {
+        "links": [
+          "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001063526",
+      "plant_name": "SWEPCO 2024 IRP power station 4",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Searched https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf for Louisiana and for siting language. Page 66 only says siting is part of the lead time before 2031. Satellite check was not done because there is no site to look at.",
+      "record_id": "L100001063526:G100001073014:qa-location-3"
+    },
+    {
+      "gem_unit_id": "G100001073016",
+      "concern_type": "existence",
+      "question": "Is this generic plan turbine really in Louisiana?",
+      "finding": "The 2024 SWEPCO plan lists new 240 MW gas turbines by year but names no site or state. The US IRPs tab note says the researcher spread the units across Arkansas, Louisiana and Texas.",
+      "recommendation": "Keep this placeholder unless a Louisiana filing names a real site. If none appears, ask the project manager whether placeholder plants with no site should stay in the tracker.",
+      "refs": {
+        "links": [
+          "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001063527",
+      "plant_name": "SWEPCO 2024 IRP power station 5",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Source: https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf, page 121, Table 41 and page 66, section 6.1.2.1. Table 41 has no state column. The Louisiana version of the plan was not searched this pass.\n\nWhat was not found:\n- No site, parish or address for this unit.",
+      "record_id": "L100001063527:G100001073016:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001073016",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there any document that states Backup Power or the turbine maker?",
+      "finding": "I read the plan's resource assumptions on pages 66 and 121 and searched the full text for backup, black start and turbine makers. It describes a generic 240 MW F-Class unit only. It names no maker or model, and no backup power role.",
+      "recommendation": "Leave Backup Power as no and Equipment Manufacturer/Model as not found until a filing names a real project.",
+      "refs": {
+        "links": [
+          "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001063527",
+      "plant_name": "SWEPCO 2024 IRP power station 5",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Opened https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf and searched the text for the words backup, black start, GE, Siemens and Mitsubishi. The only matches for backup were backup contracts with Eastman and Domtar, which are not turbines. Nothing was found for a maker.",
+      "record_id": "L100001063527:G100001073016:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100001073016",
+      "concern_type": "location",
+      "question": "Can City be filled for a unit with no named site?",
+      "finding": "The plan gives no site, so no city, parish or address can be sourced. The coordinates in GEM were set by a researcher as an approximate spread, not by a document.",
+      "recommendation": "Leave City blank and the location approximate until a filing names a site.",
+      "refs": {
+        "links": [
+          "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001063527",
+      "plant_name": "SWEPCO 2024 IRP power station 5",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Searched https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf for Louisiana and for siting language. Page 66 only says siting is part of the lead time before 2031. Satellite check was not done because there is no site to look at.",
+      "record_id": "L100001063527:G100001073016:qa-location-3"
+    },
+    {
+      "gem_unit_id": "G100001073017",
+      "concern_type": "existence",
+      "question": "Is this generic plan turbine really in Louisiana?",
+      "finding": "The 2024 SWEPCO plan lists new 240 MW gas turbines by year but names no site or state. The US IRPs tab note says the researcher spread the units across Arkansas, Louisiana and Texas.",
+      "recommendation": "Keep this placeholder unless a Louisiana filing names a real site. If none appears, ask the project manager whether placeholder plants with no site should stay in the tracker.",
+      "refs": {
+        "links": [
+          "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001063528",
+      "plant_name": "SWEPCO 2024 IRP power station 6",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Source: https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf, page 121, Table 41 and page 66, section 6.1.2.1. Table 41 has no state column. The Louisiana version of the plan was not searched this pass.\n\nWhat was not found:\n- No site, parish or address for this unit.",
+      "record_id": "L100001063528:G100001073017:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001073017",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there any document that states Backup Power or the turbine maker?",
+      "finding": "I read the plan's resource assumptions on pages 66 and 121 and searched the full text for backup, black start and turbine makers. It describes a generic 240 MW F-Class unit only. It names no maker or model, and no backup power role.",
+      "recommendation": "Leave Backup Power as no and Equipment Manufacturer/Model as not found until a filing names a real project.",
+      "refs": {
+        "links": [
+          "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001063528",
+      "plant_name": "SWEPCO 2024 IRP power station 6",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Opened https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf and searched the text for the words backup, black start, GE, Siemens and Mitsubishi. The only matches for backup were backup contracts with Eastman and Domtar, which are not turbines. Nothing was found for a maker.",
+      "record_id": "L100001063528:G100001073017:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100001073017",
+      "concern_type": "location",
+      "question": "Can City be filled for a unit with no named site?",
+      "finding": "The plan gives no site, so no city, parish or address can be sourced. The coordinates in GEM were set by a researcher as an approximate spread, not by a document.",
+      "recommendation": "Leave City blank and the location approximate until a filing names a site.",
+      "refs": {
+        "links": [
+          "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001063528",
+      "plant_name": "SWEPCO 2024 IRP power station 6",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Searched https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf for Louisiana and for siting language. Page 66 only says siting is part of the lead time before 2031. Satellite check was not done because there is no site to look at.",
+      "record_id": "L100001063528:G100001073017:qa-location-3"
+    },
+    {
+      "gem_unit_id": "G100001091017",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Waterford unit 6 stay at 750 MW when the filing says 754 MW?",
+      "finding": "The commission application of February 11, 2026 at https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=hsljNiQroZw%3D says each new plant is about 754 MW (ISO). The EIA October 2026 table lists the Waterford 6 turbines at 478 MW and 342 MW, which add to 820 MW nameplate.",
+      "recommendation": "Leave the capacity at 750 MW for now. Ask the project manager whether to use the 820 MW EIA nameplate, since the 754 MW figure is an ISO rating.",
+      "refs": {
+        "links": [
+          "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=hsljNiQroZw%3D",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "820"
+      },
+      "gem_plant_id": "L100000401920",
+      "plant_name": "Waterford 1 & 2 power station",
+      "country": "United States",
+      "unit_name": "6",
+      "fields": {},
+      "researcher_notes": "The ISO figure is a site rating, not the equipment nameplate that GEM records. The same question applies to unit 5 at 478 MW and 342 MW in the EIA Planned sheet for plant 69184.",
+      "record_id": "L100000401920:G100001091017:qa-capacity-mw-1",
+      "checks": [
+        10,
+        37,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001091015",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Westlake stay at 750 MW when the filing says 754 MW?",
+      "finding": "The commission application of February 11, 2026 at https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=hsljNiQroZw%3D says each new plant is about 754 MW (ISO). The EIA October 2026 table lists the Westlake turbines at 477.7 MW and 341.7 MW, which add to 819.4 MW nameplate.",
+      "recommendation": "Leave the capacity at 750 MW for now. Ask the project manager whether to use the 819.4 MW EIA nameplate, since the 754 MW figure is an ISO rating.",
+      "refs": {
+        "links": [
+          "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=hsljNiQroZw%3D",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "819.4"
+      },
+      "gem_plant_id": "L100001080978",
+      "plant_name": "Westlake Advanced Power Station",
+      "country": "United States",
+      "unit_name": "1A",
+      "fields": {},
+      "researcher_notes": "The ISO figure is a site rating, not the equipment nameplate that GEM records.",
+      "record_id": "L100001080978:G100001091015:qa-capacity-mw-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001073679",
+      "concern_type": "Captive industry type",
+      "question": "Should Captive industry type say LNG liquefaction, not other?",
+      "finding": "The brief says the type should name LNG liquefaction. GEM shows other. The Baker Hughes article at https://www.lngindustry.com/liquefaction/03012025/baker-hughes-secures-liquefaction-equipment-order-for-woodside-louisiana-lng/ says the turbines drive liquefaction compressors.",
+      "recommendation": "Check the dropdown for an LNG choice and change the type if one exists.",
+      "refs": {
+        "links": [
+          "https://www.lngindustry.com/liquefaction/03012025/baker-hughes-secures-liquefaction-equipment-order-for-woodside-louisiana-lng/"
+        ]
+      },
+      "proposed_value": {
+        "Captive industry type": "LNG liquefaction"
+      },
+      "gem_plant_id": "L100001064065",
+      "plant_name": "Woodside Louisiana LNG Terminal power station",
+      "country": "United States",
+      "unit_name": "Phase 1",
+      "fields": {},
+      "researcher_notes": "The tracker had no way to report this as a finding because the dropdown values are not listed for me.",
+      "record_id": "L100001064065:G100001073679:qa-captive-industry-type-1",
+      "checks": [
+        6,
+        44
+      ]
+    },
+    {
+      "gem_unit_id": "G100001073679",
+      "concern_type": "existence",
+      "question": "Do the 53.8 MW figures describe electric generators or compressor drives?",
+      "finding": "Eight LM6000PF+ turbines drive refrigeration compressors per the LNG Industry article. The brief's own sheet says mechanical-drive turbines also drive compressors. Only electric capacity counts.",
+      "recommendation": "Ask the LNG team whether 430.4 MW is electric generation. If it is mechanical drive only, remove the plant.",
+      "refs": {
+        "links": [
+          "https://www.lngindustry.com/liquefaction/03012025/baker-hughes-secures-liquefaction-equipment-order-for-woodside-louisiana-lng/"
+        ]
+      },
+      "gem_plant_id": "L100001064065",
+      "plant_name": "Woodside Louisiana LNG Terminal power station",
+      "country": "United States",
+      "unit_name": "Phase 1",
+      "fields": {},
+      "researcher_notes": "I found no source naming a separate electric power plant for this terminal. FERC docket CP17-117 was not opened.",
+      "record_id": "L100001064065:G100001073679:qa-existence-2"
+    },
+    {
+      "gem_unit_id": "G100000403540",
+      "concern_type": "Planned retire",
+      "question": "Should Arsenal Hill Unit 5 planned retirement change from 2029 to 2035?",
+      "finding": "The Southwestern Electric Power Company Louisiana plan deck from February 2026 says Unit 5 was extended to November 30, 2035. The EIA-860M table for October 2026 still says May 2029.",
+      "recommendation": "Change the planned retirement to 2035 and add a new scheduled event with the utility's deck as the source. Check the next EIA release for the same change.",
+      "refs": {
+        "links": [
+          "https://www.swepco.com/lib/docs/community/projects/202602_SWEPCO-LA_IRP_Stakeholder_Meeting_1_Final.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Planned retire": "2035"
+      },
+      "gem_plant_id": "L100000402291",
+      "plant_name": "Arsenal Hill power station",
+      "country": "United States",
+      "unit_name": "5",
+      "fields": {},
+      "researcher_notes": "Deck: https://www.swepco.com/lib/docs/community/projects/202602_SWEPCO-LA_IRP_Stakeholder_Meeting_1_Final.pdf. Table: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 1416, generator 5.",
+      "record_id": "L100000402291:G100000403540:qa-planned-retire-1",
+      "checks": [
+        21,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403900",
+      "concern_type": "CHP",
+      "question": "Is the Geismar unit combined heat and power, not no?",
+      "finding": "The EIA-860M table for October 2026 lists the plant's sector as Industrial CHP. A trade report from the plant's construction, at https://www.chemicalonline.com/doc/air-liquides-150-million-geismar-project-near-0001, calls the Air Liquide Geismar complex's plant a cogeneration plant and mentions steam. GEM shows CHP no.",
+      "recommendation": "Change CHP to yes for the Geismar unit, with the trade report as the CHP source.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.chemicalonline.com/doc/air-liquides-150-million-geismar-project-near-0001"
+        ]
+      },
+      "proposed_value": {
+        "CHP": "yes"
+      },
+      "gem_plant_id": "L100000402457",
+      "plant_name": "Geismar cogeneration power station",
+      "country": "United States",
+      "unit_name": "GTG",
+      "fields": {},
+      "researcher_notes": "EIA table: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 56787, column Sector. The trade report loads and contains the words cogeneration and steam. I also searched for an Air Liquide page and found a 2000s company page for the same complex that also calls it a cogeneration plant.",
+      "record_id": "L100000402457:G100000403900:qa-chp-1"
+    },
+    {
+      "gem_unit_id": "G100000402845",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is Backup Power correctly 'no' for this unit?",
+      "finding": "I searched the EIA-860M table for October 2026, the Louisiana air permit index for this plant and the owner's pages. None of them states a Backup Power value for this unit.",
+      "recommendation": "Leave Backup Power at 'no', because this is a grid power plant and no document calls it a backup unit. No source link can be added.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401915",
+      "plant_name": "Nine Mile Point power station",
+      "country": "United States",
+      "unit_name": "5",
+      "fields": {},
+      "researcher_notes": "Opened the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the plant's rows in the Operating sheet. It lists the unit as operating with no backup flag. The Louisiana air permit index for Nine Mile Point lists only pipeline agency interests. Nothing was found that states the value.",
+      "record_id": "L100000401915:G100000402845:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000402846",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is Backup Power correctly 'no' for this unit?",
+      "finding": "I searched the EIA-860M table for October 2026, the Louisiana air permit index for this plant and the owner's pages. None of them states a Backup Power value for this unit.",
+      "recommendation": "Leave Backup Power at 'no', because this is a grid power plant and no document calls it a backup unit. No source link can be added.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401915",
+      "plant_name": "Nine Mile Point power station",
+      "country": "United States",
+      "unit_name": "6(4)",
+      "fields": {},
+      "researcher_notes": "Opened the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the plant's rows in the Operating sheet. It lists the unit as operating with no backup flag. The Louisiana air permit index for Nine Mile Point lists only pipeline agency interests. Nothing was found that states the value.",
+      "record_id": "L100000401915:G100000402846:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100000401623",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is Backup Power correctly 'no' for this unit?",
+      "finding": "I searched the EIA-860M table for October 2026, the Louisiana air permit index for this plant and the owner's pages. None of them states a Backup Power value for this unit.",
+      "recommendation": "Leave Backup Power at 'no', because this is a grid power plant and no document calls it a backup unit. No source link can be added.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401915",
+      "plant_name": "Nine Mile Point power station",
+      "country": "United States",
+      "unit_name": "PB01",
+      "fields": {},
+      "researcher_notes": "Opened the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the plant's rows in the Operating sheet. It lists the unit as operating with no backup flag. The Louisiana air permit index for Nine Mile Point lists only pipeline agency interests. Nothing was found that states the value.",
+      "record_id": "L100000401915:G100000401623:qa-validation-3"
+    },
+    {
+      "gem_unit_id": "G100000402845",
+      "concern_type": "existence",
+      "question": "Do the Louisiana plan leads apply to Nine Mile Point power station?",
+      "finding": "The scope-wide queue search of December 10, 2026 matched no MISO request to this plant. The Jefferson Parish Council agendas read in the same search show no work at the plant.",
+      "recommendation": "No change is proposed for this plant, because no lead from the statewide search points to it.",
+      "refs": {
+        "links": [
+          "https://www.entergylouisiana.com/irp"
+        ]
+      },
+      "gem_plant_id": "L100000401915",
+      "plant_name": "Nine Mile Point power station",
+      "country": "United States",
+      "unit_name": "5",
+      "fields": {},
+      "researcher_notes": "The queue result is in the scope-wide queue file for the Nine Mile Point plant, which reads 'No queue entry matched'. The Jefferson Parish Council agendas are in the local records file for the same plant. The Cleco sale does not touch this Entergy plant.",
+      "record_id": "L100000401915:G100000402845:qa-existence-4"
+    },
+    {
+      "gem_unit_id": "G100000401825",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is Backup Power correctly 'no' for this unit?",
+      "finding": "I searched the EIA-860M table for October 2026, the Louisiana air permit index for this plant and the owner's pages. None of them states a Backup Power value for this unit.",
+      "recommendation": "Leave Backup Power at 'no', because this is a grid power plant and no document calls it a backup unit. No source link can be added.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401545",
+      "plant_name": "Acadia energy center",
+      "country": "United States",
+      "unit_name": "PB01",
+      "fields": {},
+      "researcher_notes": "Opened the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the plant's rows in the Operating sheet. It lists the unit as operating with no backup flag. The Louisiana air permit index for Acadia lists AI 83623 under Cleco Power with no backup flag. Nothing was found that states the value.",
+      "record_id": "L100000401545:G100000401825:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000401826",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is Backup Power correctly 'no' for this unit?",
+      "finding": "I searched the EIA-860M table for October 2026, the Louisiana air permit index for this plant and the owner's pages. None of them states a Backup Power value for this unit.",
+      "recommendation": "Leave Backup Power at 'no', because this is a grid power plant and no document calls it a backup unit. No source link can be added.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401545",
+      "plant_name": "Acadia energy center",
+      "country": "United States",
+      "unit_name": "PB02",
+      "fields": {},
+      "researcher_notes": "Opened the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the plant's rows in the Operating sheet. It lists the unit as operating with no backup flag. The Louisiana air permit index for Acadia lists AI 83623 under Cleco Power with no backup flag. Nothing was found that states the value.",
+      "record_id": "L100000401545:G100000401826:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100000401826",
+      "concern_type": "Owner(s)",
+      "question": "Should unit PB02 be owned by Entergy Louisiana LLC rather than Entergy Corp?",
+      "finding": "An Entergy press release says Entergy Louisiana, LLC completed the purchase of Acadia power block 2 in April 2011. The database shows Entergy Corp [100%].",
+      "recommendation": "Change PB02 owner to Entergy Louisiana LLC [100%] after checking the release.",
+      "refs": {
+        "links": [
+          "https://www.entergy.com/news/entergy-louisiana-completes-purchase-acadia-energy-center-power-block-2",
+          "https://www.cleco.com/about/generation-assets/regulated-facilities/acadia-power-station"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Entergy Louisiana LLC [100%]"
+      },
+      "gem_plant_id": "L100000401545",
+      "plant_name": "Acadia energy center",
+      "country": "United States",
+      "unit_name": "PB02",
+      "fields": {},
+      "researcher_notes": "Open https://www.entergy.com/news/entergy-louisiana-completes-purchase-acadia-energy-center-power-block-2 for the purchase. Cleco's page https://www.cleco.com/about/generation-assets/regulated-facilities/acadia-power-station says Cleco Power owns Unit 1 and operates the whole plant, so Operator(s) could be Cleco Power LLC. The EIA table for October 2026 lists all six generators under Cleco Power LLC, which conflicts with the Entergy release. I did not stage the change because EIA disagrees and only one publisher was checked.",
+      "record_id": "L100000401545:G100000401826:qa-owner-s-3",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000401825",
+      "concern_type": "Owner(s)",
+      "question": "Has the Stonepeak and Bernhard purchase of Cleco closed?",
+      "finding": "A Macquarie press release from April 2026 at https://www.macquarie.com/about/news/2026/macquarie-asset-management-led-consortium-to-sell-cleco-to-stonepeak-and-bernhard-capital-partners.html announces the agreement. I found no closing announcement.",
+      "recommendation": "Do not change the Cleco owner. Add a Notes line that the sale is pending and flag it for the possible-updates sheet.",
+      "refs": {
+        "links": [
+          "https://www.macquarie.com/about/news/2026/macquarie-asset-management-led-consortium-to-sell-cleco-to-stonepeak-and-bernhard-capital-partners.html"
+        ]
+      },
+      "gem_plant_id": "L100000401545",
+      "plant_name": "Acadia energy center",
+      "country": "United States",
+      "unit_name": "PB01",
+      "fields": {},
+      "researcher_notes": "The sale is subject to regulatory approvals. Cleco Power LLC would remain the plant owner after closing, so the owner name may not change even then.",
+      "record_id": "L100000401545:G100000401825:qa-owner-s-4",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402231",
+      "concern_type": "Owner(s)",
+      "question": "Is Bayou Cove Peaking Power still owned by Cleco Cajun and the City of Alexandria?",
+      "finding": "Cleco announced on November 30, 2023 that it would sell Cleco Cajun LLC to affiliates of Atlas Capital, and the Atlas page at https://www.atlasholdingsllc.com/our-companies/pelican-power now lists Bayou Cove Power Station among Pelican Power's assets. The April 2024 Cleco page said Cleco Cajun owns Units 2 to 4 and the City of Alexandria owns Unit 1. I found no closing announcement.",
+      "recommendation": "Leave the owners as they are until a closing is documented. Then change units 2 to 4 to the Pelican Power company that holds them.",
+      "refs": {
+        "links": [
+          "https://www.atlasholdingsllc.com/our-companies/pelican-power",
+          "https://www.cleco.com/media/press-releases/detail/2023/11/30/cleco-announces-sale-of-cleco-cajun-assets"
+        ]
+      },
+      "gem_plant_id": "L100000401544",
+      "plant_name": "Bayou Cove Peaking power",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Owner research:\n\n- The Cleco press release of November 30, 2023 is at https://www.cleco.com/media/press-releases/detail/2023/11/30/cleco-announces-sale-of-cleco-cajun-assets. It announces the sale of Cleco Cajun LLC, the unregulated generation business.\n- The Cleco sale to Stonepeak and Bernhard Capital Partners concerns the Cleco utility and was announced separately, so it does not change the Cleco Cajun plants.\n- The Louisiana air permit renewal at https://edms.deq.louisiana.gov/app/doc/view?doc=14491211 says Bayou Cove Peaking Power, LLC owns and operates the plant.",
+      "record_id": "L100000401544:G100000402231:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402231",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power is no for Bayou Cove Peaking Power?",
+      "finding": "The Title V permit renewal of September 2024 at https://edms.deq.louisiana.gov/app/doc/view?doc=14491211 describes four GE Frame 7EA simple-cycle turbines of about 320 MW total built to serve peak load. It does not say backup power. That page is a scanned viewer and the checker could not read it.",
+      "recommendation": "Keep Backup Power as no. I searched the permit, the Cleco page and EIA and found no document that states it in words, so no source was added.",
+      "refs": {},
+      "gem_plant_id": "L100000401544",
+      "plant_name": "Bayou Cove Peaking power",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where I looked: the Louisiana permit document list in the repo harvest, the permit text, the saved Cleco page and the EIA-860M table. None states a backup power value.",
+      "record_id": "L100000401544:G100000402231:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100000403101",
+      "concern_type": "Owner(s)",
+      "question": "Should the owners of Big Cajun I change after the February 2026 transfer filing?",
+      "finding": "A letter to the state environmental agency says units 1 and 2 moved to Big Cajun I Units I and II LLC in February 2025. Units 3 and 4 stay with Big Cajun I Peaking Power LLC. The export shows Louisiana Generating LLC at 100 percent for all four.",
+      "recommendation": "Look for a sale announcement from Kindle Energy or Pelican Power. If one is found, set units 1 and 2 to Big Cajun I Units I and II LLC and units 3 and 4 to Big Cajun I Peaking Power LLC at 100 percent each, and keep Louisiana Generating LLC as operator.",
+      "refs": {
+        "links": [
+          "https://edms.deq.louisiana.gov/app/doc/view?doc=15130648",
+          "https://edms.deq.louisiana.gov/app/doc/view?doc=15160168"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Big Cajun I Units I and II LLC [100%] (units 1 and 2); Big Cajun I Peaking Power LLC [100%] (units 3 and 4)"
+      },
+      "gem_plant_id": "L100000103954",
+      "plant_name": "Big Cajun I",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The state air permit file for Big Cajun I power plant shows a change of ownership.\n\nWhat the documents say:\n- Open the Louisiana Department of Environmental Quality notice at https://edms.deq.louisiana.gov/app/doc/view?doc=15130648 and read page 1, the letter dated February 24, 2026. It says 'The assets of Big Cajun I Units 1 and 2 as well as an undivided 50% interest in the common areas of the Facility were transferred from Louisiana Generating LLC to Big Cajun I Units I and II LLC effective February 26, 2025.'\n- The same paragraph says 'Ownership of Units 3 and 4 and the remaining undivided 50% interest in the Facility common areas remains with Big Cajun I Peaking Power LLC.' It adds that Louisiana Generating LLC stays the operator and that all three companies are wholly owned by Pelican Power LLC. The letter is signed from an address care of Kindle Energy LLC in Princeton, New Jersey.\n- Open the department's approval letter at https://edms.deq.louisiana.gov/app/doc/view?doc=15160168 and go to page 2. It says the permits 'have been modified to reflect the Ownership change from Louisiana Generating LLC to Big Cajun I Units I and II LLC.'\n\nWhy this is a question and not a change:\n- Both documents come from one filing and one agency, so I count them as one source. The rule needs two independent publishers for an owner change. I found no press release or sale announcement.\n- The owner differs by unit, and the export holds one owner for the plant.\n- The page text was read from a scan, so I read the sentences myself. The automatic link check cannot read these page images.",
+      "record_id": "L100000103954:G100000403101:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094598",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is Backup Power no for Big Cajun II Unit 1 R?",
+      "finding": "I searched for a document that states whether this unit is a backup unit, and none says so either way.",
+      "recommendation": "Leave Backup Power as no. No document says otherwise.",
+      "refs": {
+        "links": [
+          "https://edms.deq.louisiana.gov/app/doc/view?doc=15150222"
+        ]
+      },
+      "proposed_value": {
+        "Backup Power": "no"
+      },
+      "gem_plant_id": "L100000103955",
+      "plant_name": "Big Cajun II Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 1 R",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The air permit documents for the plant in the Louisiana Department of Environmental Quality records.\n- The EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx which has no backup power field.\nNothing states backup power for this unit. The unit is a normal generating unit, so leave Backup Power as no.",
+      "record_id": "L100000103955:G100001094598:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001017922",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is Backup Power no for Big Cajun II Unit 2?",
+      "finding": "I searched for a document that states whether this unit is a backup unit, and none says so either way.",
+      "recommendation": "Leave Backup Power as no. No document says otherwise.",
+      "refs": {
+        "links": [
+          "https://edms.deq.louisiana.gov/app/doc/view?doc=15150222"
+        ]
+      },
+      "proposed_value": {
+        "Backup Power": "no"
+      },
+      "gem_plant_id": "L100000103955",
+      "plant_name": "Big Cajun II Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 2, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The air permit documents for the plant in the Louisiana Department of Environmental Quality records.\n- The EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx which has no backup power field.\nNothing states backup power for this unit. The unit is a normal generating unit, so leave Backup Power as no.",
+      "record_id": "L100000103955:G100001017922:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100001017922",
+      "concern_type": "Start year",
+      "question": "Is 2016 the right start year for Big Cajun II Unit 2 after its gas conversion?",
+      "finding": "The January 2026 permit amendment says Boiler 2 was converted to natural gas in 2015. The EIA table for October 2026 shows operating year 1982, the year the boiler first ran on coal. GEM shows 2016.",
+      "recommendation": "Check the conversion date with the Cleco page in a saved copy or the 2015 permit. Change the start year to 2015 if no source shows 2016.",
+      "refs": {
+        "links": [
+          "https://edms.deq.louisiana.gov/app/doc/view?doc=15150222",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2015"
+      },
+      "gem_plant_id": "L100000103955",
+      "plant_name": "Big Cajun II Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 2, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Where to find the values:\n- Permit amendment: https://edms.deq.louisiana.gov/app/doc/view?doc=15150222 page 4, Background, the sentence 'Boiler No. 2 (EQT0028, 2B2) was converted from a pulverized coal (PC) boiler to a natural gas-fired boiler in 2015'.\n- EIA table: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx Operating sheet, plant 6055, generator 2, operating year 1982.\n- The old Cleco page at https://www.cleco.com/about/generation-assets/unregulated-facilities/big-cajun-ii is gone and a saved copy does not show 2016.\n- The conversion may have gone into service late in 2015 and been reported in 2016.",
+      "record_id": "L100000103955:G100001017922:qa-start-year-3",
+      "checks": [
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094598",
+      "concern_type": "Status",
+      "question": "Should EIA's coal listing of Big Cajun II Unit 1 change GEM's gas unit record?",
+      "finding": "The EIA table for October 2026 still lists generator 1 as coal, out of service. The January 2026 permit says Unit 1 now burns only natural gas.",
+      "recommendation": "Leave GEM as operating on gas. The EIA table has not caught up with the refuel.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://edms.deq.louisiana.gov/app/doc/view?doc=15150222"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000103955",
+      "plant_name": "Big Cajun II Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 1 R",
+      "fields": {},
+      "researcher_notes": "EIA table: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx Operating sheet, plant 6055, generator 1, 'Conventional Steam Coal', status '(OS) Out of service and NOT expected to return to service in next calendar year', 657.9 MW. Permit: https://edms.deq.louisiana.gov/app/doc/view?doc=15150222 page 4.",
+      "record_id": "L100000103955:G100001094598:qa-status-4",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094598",
+      "concern_type": "Owner(s)",
+      "question": "Did the Stonepeak and Bernhard Capital purchase of Cleco change owners at Big Cajun II?",
+      "finding": "Big Cajun II is held by Louisiana Generating LLC, not by a Cleco utility. I found no report that ties the Cleco sale to this plant.",
+      "recommendation": "Make no owner change here. Check the sale only on Cleco Power plants.",
+      "refs": {},
+      "proposed_value": {},
+      "gem_plant_id": "L100000103955",
+      "plant_name": "Big Cajun II Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 1 R",
+      "fields": {},
+      "researcher_notes": "I searched the web for the sale and for Big Cajun II owner news. I found only the 2024 sale to Atlas Capital funds, and no 2026 sale of this plant.",
+      "record_id": "L100000103955:G100001094598:qa-owner-s-5",
+      "checks": [
+        8,
+        19,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402838",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is Backup Power no for Calcasieu unit G101?",
+      "finding": "I searched for a document that states whether this unit is a backup unit, and none says so either way.",
+      "recommendation": "Leave Backup Power as no.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Backup Power": "no"
+      },
+      "gem_plant_id": "L100000401912",
+      "plant_name": "Calcasieu power station",
+      "country": "United States",
+      "unit_name": "G101",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The air permit documents for the plant in the Louisiana Department of Environmental Quality records.\n- The EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx which has no backup power field.\nNothing states backup power for this unit. The unit is a normal generating unit, so leave Backup Power as no.",
+      "record_id": "L100000401912:G100000402838:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000402839",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is Backup Power no for Calcasieu unit G102?",
+      "finding": "I searched for a document that states whether this unit is a backup unit, and none says so either way.",
+      "recommendation": "Leave Backup Power as no.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Backup Power": "no"
+      },
+      "gem_plant_id": "L100000401912",
+      "plant_name": "Calcasieu power station",
+      "country": "United States",
+      "unit_name": "G102",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The air permit documents for the plant in the Louisiana Department of Environmental Quality records.\n- The EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx which has no backup power field.\nNothing states backup power for this unit. The unit is a normal generating unit, so leave Backup Power as no.",
+      "record_id": "L100000401912:G100000402839:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100000401621",
+      "concern_type": "Owner(s)",
+      "question": "Has the Cleco sale to Stonepeak and Bernhard Capital Partners closed?",
+      "finding": "A Macquarie press release from April 27, 2026 at https://www.macquarie.com/nz/en/about/news/2026/macquarie-asset-management-led-consortium-to-sell-cleco-to-stonepeak-and-bernhard-capital-partners.html says the sale is subject to customary regulatory approvals. I found no report that it has closed.",
+      "recommendation": "Leave the owner as Cleco Power LLC. Add a note about the pending sale and put it on the possible-updates sheet. Check again when a closing announcement appears.",
+      "refs": {
+        "links": [
+          "https://www.macquarie.com/nz/en/about/news/2026/macquarie-asset-management-led-consortium-to-sell-cleco-to-stonepeak-and-bernhard-capital-partners.html"
+        ]
+      },
+      "gem_plant_id": "L100000401822",
+      "plant_name": "Coughlin power station",
+      "country": "United States",
+      "unit_name": "CC6",
+      "fields": {},
+      "researcher_notes": "The Cleco company owns the plant through Cleco Power, so a sale of the parent may not change the owner entity. A closing announcement is the source to wait for.",
+      "record_id": "L100000401822:G100000401621:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000414288",
+      "concern_type": "location",
+      "question": "Should City be Alexandria for D G Hunter power station?",
+      "finding": "The Louisiana air permit record for the plant at https://edms.deq.louisiana.gov/app/doc/view?doc=10866041 lists its address as 1011 N Third St, Alexandria, Louisiana 71301, according to the permit list harvested for this batch. The checker could not read that viewer page, so the value is not fully verified.",
+      "recommendation": "Set City to Alexandria. Leave Major area blank unless the team has a convention for central Louisiana.",
+      "proposed_value": {
+        "City": "Alexandria"
+      },
+      "refs": {
+        "links": [
+          "https://edms.deq.louisiana.gov/app/doc/view?doc=10866041"
+        ]
+      },
+      "gem_plant_id": "L100000409213",
+      "plant_name": "D G Hunter power station",
+      "country": "United States",
+      "unit_name": "IC1",
+      "fields": {},
+      "researcher_notes": "The permit list names the Department of Environmental Quality region as Acadiana, but the site is in central Louisiana, so I did not propose that as the Major area. The coordinates are marked exact and were left alone.",
+      "record_id": "L100000409213:G100000414288:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100000403060",
+      "concern_type": "identity",
+      "question": "Is Midcontinent ISO request J4110 a new unit at Hargis-Hebert?",
+      "finding": "The Midcontinent Independent System Operator queue lists request J4110 as a 400 MW simple cycle gas turbine in Lafayette County, in service June 2030. Its transmission owner is Cleco Power, and its connection point is Rork - Sellers Road 230 kV. Hargis-Hebert is owned by Lafayette Utilities System, not Cleco.",
+      "recommendation": "Do not attach J4110 to Hargis-Hebert. Handle it as a separate Cleco gas project in the statewide queue review, and check whether it matches the Bonin Generating Station entry.",
+      "refs": {
+        "links": [
+          "https://www.misoenergy.org/api/giqueue/getprojects"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000402040",
+      "plant_name": "Hargis-Hebert Electric Generating power station",
+      "country": "United States",
+      "unit_name": "U-1",
+      "fields": {},
+      "researcher_notes": "Open https://www.misoenergy.org/api/giqueue/getprojects and find projectNumber J4110. It reads fuelType Gas, facilityType Combustion Turbine (Simple Cycle), summerNetMW 400.0, transmissionOwner CLECO POWER LLC, poiName Rork - Sellers Road 230.0kV, applicationStatus Active. The pre-sweep harvest also listed this entry under the Bonin Generating Station plant. The queue page itself is drawn by scripts, so I read the data file it loads.",
+      "record_id": "L100000402040:G100000403060:qa-identity-1"
+    },
+    {
+      "gem_unit_id": "G100000403546",
+      "concern_type": "Planned retire",
+      "question": "Should Lieberman units 3 and 4 get a planned retirement year of 2026?",
+      "finding": "A TalkBusiness article from December 2021 says SWEPCO delayed the retirement of Lieberman units 3 and 4 to no later than December 31, 2026. The EIA-860M table for October 2026 still shows both units operating with no planned retirement date.",
+      "recommendation": "Leave the units as operating for now. Ask the project manager to check SWEPCO's newest resource plan and Louisiana Public Service Commission filings for a current retirement date before adding one.",
+      "refs": {
+        "links": [
+          "https://talkbusiness.net/2021/12/swepco-plans-for-coal-plant-retirements-renewable-energy-capacity-additions/",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402295",
+      "plant_name": "Lieberman power station",
+      "country": "United States",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "The article is at https://talkbusiness.net/2021/12/swepco-plans-for-coal-plant-retirements-renewable-energy-capacity-additions/ and the passage names Lieberman and 2026. The EIA file is https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 1417, generators 3 and 4, with the planned retirement columns blank. I found no newer source in one search, so the date is unconfirmed.",
+      "record_id": "L100000402295:G100000403546:qa-planned-retire-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000409596",
+      "concern_type": "Owner(s)",
+      "question": "Is Exxon Mobil the right owner of unit 5A, or Entergy Louisiana?",
+      "finding": "GEM lists Exxon Mobil Corp at 100 percent for unit 5A. The EIA-860M table for October 2026 lists Entergy Louisiana LLC as the entity for every generator at plant 1391, including 5A.",
+      "recommendation": "Leave the owner as it is until a document on the ownership of the Baton Rouge cogeneration unit is found. Ask the project manager whether the EIA entity name should win.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000407424",
+      "plant_name": "Louisiana 1 power station",
+      "country": "United States",
+      "unit_name": "5A",
+      "fields": {},
+      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. In the rows for Plant ID 1391, the column Entity Name reads 'Entergy Louisiana LLC' for generators 1A to 5A. EIA names the utility reporting the plant and this is not proof of ownership.",
+      "record_id": "L100000407424:G100000409596:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000409599",
+      "concern_type": "Capacity (MW)",
+      "question": "Should capacity for units 2A, 4A and 5A be updated to the EIA nameplate figures?",
+      "finding": "The EIA-860M table for October 2026 shows nameplate 62.5 MW for 2A, 129.1 MW for 4A and 173.3 MW for 5A. GEM has 63.0, 129.0 and 173.0 MW.",
+      "recommendation": "Leave as is. The differences are rounding only.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000407424",
+      "plant_name": "Louisiana 1 power station",
+      "country": "United States",
+      "unit_name": "2A",
+      "fields": {},
+      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet, Plant ID 1391, column Nameplate Capacity (MW).",
+      "record_id": "L100000407424:G100000409599:qa-capacity-mw-2"
+    },
+    {
+      "gem_unit_id": "G100000409599",
+      "concern_type": "scope",
+      "question": "Should generator 1A at EIA plant 1391 be added as a unit?",
+      "finding": "The EIA-860M table for October 2026 lists a fifth generator, 1A, a 23.0 MW steam turbine burning other gases, operating since October 1951. GEM has units 2A to 5A only.",
+      "recommendation": "Check whether unit 1A is in the database under another plant. If not, add it as an operating steam turbine unit with fuel other gases.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000407424",
+      "plant_name": "Louisiana 1 power station",
+      "country": "United States",
+      "unit_name": "2A",
+      "fields": {},
+      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet, Plant ID 1391, Generator ID 1A, Energy Source Code OG.",
+      "record_id": "L100000407424:G100000409599:qa-scope-3"
+    },
+    {
+      "gem_unit_id": "G100000402842",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a dated document for when Louisiana 2 units 10, 11 and 12 were mothballed?",
+      "finding": "I searched the web, the EIA table for October 2026 and Entergy's fossil portfolio sheet. The sheet, saved at https://web.archive.org/web/20240808175437/https://www.entergy.com/userfiles/content/operations_information/Utility_Fossil_and_Renewable_Portfolio.pdf (Unit Role column, LA Station 2 units 10, 11 and 12), lists all three as Reserve, which it defines as 'Units presently are non-operational', with no date. The EIA table shows standby status and no date.",
+      "recommendation": "Leave the mothballed step undated for now. Ask Entergy Louisiana or check the commission's deactivation filings for the date.",
+      "refs": {
+        "links": [
+          "https://web.archive.org/web/20240808175437/https://www.entergy.com/userfiles/content/operations_information/Utility_Fossil_and_Renewable_Portfolio.pdf"
+        ]
+      },
+      "sibling_unit_ids": [
+        "G100000402843",
+        "G100000402844"
+      ],
+      "gem_plant_id": "L100000401914",
+      "plant_name": "Louisiana 2 power station",
+      "country": "United States",
+      "unit_name": "10",
+      "fields": {},
+      "researcher_notes": "I looked at the EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, the Entergy portfolio sheet and a general web search. Nothing gave a month or year. The same search found no document stating Backup Power for these units. The EIA standby label is a status, not a statement that the units are backup power at a data center, so Backup Power stays no with no source.",
+      "record_id": "L100000401914:G100000402842:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000403826",
+      "concern_type": "Status",
+      "proposed_value": {
+        "Status": "operating"
+      },
+      "question": "Is New Orleans power station unit 1 still operating despite the 2012 retirement the task cites?",
+      "finding": "Yes. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 60928 New Orleans Power, lists RICE1 to RICE7 as '(OP) Operating' since May 2020. The retired 6 MW generator with a 1963 start is at plant 1449, Morgan City, a different plant.",
+      "recommendation": "Leave the status as operating. Ignore the Morgan City row and the terminated flag from the Sierra Club list, which looks matched to the wrong plant.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402420",
+      "plant_name": "New Orleans power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I did not find a second independent publisher for the status because no change is proposed.",
+      "record_id": "L100000402420:G100000403826:qa-status-1",
+      "checks": [
+        38,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403826",
+      "concern_type": "Capacity (MW)",
+      "proposed_value": {
+        "Capacity (MW)": "131.6"
+      },
+      "question": "Should capacity be 131.6 MW from the EIA table instead of 129.5 MW?",
+      "finding": "The EIA table for October 2026 lists seven engines at 18.8 MW each, which is 131.6 MW. GEM shows 7 engines at 18.5 MW, 129.5 MW. A web search shows Entergy and Burns and McDonnell citing 128 MW and 18.8 MW engines.",
+      "recommendation": "Open the Entergy page at https://entergy.com/brightfuturenola/new-orleans-power-station: if it says 128 MW, keep 129.5 MW, otherwise change to 131.6 MW with the EIA source.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402420",
+      "plant_name": "New Orleans power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I did not stage this as an edit because the sources disagree and the brief did not ask for a capacity check.",
+      "record_id": "L100000402420:G100000403826:qa-capacity-mw-2"
+    },
+    {
+      "gem_unit_id": "G100000401936",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document state the Backup Power value for unit PB01?",
+      "finding": "I searched for a document that states whether unit PB01 is a backup unit. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup power column. The harvested Louisiana air permit index for the plant lists Title V permit renewals and name changes but no page that calls the unit backup power.",
+      "recommendation": "Leave Backup Power as no. A document stating it was not found in the EIA table or the permit index, so no source can be added for now.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401556",
+      "plant_name": "Ouachita power station",
+      "country": "United States",
+      "unit_name": "PB01",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n\n- The EIA-860M Operating sheet at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx for plant 55467. It lists no backup field.\n- The harvested air permit index for the plant. I did not open each scanned permit page.\n- The plant is a utility-scale grid plant, so no backup role is implied.",
+      "record_id": "L100000401556:G100000401936:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000401937",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document state the Backup Power value for unit PB02?",
+      "finding": "I searched for a document that states whether unit PB02 is a backup unit. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup power column. The harvested Louisiana air permit index for the plant lists Title V permit renewals and name changes but no page that calls the unit backup power.",
+      "recommendation": "Leave Backup Power as no. A document stating it was not found in the EIA table or the permit index, so no source can be added for now.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401556",
+      "plant_name": "Ouachita power station",
+      "country": "United States",
+      "unit_name": "PB02",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n\n- The EIA-860M Operating sheet at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx for plant 55467. It lists no backup field.\n- The harvested air permit index for the plant. I did not open each scanned permit page.\n- The plant is a utility-scale grid plant, so no backup role is implied.",
+      "record_id": "L100000401556:G100000401937:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100000401938",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document state the Backup Power value for unit PB03?",
+      "finding": "I searched for a document that states whether unit PB03 is a backup unit. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup power column. The harvested Louisiana air permit index for the plant lists Title V permit renewals and name changes but no page that calls the unit backup power.",
+      "recommendation": "Leave Backup Power as no. A document stating it was not found in the EIA table or the permit index, so no source can be added for now.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401556",
+      "plant_name": "Ouachita power station",
+      "country": "United States",
+      "unit_name": "PB03",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n\n- The EIA-860M Operating sheet at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx for plant 55467. It lists no backup field.\n- The harvested air permit index for the plant. I did not open each scanned permit page.\n- The plant is a utility-scale grid plant, so no backup role is implied.",
+      "record_id": "L100000401556:G100000401938:qa-validation-3"
+    },
+    {
+      "gem_unit_id": "G100000401936",
+      "concern_type": "Owner(s)",
+      "question": "Should the owner of Ouachita units PB01 and PB02 stay Entergy Arkansas?",
+      "finding": "Entergy's fossil portfolio sheet, saved at https://web.archive.org/web/20240808175437/https://www.entergy.com/userfiles/content/operations_information/Utility_Fossil_and_Renewable_Portfolio.pdf, lists Ouachita units 1 and 2 as 100% EAL and unit 3 as 100% ELL, which are Entergy Arkansas and Entergy Louisiana. That matches GEM. The EIA-860M table names Entergy Louisiana on every Ouachita row, but a utility name in that table is not by itself the owner.",
+      "recommendation": "Keep Entergy Arkansas LLC as the owner of PB01 and PB02.",
+      "refs": {
+        "links": [
+          "https://web.archive.org/web/20240808175437/https://www.entergy.com/userfiles/content/operations_information/Utility_Fossil_and_Renewable_Portfolio.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401556",
+      "plant_name": "Ouachita power station",
+      "country": "United States",
+      "unit_name": "PB01",
+      "fields": {},
+      "researcher_notes": "Open the saved portfolio sheet and read the Ouachita rows (Sterlington, LA): units 1 and 2 show 100% EAL and unit 3 shows 100% ELL in the owner column. The EIA table is https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 55467, which shows Entity Name 'Entergy Louisiana LLC' on generators CTG1, CTG2, STG1 and STG2.",
+      "record_id": "L100000401556:G100000401936:qa-owner-s-4",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402847",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document state the Backup Power value for unit 2-CT?",
+      "finding": "I searched for a document that states whether unit 2-CT is a backup unit. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup power column. The harvested Louisiana air permit index for the plant lists Title V permit renewals and name changes but no page that calls the unit backup power.",
+      "recommendation": "Leave Backup Power as no. A document stating it was not found in the EIA table or the permit index, so no source can be added for now.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401916",
+      "plant_name": "Perryville power station",
+      "country": "United States",
+      "unit_name": "2-CT",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n\n- The EIA-860M Operating sheet at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx for plant 55620. It lists no backup field.\n- The harvested air permit index for the plant. I did not open each scanned permit page.\n- The plant is a utility-scale grid plant, so no backup role is implied.",
+      "record_id": "L100000401916:G100000402847:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000401957",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document state the Backup Power value for unit PB01?",
+      "finding": "I searched for a document that states whether unit PB01 is a backup unit. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup power column. The harvested Louisiana air permit index for the plant lists Title V permit renewals and name changes but no page that calls the unit backup power.",
+      "recommendation": "Leave Backup Power as no. A document stating it was not found in the EIA table or the permit index, so no source can be added for now.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401916",
+      "plant_name": "Perryville power station",
+      "country": "United States",
+      "unit_name": "PB01",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n\n- The EIA-860M Operating sheet at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx for plant 55620. It lists no backup field.\n- The harvested air permit index for the plant. I did not open each scanned permit page.\n- The plant is a utility-scale grid plant, so no backup role is implied.",
+      "record_id": "L100000401916:G100000401957:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100000401957",
+      "concern_type": "existence",
+      "question": "Is the withdrawn MISO request J4141 at Perryville a new unit to add?",
+      "finding": "The MISO queue data read on December 10, 2026 lists J4141 as a 650 MW gas combined cycle request in Morehouse Parish, queued October 7, 2025, with its interconnection at the Perryville 500 kV switchyard. The queue lists it as Withdrawn.",
+      "recommendation": "Do not add a unit now, because a withdrawn request is not a live project. Add it only if a live request appears.",
+      "refs": {},
+      "gem_plant_id": "L100000401916",
+      "plant_name": "Perryville power station",
+      "country": "United States",
+      "unit_name": "PB01",
+      "fields": {},
+      "researcher_notes": "The queue page is https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/ and the entry is row J4141. I read the page's open JSON data in the scope-wide queue step, which saved the row in its queue file. The page checker cannot read that data, so the page is not cited as proof.",
+      "record_id": "L100000401916:G100000401957:qa-existence-3"
+    },
+    {
+      "gem_unit_id": "G100000401921",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Can Backup Power no be sourced for the Plaquemine unit?",
+      "finding": "The EIA table for October 2026 lists the plant as Industrial CHP and says nothing about backup power. The Louisiana air permit for Title V permit 2203-V14 at https://edms.deq.louisiana.gov/app/doc/view?doc=15125849 is a scanned file and the page text did not load for a search.",
+      "recommendation": "Leave Backup Power as no. Open permit 2203-V14 by hand and look for a statement that the plant is an emergency or standby source if a source link is wanted.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402525",
+      "plant_name": "Plaquemine cogeneration plant",
+      "country": "United States",
+      "unit_name": "CC2",
+      "fields": {},
+      "researcher_notes": "I looked in the EIA table and the Louisiana Department of Environmental Quality permit viewer. Nothing was found that states the value. The MISO queue entries J4109, J4166 and J4190 named in the brief connect to other sites and do not name this plant.",
+      "record_id": "L100000402525:G100000401921:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000401804",
+      "concern_type": "Owner(s)",
+      "question": "Should the owner list name Westlake 2 US LLC instead of Westlake US 2 LLC?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, rows for plant 55117 generators RS-4, RS-5 and RS-6, names Westlake 2 US LLC as the entity. GEM shows Westlake US 2 LLC at 50 percent and Entergy Corp at 50 percent. The table gives no ownership shares.",
+      "recommendation": "Check the spelling of the entity name against the entity list and ask the project manager whether the 50 percent Entergy share is still current. Leave the owner as is until a dated source is found.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000401681",
+      "plant_name": "RS cogeneration power station",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "I did not search for a sale or ownership document in this pass.",
+      "record_id": "L100000401681:G100000401804:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000401624",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for Sterlington power station unit PB01-7A?",
+      "finding": "The EIA-860M table for October 2026 lists PB01-7A as operating but has no backup power field. No other document I opened states the value.",
+      "recommendation": "Leave Backup Power as no. A researcher can add a source if the owner's air permit calls the unit emergency or backup power.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Backup Power": "no"
+      },
+      "gem_plant_id": "L100000401919",
+      "plant_name": "Sterlington power station",
+      "country": "United States",
+      "unit_name": "PB01-7A",
+      "fields": {},
+      "researcher_notes": "I searched the EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, which has no backup power column, and the harvested Louisiana air permit index for this plant. Neither says the unit is a backup unit. The unit is listed as an electric utility or industrial generator in routine service.",
+      "record_id": "L100000401919:G100000401624:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000403062",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for T J Labbe Electric Generating power station unit U-1?",
+      "finding": "The EIA-860M table for October 2026 lists U-1 as operating but has no backup power field. No other document I opened states the value.",
+      "recommendation": "Leave Backup Power as no. A researcher can add a source if the owner's air permit calls the unit emergency or backup power.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Backup Power": "no"
+      },
+      "gem_plant_id": "L100000402041",
+      "plant_name": "T J Labbe Electric Generating power station",
+      "country": "United States",
+      "unit_name": "U-1",
+      "fields": {},
+      "researcher_notes": "I searched the EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, which has no backup power column, and the harvested Louisiana air permit index for this plant. Neither says the unit is a backup unit. The unit is listed as an electric utility or industrial generator in routine service.",
+      "record_id": "L100000402041:G100000403062:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000403063",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for T J Labbe Electric Generating power station unit U-2?",
+      "finding": "The EIA-860M table for October 2026 lists U-2 as operating but has no backup power field. No other document I opened states the value.",
+      "recommendation": "Leave Backup Power as no. A researcher can add a source if the owner's air permit calls the unit emergency or backup power.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Backup Power": "no"
+      },
+      "gem_plant_id": "L100000402041",
+      "plant_name": "T J Labbe Electric Generating power station",
+      "country": "United States",
+      "unit_name": "U-2",
+      "fields": {},
+      "researcher_notes": "I searched the EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, which has no backup power column, and the harvested Louisiana air permit index for this plant. Neither says the unit is a backup unit. The unit is listed as an electric utility or industrial generator in routine service.",
+      "record_id": "L100000402041:G100000403063:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100000401796",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for Taft cogeneration Facility unit CC1?",
+      "finding": "The EIA-860M table for October 2026 lists CC1 as operating but has no backup power field. No other document I opened states the value.",
+      "recommendation": "Leave Backup Power as no. A researcher can add a source if the owner's air permit calls the unit emergency or backup power.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Backup Power": "no"
+      },
+      "gem_plant_id": "L100000402516",
+      "plant_name": "Taft cogeneration Facility",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "I searched the EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, which has no backup power column, and the harvested Louisiana air permit index for this plant. Neither says the unit is a backup unit. The unit is listed as an electric utility or industrial generator in routine service.",
+      "record_id": "L100000402516:G100000401796:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000401796",
+      "concern_type": "Owner(s)",
+      "question": "Should the Taft owner entity change after Berkshire Hathaway bought OxyChem?",
+      "finding": "A Berkshire Hathaway press release at https://www.businesswire.com/news/home/20260102535163/en/Berkshire-Hathaway-Inc.-Completes-Acquisition-of-OxyChem says the OxyChem purchase closed on January 2, 2026. An Occidental press release at https://www.nasdaq.com/press-release/occidental-completes-sale-oxychem-2026-01-02 says the same.",
+      "recommendation": "Leave Occidental Chemical Corp as owner, since the plant-holding company is the same. Add the sale to Notes and the possible-updates sheet, and check an OxyChem or EIA filing for a renamed owner entity.",
+      "refs": {
+        "links": [
+          "https://www.businesswire.com/news/home/20260102535163/en/Berkshire-Hathaway-Inc.-Completes-Acquisition-of-OxyChem",
+          "https://www.nasdaq.com/press-release/occidental-completes-sale-oxychem-2026-01-02"
+        ]
+      },
+      "gem_plant_id": "L100000402516",
+      "plant_name": "Taft cogeneration Facility",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "I did not find a document naming a renamed company that holds the Taft plant. The EIA table for October 2026 still lists Occidental Chemical Corporation. The sale is of the OxyChem business, so the parent changed, not the owner entity.",
+      "record_id": "L100000402516:G100000401796:qa-owner-s-2",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000409544",
+      "concern_type": "existence",
+      "question": "Should the three cancelled Calpine units at Washington Parish Energy Center be added?",
+      "finding": "The EIA-860M file for October 2026, sheet Canceled or Postponed, lists plant 55486 with CTG1 at 200 MW, CTG2 at 200 MW and ST1 at 255 MW, a combined cycle design. The built plant is two simple cycle turbines, CTG01 and CTG02, at 199.8 MW each.",
+      "recommendation": "Leave as is and do not add units for the cancelled rows. They are the earlier combined cycle plan for the same site, and GEM already holds the two turbines that were built.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.entergy.com/news/entergy-louisiana-acquires-washington-parish-energy-center"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000407372",
+      "plant_name": "Washington Parish energy center",
+      "country": "United States",
+      "unit_name": "CTG01",
+      "fields": {},
+      "researcher_notes": "Source: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Canceled or Postponed, rows for plant 55486. The Entergy news release at https://www.entergy.com/news/entergy-louisiana-acquires-washington-parish-energy-center says the plant is a peaking plant of two combustion turbines. The Sierra Club list was used only as a lead and is not cited. The scope-wide leads in the brief (Meta Hyperion, Franklin Farms, Pointe Coupee, plan cycles, queue requests, LNG projects) and the Cleco sale check are handled in the scope-wide review, not at this plant, which is not a Cleco plant.",
+      "record_id": "L100000407372:G100000409544:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100000411256",
+      "concern_type": "location",
+      "question": "Where exactly was the G2 power island to be built in Cameron Parish?",
+      "finding": "The G2 letter at https://www.energy.gov/sites/default/files/2023-03/G2%20LNG%20SAR%20Request%20to%20Vacate%20Licenses.pdf says only that the planned facilities were in Cameron Parish, Louisiana. I found no address, parcel or coordinates, and the permit index has no G2 record.",
+      "recommendation": "Leave the approximate point and the blank City as they are. The project is cancelled, so no further site search is needed.",
+      "refs": {
+        "links": [
+          "https://www.energy.gov/sites/default/files/2023-03/G2%20LNG%20SAR%20Request%20to%20Vacate%20Licenses.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000408059",
+      "plant_name": "G2 LNG Terminal power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The old project page http://g2netzero.com/project.html is gone and I did not retrieve a saved copy that states a city. The satellite step was not run because no site reference was found.",
+      "record_id": "L100000408059:G100000411256:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100000401728",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there any document that states the Backup Power value for LaO Energy Systems power station?",
+      "finding": "I opened the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and searched for a statement about backup power for this unit. The table has no backup power field, and I found no other document that states it.",
+      "recommendation": "Leave Backup Power as no. I looked in the EIA-860M table and the air permit index for this plant and found nothing that states it, so no Data Source link can be added.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402498",
+      "plant_name": "LaO Energy Systems power station",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "Louisiana-wide leads in the plan (Meta Hyperion, Franklin Farms, Pointe Coupee, queue entries, data centers, LNG) were not worked in this shard because they do not concern a retired plant. The MISO entries J4109, J4166 and J4190 are withdrawn and the brief does not tie them to this site by name.",
+      "record_id": "L100000402498:G100000401728:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000402632",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there any document that states the Backup Power value for Teche power station?",
+      "finding": "I opened the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and searched for a statement about backup power for this unit. The table has no backup power field, and I found no other document that states it.",
+      "recommendation": "Leave Backup Power as no. I looked in the EIA-860M table and the air permit index for this plant and found nothing that states it, so no Data Source link can be added.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401823",
+      "plant_name": "Teche power station",
+      "country": "United States",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "Louisiana-wide leads in the plan (Meta Hyperion, Franklin Farms, Pointe Coupee, queue entries, data centers, LNG) were not worked in this shard because they do not concern a retired plant. The MISO entries J4109, J4166 and J4190 are withdrawn and the brief does not tie them to this site by name.",
+      "record_id": "L100000401823:G100000402632:qa-validation-1"
+    },
+    {
+      "gem_plant_id": "L100001064292",
+      "plant_name": "Cleco Power 2025 IRP power station 1",
+      "concern_type": "Capacity (MW)",
+      "question": "Should this placeholder become Cleco's 756 MW combined cycle plant near Boyce that Cleco asked the commission to certify in docket U-38035?",
+      "finding": "Cleco filed on July 1, 2026 for a new combined cycle plant that it says is needed for its whole system whether or not the Applied Digital data center is built, and that its interim resource plan shows. Testimony of November 20, 2026 gives 756 MW and commercial operation as early as March 2033, and a December 8, 2026 news story places it near Boyce in Rapides Parish. This placeholder is that plan's 665 MW combined cycle for 2033, so the docket plant and the placeholder are the same resource.",
+      "recommendation": "Update this plant, not a new one: rename it Cleco Delta Forge power station and keep the old name under Other Name(s), set Capacity to 756 MW, change Status to pre-construction with a July 2026 milestone, keep Start year 2033, move the point to Boyce at 31.3885, -92.6718 with approximate accuracy and Local area Rapides, keep Cleco Power LLC as owner, and add the application, the testimony and the news story as sources.",
+      "researcher_notes": "The merge chose an update over a new plant for three reasons. First, the application, page 12, says Cleco's long term resource planning, including the Interim Integrated Resource Plan filed September 5, 2025, shows the company needs new dispatchable generation, and that the project reinforces that need but does not create it. Second, the same page says the combined cycle generator is required regardless of the project and will serve as a system resource. Third, the plan's preferred portfolio has exactly one combined cycle before 2039, the 665 MW unit in 2033 in Table 8.5 on page 62, and the testimony gives March 2033 as the earliest operation date. Cleco also extended its 2027 plan schedule on October 27, 2026 because this docket will change its resource planning. Where the values sit: the application of July 1, 2026, first pages, asks for construction of new generation, a combined cycle gas turbine, in Rapides Parish. The Dauphinais testimony of November 20, 2026 reads a new 756 MW CCGT generation facility located near Applied Digital's project, with operation as early as March 2033; Cleco's own cost model uses mid 2034. The BIC Magazine story of December 8, 2026 says the plant will be near Boyce and that Cleco wants a decision by March 2027. Data Center Dynamics reported the same 756 MW plant on July 22, 2026. The status change rests on the application and the testimony, both commission filings, and the news reports. The name Delta Forge comes from Applied Digital's data center campus, Delta Forge 1, which the plant will serve. MISO request J4299, 770 MW with Cleco as the transmission owner, may be this plant, but the queue shows no fuel or site, so it is not cited. The earlier plant check on this placeholder confirmed the plan values and did not have this docket; this question replaces its capacity and status values.",
+      "refs": {
+        "links": [
+          "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=i0LkBf6bqsU%3D",
+          "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=CtaDTTp9I8o%3D",
+          "https://www.bicmagazine.com/industry/powergen/cleco-advances-756-mw-power-plant-louisiana/",
+          "https://www.datacenterdynamics.com/en/news/cleco-to-construct-756mw-natural-gas-plant-to-serve-applied-digitals-data-center-in-rapides-parish-louisiana-report/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=i0LkBf6bqsU%3D",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Cleco Power's application filed July 1, 2026 in docket U-38035. It asks the commission to certify a new combined cycle gas turbine generator to serve existing customers and the Applied Digital data center in Rapides Parish."
+        },
+        {
+          "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=CtaDTTp9I8o%3D",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Testimony of James Dauphinais filed November 20, 2026 in docket U-38035. The text reads a new 756 MW CCGT generation facility, and Rapides Parish appears in the same filing."
+        },
+        {
+          "url": "https://www.bicmagazine.com/industry/powergen/cleco-advances-756-mw-power-plant-louisiana/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "News article of December 8, 2026. It says Cleco Power is advancing a 756 MW natural gas plant near Boyce in Rapides Parish for the Applied Digital Delta Forge 1 campus, under Public Service Commission docket U-38035, with a decision sought by March 2027."
+        },
+        {
+          "url": "https://www.datacenterdynamics.com/en/news/cleco-to-construct-756mw-natural-gas-plant-to-serve-applied-digitals-data-center-in-rapides-parish-louisiana-report/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Data Center Dynamics report of July 22, 2026: Cleco announced plans to construct a 756MW natural gas power plant to supply Applied Digital's data center in Rapides Parish."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-la:plant:qa-capacity-1",
+      "concern_type_raw": "capacity"
+    },
+    {
+      "gem_plant_id": "L100000103957",
+      "plant_name": "Brame Energy power station",
+      "concern_type": "Owner(s)",
+      "question": "Should any Cleco plant's owner or parent change now that the commission has approved the sale of Cleco to Stonepeak and Bernhard Capital Partners?",
+      "finding": "The Louisiana Public Service Commission approved the sale in Order U-37963 at its November 18, 2026 session. Pine JV Holdings, owned 75 percent by Stonepeak and 25 percent by Bernhard Capital Partners, buys all of Cleco Group. No announcement that the sale has closed was found as of December 10, 2026.",
+      "recommendation": "Make no owner or parent change on any Cleco plant now, keep Cleco Power LLC as owner, and recheck for a closing announcement in January 2027 before changing the parent line.",
+      "researcher_notes": "This one question covers every Cleco plant in Louisiana. The plant checks on Brame and on the Cleco plan placeholders asked about the sale before the commission voted; this answers them. The order's overview paragraph says Pine JV Holdings acquires 100 percent of Cleco Group LLC from Cleco Partners L.P., with Stonepeak at 75 percent and Bernhard at 25 percent. Macquarie's release of April 27, 2026 says the deal was subject to regulatory approvals. Searches of Cleco, Stonepeak, Macquarie and news sites found no closing notice. Cleco Power LLC itself stays the owner of the plants; only the parent above Cleco Group changes when the sale closes.",
+      "refs": {
+        "links": [
+          "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=xJ6poNDXT8g%3D",
+          "https://www.macquarie.com/us/en/about/news/2026/macquarie-asset-management-led-consortium-to-sell-cleco-to-stonepeak-and-bernhard-capital-partners.html"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=xJ6poNDXT8g%3D",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Commission Order U-37963, overview paragraph: Pine JV Holdings acquiring from Cleco Partners L.P. 100% of Cleco Group LLC; investors Stonepeak 75% and Bernhard 25%. Decided at the November 18, 2026 session."
+        },
+        {
+          "url": "https://www.macquarie.com/us/en/about/news/2026/macquarie-asset-management-led-consortium-to-sell-cleco-to-stonepeak-and-bernhard-capital-partners.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Macquarie release of April 27, 2026: sale of Cleco to Stonepeak and Bernhard Capital Partners subject to regulatory approvals."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-la:plant:qa-ownership-2",
+      "concern_type_raw": "ownership"
+    },
+    {
+      "gem_plant_id": "L100001083552",
+      "plant_name": "Pointe Coupee power station",
+      "concern_type": "Capacity (MW)",
+      "question": "Should each Pointe Coupee unit be 780.3 MW instead of 613.8 MW?",
+      "finding": "Three sources put each unit well above 613.8 MW. The federal generator file for October 2026 lists each unit as a 469.3 MW combustion turbine plus a 311.0 MW steam turbine, 780.3 MW. Entergy's March 2026 certification application in docket U-37882 says each new 1x1 unit has a nameplate of 754 MW, and the April 2026 air permit application says three identical 750 MWe units.",
+      "recommendation": "Set each of the three units to 780.3 MW, the generator nameplate total, cite the federal generator file, and set Equipment Manufacturer/Model to Mitsubishi Power: M501JAC citing the air permit application.",
+      "researcher_notes": "This one question gathers the capacity findings of three searches and agrees with the plant check's own question on unit 1, which found the same 780.3 MW in the federal file. GEM's Richland Parish and Franklin Farms units, the same Mitsubishi M501JAC 1x1 design, already carry 780.3 MW from the federal file, so 780.3 MW keeps the three plants consistent. The 754 MW in the commission filing is the figure Entergy calls nameplate for the whole 1x1 block, and the 750 MWe in the air application is a rounded figure; neither splits the block into its two generators. Where the values sit: the federal file, sheet Planned, plant 69944, generators PC01 to PC03 parts A and B. The application of March 25, 2026, public version, reads seven new 1x1 CCCT generators, each with a nameplate capacity of 754 MW, for a combined addition of 5,278 MW, three of them near Big Cajun in Pointe Coupee Parish. The air permit application, document 15179153, page 18, and pages 7 to 10 for the turbine model, read by text recognition.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=PApWhMLmYIc%3D",
+          "https://edms.deq.louisiana.gov/app/doc/view?doc=15179153"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Federal monthly generator file for October 2026, sheet Planned. Plant 69944 Pointe Coupee rows: each of PC01, PC02 and PC03 has a combustion turbine of 469.3 MW and a steam turbine of 311.0 MW. Plants 69449, 69649 and 69650 Richland Parish rows: each block has 469.3 MW and 311.0 MW."
+        },
+        {
+          "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=PApWhMLmYIc%3D",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Public version of Entergy Louisiana's application of March 25, 2026 in docket U-37882: seven new 1x1 CCCT generators each of 754 MW nameplate, 5,278 MW combined, four in Richland Parish and three near Big Cajun in Pointe Coupee Parish."
+        },
+        {
+          "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15179153",
+          "ok": true,
+          "contains_value": false,
+          "name_found": false,
+          "note": "Title V initial air permit application of April 7, 2026 for agency interest 250611. The capacity sentence on page 18 says three identical 750 MWe 1x1 combined cycle units, and the process description on pages 7 to 10 names a Mitsubishi M501JAC turbine for each. The state document viewer shows page images only, and its whole-document download asks for a reCAPTCHA check, so the address checker cannot read the text. The merge read the same pages by text recognition and found the value where this note says."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-la:plant:qa-capacity-3",
+      "concern_type_raw": "capacity"
+    },
+    {
+      "gem_plant_id": "L100001083551",
+      "plant_name": "Richland Parish power station",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the four Richland Parish units stay at 780.3 MW although Entergy's certification filing calls each block 754 MW?",
+      "finding": "Entergy's March 2026 application in docket U-37882 says each of the seven new 1x1 combined cycle blocks, four of them near the Richland Parish data center campus, has a nameplate of 754 MW. The federal generator file for October 2026 lists each Richland Parish block as 469.3 MW plus 311.0 MW, 780.3 MW, the value GEM already has.",
+      "recommendation": "Keep 780.3 MW on all four units, the sum of the generator nameplates, and add a line at the top of Notes saying Entergy's application in docket U-37882 gives 754 MW per block.",
+      "researcher_notes": "GEM records nameplate capacity, and the federal file gives the nameplate of each generator, so 780.3 MW is kept. The Franklin Farms air permit of December 2025 likewise calls its two blocks of the same design a 1,500 MW station, and the Franklin Farms plant check keeps 780.3 MW from the federal file, so no question is raised there. Where the values sit: the application of March 25, 2026, public version, the sentence seven new 1x1 CCCT generators, each with a nameplate capacity of 754 MW, for a combined addition of 5,278 MW. The federal file, sheet Planned, plants 69449, 69649 and 69650, generators 1A to 4B.",
+      "refs": {
+        "links": [
+          "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=PApWhMLmYIc%3D",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=PApWhMLmYIc%3D",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Public version of Entergy Louisiana's application of March 25, 2026 in docket U-37882: seven new 1x1 CCCT generators each of 754 MW nameplate, 5,278 MW combined, four in Richland Parish and three near Big Cajun in Pointe Coupee Parish."
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Federal monthly generator file for October 2026, sheet Planned. Plant 69944 Pointe Coupee rows: each of PC01, PC02 and PC03 has a combustion turbine of 469.3 MW and a steam turbine of 311.0 MW. Plants 69449, 69649 and 69650 Richland Parish rows: each block has 469.3 MW and 311.0 MW."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-la:plant:qa-capacity-4",
+      "concern_type_raw": "capacity"
+    },
+    {
+      "gem_plant_id": "L100000407863",
+      "plant_name": "Kindle Energy-Magnolia Power LLC Project",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Magnolia unit 1 be 722.9 MW, the federal nameplate, instead of the owner's 694 MW?",
+      "finding": "Three figures exist for unit 1. The owner's February 2026 release says 694 MW, the federal generator file for October 2026 lists a nameplate of 722.9 MW, and the November 2026 air permit says a net nominal output of 730 MW.",
+      "recommendation": "Change unit 1 to 722.9 MW and cite the federal generator file, because GEM records nameplate capacity, and keep unit 2 at 730 MW with the May 2026 air permit as its source.",
+      "researcher_notes": "This question answers the plant check's own question on unit 1, which offered the same two figures and left the choice open; the plant check's 694 MW finding should give way to it. The 694 MW comes from the owner's release, and the permit calls its 730 MW net nominal output; neither is labeled nameplate. Where the values sit: the federal file, sheet Operating, generator MAGU1. The Title V permit 1280-00292-V2, document 15429192, section III on page 3, and the Camellia Power unit 2 permit 1280-00300-V0, document 15227696, section III on page 3, approximately 730 megawatts, both read by text recognition from the page images.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://edms.deq.louisiana.gov/app/doc/view?doc=15429192",
+          "https://edms.deq.louisiana.gov/app/doc/view?doc=15227696"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Federal monthly generator file for October 2026, sheet Operating, plant Magnolia Power, generator MAGU1, nameplate 722.9 MW."
+        },
+        {
+          "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15429192",
+          "ok": true,
+          "contains_value": false,
+          "name_found": false,
+          "note": "Title V permit 1280-00292-V2 of November 2026, section III, page 3: net nominal output of 730 megawatts. The state document viewer shows page images only, and its whole-document download asks for a reCAPTCHA check, so the address checker cannot read the text. The merge read the same pages by text recognition and found the value where this note says."
+        },
+        {
+          "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15227696",
+          "ok": true,
+          "contains_value": false,
+          "name_found": false,
+          "note": "Title V permit 1280-00300-V0 of May 20, 2026 for Camellia Power unit 2, section III, page 3: approximately 730 megawatts. The state document viewer shows page images only, and its whole-document download asks for a reCAPTCHA check, so the address checker cannot read the text. The merge read the same pages by text recognition and found the value where this note says."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-la:plant:qa-capacity-5",
+      "concern_type_raw": "capacity"
+    },
+    {
+      "gem_plant_id": "L100001063717",
+      "plant_name": "Plaquemines LNG Terminal power station",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Plaquemines LNG Phase I and Phase II be 710 MW each instead of 720 MW?",
+      "finding": "Venture Global's air permit modification application of August 11, 2026, section 1.1, says Phase 1 has a 710 MW power island of five heavy duty frame turbines and one aeroderivative turbine with two steam generators, and that Phase 2 has similar systems. GEM has 720 MW for Phase I and Phase II and 710 MW for the two expansion phases.",
+      "recommendation": "Change Phase I and Phase II to 710 MW each and cite the August 2026 application.",
+      "researcher_notes": "The application, document 15330350, section 1.1 on page 9 of the scan, reads a 710 MW power island to provide electricity to the liquefaction blocks and associated Phase 1 equipment, and the next paragraph says that during Phase 2 similar systems to those constructed in Phase 1 are being constructed. The pages were read by text recognition. The plant check on this plant raised no capacity question.",
+      "refs": {
+        "links": [
+          "https://edms.deq.louisiana.gov/app/doc/view?doc=15330350"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15330350",
+          "ok": true,
+          "contains_value": false,
+          "name_found": false,
+          "note": "Title V and PSD modification application of August 11, 2026, section 1.1, page 9 of the scan: a 710 MW power island for Phase 1; Phase 2 has similar systems. The state document viewer shows page images only, and its whole-document download asks for a reCAPTCHA check, so the address checker cannot read the text. The merge read the same pages by text recognition and found the value where this note says."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-la:plant:qa-capacity-6",
+      "concern_type_raw": "capacity"
+    },
+    {
+      "gem_plant_id": "L100000103958",
+      "plant_name": "Roy S. Nelson Generating Plant",
+      "concern_type": "Conversion/replacement?",
+      "question": "Is Entergy Louisiana planning to convert Nelson unit 6 from coal to natural gas?",
+      "finding": "Entergy Louisiana's April 24, 2026 data filing for its 2027 plan cycle lists NL 6 Gas Conversion as a planned resource on its 20-year resource need chart, page 11. The same filing still lists Roy Nelson 6 as deactivating in 2028, page 13, and gives no megawatts or year for the conversion. GEM shows unit 6 as coal, operating, with a planned retirement in 2030.",
+      "recommendation": "Do not add a gas conversion unit yet. Ask the Entergy Louisiana team or read the draft 2027 plan, due April 17, 2027, for the size and year, then add a conversion unit at Nelson with the plan as the source.",
+      "researcher_notes": "The words appear only as a legend label on page 11 of the public supplemental filing. Searched the same filing, the January 21, 2026 filing and the 2023 plan for a number or a year and found none. A web search found no news of a Nelson 6 conversion. Docket U-37764 holds the filings.",
+      "refs": {
+        "links": [
+          "https://www.entergylouisiana.com/wp-content/uploads/2027-ELL-IRP-Data-Assumptions-Supplemental_2026_04_24_PUBLIC.pdf",
+          "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/DocketDetails?docketId=32573"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.entergylouisiana.com/wp-content/uploads/2027-ELL-IRP-Data-Assumptions-Supplemental_2026_04_24_PUBLIC.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Public supplemental data filing of April 24, 2026. Page 11, chart legend: NL 6 Gas Conversion. Page 13, table: Roy Nelson 6, deactivation assumption 2028."
+        },
+        {
+          "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/DocketDetails?docketId=32573",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Docket page for U-37764, Entergy Louisiana 2027 plan cycle."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-la:plant:qa-conversion-replacement-7",
+      "irp": true
+    },
+    {
+      "gem_plant_id": "L100000401913",
+      "plant_name": "Little Gypsy power station",
+      "concern_type": "Planned retire",
+      "question": "Should Little Gypsy units 2 and 3 keep a planned retirement year of 2029 although Entergy's 2027 plan inputs assume 2030?",
+      "finding": "Entergy Louisiana's data filing of April 24, 2026 for its 2027 plan lists Little Gypsy units 2 and 3 as deactivating in 2030, page 13. The federal generator file for October 2026 still shows a planned retirement in June 2029 for both, the value GEM has.",
+      "recommendation": "Keep 2029, the date the plant owner reports in the federal file, and add a line at the top of Notes saying Entergy's April 2026 plan inputs assume deactivation in 2030.",
+      "researcher_notes": "The filing calls the dates planning assumptions, not a firm schedule, so the reported date is kept; the plant check on Little Gypsy confirmed 2029 from the federal file. Where the values sit: page 13 of the public supplemental filing, table of near-term deactivation assumptions, row Little Gypsy 2,3 with 2030. The federal file, sheet Operating, plant 1402, generators 2 and 3, planned retirement June 2029. No commission deactivation notice was found.",
+      "refs": {
+        "links": [
+          "https://www.entergylouisiana.com/wp-content/uploads/2027-ELL-IRP-Data-Assumptions-Supplemental_2026_04_24_PUBLIC.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.entergylouisiana.com/wp-content/uploads/2027-ELL-IRP-Data-Assumptions-Supplemental_2026_04_24_PUBLIC.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Page 13, deactivation table: Little Gypsy 2,3 2030."
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Federal monthly generator file for October 2026, sheet Operating, plant 1402, generators 2 and 3: planned retirement June 2029."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-la:plant:qa-planned-retire-8",
+      "irp": true
+    }
+  ]
+}

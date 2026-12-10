@@ -1,0 +1,154 @@
+{
+ "meta": {
+  "plant_id": "L100001063931",
+  "plant_name": "Argent LNG Terminal power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:21:34-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001073516",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "September 2025: Argent LNG asked the Federal Energy Regulatory Commission to start its pre-filing environmental review for the Port Fourchon terminal, which includes the gas turbine power plant. October 2026: the company told the Department of Energy it expects to begin construction by December 2027 and to enter service in the first quarter of 2030.",
+     "refs": [
+      "https://www.worldoil.com/news/2025/9/3/argent-lng-enters-ferc-pre-filing-process-in-critical-milestone-for-port-fourchon/",
+      "https://www.energy.gov/sites/default/files/2026-10/Argent%20LNG%20DOE%20Semi-Annual%20Report%20-%2010.1.2026.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.worldoil.com/news/2025/9/3/argent-lng-enters-ferc-pre-filing-process-in-critical-milestone-for-port-fourchon/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.energy.gov/sites/default/files/2026-10/Argent%20LNG%20DOE%20Semi-Annual%20Report%20-%2010.1.2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status and date of the pre-construction step.\n\nPre-construction step:\n- Open the World Oil article from September 3, 2025 at https://www.worldoil.com/news/2025/9/3/argent-lng-enters-ferc-pre-filing-process-in-critical-milestone-for-port-fourchon/. The first paragraph says Argent LNG 'has formally submitted its request to enter the Federal Energy Regulatory Commission (FERC) pre-filing process'. A request to start the federal review is the earliest official filing found, so the step is dated September 2025.\n\nSchedule:\n- Open the company's semi-annual report to the Department of Energy at https://www.energy.gov/sites/default/files/2026-10/Argent%20LNG%20DOE%20Semi-Annual%20Report%20-%2010.1.2026.pdf and go to the page that says 'anticipating construction by December 2027 and an in-service date of Q1 2030'.\n\nThe project is moving, so Latest Activity is left alone.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "September",
+       "sources": [
+        "https://www.worldoil.com/news/2025/9/3/argent-lng-enters-ferc-pre-filing-process-in-critical-milestone-for-port-fourchon/"
+       ],
+       "note": "Argent LNG submitted its request to enter the FERC pre-filing process, reported September 3, 2025",
+       "period_note": "The exact day of the letter was not given; the article is dated September 3, 2025."
+      }
+     ]
+    },
+    "Start year": {
+     "value": "2030",
+     "refs": [
+      "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf",
+      "https://www.energy.gov/sites/default/files/2026-10/Argent%20LNG%20DOE%20Semi-Annual%20Report%20-%2010.1.2026.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.energy.gov/sites/default/files/2026-10/Argent%20LNG%20DOE%20Semi-Annual%20Report%20-%2010.1.2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Start year is 2030, which matches GEM.\n\nSource:\n- Open the Department of Energy order at https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf and find the sentence that says service is anticipated to begin in the first quarter of 2030.\n- The semi-annual report at https://www.energy.gov/sites/default/files/2026-10/Argent%20LNG%20DOE%20Semi-Annual%20Report%20-%2010.1.2026.pdf repeats 'an in-service date of Q1 2030'.\n\nA projected start year is a scheduled event. The human adds a new scheduled event with Event Year 2030 and Source Year 2026. The same report moves construction to December 2027, which is a change from the 2026 construction target in an earlier company plan."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Owner(s) newer source",
+    "Operator(s)"
+   ],
+   "notes": "The unit is still pre-construction. I found no document that states whether the plant has backup power. The Latest Activity date was left blank because the newest report is from October 2026."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001073516",
+   "concern_type": "Capacity (MW)",
+   "question": "Is the power plant 375 MW or about 350 MW?",
+   "finding": "The company's March 2026 Department of Energy application describes an approximately 350 MW simple-cycle gas turbine power generation facility. GEM shows 375.0 MW from the FERC resource report, and five LM9000 plus one LM2500 add up to 382 MW.",
+   "recommendation": "Leave 375.0 as it is for now, because it comes from the FERC filing and matches the equipment list. Ask the project manager whether the nameplate sum of 382 MW should replace it.",
+   "note": "Source:\n- Open the application at https://www.energy.gov/sites/default/files/2026-03/Argent%20LNG%20LLC%20-%20DOE%20FTA%20and%20Non-FTA%20Final%20Application%20-%203.10.2026_.pdf and read the project description sentence that includes 'an approximately 350-MW simple-cycle gas turbine power generation facility'.\n\nThe existing Status Detail already records the 375 MW and 382 MW figures. The application figure is a rounded description, so it is a lower-confidence number.",
+   "refs": [
+    "https://www.energy.gov/sites/default/files/2026-03/Argent%20LNG%20LLC%20-%20DOE%20FTA%20and%20Non-FTA%20Final%20Application%20-%203.10.2026_.pdf"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "382"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Department of Energy order, July 2026, Q1 2030 service."
+  },
+  {
+   "url": "https://www.energy.gov/sites/default/files/2026-10/Argent%20LNG%20DOE%20Semi-Annual%20Report%20-%2010.1.2026.pdf",
+   "used_for": [
+    "Start year",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Semi-annual report October 2026, construction by December 2027."
+  },
+  {
+   "url": "https://www.energy.gov/sites/default/files/2026-03/Argent%20LNG%20LLC%20-%20DOE%20FTA%20and%20Non-FTA%20Final%20Application%20-%203.10.2026_.pdf",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "March 2026 application says about 350 MW and names LM9000 supply."
+  },
+  {
+   "url": "https://www.worldoil.com/news/2025/9/3/argent-lng-enters-ferc-pre-filing-process-in-critical-milestone-for-port-fourchon/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Article from September 3, 2025 on the pre-filing request."
+  },
+  {
+   "url": "https://www.ogj.com/pipelines-transportation/lng/article/55131150/argent-lng-meets-with-ferc-moves-into-pre-filing-for-proposed-louisiana-lng-plant",
+   "used_for": [],
+   "outcome": "verified",
+   "note": "Background on pre-filing."
+  },
+  {
+   "url": "https://www.lngindustry.com/liquid-natural-gas/10112025/argent-lng-announces-ferc-filing/",
+   "used_for": [],
+   "outcome": "verified",
+   "note": "October 2025 report that Resource Reports were filed."
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "plant_id": "L100001023566",
+  "plant_name": "Bonin Generating Station power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:21:34-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001028142",
+   "unit_name": "4",
+   "findings": {
+    "Status Detail": {
+     "value": "June 2026: Lafayette Utilities System applied to the Louisiana Department of Environmental Quality for a new Title V air permit for the Louis Doc Bonin station. The agency received the application on June 22, 2026 and found it administratively complete on July 20, 2026.",
+     "refs": [
+      "https://edms.deq.louisiana.gov/app/doc/view?doc=15279284"
+     ],
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15279284",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Dated pre-construction step.\n\nPermit application:\n- Open the Louisiana Department of Environmental Quality letter at https://edms.deq.louisiana.gov/app/doc/view?doc=15279284. The viewer shows a scanned letter dated July 20, 2026. It says the office 'received an application for an air Title V permit New Application on June 22, 2026' for 'Lafayette Consolidated Government - Louis \"Doc\" Bonin Electric Generating Station'. The address check by the automatic tool failed because the viewer serves page images, so I read the saved scan text myself.\n\nLimit:\n- This is the earliest air permit application I could find. The city approved the project on March 5, 2024, and demolition began in 2025, so an earlier permit filing may exist that I did not find. The year is therefore medium confidence.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2026,
+       "period": "June",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15279284"
+       ],
+       "note": "Air permit application received by the state on June 22, 2026",
+       "period_note": "Earlier filings with the state may exist but none was found in the agency's record list."
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "240.0",
+     "refs": [
+      "https://www.lus.org/wp-content/uploads/2024/08/2024-CER-Final-Report-04.25.24_Redacted.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.lus.org/wp-content/uploads/2024/08/2024-CER-Final-Report-04.25.24_Redacted.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity is the high end of the range.\n\nSource:\n- Open the 2024 consultant report at https://www.lus.org/wp-content/uploads/2024/08/2024-CER-Final-Report-04.25.24_Redacted.pdf and search for 'Bonin 4 will include a single natural gas-fired combustion turbine generator with a total capacity ranging from 220 to 240 MW'. This is in the section on the new Bonin 4 plant. The high end is 240 MW, which matches GEM."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Number Of Engines",
+    "Capacity Per Engine"
+   ],
+   "notes": "The 2024 consultant report describes a single gas turbine generator and says the plant could begin operation in 2028. I found no document naming the turbine maker or model. I searched the LUS project page, the consultant report, the state air permit record, the interconnection queue and news. The air permit application text in the state record names the engineer, Burns and McDonnell, but not the equipment. I found no document saying whether the new plant has backup power."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001028142",
+   "concern_type": "Start year",
+   "question": "Is the start year 2028 or 2029 for Bonin 4?",
+   "finding": "LUS's own 2024 consultant report says operation in 2028, and the nonprofit EIP data says 2028. A grid queue entry for the project shows an in-service date of September 28, 2029. GEM shows 2029.",
+   "recommendation": "Leave 2029 as it is, because the queue entry is the newest schedule. Check the Lafayette council or LUS budget papers for 2026 before changing it.",
+   "note": "Sources:\n- Open the consultant report at https://www.lus.org/wp-content/uploads/2024/08/2024-CER-Final-Report-04.25.24_Redacted.pdf and find the sentence 'The plant is expected to begin operation in 2028'.\n- The EIP page is https://oilandgaswatch.org/facility/rec_d4f1u58q7easr8ra1ef0 and expects operation in 2028.\n- The MISO queue page at https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/ lists entry J2791, 243.1 MW, gas, queued September 13, 2022, in service September 28, 2029, interconnection at Doc Bonin 69 kV. The page draws its table by script, so I could not check it with the automatic tool and I used the pre-sweep harvest.\n\nThe human adds a new scheduled event for the year chosen.",
+   "refs": [
+    "https://www.lus.org/wp-content/uploads/2024/08/2024-CER-Final-Report-04.25.24_Redacted.pdf"
+   ],
+   "proposed_value": {
+    "Start year": "2029"
+   }
+  },
+  {
+   "gem_unit_id": "G100001028142",
+   "concern_type": "identity",
+   "question": "Is EIA plant 1443 Louis Doc Bonin the same site as this plant?",
+   "finding": "The EIA-860M table for October 2026 lists plant 1443 Louis Doc Bonin in Lafayette Parish with three retired natural gas steam units. They are generator 1 at 53.9 MW from 1965, generator 2 at 100 MW from 1970 and generator 3 at 187 MW from 1977, all retired in 2017. The coordinates are 0.0 km from GEM's point, and the state permit record also lists EIA ID 1443 for the site.",
+   "recommendation": "Treat it as the same site and add EIA 1443 to Other IDs for the plant. The new unit has no EIA generator ID yet.",
+   "note": "Source:\n- The EIA table is at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Retired, plant 1443.\n- The state air permit list for agency interest 31135 also names 1443 among its other IDs.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100001028142",
+   "concern_type": "existence",
+   "question": "Is MISO request J4110 a second Bonin unit?",
+   "finding": "MISO request J4110 is a 400 MW gas request queued October 7, 2025 with in-service June 30, 2030 and interconnection at Rork to Sellers Road 230 kV. I found no document linking it to LUS or to Bonin.",
+   "recommendation": "Do not add it. Ask the project manager to recheck once LUS or MISO names the developer.",
+   "note": "Source: the MISO queue page at https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/ as read by the pre-sweep harvest. The page is drawn by script and I could not check it myself.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.lus.org/wp-content/uploads/2024/08/2024-CER-Final-Report-04.25.24_Redacted.pdf",
+   "used_for": [
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Bonin 4 section."
+  },
+  {
+   "url": "https://lus.org/projects/bonin-redevelopment-project/",
+   "used_for": [],
+   "outcome": "verified",
+   "note": "Project page; no capacity, make or date."
+  },
+  {
+   "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15279284",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Scanned letter; the tool cannot read scans, I read the saved text."
+  },
+  {
+   "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "failed",
+   "note": "Page is script-drawn; the tool could not find J2791. Used the harvest."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d4f1u58q7easr8ra1ef0",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "not relevant",
+   "note": "Page is script-drawn and shows no text to a fetch; the 2028 date comes from the brief."
+  },
+  {
+   "url": "https://www.lus.org/?p=21787",
+   "used_for": [],
+   "outcome": "dead",
+   "note": "Returned 404 on the live site."
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "plant_id": "L100000402516",
+  "plant_name": "Taft cogeneration Facility",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:24:59-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401796",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, sheet Operating, lists Plant 55089, generators CT1, CT2, CT3 at 178.5 MW each and ST1 at 358.7 MW, all status OP, operating year 2002. No planned retirement is listed.. The Louisiana air permit index shows a Title V renewal in April 2026."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating with no retirement, mothballing or planned retirement found. Backup Power could not be sourced. The EIA table and permit index do not state it. Capacity in the table differs from the database only by rounding."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401796",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that states Backup Power for Taft cogeneration Facility unit CC1?",
+   "finding": "The EIA-860M table for October 2026 lists CC1 as operating but has no backup power field. No other document I opened states the value.",
+   "recommendation": "Leave Backup Power as no. A researcher can add a source if the owner's air permit calls the unit emergency or backup power.",
+   "note": "I searched the EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, which has no backup power column, and the harvested Louisiana air permit index for this plant. Neither says the unit is a backup unit. The unit is listed as an electric utility or industrial generator in routine service.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Backup Power": "no"
+   }
+  },
+  {
+   "gem_unit_id": "G100000401796",
+   "concern_type": "Owner(s)",
+   "question": "Should the Taft owner entity change after Berkshire Hathaway bought OxyChem?",
+   "finding": "A Berkshire Hathaway press release at https://www.businesswire.com/news/home/20260102535163/en/Berkshire-Hathaway-Inc.-Completes-Acquisition-of-OxyChem says the OxyChem purchase closed on January 2, 2026. An Occidental press release at https://www.nasdaq.com/press-release/occidental-completes-sale-oxychem-2026-01-02 says the same.",
+   "recommendation": "Leave Occidental Chemical Corp as owner, since the plant-holding company is the same. Add the sale to Notes and the possible-updates sheet, and check an OxyChem or EIA filing for a renamed owner entity.",
+   "note": "I did not find a document naming a renamed company that holds the Taft plant. The EIA table for October 2026 still lists Occidental Chemical Corporation. The sale is of the OxyChem business, so the parent changed, not the owner entity.",
+   "refs": [
+    "https://www.businesswire.com/news/home/20260102535163/en/Berkshire-Hathaway-Inc.-Completes-Acquisition-of-OxyChem",
+    "https://www.nasdaq.com/press-release/occidental-completes-sale-oxychem-2026-01-02"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Occidental Chemical Corp",
+   "role": "owner",
+   "lookup_result": "Already in the database as the current owner; no new entity staged."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating and Retired sheets for the plant code."
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20260102535163/en/Berkshire-Hathaway-Inc.-Completes-Acquisition-of-OxyChem",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Berkshire Hathaway completed its purchase of OxyChem on January 2, 2026."
+  },
+  {
+   "url": "https://www.nasdaq.com/press-release/occidental-completes-sale-oxychem-2026-01-02",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Occidental press release on the same closing."
+  }
+ ]
+}

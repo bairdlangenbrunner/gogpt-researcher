@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "plant_id": "L100000401918",
+  "plant_name": "St. Charles power station (LA)",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:25:00-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402105",
+   "unit_name": "PB01",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 60926, generators 1A, 1B and 1C, all status OP, 250.0 plus 250.0 plus 500.0 equals 1000.0 MW, operating May 2019. The row lists the unit as '(OP) Operating' in the sector given there, so it is a regular generating unit and not a standby set. The table has no backup power column, so this only implies the value no. I found no document that says it in words."
+    }
+   },
+   "not_found": [],
+   "notes": "The same EIA-860M row confirms the unit is still operating with no planned retirement date listed. No retirement, mothballing or owner change was found in that table."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet for the plant code."
+  }
+ ]
+}

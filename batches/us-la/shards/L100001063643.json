@@ -1,0 +1,156 @@
+{
+ "meta": {
+  "plant_id": "L100001063643",
+  "plant_name": "Calcasieu Pass LNG Terminal power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:23:12-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001073231",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://ventureglobal.com/calcasieu-pass/calcasieu-pass-facility/"
+     ],
+     "verifications": [
+      {
+       "url": "https://ventureglobal.com/calcasieu-pass/calcasieu-pass-facility/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the Venture Global facility page at https://ventureglobal.com/calcasieu-pass/calcasieu-pass-facility/. It describes the plant as built and in use. I found no retirement or mothballing. The existing sources already carried the start of commercial operations."
+    },
+    "Capacity (MW)": {
+     "value": "720.0",
+     "refs": [
+      "https://ventureglobal.com/calcasieu-pass/calcasieu-pass-facility/"
+     ],
+     "verifications": [
+      {
+       "url": "https://ventureglobal.com/calcasieu-pass/calcasieu-pass-facility/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://ventureglobal.com/calcasieu-pass/calcasieu-pass-facility/ and look at the facility list. The line reads '720 MW (peak) combined cycle gas turbine power plant, including an additional 23 (nominal) MW gas-fired aeroderivative turbine'. The captive LNG sheet also says 720 MW in total. GEM matches."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://ventureglobal.com/calcasieu-pass/calcasieu-pass-facility/"
+     ],
+     "verifications": [
+      {
+       "url": "https://ventureglobal.com/calcasieu-pass/calcasieu-pass-facility/",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The same page, in the section Combined-Cycle Gas-Turbine Power Plant, says the plant 'will use feed-gas to produce the power required to drive the electric motors of the liquefaction trains'. The page does not use the words backup power. The plant supplies routine power, so the value is no."
+    }
+   },
+   "not_found": [
+    "Planned retire"
+   ],
+   "notes": "Operating, capacity matches the owner's page."
+  }
+ ],
+ "plant_findings": {
+  "Captive industry use": {
+   "value": "power",
+   "refs": [
+    "https://ventureglobal.com/calcasieu-pass/calcasieu-pass-facility/"
+   ],
+   "verifications": [
+    {
+     "url": "https://ventureglobal.com/calcasieu-pass/calcasieu-pass-facility/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Open https://ventureglobal.com/calcasieu-pass/calcasieu-pass-facility/ and the section Combined-Cycle Gas-Turbine Power Plant. It says the plant 'will use feed-gas to produce the power required to drive the electric motors of the liquefaction trains'. So the plant supplies power to the LNG terminal."
+  },
+  "City": {
+   "value": "Cameron",
+   "refs": [
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15351554",
+    "https://www.google.com/maps/search/?api=1&query=29.77293,-93.33430"
+   ],
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15351554",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The Louisiana Department of Environmental Quality record for the Calcasieu Pass LNG Project (agency interest 194203, listed in the permit index) gives the address '671 Davis Rd (portion of) Cameron, LA 70631'. So the nearest city is Cameron."
+  }
+ },
+ "location": {
+  "method": "address",
+  "location_route": "The Louisiana Department of Environmental Quality record gives 671 Davis Rd, Cameron, and its point is 29.77, -93.336667, about 150 metres from GEM's exact point, so the point is unchanged.",
+  "moved_m": null,
+  "control_points": [],
+  "fit_m": null,
+  "image": "",
+  "needs_review": false,
+  "review_note": ""
+ },
+ "qa": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://ventureglobal.com/calcasieu-pass/calcasieu-pass-facility/",
+   "used_for": [
+    "Capacity (MW)",
+    "Captive industry use",
+    "Backup Power",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the page text."
+  },
+  {
+   "url": "https://www.ferc.gov/sites/default/files/2020-05/06-22-18-DEIS.pdf",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Loaded through browser impersonation; not read further."
+  },
+  {
+   "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15351554",
+   "used_for": [
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Address read from the harvested permit index, not the scanned page."
+  }
+ ],
+ "monitor": [],
+ "newunits": []
+}

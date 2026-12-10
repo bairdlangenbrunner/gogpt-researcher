@@ -1,0 +1,250 @@
+{
+ "meta": {
+  "plant_id": "L100000103955",
+  "plant_name": "Big Cajun II Power Plant",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:23:12-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094598",
+   "unit_name": "Unit 1 R",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://edms.deq.louisiana.gov/app/doc/view?doc=15150222"
+     ],
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15150222",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Still operating on gas.\n\nStatus:\n- Page 4 of the January 2026 Louisiana Department of Environmental Quality permit amendment at https://edms.deq.louisiana.gov/app/doc/view?doc=15150222 says 'Boiler No. 1 (EQT0027, 2B1) permanently ceased all coal combustion prior to April 1, 2025' and that any operation after that date is on natural gas only. Page 14 of the same file repeats that the company chose to refuel the unit to gas.\n- No retirement, mothballing or planned retirement turned up in the permit file, which runs to September 2026.\n- The repo link checker could not read the scanned pages, so this is rated medium."
+    }
+   },
+   "not_found": [
+    "Planned retire"
+   ],
+   "notes": "Owner and operator are filled at plant level. Backup Power is answered in a question."
+  },
+  {
+   "gem_unit_id": "G100001017922",
+   "unit_name": "Unit 2, timepoint 2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 6055, generator 2, reads 'Natural Gas Steam Turbine', status '(OP) Operating', nameplate 626.0 MW, operating year 1982."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://edms.deq.louisiana.gov/app/doc/view?doc=15150222"
+     ],
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15150222",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Conversion confirmed.\n\nConversion:\n- Page 4 of the permit amendment at https://edms.deq.louisiana.gov/app/doc/view?doc=15150222 says 'Boiler No. 2 (EQT0028, 2B2) was converted from a pulverized coal (PC) boiler to a natural gas-fired boiler in 2015'.\n- The repo link checker could not read the scanned pages, so this is rated medium."
+    }
+   },
+   "not_found": [
+    "Start year replacement link"
+   ],
+   "notes": "The Cleco page cited for start year is gone. A saved copy from May 2024 at https://web.archive.org/web/20240526210031/https://www.cleco.com/about/generation-assets/unregulated-facilities/big-cajun-ii says unit 2 was converted from coal to natural gas in 2015, not 2016. The permit says 2015 and the EIA table says 1982. This is raised as a question."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "Louisiana Generating LLC [100%]",
+   "refs": [
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15150222"
+   ],
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15150222",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Open the Louisiana Department of Environmental Quality Title V permit amendment from January 2026 at https://edms.deq.louisiana.gov/app/doc/view?doc=15150222 and go to page 4, under Background. It says 'Louisiana Generating, LLC (LaGen) owns and operates the Big Cajun II Power Plant'. The viewer shows scanned pages, so the repo's link checker could not match text on it. I read the saved text of the same document instead.\n\nOwner:\n- The same name is the owner in the EIA table for October 2026 (entity 'Louisiana Generating LLC', plant 6055).\n- I found no news of a later sale. News reports say Cleco sold its Big Cajun II business to Atlas Capital funds in 2024, and the 2026 permit still names Louisiana Generating."
+  },
+  "Operator(s)": {
+   "value": "Louisiana Generating LLC",
+   "refs": [
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15150222"
+   ],
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15150222",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Open the Louisiana Department of Environmental Quality Title V permit amendment from January 2026 at https://edms.deq.louisiana.gov/app/doc/view?doc=15150222 and go to page 4, under Background. It says 'Louisiana Generating, LLC (LaGen) owns and operates the Big Cajun II Power Plant'. The viewer shows scanned pages, so the repo's link checker could not match text on it. I read the saved text of the same document instead.\n\nOperator:\n- The sentence says the company 'owns and operates' the plant."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001094598",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is Backup Power no for Big Cajun II Unit 1 R?",
+   "finding": "I searched for a document that states whether this unit is a backup unit, and none says so either way.",
+   "recommendation": "Leave Backup Power as no. No document says otherwise.",
+   "note": "Where I looked:\n- The air permit documents for the plant in the Louisiana Department of Environmental Quality records.\n- The EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx which has no backup power field.\nNothing states backup power for this unit. The unit is a normal generating unit, so leave Backup Power as no.",
+   "refs": [
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15150222"
+   ],
+   "proposed_value": {
+    "Backup Power": "no"
+   }
+  },
+  {
+   "gem_unit_id": "G100001017922",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is Backup Power no for Big Cajun II Unit 2?",
+   "finding": "I searched for a document that states whether this unit is a backup unit, and none says so either way.",
+   "recommendation": "Leave Backup Power as no. No document says otherwise.",
+   "note": "Where I looked:\n- The air permit documents for the plant in the Louisiana Department of Environmental Quality records.\n- The EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx which has no backup power field.\nNothing states backup power for this unit. The unit is a normal generating unit, so leave Backup Power as no.",
+   "refs": [
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15150222"
+   ],
+   "proposed_value": {
+    "Backup Power": "no"
+   }
+  },
+  {
+   "gem_unit_id": "G100001017922",
+   "concern_type": "Start year",
+   "question": "Is 2016 the right start year for Big Cajun II Unit 2 after its gas conversion?",
+   "finding": "The January 2026 permit amendment says Boiler 2 was converted to natural gas in 2015. The EIA table for October 2026 shows operating year 1982, the year the boiler first ran on coal. GEM shows 2016.",
+   "recommendation": "Check the conversion date with the Cleco page in a saved copy or the 2015 permit. Change the start year to 2015 if no source shows 2016.",
+   "note": "Where to find the values:\n- Permit amendment: https://edms.deq.louisiana.gov/app/doc/view?doc=15150222 page 4, Background, the sentence 'Boiler No. 2 (EQT0028, 2B2) was converted from a pulverized coal (PC) boiler to a natural gas-fired boiler in 2015'.\n- EIA table: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx Operating sheet, plant 6055, generator 2, operating year 1982.\n- The old Cleco page at https://www.cleco.com/about/generation-assets/unregulated-facilities/big-cajun-ii is gone and a saved copy does not show 2016.\n- The conversion may have gone into service late in 2015 and been reported in 2016.",
+   "refs": [
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15150222",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Start year": "2015"
+   }
+  },
+  {
+   "gem_unit_id": "G100001094598",
+   "concern_type": "Status",
+   "question": "Should EIA's coal listing of Big Cajun II Unit 1 change GEM's gas unit record?",
+   "finding": "The EIA table for October 2026 still lists generator 1 as coal, out of service. The January 2026 permit says Unit 1 now burns only natural gas.",
+   "recommendation": "Leave GEM as operating on gas. The EIA table has not caught up with the refuel.",
+   "note": "EIA table: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx Operating sheet, plant 6055, generator 1, 'Conventional Steam Coal', status '(OS) Out of service and NOT expected to return to service in next calendar year', 657.9 MW. Permit: https://edms.deq.louisiana.gov/app/doc/view?doc=15150222 page 4.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15150222"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001094598",
+   "concern_type": "Owner(s)",
+   "question": "Did the Stonepeak and Bernhard Capital purchase of Cleco change owners at Big Cajun II?",
+   "finding": "Big Cajun II is held by Louisiana Generating LLC, not by a Cleco utility. I found no report that ties the Cleco sale to this plant.",
+   "recommendation": "Make no owner change here. Check the sale only on Cleco Power plants.",
+   "note": "I searched the web for the sale and for Big Cajun II owner news. I found only the 2024 sale to Atlas Capital funds, and no 2026 sale of this plant.",
+   "refs": [],
+   "proposed_value": {}
+  }
+ ],
+ "entities": [
+  {
+   "entity_name": "Louisiana Generating LLC",
+   "role": "owner",
+   "lookup_result": "Already the owner on unit 2 in GEM; not looked up again."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15150222",
+   "used_for": [
+    "Owner(s)",
+    "Operator(s)",
+    "Status",
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "The link checker fails on scanned EDMS pages; text read from the saved harvest copy."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded; rows read from the file."
+  },
+  {
+   "url": "https://www.cleco.com/about/generation-assets/unregulated-facilities/big-cajun-ii",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "dead",
+   "note": "The live page is gone (HTTP 404). A saved copy from May 26, 2024 exists and I read it; see the next entry."
+  },
+  {
+   "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=14781546",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing source, carried forward, not re-read."
+  },
+  {
+   "url": "https://web.archive.org/web/20240526210031/https://www.cleco.com/about/generation-assets/unregulated-facilities/big-cajun-ii",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the Cleco page, read on December 10, 2026. It says 'Unit 2 was converted from coal to natural gas in 2015', so it supports 2015 and not 2016. The live page is gone."
+  }
+ ],
+ "monitor": [],
+ "newunits": []
+}

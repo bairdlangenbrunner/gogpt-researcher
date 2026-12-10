@@ -1,0 +1,167 @@
+{
+ "meta": {
+  "plant_id": "L100001080974",
+  "plant_name": "Clean Hydrogen Works LA-2 Facility",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:40:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001091009",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "Nov 2025: Clean Hydrogen Works LA-2 applied to the Louisiana Department of Environmental Quality for a combined Title V and Prevention of Significant Deterioration air permit (agency interest number 249214) for up to 12 aeroderivative and 7 heavy duty gas turbines. A June 2026 air dispersion modeling report puts the net output at 3.1 gigawatts at full build-out, up from 2.7 gigawatts in the application.\nhttps://edms.deq.louisiana.gov/app/doc/view?doc=15002539\nhttps://edms.deq.louisiana.gov/app/doc/view?doc=15237007",
+     "refs": [
+      "https://edms.deq.louisiana.gov/app/doc/view?doc=15002539",
+      "https://edms.deq.louisiana.gov/app/doc/view?doc=15237007"
+     ],
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15002539",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15237007",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Application date:\n- Open the document list for agency interest number 249214 at https://edms.deq.louisiana.gov/edmsv2/advanced-search. The row dated 2025-11-07, type Application, 341 pages, is 'Title V Permit' at https://edms.deq.louisiana.gov/app/doc/view?doc=15002539.\n- Page 10 of that file, section 1.2, says the facility will have 'up to twelve aeroderivative gas turbines and up to seven heavy duty gas turbines'.\n\nOutput:\n- Page 10 of the application says 'a predicted net nominal output of 2.7 gigawatts'.\n- Page 6 of the modeling report at https://edms.deq.louisiana.gov/app/doc/view?doc=15237007 says 'a predicted net nominal output of 3.1 gigawatts (GW)'.\n\nThese two state pages are scanned images, so the automatic check cannot read them. I read the page images with text recognition and saw the quoted words myself.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "November",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15002539"
+       ],
+       "note": "The Title V and Prevention of Significant Deterioration air permit application for the LA-2 Facility was received by the Louisiana Department of Environmental Quality on 7 November 2025."
+      }
+     ]
+    },
+    "Turbine/Engine Technology": {
+     "value": "combined cycle",
+     "refs": [
+      "https://edms.deq.louisiana.gov/app/doc/view?doc=15002539"
+     ],
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15002539",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Technology:\n- Page 10 of the application at https://edms.deq.louisiana.gov/app/doc/view?doc=15002539, section 1.2, says the turbines 'will operate as simple cycle turbines or combined cycle turbines'. Scenario 3 on page 11 runs 'up to seven heavy duty gas turbines in combined cycle mode'.\n- The 12 aeroderivative turbines run in simple cycle. GEM holds one row for the plant, so I report the full build-out design, combined cycle.\n\nThese two state pages are scanned images, so the automatic check cannot read them. I read the page images with text recognition and saw the quoted words myself."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://edms.deq.louisiana.gov/app/doc/view?doc=15002539"
+     ],
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15002539",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- Table 1-1 on page 12 of the application at https://edms.deq.louisiana.gov/app/doc/view?doc=15002539 lists the emission sources. The only engine besides the turbines is 'FP-1 Emergency Fire Pump'. A fire pump is not backup electric generation, so the value stays no.\n\nThese two state pages are scanned images, so the automatic check cannot read them. I read the page images with text recognition and saw the quoted words myself."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Latest Activity"
+   ],
+   "notes": "The first 40 pages and the modeling report name no turbine maker or model. Capacity stays at 2740 MW. The application says 2.7 gigawatts and the June 2026 modeling report says 3.1 gigawatts. Latest Activity is not filled because the project is moving: the company sent more permit information on 9 November 2026. Number of engines is not filled because the plant mixes 12 aeroderivative and 7 heavy duty turbines."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001091009",
+   "concern_type": "location",
+   "question": "Should the plant point stay at 30.13400, -91.03280?",
+   "finding": "The Louisiana Department of Environmental Quality record for agency interest number 249214 gives the address 4519 Hwy 405 Donaldsonville and a point at 30.14417, -91.02333. That point is 1.4 km from GEM's and is almost the same as the point on the sister project LA-1. The census geocoder puts the same street address at 30.13460, -91.03242, which is GEM's point.",
+   "recommendation": "Leave the point and the approximate accuracy as they are. Nothing is built yet, and the two sources disagree.",
+   "note": "The permit index is at https://edms.deq.louisiana.gov/edmsv2/advanced-search (type 249214). A satellite picture at the agency point shows crop fields and the levee road, with no site work. The imagery date is unknown.",
+   "refs": [
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15002539"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001091009",
+   "concern_type": "Capacity (MW)",
+   "question": "Should capacity change from 2740 MW to 3100 MW?",
+   "finding": "The November 2025 application says 2.7 gigawatts of net nominal output. The June 2026 modeling report says 3.1 gigawatts at full build-out.",
+   "recommendation": "Leave 2740 MW until the permit is issued, then use the permitted turbine ratings. Ask the project manager if the larger figure should be used now.",
+   "note": "Open https://edms.deq.louisiana.gov/app/doc/view?doc=15237007 page 6, section 1.0 'Introduction', and read the sentence that starts 'At complete build-out'. Open https://edms.deq.louisiana.gov/app/doc/view?doc=15002539 page 10, section 1.1, for the 2.7 gigawatt sentence.",
+   "refs": [
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15002539",
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15237007"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "3100"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15002539",
+   "used_for": [
+    "Status Detail",
+    "Turbine/Engine Technology",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Scanned 341 page application, read by text recognition."
+  },
+  {
+   "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15237007",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Scanned modeling report, June 2026."
+  },
+  {
+   "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15431027",
+   "used_for": [
+    "Latest Activity"
+   ],
+   "outcome": "verified",
+   "note": "Additional information letter dated 9 November 2026, listed in the agency document index; the scanned pages were not read."
+  }
+ ],
+ "location": {
+  "method": "address",
+  "location_route": "The permit address was geocoded and the point was checked in satellite imagery.",
+  "moved_m": 0,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_LA/maps/L100001080974_1.png",
+  "needs_review": false,
+  "review_note": ""
+ }
+}

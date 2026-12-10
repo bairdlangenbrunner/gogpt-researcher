@@ -1,0 +1,2493 @@
+{
+ "meta": {
+  "task": "la-datacenters-permits",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-10T13:01:32",
+  "done": true,
+  "urls_attempted": 16,
+  "urls_verified": 8,
+  "searched": [
+   "Read all 17 data center site entries in the brief and the harvest JSON, then listed the permit documents of every agency interest through the EDMS document search and read 45 permit documents by OCR of their page images.",
+   "Read the Laidley (Meta Hyperion) initial permit, its January 2026 change application, its proposed June 2026 permit with the Sierra Club comments, and a May 2026 company email; counted 31 generators and added 75.5 MW.",
+   "Read the Hut 8 River Bend initial permit and its October 2026 change application; counted 26 generators of 3,000 kW, 78 MW.",
+   "Read the Amazon SHV200 and Stateline applications and counted 164 and 166 generators.",
+   "Read the RDIV West Richland application and found 1,368 gas engines totaling 1,057,605 horsepower.",
+   "Read the Cameron No. 1, Cameron No. 2 and Plaquemines Campus applications: 720, 2,160 and 2,880 MW of gas turbines.",
+   "Read the permit for Enchanted Rock at Baton Rouge: three 450 kW engines, 1.35 MW, below threshold.",
+   "Read the Halliburton Gloria Switch renewal: oilfield service site with no engines, not a data center.",
+   "Read the Richland Parish Data Center permit 2460-00038-00: sixteen commissioning boilers, no generators.",
+   "Searched EDMS and the web for Crusoe in Ponchatoula; found only a stormwater certificate and nothing on a power plant.",
+   "Searched for an LDEQ file for the ExxonMobil and NextEra plant; none exists and press reports name no state.",
+   "Meta Hyperion: Laidley's own permits name no on-site generation beyond the 31 diesel sets, a fire pump and (from the 2026 change) 44 gas-fired boilers; the Entergy plants that serve it are the three combined cycle plants already in GEM as Richland Parish power station.",
+   "Checked the 241 unmatched facilities in the harvest. Old merchant plant proposals whose harvest entries hold documents only from 2001 to 2011 or none (Bayou Verret Energy Center, Thompson Creek Energy Center, Killona Energy Center, Iberville Energy Center, Caddo Parish Energy Merchant Plant, Pointe Coupee Energy Center 750 MW old proposal, Acadian Energy Center, Golden Leaf Energy Power Plant #1): none shows a newer document, so no add; the later Entergy Pointe Coupee plant is in GEM.",
+   "Municipal and old utility plants (Abbeville, Minden steam and diesel, Plaquemine, Rayne, Opelousas, Natchitoches, New Roads, Ruston, Port Sulphur, Houma, Franklin, Lake Providence, Rayville and Thibodaux, Homer, Norco, Buras): I did not open their documents. The harvest lists no 2025 or 2026 permit documents for them and the EIA-860M October 2026 file shows them as old, small or mothballed units (Houma Generating Station, 78.9 MW, mothballed). No add proposed; a person who wants them confirmed should open the EDMS files.",
+   "Entergy Louisiana Emergency Combustion Turbine No. 1 at Poydras and the Copeland Towers EGUs: the Poydras file holds a Title V permit 7777-00928-01 from 2022 and semiannual reports; the Copeland Towers permit 1340-00393-00 of April 2026 covers three 673 horsepower engines, under the threshold.",
+   "Cleco St Mary Clean Energy Center (Franklin), Duke Ruston Generating Facility, Cogentrix Eunice, Bonnet Carre Power, Nations Energy Chalmette cogeneration and the Sulphur cogeneration plants (Polymers Power, Petrochemicals Power, Sky General, SkyGen): the harvest holds no permit document from 2025 or 2026 for them; I did not open these files beyond the harvest list, so the merge should treat any of them missing from GEM as unchecked older plants.",
+   "SWEPCO Benton Generating Station (agency interest 252001): modeling protocol of August 26, 2026 for a 1.3 GW gross plant; proposed as an add at announced status.",
+   "Entergy Richland Parish 1 and 2, 3 and 4 and Waterford Advanced Power Station Units 5 and 6 are in GEM as Richland Parish and Waterford rows; Waterford permit confirmed at 1,500 MW."
+  ],
+  "scanned_documents": [
+   {
+    "plant": "Franklin Farms power station",
+    "gem_plant_id": "L100001042995",
+    "document": "15039089",
+    "what": "Title V initial permit 2460-00034-V0, issued 2025-12-23 (agency interest 245286)",
+    "maker_model": "Mitsubishi M501JAC (OCR reads MS01JAC)",
+    "count": "2 combined cycle units; 2 standby diesel generators of 2,923 brake horsepower; 2 diesel fire pumps of 282 horsepower",
+    "mw": "1,500 MW rated (page 3 description; page 20 'Electric Power Gen. Rated Capacity 1500 MW')",
+    "dates": "application 2024-11-25 (document 14588663), permit 2025-12-23",
+    "page": "description on page 3, inventory on page 13"
+   },
+   {
+    "plant": "Franklin Farms power station (contractor files 248165 and 247986)",
+    "gem_plant_id": "L100001042995",
+    "document": "15275449, 15043872",
+    "what": "The Industrial Company (agency interest 248165) holds only stormwater and hydrostatic test general permit coverages (LAR10Q593, LAG670267); Kiewit (247986) holds no permits. No generation data in them.",
+    "maker_model": "none",
+    "count": "none",
+    "mw": "none",
+    "dates": "2026-01-12 and 2026-07-16",
+    "page": "n/a"
+   },
+   {
+    "plant": "Pointe Coupee power station",
+    "gem_plant_id": "L100001083552",
+    "document": "15179153",
+    "what": "Title V initial application of 2026-04-07 (agency interest 250611), read 45 of 390 pages",
+    "maker_model": "Mitsubishi M501JAC",
+    "count": "3 identical 1x1 combined cycle units; 1 diesel emergency generator each",
+    "mw": "750 MWe each (2,250 MW)",
+    "dates": "application 2026-04-07; expedited processing approved 2026-04-24; additional information 2026-05 to 2026-08",
+    "page": "process description pages 7 to 10 of the scan; capacity sentence OCR page 18"
+   },
+   {
+    "plant": "Clean Hydrogen Works LA-2 Facility",
+    "gem_plant_id": "L100001080974",
+    "document": "15002539",
+    "what": "Title V and PSD application of 2025-11-07 (agency interest 249214), read 34 pages",
+    "maker_model": "not named in the pages read (heavy duty frame and aeroderivative turbines)",
+    "count": "up to 7 heavy duty gas turbines and up to 12 aeroderivative gas turbines, simple or combined cycle; an emergency fire pump",
+    "mw": "2.7 GW predicted net nominal output at full build (section 1.1, page 10)",
+    "dates": "application 2025-11-07; additional information 2025-12-23, 2026-02-24, 2026-06-02, 2026-11-09",
+    "page": "section 1.1 and 1.2, page 10"
+   },
+   {
+    "plant": "Kindle Energy-Magnolia Power LLC Project, unit 2 (Camellia Power LLC Unit 2)",
+    "gem_plant_id": "L100000407863",
+    "document": "15227696",
+    "what": "Title V initial permit 1280-00300-V0 with PSD-LA-863, issued 2026-05-20 (agency interest 246887), read 10 pages",
+    "maker_model": "not named in the pages read; the CCGT-2 unit may burn up to 50 percent hydrogen",
+    "count": "1 combined cycle unit, one 2,937 horsepower emergency diesel generator, one 355 horsepower fire pump, an 80 million BTU an hour auxiliary boiler",
+    "mw": "approximately 730 MW net nominal",
+    "dates": "application 2024-12-17, more information 2025-07-02, public hearing 2025-10, permit 2026-05-20",
+    "page": "section III description, page 3"
+   },
+   {
+    "plant": "Kindle Energy-Magnolia Power LLC Project, unit 1",
+    "gem_plant_id": "L100000407863",
+    "document": "15429192",
+    "what": "Title V minor modification 1280-00292-V2 issued 2026-11 (agency interest 222431), read 44 pages",
+    "maker_model": "not named in the pages read",
+    "count": "1 combined cycle unit, one 2,937 horsepower emergency diesel generator",
+    "mw": "730 MW net nominal (GEM has 694 MW)",
+    "dates": "application 2026-03-18; permit November 2026",
+    "page": "section III, page 3"
+   },
+   {
+    "plant": "Plaquemines LNG Terminal power station",
+    "gem_plant_id": "L100001063717",
+    "document": "15330350",
+    "what": "Title V and PSD modification application of 2026-08-11 (agency interest 197379), read 40 of 297 pages",
+    "maker_model": "not named in the pages read",
+    "count": "Phase 1 power island: 5 heavy duty frame gas turbines and 1 aeroderivative turbine with 2 steam generators; 9 diesel emergency generators; the same layout is proposed for the expansion",
+    "mw": "710 MW per power island (section 1.1, page 12); GEM has 720 MW for phases 1 and 2",
+    "dates": "application 2026-08-11; expedited processing approved 2026-08-24",
+    "page": "section 1.1"
+   },
+   {
+    "plant": "Westlake Advanced Power Station",
+    "gem_plant_id": "L100001080978",
+    "document": "14957251",
+    "what": "Title V application of 2025-10-01 (agency interest 248854), read 45 of 289 pages",
+    "maker_model": "Mitsubishi M501JAC",
+    "count": "1 combined cycle unit, 1x1 (one combustion turbine, a duct-fired boiler and a steam turbine)",
+    "mw": "approximately 750 MW net baseload",
+    "dates": "application 2025-10-01; public hearing 2026-06; the permit is not yet issued",
+    "page": "project description, pages 6 to 7"
+   },
+   {
+    "plant": "Waterford 1 & 2 power station (Waterford Advanced Power Station Units 5 and 6)",
+    "gem_plant_id": "L100000401920",
+    "document": "15380019",
+    "what": "Title V initial permit 2520-00190-V0, issued 2026-10-02 (agency interest 248424), read 14 pages",
+    "maker_model": "Mitsubishi MS501JAC",
+    "count": "2 combined cycle units",
+    "mw": "750 MW each, 1,500 MW",
+    "dates": "permit 2026-10-02",
+    "page": "description page 3"
+   },
+   {
+    "plant": "Commonwealth LNG Terminal power station",
+    "gem_plant_id": "L100001063923",
+    "document": "14336072",
+    "what": "Title V minor modification 0560-00997-V1, issued 2024-06-14, read 36 pages",
+    "maker_model": "not named in the pages read",
+    "count": "five generator turbines (EQT0013 to EQT0015, EQT0027, EQT0028) replace three of 339 million BTU an hour; essential generator engine of 3,906 kW",
+    "mw": "not stated in the pages read",
+    "dates": "application 2024-01-05, permit 2024-06-14",
+    "page": "description pages 3 to 4; inventory page 12"
+   },
+   {
+    "plant": "CP2 LNG Terminal power station",
+    "gem_plant_id": "L100001048547",
+    "document": "15276576",
+    "what": "Initial Title V and PSD application for the CP2 LNG Expansion, 2026-07-09 (agency interest 232172), read 29 pages",
+    "maker_model": "not named in the pages read",
+    "count": "5 gas turbines with heat recovery boilers and 2 steam turbines for a new power island",
+    "mw": "720 MW (Table 1-1, OCR page 16); this is GEM's Phase 3",
+    "dates": "application 2026-07-09",
+    "page": "Table 1-1"
+   },
+   {
+    "plant": "Woodside Louisiana LNG Terminal power station",
+    "gem_plant_id": "L100001064065",
+    "document": "14074716",
+    "what": "Title V renewal and modification 0520-00504-V1, 2023-11-20, read 40 pages",
+    "maker_model": "see GEM (Baker Hughes LM6000PF+)",
+    "count": "read for generator turbines",
+    "mw": "no electrical MW stated in the pages read",
+    "dates": "permit 2023-11-20",
+    "page": "n/a"
+   },
+   {
+    "plant": "Richland Parish power station (Entergy Richland Parish 1 and 2, 3 and 4)",
+    "gem_plant_id": "L100001083551",
+    "document": "not OCR'd",
+    "what": "Facilities 249132 and 249365 have documents dated July to October 2026; not opened because EIA lists the same units and GEM has four rows.",
+    "maker_model": "unknown",
+    "count": "unknown",
+    "mw": "1,560.6 MW for 1 and 2 and 780.3 MW each for 3 and 4 per EIA",
+    "dates": "2026-07 to 2026-10",
+    "page": "n/a"
+   },
+   {
+    "plant": "Meta Hyperion Laidley data center",
+    "gem_plant_id": "",
+    "document": "14862865, 15060187, 15247724, 15206751",
+    "what": "Initial permit, modification application, proposed permit and May 2026 email",
+    "maker_model": "3 MW engine by MTU named in a May 2026 email (document 15206751, attachments list)",
+    "count": "24 x 3 MW + 7 x 0.5 MW diesel generators, fire pump; proposed change 23 x 3 + 1 x 2.5 + 7 x 0.5",
+    "mw": "75.5 MW (issued), 75.0 MW (proposed)",
+    "dates": "application 2024-12-11; permit 2025-07-23; change application 2026-01-08; proposed 2026-06",
+    "page": "page 3 and 8 to 10"
+   }
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Meta Richland Parish Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Louisiana",
+    "Local area (taluk, county)": "Richland",
+    "City": "Rayville",
+    "Latitude": "32.506",
+    "Longitude": "-91.635886",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Meta Platforms [100%]",
+    "Other Name(s)": "Hyperion; Laidley Data Center; Project Sucre"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=32.506,-91.635886"
+    ],
+    "Owners Data Source": [
+     "https://lailluminator.com/2026/08/04/meta-data-center-pollution-permit-doesnt-account-for-all-its-emissions-sierra-club-says/",
+     "https://edms.deq.louisiana.gov/app/doc/view?doc=15060187"
+    ],
+    "links": [
+     "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865",
+     "https://lailluminator.com/2026/08/04/meta-data-center-pollution-permit-doesnt-account-for-all-its-emissions-sierra-club-says/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "The air permit briefing sheet (page 3) says the data center will have 31 diesel or renewable diesel emergency generators and a fire pump. The equipment inventory (pages 8 to 10) lists generators GEN-01 to GEN-24 at 3 MW (4,680 horsepower) and GEN-25 to GEN-31 at 500 kW (762 horsepower), 24 plus 7 equals 31. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+    },
+    {
+     "url": "https://lailluminator.com/2026/08/04/meta-data-center-pollution-permit-doesnt-account-for-all-its-emissions-sierra-club-says/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Louisiana Illuminator report of August 4, 2026 says the Meta data center in Richland Parish was permitted under the name Laidley LLC for 31 diesel emergency generators and a diesel fire pump."
+    },
+    {
+     "url": "https://www.google.com/maps?q=32.506,-91.635886",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Google Maps pin at 32.506, -91.635886, the point on the facility record in the Louisiana Department of Environmental Quality (LDEQ) document system. Approximate point."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2025",
+     "period": "July",
+     "sources": [
+      "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the air permit, the permit application and the developer's public statements; none gives a start year."
+   },
+   "researcher_notes": "Meta's Hyperion data center near Rayville. The applicant is Laidley LLC, a Meta company: its permit application of January 2026 gives its address as 1 Meta Way, Menlo Park and the email environmental@meta.com. The initial air permit 2460-00035-00 was issued July 23, 2025 for 24 generators of 3 MW and 7 of 500 kW, 75.5 MW in all, which is above the 50 MW threshold. The permit says the data center normally takes power from the grid and the generators are for emergencies. A permit change proposed in June 2026 and contested by the Sierra Club (comments July 30, 2026) keeps 31 generators and trims one to 2.5 MW, 75.0 MW. The Entergy gas plants that serve the site are already in GEM as Richland Parish power station; the permits for the data center itself list no on-site gas generation. Laidley's own permits name no generators beyond these 31 diesel sets, a fire pump and, from the 2026 change, 44 gas-fired boilers.",
+   "action": "Create the plant with the two unit rows below. Backup Power is yes. The permit was issued but installation of the generators is not documented, so status is pre-construction; raise it if Baird knows the generators are installed.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes",
+      "Number Of Engines": "24",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "72.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865"
+      ],
+      "Backup Power Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Equipment inventory, pages 8 to 10: 24 emergency generators described as 3 MW diesel-fired, 4,680 horsepower, 100 hours a year. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      },
+      {
+       "url": "https://lailluminator.com/2026/08/04/meta-data-center-pollution-permit-doesnt-account-for-all-its-emissions-sierra-club-says/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Names 31 diesel emergency generators at the Laidley permit."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2025",
+       "period": "July",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is generators GEN-01 to GEN-24, each described in the permit as a 3 MW diesel emergency generator of 4,680 horsepower. The permit proposed in June 2026 (number 2460-00035-01) trims GEN-24 to 2.5 MW, which would make the unit 23 at 3.0 MW and one at 2.5 MW, 71.5 MW. A May 2026 company email names the maker of the 3 MW engine as MTU."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes",
+      "Number Of Engines": "7",
+      "Capacity Per Engine": "0.5",
+      "Capacity (MW)": "3.5"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865"
+      ],
+      "Backup Power Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Equipment inventory, page 10: seven generators GEN-25 to GEN-31 described as 500 kW diesel-fired, 762 horsepower. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2025",
+       "period": "July",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 2 is generators GEN-25 to GEN-31, seven generators of 500 kW each. The permit also covers one 224 horsepower diesel fire pump, which is not counted."
+    }
+   ],
+   "record_id": "us-la:new:meta-richland-parish-data-center-power-station"
+  },
+  {
+   "plant_name": "Hut 8 River Bend Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Louisiana",
+    "Local area (taluk, county)": "West Feliciana",
+    "City": "St. Francisville",
+    "Latitude": "30.719722",
+    "Longitude": "-91.308611",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Hut 8 [100%]",
+    "Other Name(s)": "Hut 8 DC LLC River Bend; Jacobs River Bend"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=30.719722,-91.308611"
+    ],
+    "Owners Data Source": [
+     "https://www.constructiondive.com/news/jacobs-louisiana-data-center-hut8/808553/",
+     "https://www.hut8.com/data-centers/river-bend"
+    ],
+    "links": [
+     "https://www.constructiondive.com/news/jacobs-louisiana-data-center-hut8/808553/",
+     "https://www.hut8.com/data-centers/river-bend",
+     "https://edms.deq.louisiana.gov/app/doc/view?doc=15414935"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15039083",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Initial minor source permit 3160-00021-00 issued December 23, 2025: page 3 says twelve 3,000 kilowatt emergency generators; the inventory (page 8) lists generators 1-25 to 12-25, each 4,023 horsepower. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+    },
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15414935",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Application of October 23, 2026 for a permit change (page 1 letter and section 1.2 on page 5): deletes generators 3-25 to 12-25 and adds twenty-four 3,000 kilowatt emergency generators (EPN 16-26 to 39-26); keeps generators 1-25 and 2-25. Section 1.4 says the site has 26 permitted and proposed generators. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+    },
+    {
+     "url": "https://www.hut8.com/data-centers/river-bend",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Hut 8's own page for the River Bend campus in West Feliciana Parish."
+    },
+    {
+     "url": "https://www.google.com/maps?q=30.719722,-91.308611",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Google Maps pin at 30.719722, -91.308611, the point on the facility record in the Louisiana Department of Environmental Quality (LDEQ) document system. Approximate point."
+    },
+    {
+     "url": "https://www.constructiondive.com/news/jacobs-louisiana-data-center-hut8/808553/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Construction Dive article on the Jacobs contract for the Hut 8 Louisiana data center."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2025",
+     "period": "December",
+     "sources": [
+      "https://edms.deq.louisiana.gov/app/doc/view?doc=15039083"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the air permit, the permit application and the developer's public statements; none gives a start year."
+   },
+   "researcher_notes": "Hut 8's River Bend campus, a three-phase 1,330 MW data center. The only air emission sources are the diesel emergency generators. Permit 3160-00021-00 (issued December 23, 2025) allowed twelve 3,000 kilowatt generators. The application of October 23, 2026 swaps ten of those for twenty-four new ones, giving 26 in all, 78 MW. LDEQ approved expedited processing on November 4, 2026. The data center takes grid power from Entergy; these generators are backup.",
+   "action": "Create the plant with one unit row. Backup Power is yes. Another LDEQ file for the same site (agency interest 253058) is a wastewater plant application only.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes",
+      "Number Of Engines": "26",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "78.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15414935"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15414935"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15414935"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15414935"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15414935"
+      ],
+      "Backup Power Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15414935"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15414935",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Section 1.4 on page 6: 26 permitted and proposed diesel emergency generators; page 5: 24 new 3,000 kilowatt units; the existing permit lists two of 3,000 kilowatt that stay. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      },
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15039083",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Inventory page 8: generators 1-25 and 2-25, 4,023 horsepower each. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2025",
+       "period": "December",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15039083"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is the 26 generators of 3,000 kilowatts each: the two kept from the December 2025 permit and the 24 in the October 2026 application. Phase 2 gets generators 16-26 to 27-26 and phase 3 gets 28-26 to 39-26."
+    }
+   ],
+   "record_id": "us-la:new:hut-8-river-bend-data-center-power-station"
+  },
+  {
+   "plant_name": "Amazon Benton Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Louisiana",
+    "Local area (taluk, county)": "Bossier",
+    "City": "Benton",
+    "Latitude": "32.724303",
+    "Longitude": "-93.737108",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Amazon Data Services [100%]",
+    "Other Name(s)": "SHV200 Campus; Amazon Data Services Inc. SHV200"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=32.724303,-93.737108"
+    ],
+    "Owners Data Source": [
+     "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+    ],
+    "links": [
+     "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Minor source permit application of October 2026, received November 25, 2026: section 1 on page 3 says the SHV200 campus at 7301 Highway 3, Benton will have 164 diesel emergency generators; Table 1 on page 4 lists 156 CAT 3516E at 2,750 kW, 6 CAT C18 at 750 kW, 1 CAT C32 at 1,000 kW and 1 CAT C9 at 250 kW, 164 in all. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+    },
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15444005",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Letter of December 2, 2026 saying the application (permit number 0400-00865-00) is administratively complete. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+    },
+    {
+     "url": "https://www.google.com/maps?q=32.724303,-93.737108",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Google Maps pin at 32.724303, -93.737108, the point on the facility record in the Louisiana Department of Environmental Quality (LDEQ) document system. Approximate point."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "November",
+     "sources": [
+      "https://edms.deq.louisiana.gov/app/doc/view?doc=15444005"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the permit application and the administrative completeness letter; neither gives a start year.",
+    "Turbine/Engine Equipment Data Source": "The maker and model come from the same application, so the equipment data source is the application."
+   },
+   "researcher_notes": "Amazon Data Services' SHV200 campus on Highway 3 in Benton. The application (permit number 0400-00865-00) asks for a synthetic minor air permit with a limit on fuel use. I counted 156 + 6 + 1 + 1 = 164 generators from Table 1 and added their sizes: 429.0 + 4.5 + 1.0 + 0.25 = 434.75 MW. The fuel is diesel or renewable diesel. No document found says when the work starts.",
+   "action": "Create the plant with four unit rows. Backup Power is yes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes",
+      "Number Of Engines": "156",
+      "Capacity Per Engine": "2.75",
+      "Capacity (MW)": "429.0",
+      "Equipment Manufacturer/Model": "Caterpillar: 3516E"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Backup Power Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Minor source permit application of October 2026, received November 25, 2026: section 1 on page 3 says the SHV200 campus at 7301 Highway 3, Benton will have 164 diesel emergency generators; Table 1 on page 4 lists 156 CAT 3516E at 2,750 kW, 6 CAT C18 at 750 kW, 1 CAT C32 at 1,000 kW and 1 CAT C9 at 250 kW, 164 in all. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15444005"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is generators EG-01 to EG-156, each a Caterpillar 3516E at 2,750 kW with a selective catalytic reduction filter."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes",
+      "Number Of Engines": "6",
+      "Capacity Per Engine": "0.75",
+      "Capacity (MW)": "4.5",
+      "Equipment Manufacturer/Model": "Caterpillar: C18"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Backup Power Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Minor source permit application of October 2026, received November 25, 2026: section 1 on page 3 says the SHV200 campus at 7301 Highway 3, Benton will have 164 diesel emergency generators; Table 1 on page 4 lists 156 CAT 3516E at 2,750 kW, 6 CAT C18 at 750 kW, 1 CAT C32 at 1,000 kW and 1 CAT C9 at 250 kW, 164 in all. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15444005"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 2 is the six support generators HS-01 to HS-06, Caterpillar C18 at 750 kW."
+    },
+    {
+     "unit_name": "3",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "1.0",
+      "Capacity (MW)": "1.0",
+      "Equipment Manufacturer/Model": "Caterpillar: C32"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Backup Power Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Minor source permit application of October 2026, received November 25, 2026: section 1 on page 3 says the SHV200 campus at 7301 Highway 3, Benton will have 164 diesel emergency generators; Table 1 on page 4 lists 156 CAT 3516E at 2,750 kW, 6 CAT C18 at 750 kW, 1 CAT C32 at 1,000 kW and 1 CAT C9 at 250 kW, 164 in all. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15444005"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 3 is generator AWB-01, Caterpillar C32 at 1,000 kW."
+    },
+    {
+     "unit_name": "4",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "0.25",
+      "Capacity (MW)": "0.25",
+      "Equipment Manufacturer/Model": "Caterpillar: C9"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Backup Power Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15444007",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Minor source permit application of October 2026, received November 25, 2026: section 1 on page 3 says the SHV200 campus at 7301 Highway 3, Benton will have 164 diesel emergency generators; Table 1 on page 4 lists 156 CAT 3516E at 2,750 kW, 6 CAT C18 at 750 kW, 1 CAT C32 at 1,000 kW and 1 CAT C9 at 250 kW, 164 in all. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15444005"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 4 is generator ACB-01, Caterpillar C9 at 250 kW."
+    }
+   ],
+   "record_id": "us-la:new:amazon-benton-data-center-power-station"
+  },
+  {
+   "plant_name": "Amazon Shreveport Stateline Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Louisiana",
+    "Local area (taluk, county)": "Caddo",
+    "City": "Shreveport",
+    "Latitude": "32.617336",
+    "Longitude": "-94.042783",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Amazon Data Services [100%]",
+    "Other Name(s)": "Stateline Data Center; SHV150 Campus"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=32.617336,-94.042783"
+    ],
+    "Owners Data Source": [
+     "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+    ],
+    "links": [
+     "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Minor source permit application received October 13, 2026: section 2 on page 4 says the Stateline Data Center at 5455 Stateline Road, Shreveport will have 166 diesel emergency generators; Table 1 on page 4 lists 156 CAT 3516E at 2,750 kW, 2 CAT C32 at 1,000 kW, 6 CAT C18 at 750 kW and two engines of up to 450 kW. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+    },
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15418395",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Letter of November 4, 2026 saying the application (permit number 0500-01027-00, agency interest 252808) is administratively complete. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+    },
+    {
+     "url": "https://www.google.com/maps?q=32.617336,-94.042783",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Google Maps pin at 32.617336, -94.042783, the point on the facility record in the Louisiana Department of Environmental Quality (LDEQ) document system. Approximate point."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "October",
+     "sources": [
+      "https://edms.deq.louisiana.gov/app/doc/view?doc=15418395"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the permit application and the administrative completeness letter; neither gives a start year."
+   },
+   "researcher_notes": "Amazon Data Services' Stateline Data Center on Stateline Road in Shreveport. The application (permit number 0500-01027-00) is dated October 2026. I counted 156 + 2 + 6 + 1 + 1 = 166 generators from Table 1 and added their sizes: 429.0 + 2.0 + 4.5 + 0.9 = 436.4 MW. LDEQ approved expedited processing on November 30, 2026. A related file for another Amazon site, SHV150, shows the same pattern but the harvest has no application for it.",
+   "action": "Create the plant with four unit rows. Backup Power is yes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes",
+      "Number Of Engines": "156",
+      "Capacity Per Engine": "2.75",
+      "Capacity (MW)": "429.0",
+      "Equipment Manufacturer/Model": "Caterpillar: 3516E"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Backup Power Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Minor source permit application received October 13, 2026: section 2 on page 4 says the Stateline Data Center at 5455 Stateline Road, Shreveport will have 166 diesel emergency generators; Table 1 on page 4 lists 156 CAT 3516E at 2,750 kW, 2 CAT C32 at 1,000 kW, 6 CAT C18 at 750 kW and two engines of up to 450 kW. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15418395"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is generators EG-01 to EG-156, Caterpillar 3516E at 2,750 kW."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "1.0",
+      "Capacity (MW)": "2.0",
+      "Equipment Manufacturer/Model": "Caterpillar: C32"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Backup Power Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Minor source permit application received October 13, 2026: section 2 on page 4 says the Stateline Data Center at 5455 Stateline Road, Shreveport will have 166 diesel emergency generators; Table 1 on page 4 lists 156 CAT 3516E at 2,750 kW, 2 CAT C32 at 1,000 kW, 6 CAT C18 at 750 kW and two engines of up to 450 kW. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15418395"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 2 is generators AWB-01 and AWB-02, Caterpillar C32 at 1,000 kW."
+    },
+    {
+     "unit_name": "3",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes",
+      "Number Of Engines": "6",
+      "Capacity Per Engine": "0.75",
+      "Capacity (MW)": "4.5",
+      "Equipment Manufacturer/Model": "Caterpillar: C18"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Backup Power Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Minor source permit application received October 13, 2026: section 2 on page 4 says the Stateline Data Center at 5455 Stateline Road, Shreveport will have 166 diesel emergency generators; Table 1 on page 4 lists 156 CAT 3516E at 2,750 kW, 2 CAT C32 at 1,000 kW, 6 CAT C18 at 750 kW and two engines of up to 450 kW. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15418395"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 3 is generators HS-01 to HS-06, Caterpillar C18 at 750 kW."
+    },
+    {
+     "unit_name": "4",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "0.45",
+      "Capacity (MW)": "0.9"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ],
+      "Backup Power Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15418357",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Minor source permit application received October 13, 2026: section 2 on page 4 says the Stateline Data Center at 5455 Stateline Road, Shreveport will have 166 diesel emergency generators; Table 1 on page 4 lists 156 CAT 3516E at 2,750 kW, 2 CAT C32 at 1,000 kW, 6 CAT C18 at 750 kW and two engines of up to 450 kW. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15418395"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 4 is the two engines CAB-01 and CSB-01, each described as up to 450 kW. The maker is not named in the table."
+    }
+   ],
+   "record_id": "us-la:new:amazon-shreveport-stateline-data-center-power-station"
+  },
+  {
+   "plant_name": "RDIV West Richland Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Louisiana",
+    "Local area (taluk, county)": "Richland",
+    "City": "Rayville",
+    "Latitude": "32.561861",
+    "Longitude": "-91.705089",
+    "Location accuracy": "approximate",
+    "Owner(s)": "RDIV Renewables Resource Development [100%]",
+    "Other Name(s)": "West Richland Data Center Development"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=32.561861,-91.705089"
+    ],
+    "Owners Data Source": [
+     "https://edms.deq.louisiana.gov/app/doc/view?doc=15371277"
+    ],
+    "links": [
+     "https://edms.deq.louisiana.gov/app/doc/view?doc=15371277"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15371277",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Part 70 (Title V) air permit application of September 2026: description of processes (OCR page 69) says the data center will run on 1,368 natural gas-fired generator engines of 773.103 horsepower each, 1,057,605 horsepower in all, until grid power arrives; the equipment list on page 39 repeats 773.103 horsepower each and the 1,368 engine total. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+    },
+    {
+     "url": "https://www.google.com/maps?q=32.561861,-91.705089",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Google Maps pin at 32.561861, -91.705089, the point on the facility record in the Louisiana Department of Environmental Quality (LDEQ) document system. Approximate point."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "September",
+     "sources": [
+      "https://edms.deq.louisiana.gov/app/doc/view?doc=15371277"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the Title V application and the completeness letters; none gives a start year.",
+    "Capacity (MW)": "The application gives horsepower only (1,057,605 horsepower, 788.6 MW of shaft power); no document found gives the electrical rating of the generators.",
+    "Capacity Per Engine": "The application gives 773.103 horsepower per engine; the electrical rating is not stated."
+   },
+   "researcher_notes": "West Richland Data Center Development, about 6.6 miles northeast of Rayville, by RDIV Renewables Resource Development LLC of Shreveport (RDIV Power). The Title V application of September 2026 says the data center will eventually take grid power but, until it does, 1,368 natural gas generator engines will power it. The application says the number and size of engines may change as long as the total stays at or under 1,057,605 horsepower. These are prime power engines, not backup. This site is separate from the Meta Hyperion data center and from Entergy's Richland Parish plant already in GEM. No GEM entity exists for RDIV (searched 'RDIV Renewables' and 'RDIV').",
+   "action": "Create the plant with one unit row and capacity blank. Backup Power is no.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no",
+      "Number Of Engines": "1368"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15371277"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15371277"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15371277"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15371277"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15371277"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15371277",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Part 70 (Title V) air permit application of September 2026: description of processes (OCR page 69) says the data center will run on 1,368 natural gas-fired generator engines of 773.103 horsepower each, 1,057,605 horsepower in all, until grid power arrives; the equipment list on page 39 repeats 773.103 horsepower each and the 1,368 engine total. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "September",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15371277"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is the 1,368 engines Train 1-Engine 1 to Train 228-Engine 6, each 773.103 horsepower. That is 576.5 kW of shaft power each and 788.6 MW in all, but the electrical rating of the generators is not in the application, so the capacity cells are blank."
+    }
+   ],
+   "record_id": "us-la:new:rdiv-west-richland-data-center-power-station"
+  },
+  {
+   "plant_name": "Venture Global Cameron Campus Data Center No. 1 power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Louisiana",
+    "Local area (taluk, county)": "Cameron",
+    "City": "Cameron",
+    "Latitude": "29.775408",
+    "Longitude": "-93.317164",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Venture Global LNG [100%]",
+    "Other Name(s)": "Cameron Campus DC No. 1; Cameron Generation LLC"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=29.775408,-93.317164"
+    ],
+    "Owners Data Source": [
+     "https://edms.deq.louisiana.gov/app/doc/view?doc=15395109",
+     "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers/"
+    ],
+    "links": [
+     "https://edms.deq.louisiana.gov/app/doc/view?doc=15395109",
+     "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15395109",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Cameron Campus Data Center No. 1: the initial Title V and PSD air permit application of October 15, 2026 (page 9 of the application) says the project has ten data center buildings and five natural gas combustion turbines producing up to 720 MW, plus two steam turbines, one emergency generator and a firewater pump. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+    },
+    {
+     "url": "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "An Inside Climate News article of December 8, 2026 on Venture Global's plan to power data centers with gas turbines, naming its two Cameron sites and its Plaquemines site."
+    },
+    {
+     "url": "https://www.google.com/maps?q=29.775408,-93.317164",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Google Maps pin at 29.775408, -93.317164, the point on the facility record in the Louisiana Department of Environmental Quality (LDEQ) document system. Approximate point."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "October",
+     "sources": [
+      "https://edms.deq.louisiana.gov/app/doc/view?doc=15395109"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the Title V and PSD application pages read and the Venture Global statements; none gives a start year.",
+    "Turbine/Engine Equipment Data Source": "The pages read do not name the turbine maker and model."
+   },
+   "researcher_notes": "Cameron Campus Data Center No. 1: the initial Title V and PSD air permit application of October 15, 2026 (page 9 of the application) says the project has ten data center buildings and five natural gas combustion turbines producing up to 720 MW, plus two steam turbines, one emergency generator and a firewater pump. The applicant is Cameron Generation LLC or Plaquemines Generation LLC, wholly owned subsidiaries of Venture Global LNG Inc. LDEQ approved expedited processing on October 21, 2026. Press reports say Venture Global has frame agreements with GE Vernova and Baker Hughes for 720 MW power islands.",
+   "action": "Create the plant with the unit rows below, one per power island. Backup Power is no: the design has one or a few emergency generators and no backup fleet.",
+   "units": [
+    {
+     "unit_name": "PI1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no",
+      "Capacity (MW)": "720.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15395109"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15395109"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15395109"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15395109"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15395109"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15395109",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Cameron Campus Data Center No. 1: the initial Title V and PSD air permit application of October 15, 2026 (page 9 of the application) says the project has ten data center buildings and five natural gas combustion turbines producing up to 720 MW, plus two steam turbines, one emergency generator and a firewater pump. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15395109"
+       ]
+      }
+     ],
+     "researcher_notes": "Power island 1: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read."
+    }
+   ],
+   "record_id": "us-la:new:venture-global-cameron-campus-data-center-no-1-power-station"
+  },
+  {
+   "plant_name": "Venture Global Cameron Campus Data Center No. 2 power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Louisiana",
+    "Local area (taluk, county)": "Cameron",
+    "City": "Cameron",
+    "Latitude": "29.811428",
+    "Longitude": "-93.319697",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Venture Global LNG [100%]",
+    "Other Name(s)": "Cameron Campus DC No. 2; Cameron Generation LLC"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=29.811428,-93.319697"
+    ],
+    "Owners Data Source": [
+     "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113",
+     "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers/"
+    ],
+    "links": [
+     "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113",
+     "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Cameron Campus Data Center No. 2: the initial Title V and PSD air permit application of October 15, 2026 (section 1.2.1) says three power islands of 720 MW each, fifteen combined cycle combustion turbines and six steam turbines. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+    },
+    {
+     "url": "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "An Inside Climate News article of December 8, 2026 on Venture Global's plan to power data centers with gas turbines, naming its two Cameron sites and its Plaquemines site."
+    },
+    {
+     "url": "https://www.google.com/maps?q=29.811428,-93.319697",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Google Maps pin at 29.811428, -93.319697, the point on the facility record in the Louisiana Department of Environmental Quality (LDEQ) document system. Approximate point."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "October",
+     "sources": [
+      "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the Title V and PSD application pages read and the Venture Global statements; none gives a start year.",
+    "Turbine/Engine Equipment Data Source": "The pages read do not name the turbine maker and model."
+   },
+   "researcher_notes": "Cameron Campus Data Center No. 2: the initial Title V and PSD air permit application of October 15, 2026 (section 1.2.1) says three power islands of 720 MW each, fifteen combined cycle combustion turbines and six steam turbines. The applicant is Cameron Generation LLC or Plaquemines Generation LLC, wholly owned subsidiaries of Venture Global LNG Inc. LDEQ approved expedited processing on October 21, 2026. Press reports say Venture Global has frame agreements with GE Vernova and Baker Hughes for 720 MW power islands.",
+   "action": "Create the plant with the unit rows below, one per power island. Backup Power is no: the design has one or a few emergency generators and no backup fleet.",
+   "units": [
+    {
+     "unit_name": "PI1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no",
+      "Capacity (MW)": "720.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Cameron Campus Data Center No. 2: the initial Title V and PSD air permit application of October 15, 2026 (section 1.2.1) says three power islands of 720 MW each, fifteen combined cycle combustion turbines and six steam turbines. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+       ]
+      }
+     ],
+     "researcher_notes": "Power island 1: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read."
+    },
+    {
+     "unit_name": "PI2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no",
+      "Capacity (MW)": "720.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Cameron Campus Data Center No. 2: the initial Title V and PSD air permit application of October 15, 2026 (section 1.2.1) says three power islands of 720 MW each, fifteen combined cycle combustion turbines and six steam turbines. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+       ]
+      }
+     ],
+     "researcher_notes": "Power island 2: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read."
+    },
+    {
+     "unit_name": "PI3",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no",
+      "Capacity (MW)": "720.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Cameron Campus Data Center No. 2: the initial Title V and PSD air permit application of October 15, 2026 (section 1.2.1) says three power islands of 720 MW each, fifteen combined cycle combustion turbines and six steam turbines. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15394113"
+       ]
+      }
+     ],
+     "researcher_notes": "Power island 3: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read."
+    }
+   ],
+   "record_id": "us-la:new:venture-global-cameron-campus-data-center-no-2-power-station"
+  },
+  {
+   "plant_name": "Venture Global Plaquemines Campus Data Center No. 1 power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Louisiana",
+    "Local area (taluk, county)": "Plaquemines",
+    "City": "Point Celeste",
+    "Latitude": "29.594392",
+    "Longitude": "-89.896089",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Venture Global LNG [100%]",
+    "Other Name(s)": "Plaquemines Campus DC No. 1; Plaquemines Generation LLC"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=29.594392,-89.896089"
+    ],
+    "Owners Data Source": [
+     "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117",
+     "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers/"
+    ],
+    "links": [
+     "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117",
+     "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Plaquemines Campus Data Center No. 1: the initial Title V air permit application of October 30, 2026 (section 1.1, OCR page 10) says four power islands, each of 5 natural gas combustion turbines and two steam generators, 2,880 MW in all, twenty combustion turbines and eight steam turbines, four emergency generators and four firewater pumps. An earlier application for the same site in January 2024 was withdrawn on November 5, 2024. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+    },
+    {
+     "url": "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "An Inside Climate News article of December 8, 2026 on Venture Global's plan to power data centers with gas turbines, naming its two Cameron sites and its Plaquemines site."
+    },
+    {
+     "url": "https://www.google.com/maps?q=29.594392,-89.896089",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Google Maps pin at 29.594392, -89.896089, the point on the facility record in the Louisiana Department of Environmental Quality (LDEQ) document system. Approximate point."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "October",
+     "sources": [
+      "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the Title V and PSD application pages read and the Venture Global statements; none gives a start year.",
+    "Turbine/Engine Equipment Data Source": "The pages read do not name the turbine maker and model."
+   },
+   "researcher_notes": "Plaquemines Campus Data Center No. 1: the initial Title V air permit application of October 30, 2026 (section 1.1, OCR page 10) says four power islands, each of 5 natural gas combustion turbines and two steam generators, 2,880 MW in all, twenty combustion turbines and eight steam turbines, four emergency generators and four firewater pumps. An earlier application for the same site in January 2024 was withdrawn on November 5, 2024. The applicant is Cameron Generation LLC or Plaquemines Generation LLC, wholly owned subsidiaries of Venture Global LNG Inc. LDEQ approved expedited processing on November 12, 2026. Press reports say Venture Global has frame agreements with GE Vernova and Baker Hughes for 720 MW power islands.",
+   "action": "Create the plant with the unit rows below, one per power island. Backup Power is no: the design has one or a few emergency generators and no backup fleet.",
+   "units": [
+    {
+     "unit_name": "PI1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no",
+      "Capacity (MW)": "720.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Plaquemines Campus Data Center No. 1: the initial Title V air permit application of October 30, 2026 (section 1.1, OCR page 10) says four power islands, each of 5 natural gas combustion turbines and two steam generators, 2,880 MW in all, twenty combustion turbines and eight steam turbines, four emergency generators and four firewater pumps. An earlier application for the same site in January 2024 was withdrawn on November 5, 2024. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+       ]
+      }
+     ],
+     "researcher_notes": "Power island 1: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read."
+    },
+    {
+     "unit_name": "PI2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no",
+      "Capacity (MW)": "720.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Plaquemines Campus Data Center No. 1: the initial Title V air permit application of October 30, 2026 (section 1.1, OCR page 10) says four power islands, each of 5 natural gas combustion turbines and two steam generators, 2,880 MW in all, twenty combustion turbines and eight steam turbines, four emergency generators and four firewater pumps. An earlier application for the same site in January 2024 was withdrawn on November 5, 2024. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+       ]
+      }
+     ],
+     "researcher_notes": "Power island 2: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read."
+    },
+    {
+     "unit_name": "PI3",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no",
+      "Capacity (MW)": "720.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Plaquemines Campus Data Center No. 1: the initial Title V air permit application of October 30, 2026 (section 1.1, OCR page 10) says four power islands, each of 5 natural gas combustion turbines and two steam generators, 2,880 MW in all, twenty combustion turbines and eight steam turbines, four emergency generators and four firewater pumps. An earlier application for the same site in January 2024 was withdrawn on November 5, 2024. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+       ]
+      }
+     ],
+     "researcher_notes": "Power island 3: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read."
+    },
+    {
+     "unit_name": "PI4",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no",
+      "Capacity (MW)": "720.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ],
+      "Captive Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Plaquemines Campus Data Center No. 1: the initial Title V air permit application of October 30, 2026 (section 1.1, OCR page 10) says four power islands, each of 5 natural gas combustion turbines and two steam generators, 2,880 MW in all, twenty combustion turbines and eight steam turbines, four emergency generators and four firewater pumps. An earlier application for the same site in January 2024 was withdrawn on November 5, 2024. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15429117"
+       ]
+      }
+     ],
+     "researcher_notes": "Power island 4: five natural gas combustion turbines, each with a heat recovery boiler, and two steam turbines, 720 MW in all. Three of the five turbines start in simple cycle and are later converted to combined cycle. The turbine maker is not in the pages read."
+    }
+   ],
+   "record_id": "us-la:new:venture-global-plaquemines-campus-data-center-no-1-power-station"
+  },
+  {
+   "plant_name": "Benton power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Louisiana",
+    "Local area (taluk, county)": "Bossier",
+    "City": "Benton",
+    "Latitude": "32.69",
+    "Longitude": "-93.74",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Southwestern Electric Power [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=32.69,-93.74"
+    ],
+    "Owners Data Source": [
+     "https://www.aep.com/news/stories/view/11946/",
+     "https://www.swepco.com/business/b2b/energy-rfps/benton-rfp"
+    ],
+    "links": [
+     "https://www.aep.com/news/stories/view/11946/",
+     "https://www.swepco.com/business/b2b/energy-rfps/benton-rfp",
+     "https://edms.deq.louisiana.gov/app/doc/view?doc=15337410"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15337410",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Modeling protocol sent to LDEQ on August 26, 2026 by Trinity Consultants for Southwestern Electric Power Company; executive summary on page 6: a new facility of approximately 1.3 gigawatts gross in Benton, Bossier Parish, with an air permit application (PSD and Title V) to follow. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+    },
+    {
+     "url": "https://www.aep.com/news/stories/view/11946/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "AEP's May 2026 release says Southwestern Electric Power Company is seeking bids for a gas pipeline lateral for the Benton Unit 1 combined-cycle project in Bossier Parish."
+    },
+    {
+     "url": "https://www.swepco.com/business/b2b/energy-rfps/benton-rfp",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "SWEPCO's Benton request for proposals page, Benton Unit 1 combined cycle gas turbine project in Bossier Parish."
+    },
+    {
+     "url": "https://www.google.com/maps?q=32.69,-93.74",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Google Maps pin at 32.69, -93.74, the point on the facility record in the Louisiana Department of Environmental Quality (LDEQ) document system. Rough point near Benton; the LDEQ record says only 'TBA Benton'."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "August",
+     "sources": [
+      "https://edms.deq.louisiana.gov/app/doc/view?doc=15337410"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the modeling protocol, AEP's pipeline bid notice and SWEPCO's bid page; none gives a start year.",
+    "Turbine/Engine Equipment Data Source": "No document read names the turbine maker or model."
+   },
+   "researcher_notes": "Southwestern Electric Power Company (SWEPCO) plans a new gas plant of approximately 1.3 GW gross at Benton in Bossier Parish. LDEQ holds a modeling protocol of August 26, 2026 under agency interest 252001; the air permit application has not been filed. AEP asked for pipeline bids in May and June 2026 for the Benton Unit 1 combined cycle project. I found no Louisiana Public Service Commission docket for it. GEM has SWEPCO 2024 IRP power stations 4 to 6 (960 MW in all); the merge should check whether this is the same project before adding.",
+   "action": "Check the SWEPCO 2024 IRP rows first. If Benton is not one of them, create the plant with the one unit row.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "1300.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.aep.com/news/stories/view/11946/"
+      ],
+      "Status Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15337410"
+      ],
+      "Capacity Data Source": [
+       "https://edms.deq.louisiana.gov/app/doc/view?doc=15337410"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.aep.com/news/stories/view/11946/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15337410",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false,
+       "note": "Modeling protocol sent to LDEQ on August 26, 2026 by Trinity Consultants for Southwestern Electric Power Company; executive summary on page 6: a new facility of approximately 1.3 gigawatts gross in Benton, Bossier Parish, with an air permit application (PSD and Title V) to follow. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+      },
+      {
+       "url": "https://www.aep.com/news/stories/view/11946/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "AEP's May 2026 release says Southwestern Electric Power Company is seeking bids for a gas pipeline lateral for the Benton Unit 1 combined-cycle project in Bossier Parish."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://edms.deq.louisiana.gov/app/doc/view?doc=15337410"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 holds the whole facility figure, approximately 1.3 gigawatts gross, from the executive summary on page 6 of the modeling protocol. The number of units is not stated; AEP calls the first one Benton Unit 1, a combined cycle gas turbine project."
+    }
+   ],
+   "record_id": "us-la:new:benton-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [],
+ "qa": [
+  {
+   "gem_plant_id": "L100001042995",
+   "plant_name": "Franklin Farms power station",
+   "concern_type": "capacity",
+   "question": "Should the Franklin Farms capacity be 1,500 MW, as the Title V permit says, instead of 1,560 MW?",
+   "finding": "The Title V initial permit 2460-00034-V0 issued December 23, 2025 (page 3 description) says a 1,500 MW station of two combined cycle units, each a Mitsubishi M501JAC with a duct-fired heat recovery boiler and a steam turbine, with two standby generators of 2,923 brake horsepower each and two diesel fire pumps of 282 horsepower. GEM holds 780 MW for each unit, 1,560 MW.",
+   "recommendation": "Compare the 780 MW with the nameplate in the permit's inventory pages; if the permit is the better source, set each unit to 750 MW and cite the permit. The Backup Power box stays no because the standby generators are about 2.2 MW each, well below the threshold.",
+   "researcher_notes": "Permit document 15039089, section II description and the equipment inventory on page 13. Read by OCR; check on the page image. Agency interest 245286.",
+   "refs": [
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15039089"
+   ],
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15039089",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Section II description on page 3 and inventory on page 13. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001083552",
+   "plant_name": "Pointe Coupee power station",
+   "concern_type": "capacity",
+   "question": "Should the Pointe Coupee units be 750 MW each, as the Title V application says, instead of 613.8 MW?",
+   "finding": "The Title V initial application of April 7, 2026 (agency interest 250611, permit document 15179153) describes three identical 750 MWe 1x1 combined cycle units, each with a Mitsubishi M501JAC turbine, a duct-fired heat recovery boiler and a steam turbine, plus one diesel emergency generator for each unit. GEM shows 613.8 MW per unit and technology not found.",
+   "recommendation": "Set Equipment Manufacturer/Model to Mitsubishi Power: M501JAC and check the 750 MWe against GEM's 613.8 MW; cite the application. No change to Backup Power.",
+   "researcher_notes": "Document 15179153, introduction and process description on pages 7 to 10 of the scan; the capacity sentence is on OCR page 18. Read by OCR.",
+   "refs": [
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15179153"
+   ],
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15179153",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Process description names three M501JAC turbines; capacity sentence says three identical 750 MWe units. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR (text recognition) and sits where the note says."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001043010",
+   "plant_name": "ExxonMobil-NextEra power station",
+   "concern_type": "location",
+   "question": "Is the ExxonMobil and NextEra 1.2 GW gas plant with carbon capture really in Louisiana?",
+   "finding": "LDEQ holds no facility for it. Press reports of December 2025 say only that the 1.2 GW site is in the southeastern United States near Exxon's carbon dioxide pipelines and name no state.",
+   "recommendation": "Ask the Louisiana database owner for the source of the Louisiana location, and if none can be named, move the plant to a state-unknown note until a permit or site announcement appears.",
+   "researcher_notes": "Searched the LDEQ agency interest list for NextEra and ExxonMobil Low Carbon (only well sites); no air permit.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/nextera-teams-up-with-exxonmobil-to-develop-12gw-natural-gas-plant-to-power-us-data-center-sector/"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.datacenterdynamics.com/en/news/nextera-teams-up-with-exxonmobil-to-develop-12gw-natural-gas-plant-to-power-us-data-center-sector/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DatacenterDynamics report on the ExxonMobil and NextEra 1.2 GW plan."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000407863",
+   "plant_name": "Kindle Energy-Magnolia Power LLC Project",
+   "concern_type": "capacity",
+   "question": "Should Magnolia unit 1 be 730 MW, as the November 2026 Title V permit says, instead of 694 MW?",
+   "finding": "Permit 1280-00292-V2 (document 15429192, section III on page 3) says the combined cycle unit has a net nominal output of 730 MW. The initial Title V permit for Camellia Power Unit 2 (1280-00300-V0, document 15227696, issued May 20, 2026) also says approximately 730 MW and notes up to 50 percent hydrogen in the fuel. GEM has unit 1 at 694 MW with a GE 7HA.03 and unit 2 at 730 MW with the model blank.",
+   "recommendation": "Change unit 1 to 730 MW if the permit figure is the nameplate and cite document 15429192; keep unit 2 at 730 MW and cite document 15227696 for the issued permit.",
+   "researcher_notes": "Read by OCR; check on the page image.",
+   "refs": [
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15429192",
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15227696"
+   ],
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15429192",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Section III on page 3: net nominal output of 730 megawatts. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR."
+    },
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15227696",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Section III on page 3: net nominal output of approximately 730 megawatts. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001063717",
+   "plant_name": "Plaquemines LNG Terminal power station",
+   "concern_type": "capacity",
+   "question": "Should the Plaquemines LNG power islands be 710 MW each, as the August 2026 application says, instead of 720 MW?",
+   "finding": "The Title V and PSD modification application of August 11, 2026 (document 15330350, section 1.1) describes the Phase 1 power island as 710 MW with five heavy duty frame turbines and one aeroderivative turbine and two steam generators. GEM holds Phase I and Phase II at 720 MW and the two expansion phases at 710 MW.",
+   "recommendation": "Check which figure the permit uses for Phases 1 and 2; if 710 MW, correct the two rows and cite document 15330350. The power island serves only the terminal, so the electrical figure is the power island output.",
+   "researcher_notes": "Read by OCR, 40 of 297 pages.",
+   "refs": [
+    "https://edms.deq.louisiana.gov/app/doc/view?doc=15330350"
+   ],
+   "verifications": [
+    {
+     "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=15330350",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Section 1.1, page 12: a 710 MW power island of five heavy-duty frame and one aeroderivative turbine. The LDEQ document viewer shows page images only, so the address verifier cannot read it; the value was read from the page images by OCR."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "ldeq-edms-ai": {
+    "status": "searched",
+    "how": "Searched the EDMS agency interest lookup by quoted name for Meta, Hyperion, Laidley, Richland Parish Data, Crusoe, Hut 8, River Bend Data, Amazon Data Services, Cameron Generation, Plaquemines Generation, Venture Global, RDIV, NextEra, ExxonMobil Low Carbon, Pointe Coupee, Clean Hydrogen Works, Magnolia Power, Westlake, Waterford, CP2 LNG, Commonwealth LNG and Woodside Louisiana.",
+    "found": "Found the agency interest numbers for every data center site, including three the harvest missed: Amazon SHV200 (253090), Amazon Stateline (252808) and RDIV (252416).",
+    "read": [
+     "https://edms.deq.louisiana.gov/edmsv2/aiSearch/filter"
+    ],
+    "date": "2026-12-10"
+   },
+   "ldeq-edms-docs": {
+    "status": "searched",
+    "how": "Listed every permit document of 40 agency interests through documentSearch/filter and read 40 documents by downloading their page images from the viewer and running tesseract, to as many as 60 pages each.",
+    "found": "Read the equipment tables of the Laidley, Hut 8, Amazon, RDIV, Cameron and Plaquemines applications that the first-pages harvest had called empty.",
+    "read": [
+     "https://edms.deq.louisiana.gov/edmsv2/documentSearch/filter",
+     "https://edms.deq.louisiana.gov/app/ImageProvider.ashx"
+    ],
+    "date": "2026-12-10"
+   },
+   "ldeq-air-issued": {
+    "status": "searched",
+    "how": "Read scopes/us-la/work/permits/_issued_power.md and the unmatched list in batches/us-la/harvest/facilities.json (241 facilities) and checked each power-like name against GEM's Louisiana plants and the EIA-860M October 2026 file.",
+    "found": "One new utility project found, SWEPCO Benton; the rest are older plants, industrial units or already in GEM.",
+    "read": [
+     "scopes/us-la/work/permits/_issued_power.md",
+     "batches/us-la/harvest/facilities.json"
+    ],
+    "date": "2026-12-10"
+   },
+   "ldeq-public-notices": {
+    "status": "searched",
+    "how": "Read scopes/us-la/work/permits/_notices.md for data center and power facilities and followed the notice for Laidley permit 2460-00035-01 (documents 15247722, 15247724, 15308488).",
+    "found": "The Laidley notice carries the proposed permit and the Sierra Club comments.",
+    "read": [
+     "scopes/us-la/work/permits/_notices.md",
+     "https://edms.deq.louisiana.gov/app/doc/view?doc=15247724"
+    ],
+    "date": "2026-12-10"
+   },
+   "ldeq-permit-status": {
+    "status": "searched",
+    "how": "Checked the latest permit and application documents of each site for a final decision.",
+    "found": "Laidley -00 final July 2025; Hut 8 -00 final December 2025; Franklin Farms and Waterford Units 5 and 6 final; the Amazon, Cameron, Plaquemines and RDIV applications are pending.",
+    "read": [
+     "https://edms.deq.louisiana.gov/edmsv2/documentSearch/filter"
+    ],
+    "date": "2026-12-10"
+   },
+   "data-centers": {
+    "status": "searched",
+    "how": "Read batches/us-la/briefs/_data_centers.md and scopes/us-la/work/permits/_data_centers.json, then re-read each site from its permit documents. Web searches for Meta Hyperion, Hut 8 River Bend, Amazon Benton, Venture Global's campuses, Crusoe Ponchatoula and ExxonMobil NextEra.",
+    "found": "Ten site entries became adds (nine new plants, since the two Hut 8 files are one project), one is below threshold, two have no generators, one is not a data center, one found nothing, and four are already in GEM.",
+    "read": [
+     "batches/us-la/briefs/_data_centers.md",
+     "scopes/us-la/work/permits/_data_centers.json"
+    ],
+    "date": "2026-12-10"
+   }
+  },
+  "queues": {},
+  "ids_followup": {},
+  "data_centers": {
+   "crusoe-industries-llc-cr-ponchatoula": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "LDEQ holds one document for agency interest 252944, a stormwater no-exposure certificate of November 4, 2026 (document 15436190, 1 page), which names no generators. A web search for Crusoe, Ponchatoula and PON 1 found nothing, and Crusoe's gas turbine projects found are in Texas. No air permit application exists yet.",
+    "checked": "2026-12-10"
+   },
+   "hut-8-dc-llc-river-bend-st-francisville": {
+    "decision": "add",
+    "record_id": "us-la:new:hut-8-river-bend-data-center-power-station",
+    "plant_id": "",
+    "note": "The LDEQ file for agency interest 253058 holds only a wastewater treatment application of November 2026 (documents 15437629, 15446170). The same project's air permit is under agency interest 246311 (Jacobs for Hut 8), which names 26 diesel generators of 3,000 kW, 78 MW. Added as one plant.",
+    "checked": "2026-12-10"
+   },
+   "jacobs-project-managemen-st-francisville": {
+    "decision": "add",
+    "record_id": "us-la:new:hut-8-river-bend-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 3160-00021-00 (document 15039083, issued December 23, 2025) allowed twelve 3,000 kW diesel emergency generators. The application of October 23, 2026 (document 15414935) changes it to 26 generators of 3,000 kW, 78 MW. I read the inventory and the application text by OCR.",
+    "checked": "2026-12-10"
+   },
+   "enchanted-rock-llc-pauli-baton-rouge": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The application (document 15347464, pages 2 to 4 of the OCR text) says 3 identical natural gas rich-burn engines of 670 horsepower, 450 kW each, 1,350 kWe in all, at 5959 South Sherwood Forest Boulevard. Summed nameplate 1.35 MW. The permit is a state permit, minor source, and the engines are not emergency engines.",
+    "checked": "2026-12-10"
+   },
+   "amazon-benton": {
+    "decision": "add",
+    "record_id": "us-la:new:amazon-benton-data-center-power-station",
+    "plant_id": "",
+    "note": "Application received November 25, 2026 (document 15444007, Table 1 on page 4): 156 + 6 + 1 + 1 = 164 diesel generators, 434.75 MW. The harvest said no generators because it read only the cover letters.",
+    "checked": "2026-12-10"
+   },
+   "amazon-shreveport": {
+    "decision": "add",
+    "record_id": "us-la:new:amazon-shreveport-stateline-data-center-power-station",
+    "plant_id": "",
+    "note": "Application received October 13, 2026 (document 15418357, Table 1 on page 4): 156 + 2 + 6 + 1 + 1 = 166 diesel generators, 436.4 MW. The harvest matched this site to a request form only.",
+    "checked": "2026-12-10"
+   },
+   "cameron-generation-llc-c-cameron": {
+    "decision": "add",
+    "record_id": "us-la:new:venture-global-cameron-campus-data-center-no-1-power-station",
+    "plant_id": "",
+    "note": "Initial Title V and PSD application of October 15, 2026 (document 15395109, section 1): five gas combustion turbines and two steam turbines, 720 MW, a power island for a data center on the Calcasieu ship channel. Not a backup fleet.",
+    "checked": "2026-12-10"
+   },
+   "cameron-generation-llc-c-cameron-2": {
+    "decision": "add",
+    "record_id": "us-la:new:venture-global-cameron-campus-data-center-no-2-power-station",
+    "plant_id": "",
+    "note": "Initial Title V and PSD application of October 15, 2026 (document 15394113, section 1.2.1): three power islands of 720 MW, fifteen combustion turbines and six steam turbines, 2,160 MW.",
+    "checked": "2026-12-10"
+   },
+   "plaquemines-generation-l-point-celeste": {
+    "decision": "add",
+    "record_id": "us-la:new:venture-global-plaquemines-campus-data-center-no-1-power-station",
+    "plant_id": "",
+    "note": "Initial Title V application of October 30, 2026 (document 15429117, section 1.1): four power islands, twenty combustion turbines and eight steam turbines, 2,880 MW. An earlier application of January 2024 was withdrawn on November 5, 2024 (document 14581350).",
+    "checked": "2026-12-10"
+   },
+   "halliburton-energy-servi-lafayette": {
+    "decision": "not_data_center",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The permit renewal (document 15208641, 60 pages by OCR) is for a Halliburton oilfield service facility on East Gloria Switch Road; section 'Stationary diesel-fired engines' says none at the facility. The name matched on the word 'switch', not a data center.",
+    "checked": "2026-12-10"
+   },
+   "laidley-data-center-rayville": {
+    "decision": "add",
+    "record_id": "us-la:new:meta-richland-parish-data-center-power-station",
+    "plant_id": "",
+    "note": "Final permit 2460-00035-00 issued July 23, 2025 (document 14862865, pages 3 and 8 to 10): 24 diesel generators of 3 MW and 7 of 500 kW, 75.5 MW, plus a fire pump. This is Meta's Hyperion data center. The proposed change 2460-00035-01 (document 15247724) keeps 31 generators at 75.0 MW and adds 44 gas boilers. The Entergy plants serving it are separate and already in GEM.",
+    "checked": "2026-12-10"
+   },
+   "richland-parish-data-cen-rayville": {
+    "decision": "no_generators",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Permit 2460-00038-00 (document 15146397, page 3) is for U.S. Engineering Construction LLC, which will use sixteen skid-mounted boilers, 28 and 99 million BTU an hour, burning natural gas or propane to commission equipment at the Richland Parish Data Center site on Jaggers Lane. No generators or engines.",
+    "checked": "2026-12-10"
+   },
+   "delhi-town-of-delhi-rich-rayville": {
+    "decision": "no_generators",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The LDEQ file for agency interest 245197 is a temporary wastewater treatment plant for the town of Delhi serving the data center. It lists no generators.",
+    "checked": "2026-12-10"
+   },
+   "rdiv-renewables-resource-rayville": {
+    "decision": "add",
+    "record_id": "us-la:new:rdiv-west-richland-data-center-power-station",
+    "plant_id": "",
+    "note": "Title V application of September 2026 (document 15371277, equipment list on page 39 and the description on OCR page 69): 1,368 natural gas generator engines of 773.103 horsepower, 1,057,605 horsepower in all, until grid power arrives. Capacity blank because only horsepower is given. This is a different site from GEM's Richland Parish power station.",
+    "checked": "2026-12-10"
+   },
+   "exxon-mobil-corp-50-next-exxonmobil-next": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001043010",
+    "note": "No LDEQ facility or permit exists for the ExxonMobil and NextEra plant (agency interest lists searched for NextEra and ExxonMobil Low Carbon show only well sites). A question asks whether the Louisiana location is right.",
+    "checked": "2026-12-10"
+   },
+   "entergy-louisiana-llc-10-pointe-coupee-p": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083552",
+    "note": "The Title V initial application of April 7, 2026 (agency interest 250611, document 15179153) describes three identical 1x1 combined cycle units, each a Mitsubishi M501JAC at 750 MWe, with an emergency generator for each. Three units agree with GEM; the per-unit MW and the turbine maker differ from GEM's 613.8 MW and 'not found'. A question is filed. Backup Power no is right.",
+    "checked": "2026-12-10"
+   },
+   "entergy-louisiana-llc-10-holly-ridge": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001042995",
+    "note": "Title V permit 2460-00034-V0 issued December 23, 2025 (agency interest 245286, document 15039089): two combined cycle units, each a Mitsubishi M501JAC, 1,500 MW, with two standby generators and two diesel fire pumps. Two units agree with GEM; the permit says 1,500 MW against GEM's 1,560. A question is filed.",
+    "checked": "2026-12-10"
+   },
+   "entergy-louisiana-llc-10-killona": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000401920",
+    "note": "Title V initial permit 2520-00190-V0 for Waterford Advanced Power Station Units 5 and 6, issued October 2, 2026 (agency interest 248424, document 15380019): two 750 MW Mitsubishi MS501JAC combustion turbines in combined cycle, 1,500 MW. GEM has units 5 and 6 at 750 MW each, Mitsubishi M501JAC. They agree. Backup Power no is right.",
+    "checked": "2026-12-10"
+   }
+  },
+  "irp_plans": {},
+  "dedup": {
+   "us-la:new:meta-richland-parish-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM's Richland Parish power station (L100001083551) is Entergy's combined cycle plants about 3 miles away; the data center's diesel fleet is not in it."
+   },
+   "us-la:new:hut-8-river-bend-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant in West Feliciana Parish except the St Francisville Mill power station, a paper mill."
+   },
+   "us-la:new:amazon-benton-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant in Bossier Parish; Benton is the SWEPCO plant proposed nearby, a separate add."
+   },
+   "us-la:new:amazon-shreveport-stateline-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM's Arsenal Hill, J Lamar Stall and Lieberman are utility plants elsewhere in Caddo and Bossier; none sits on Stateline Road."
+   },
+   "us-la:new:rdiv-west-richland-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM's Richland Parish and Franklin Farms power stations are Entergy plants at other sites; no other add in Richland Parish uses engines."
+   },
+   "us-la:new:venture-global-cameron-campus-data-center-no-1-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM's CP2 LNG Terminal power station is the LNG terminal's own power island; the data center power islands are separate and the earlier data center application was withdrawn."
+   },
+   "us-la:new:venture-global-cameron-campus-data-center-no-2-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Separate from Cameron Campus Data Center No. 1 and from the CP2 LNG Terminal power station."
+   },
+   "us-la:new:venture-global-plaquemines-campus-data-center-no-1-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM's Plaquemines LNG Terminal power station is the terminal's own generation; the data center is a separate application."
+   },
+   "us-la:new:benton-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM's SWEPCO 2024 IRP power stations 4 to 6 may overlap; the merge should check."
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://edms.deq.louisiana.gov/app/doc/view?doc=14862865",
+   "used_for": [
+    "verification"
+   ],
+   "outcome": "failed",
+   "note": "url_verifier result in the log"
+  },
+  {
+   "url": "https://www.sierraclub.org/sites/default/files/2026-07/sierra-club-comments-on-laidley-draft-air-permit-final.pdf",
+   "used_for": [
+    "verification"
+   ],
+   "outcome": "failed",
+   "note": "url_verifier result in the log"
+  },
+  {
+   "url": "https://lailluminator.com/2026/08/04/meta-data-center-pollution-permit-doesnt-account-for-all-its-emissions-sierra-club-says/",
+   "used_for": [
+    "verification"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier result in the log"
+  },
+  {
+   "url": "https://www.sierraclub.org/press-releases/2026/07/sierra-club-urges-rejection-meta-s-attempt-use-minor-source-loophole",
+   "used_for": [
+    "verification"
+   ],
+   "outcome": "failed",
+   "note": "url_verifier result in the log"
+  },
+  {
+   "url": "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers/",
+   "used_for": [
+    "verification"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier result in the log"
+  },
+  {
+   "url": "https://www.axios.com/local/new-orleans/2026/10/07/data-center-louisiana-hut-8-anthropic",
+   "used_for": [
+    "verification"
+   ],
+   "outcome": "failed",
+   "note": "url_verifier result in the log"
+  },
+  {
+   "url": "https://www.constructiondive.com/news/jacobs-louisiana-data-center-hut8/808553/",
+   "used_for": [
+    "verification"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier result in the log"
+  },
+  {
+   "url": "https://www.hut8.com/data-centers/river-bend",
+   "used_for": [
+    "verification"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier result in the log"
+  },
+  {
+   "url": "https://rbnenergy.com/daily-posts/analyst-insight/q3-2026-earnings-calls-venture-global-plans-power-islands-monkey-island",
+   "used_for": [
+    "verification"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier result in the log"
+  },
+  {
+   "url": "https://www.wafb.com/2026/10/05/first-look-west-felicianas-data-center/",
+   "used_for": [
+    "verification"
+   ],
+   "outcome": "failed",
+   "note": "url_verifier result in the log"
+  },
+  {
+   "url": "https://www.entergy.com/news/hut-8-selects-entergy-southeast-louisiana-for-10-billion-artificial-intelligence-data-center",
+   "used_for": [
+    "verification"
+   ],
+   "outcome": "failed",
+   "note": "url_verifier result in the log"
+  },
+  {
+   "url": "https://www.opportunitylouisiana.gov/news/hut-8-selects-southeast-louisiana-as-site-of-10-billion-artificial-intelligence-data-center",
+   "used_for": [
+    "verification"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier result in the log"
+  },
+  {
+   "url": "https://www.swepco.com/business/b2b/energy-rfps/benton-rfp",
+   "used_for": [
+    "verification"
+   ],
+   "outcome": "failed",
+   "note": "url_verifier result in the log"
+  },
+  {
+   "url": "https://www.swepco.com/lib/docs/business/b2b/rfp/swepco/benton/Benton_Unit_1_CCGT_Natural_Gas_Project-Natural_Gas_Infrastructure_Firm_Transportation_Final_RFP_06-15-2026.pdf",
+   "used_for": [
+    "verification"
+   ],
+   "outcome": "failed",
+   "note": "url_verifier result in the log"
+  },
+  {
+   "url": "https://www.aep.com/news/stories/view/11946/",
+   "used_for": [
+    "verification"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier result in the log"
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/nextera-teams-up-with-exxonmobil-to-develop-12gw-natural-gas-plant-to-power-us-data-center-sector/",
+   "used_for": [
+    "verification"
+   ],
+   "outcome": "verified",
+   "note": "url_verifier result in the log"
+  }
+ ]
+}

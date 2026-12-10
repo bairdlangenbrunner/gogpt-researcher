@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "plant_id": "L100000402056",
+  "plant_name": "LEPA Unit No. 1 power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:22:52-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402064",
+   "unit_name": "LEPA",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026), file https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 58478 Lieberman Energy and Power Authority LEPA Unit No. 1, generators LEPA1 and LEPA2, both status OP, operating year 2016, nameplate 57.0 and 17.1 MW. No planned retirement month or year is listed. This confirms the current status, so it is a re-check with a newer source."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The unit is still listed as operating with no planned retirement and no change of owner in the EIA table for October 2026. I did not find a document that states Backup Power for this unit. The EIA table has no backup power field, so the value stays no with no new source."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 58478 on the Operating sheet."
+  }
+ ]
+}

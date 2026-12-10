@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "plant_id": "L100000402440",
+  "plant_name": "ExxonMobil Baton Rouge Turbine Generator power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:24:21-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403868",
+   "unit_name": "CTG1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1990,
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The table gives the operating month and year as May 1990."
+      }
+     ],
+     "note": "Status re-checked and unchanged.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 10690, generator CTG1, Natural Gas Fired Combustion Turbine, status (OP) Operating, nameplate 85.3 MW, operating May 1990.\n- No planned retirement year or month is filled in. The plant is not on the Retired sheet.\n\nOwner and retirement news:\n- I found no announcement of a retirement, mothballing or owner change in the search I ran."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.power-eng.com/gas/ethosenergy-takes-control-of-exxonmobil-cogeneration-plant/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-eng.com/gas/ethosenergy-takes-control-of-exxonmobil-cogeneration-plant/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power stays no.\n\nWhere to look:\n- Open the Power Engineering article from July 2019 at https://www.power-eng.com/gas/ethosenergy-takes-control-of-exxonmobil-cogeneration-plant/ . The headline and text call this ExxonMobil's cogeneration plant, which runs gas turbines and steam turbines to make power and steam for the Baton Rouge site.\n\nWhat this means:\n- The article describes routine power and steam supply, not a standby plant. It does not use the words backup power, so it only implies the value. EIA also lists the unit in the Industrial CHP sector.\n- The same table shows a nameplate of 85.3 MW. GEM has 85.0 MW. The difference is rounding, so I left capacity alone."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire",
+    "Operator(s)",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "CTG1 is still operating in the October 2026 EIA table. No retirement or owner change was found. The Power Engineering article names EthosEnergy as the operator under a contract from 2019, but I did not report it because the brief did not ask for operators."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.power-eng.com/gas/ethosenergy-takes-control-of-exxonmobil-cogeneration-plant/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  }
+ ]
+}

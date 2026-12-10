@@ -1,0 +1,104 @@
+{
+ "meta": {
+  "plant_id": "L100000402415",
+  "plant_name": "Lake Charles power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:24:21-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402106",
+   "unit_name": "PB01",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2020,
+       "period": "March",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The table gives the operating month and year as March 2020. The Entergy newsroom release already cited by GEM reports commercial operation."
+      }
+     ],
+     "note": "Status re-checked and unchanged.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 60927, generators 1A, 1B and 1C (unit code PB01), Natural Gas Fired Combined Cycle, status (OP) Operating, nameplate 250.0, 250.0 and 500.0 MW, operating March 2020.\n- No planned retirement year or month is filled in. The plant is not on the Retired sheet.\n\nOwner and retirement news:\n- I found no announcement of a retirement, mothballing or owner change in the search I ran."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.entergynewsroom.com/news/lake-charles-power-station-achieves-commercial-operation/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.entergynewsroom.com/news/lake-charles-power-station-achieves-commercial-operation/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power stays no.\n\nWhere to look:\n- Open the Entergy release at https://www.entergynewsroom.com/news/lake-charles-power-station-achieves-commercial-operation/ . The CEO is quoted: 'It's a huge win for our customers.' The release also says the plant 'supports system reliability'.\n\nWhat this means:\n- The plant is a utility combined cycle plant that serves Entergy Louisiana customers. The release does not say the words backup power, so it implies the value. The Louisiana Department of Environmental Quality permit at https://edms.deq.louisiana.gov/app/doc/view?doc=14600587 lists a small emergency diesel generator for critical systems only, which is separate from this unit.\n- The three EIA generators add to 1000.0 MW, which matches GEM."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire",
+    "Operator(s)",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "PB01 is still operating in the October 2026 EIA table. The Midcontinent queue request S1050 is a different, withdrawn project."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.entergynewsroom.com/news/lake-charles-power-station-achieves-commercial-operation/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+   "used_for": [
+    "S1050 withdrawn, Jefferson Davis County, 165 MW, no fuel shown, withdrawn July 2024"
+   ],
+   "outcome": "verified",
+   "note": ""
+  }
+ ]
+}

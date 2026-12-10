@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "plant_id": "L100001023597",
+  "plant_name": "Bayou power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:26:25-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001028223",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "cancelled",
+     "refs": [
+      "https://earthjustice.org/press/2025/proposal-for-floating-methane-gas-power-plant-defeated-in-louisiana",
+      "https://www.powermag.com/entergy-ends-plan-for-floating-methane-gas-power-plant-in-louisiana/",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://earthjustice.org/press/2025/proposal-for-floating-methane-gas-power-plant-defeated-in-louisiana",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.powermag.com/entergy-ends-plan-for-floating-methane-gas-power-plant-in-louisiana/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Cancelled is already the value in GEM and the sources agree.\n\nStatus:\n- Open the Earthjustice press release from November 2025 at https://earthjustice.org/press/2025/proposal-for-floating-methane-gas-power-plant-defeated-in-louisiana. It says the proposal for the floating gas power plant near Leeville was defeated and that Entergy will look at transmission alternatives.\n- Open the Power magazine article at https://www.powermag.com/entergy-ends-plan-for-floating-methane-gas-power-plant-in-louisiana/. Its headline says Entergy ends its plan for the floating gas plant.\n- Open the EIA-860M file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Canceled or Postponed. Plant 67541, generators RICE1 to RICE6, 18.8 MW each, are listed there.\n\nSo the project is not proposed any more, and the EIP and Sierra Club entries that show it as proposed are out of date.",
+     "milestones": [
+      {
+       "status": "cancelled",
+       "year": 2025,
+       "period": "November",
+       "sources": [
+        "https://earthjustice.org/press/2025/proposal-for-floating-methane-gas-power-plant-defeated-in-louisiana",
+        "https://www.powermag.com/entergy-ends-plan-for-floating-methane-gas-power-plant-in-louisiana/"
+       ],
+       "note": "Earthjustice announced in November 2025 that Entergy ended the plan"
+      }
+     ]
+    },
+    "Cancellation year": {
+     "value": "2025",
+     "refs": [
+      "https://earthjustice.org/press/2025/proposal-for-floating-methane-gas-power-plant-defeated-in-louisiana",
+      "https://www.powermag.com/entergy-ends-plan-for-floating-methane-gas-power-plant-in-louisiana/"
+     ],
+     "verifications": [
+      {
+       "url": "https://earthjustice.org/press/2025/proposal-for-floating-methane-gas-power-plant-defeated-in-louisiana",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.powermag.com/entergy-ends-plan-for-floating-methane-gas-power-plant-in-louisiana/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Cancellation year 2025. The Earthjustice press release at https://earthjustice.org/press/2025/proposal-for-floating-methane-gas-power-plant-defeated-in-louisiana is dated November 2025 and says the plan was defeated. The Power magazine article at https://www.powermag.com/entergy-ends-plan-for-floating-methane-gas-power-plant-in-louisiana/ reports the same."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Status confirmed cancelled by two independent publishers and the EIA table. Backup Power: I did not find a document that states whether this unit is backup power. The EIA table and the owner's news release do not address it. The value stays as it is."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "location": {
+  "method": "dataset",
+  "location_route": "The EIA-860M file for October 2026 places the plant at 29.21398, -90.21925, which is 274 m from GEM's point, so no change is made.",
+  "moved_m": 274,
+  "control_points": [],
+  "fit_m": null,
+  "image": "",
+  "needs_review": false,
+  "review_note": ""
+ },
+ "source_log": [
+  {
+   "url": "https://earthjustice.org/press/2025/proposal-for-floating-methane-gas-power-plant-defeated-in-louisiana",
+   "used_for": [
+    "Status",
+    "Cancellation year"
+   ],
+   "outcome": "verified",
+   "note": "Press release November 2025."
+  },
+  {
+   "url": "https://www.powermag.com/entergy-ends-plan-for-floating-methane-gas-power-plant-in-louisiana/",
+   "used_for": [
+    "Status",
+    "Cancellation year"
+   ],
+   "outcome": "verified",
+   "note": "Trade press article."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Canceled or Postponed sheet, plant 67541."
+  }
+ ]
+}

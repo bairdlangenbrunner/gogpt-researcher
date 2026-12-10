@@ -1,0 +1,259 @@
+[
+ {
+  "id": "ldeq-edms-ai",
+  "role": "permit_record",
+  "name": "LDEQ Electronic Document Management System, agency interest (AI) search by facility name",
+  "url": "https://edms.deq.louisiana.gov/edmsv2/aiSearch/filter",
+  "what": "The complete air permit record system. Posting JSON to aiSearch/filter with the facility name in quotes returns every agency interest number, parish and address; documentSearch/filter lists every permit, application, engineering review and notice for an AI number. scopes/us-la/harvest_permits.py searches every GEM plant by name this way and writes scopes/us-la/work/permits/<plant>.md and batches/us-la/harvest/facilities.json. Anonymous, no sign in.",
+  "proof": {
+   "kind": "json",
+   "expect": "Franklin Farms",
+   "method": "POST",
+   "json": {
+    "filter": {
+     "keywordSearchType": "Name",
+     "keyword": "\"Franklin Farms\"",
+     "fuzzyMatch": false,
+     "exactMatch": false
+    },
+    "rows": 5,
+    "start": 0
+   }
+  }
+ },
+ {
+  "id": "ldeq-edms-docs",
+  "role": "permit_record",
+  "name": "LDEQ EDMS document search and document viewer",
+  "url": "https://edms.deq.louisiana.gov/edmsv2/documentSearch/filter",
+  "what": "documentSearch/filter takes an AI number and returns the documents with dates, types and page counts. The viewer https://edms.deq.louisiana.gov/app/doc/view?doc=<id> is an anonymous, citable address. The harvester reads a scan by downloading its page images from the viewer and reading them with tesseract, and saves the text under scopes/us-la/work/permits/docs/<id>.txt. The harvester scopes/us-la/harvest_permits.py searches by name for every GEM plant and every lead, then lists their documents here.",
+  "proof": {
+   "kind": "json",
+   "expect": "documentDate",
+   "method": "POST",
+   "json": {
+    "filter": {
+     "numberOfRecordsPerPage": 25,
+     "skip": 0,
+     "totalCount": 0,
+     "filters": [],
+     "aiInformation": "248165",
+     "documentIds": [],
+     "documentDateRange": {},
+     "descriptionMode": "Exact",
+     "descriptionFuzzy": false,
+     "entryDateRange": {},
+     "batchNames": [],
+     "documentClass": "",
+     "submittalIds": [],
+     "schemeId": 0,
+     "schemeName": "",
+     "keywords": [],
+     "contentSearchMode": "Exact",
+     "keywordValues": [],
+     "udlKeywordFilter": []
+    },
+    "refinerFilter": {
+     "documentDates": [],
+     "functions": [],
+     "medias": [],
+     "documentTypes": [
+      "Permits"
+     ],
+     "documentSubtypes": [],
+     "ais": [],
+     "activities": [],
+     "classifications": [],
+     "pwsids": []
+    },
+    "start": 0,
+    "rows": 5,
+    "sort": "documentDate",
+    "asc": false,
+    "highlight": false
+   }
+  },
+  "human_wall": "The Download Document button for a whole PDF asks for a Google reCAPTCHA check. A person who needs the original PDF opens the viewer address, passes the check and saves it. The page images the harvester reads carry the same text."
+ },
+ {
+  "id": "ldeq-air-issued",
+  "role": "permit_record",
+  "name": "LDEQ Air Permits Issued by calendar quarter (Excel lists of every air permit decision)",
+  "url": "https://www.deq.louisiana.gov/page/permits-issued-by-calendar-quarter",
+  "what": "One workbook per quarter with AI number, name, parish, permit type, permit number, activity number and the date of the final decision. The harvester reads every quarter from 2024 on and lists each facility whose name suggests power, a data center or an engine fleet in work/permits/_issued_power.md. It names permits that never went to public notice. The harvester scopes/us-la/harvest_permits.py reads every quarter and checks it by name for every GEM plant and every lead.",
+  "proof": {
+   "kind": "html",
+   "expect": "Permits Issued"
+  }
+ },
+ {
+  "id": "ldeq-public-notices",
+  "role": "permit_notices",
+  "name": "LDEQ public notices (air, water and waste permit notices with attached applications)",
+  "url": "https://www.deq.louisiana.gov/public-notices",
+  "what": "A table of every notice with company, AI number, activity, permit number, media, dates and links to the notice and the application in EDMS. Read by harvest_permits.py for every Air Quality row. It lists only permits that went to public notice.",
+  "proof": {
+   "kind": "html",
+   "expect": "Attachments"
+  }
+ },
+ {
+  "id": "ldeq-permit-status",
+  "role": "permit_record",
+  "name": "LDEQ Check Permit Status (applications received and in review)",
+  "url": "https://internet.deq.louisiana.gov/portal/ONLINESERVICES/CHECK-PERMIT-STATUS",
+  "what": "Shows the status of an application by AI number or permit number, so a project that has applied but not yet gone to notice can be seen. The page is an ASP.NET form that loads rows through script calls. Applications for every GEM plant and every lead are looked up by name in EDMS (scopes/us-la/harvest_permits.py), which holds the same applications under the AI number.",
+  "proof": {
+   "kind": "html",
+   "expect": "Permit"
+  },
+  "human_wall": "Not scripted. A person opens the page, types the AI number of a lead (found in EDMS) and reads the status. The same applications also appear in EDMS under the AI number."
+ },
+ {
+  "id": "lpsc-valence",
+  "name": "Louisiana Public Service Commission docket portal (Valence): dockets, filings, orders and bulletins",
+  "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/DocketDetails?docketId=33041",
+  "what": "Use batches/us-la/harvest/psc_dockets.json and .md from scopes/us-la/harvest_psc.py. It posts the docket, document and order searches for every utility and project term since 2024, reads each docket page, lists the filings and reads the newest application and orders in full. Every file is an anonymous PDF at ViewFile?fileId=. The searches are form posts (sort must not be empty); the proof opens one docket page.",
+  "proof": {
+   "kind": "html",
+   "expect": "U-38125"
+  }
+ },
+ {
+  "id": "lpsc-pdf",
+  "name": "LPSC filed document PDFs",
+  "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=wRqOIg83mOg%3D",
+  "what": "Every filing is an anonymous PDF at ViewFile?fileId=<id>. Read each in full and cite the address. Large presentations run over 50 MB; the harvester skips files over 25 MB and lists them for a person to open.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "nola-council-utility",
+  "name": "New Orleans City Council utility dockets (Entergy New Orleans certification, IRP and power station dockets)",
+  "url": "https://council.nola.gov/committees/utility-cable-telecommunications-and-technology/",
+  "what": "The council, not the state commission, regulates Entergy New Orleans. Read by harvest_psc.py: every UD- docket page, its description and its PDFs (UD-21-02 certification, UD-23-01 IRP, UD-16-02 New Orleans Power Station).",
+  "proof": {
+   "kind": "html",
+   "expect": "UD-"
+  }
+ },
+ {
+  "id": "queues-miso",
+  "name": "MISO generator interconnection queue (Entergy Louisiana, Cleco and the cooperatives are in MISO South)",
+  "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+  "what": "Use batches/us-la/harvest/queues.json from pull_queues.py --state LA (anonymous JSON, 405 Louisiana rows on 2026-12-10). Answer every live gas, oil or fuel-blank request at 50 MW or of unknown size under queues.",
+  "proof": {
+   "kind": "json",
+   "expect": "projectNumber",
+   "sample": "https://www.misoenergy.org/api/giqueue/getprojects"
+  }
+ },
+ {
+  "id": "queues-spp",
+  "name": "SPP generator interconnection active queue (SWEPCO and part of northwest Louisiana)",
+  "url": "https://opsportal.spp.org/Studies/GIActive",
+  "what": "pull_queues.py --state LA reads the open CSV and answers the Louisiana rows (12 rows, 4 gas or oil on 2026-12-10) under queues as market SPP.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "irp-plans",
+  "name": "Resource plans: Entergy Louisiana, Entergy New Orleans, Cleco, SWEPCO, the cooperatives and Lafayette Utilities System",
+  "url": "scopes/us-la/irp_plans.json",
+  "what": "See scopes/us-la/irp_plans.json. Plans are downloaded and indexed by scripts/irp_plans.py; the Entergy Louisiana page is https://www.entergylouisiana.com/irp.",
+  "proof": {
+   "kind": "html",
+   "expect": "Integrated Resource",
+   "sample": "https://www.entergylouisiana.com/irp"
+  }
+ },
+ {
+  "id": "itep-board",
+  "role": "local_records",
+  "name": "Louisiana Board of Commerce and Industry agendas and minutes (Industrial Tax Exemption Program applications)",
+  "url": "https://www.opportunitylouisiana.gov/boards-reports-and-rules/louisiana-board-of-commerce-and-industry",
+  "what": "Agendas list each ITEP application with company, parish and investment, often months before a permit. Read by harvest_local.py (body ci-board-itep). The agendas are opened for every lead and every in-development plant.",
+  "proof": {
+   "kind": "html",
+   "expect": "Commerce and Industry"
+  }
+ },
+ {
+  "id": "local-ascension",
+  "role": "local_records",
+  "name": "Ascension Parish Council agendas and minutes (CivicClerk)",
+  "url": "https://ascensionparishla.api.civicclerk.com/v1/Events?$top=5",
+  "what": "Read by harvest_local.py through the CivicClerk events API (Ascension holds the Geismar and Donaldsonville plants). The council records are opened for every lead and every in-development plant in the parish.",
+  "proof": {
+   "kind": "json",
+   "expect": "value"
+  }
+ },
+ {
+  "id": "local-ebr",
+  "role": "local_records",
+  "name": "East Baton Rouge Parish Metro Council and Planning Commission (CivicPlus Agenda Center)",
+  "url": "https://www.brla.gov/AgendaCenter",
+  "what": "Agendas, packets and minutes, read by harvest_local.py (body ebr-metro). The records are opened for every lead and every in-development plant in the parish.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "local-index-parishes",
+  "role": "local_records",
+  "name": "Parish councils and police juries with agenda indexes: Plaquemines, St. James, Jefferson, Lafayette, Cameron, Bossier, St. Charles, Terrebonne, Caddo, New Orleans council",
+  "url": "https://www.plaqueminesparish.gov/AgendaCenter",
+  "what": "Each body's agenda index is crawled by harvest_local.py and every agenda, packet and minutes file is read and searched for plants, leads and generator terms. The records are opened for every lead and every in-development plant in each of these parishes.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "local-calcasieu",
+  "role": "local_records",
+  "name": "Calcasieu Parish Police Jury agendas and minutes (Lake Charles area LNG and industrial plants)",
+  "url": "https://www.calcasieu.gov/AgendaCenter",
+  "what": "The police jury site answers no connection to the fetch ladder from this machine. The records are to be opened for every lead and every in-development plant in the parish, but only a person can do it from here.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "The Calcasieu Parish site gives no answer from this machine by any route tried (see access_attempts.jsonl). A person opens calcasieu.gov in a browser, reads the police jury agendas since 2024 and searches them for LNG, power plant, generator and data center."
+ },
+ {
+  "id": "local-richland",
+  "role": "local_records",
+  "name": "Richland Parish Police Jury (Meta Hyperion data center and Entergy combined cycle units)",
+  "url": "https://www.richlandparish.org/",
+  "what": "The domain is parked and no working police jury site was found. The records are to be opened for every lead and every in-development plant in the parish, but only a person can do it from here.",
+  "proof": {
+   "kind": "html",
+   "expect": "Richland Parish Police Jury"
+  },
+  "human_wall": "No working Richland Parish site was found. A person asks the Richland Parish Police Jury clerk or reads the Richland Parish Journal for the zoning and servitude actions for the Hyperion campus and the Entergy plants."
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA-860M monthly generator inventory",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "Read by match_ids.py; planned units in Louisiana are cross-checked against GEM.",
+  "proof": {
+   "kind": "html",
+   "expect": "860"
+  }
+ },
+ {
+  "id": "data-centers",
+  "name": "Data center sites: scopes/us-la/work/permits/_data_centers.md from data_center_fleets.py",
+  "url": "scopes/us-la/work/permits/_data_centers.md",
+  "what": "Built from the permit harvest, not a web source. Every site at or above the threshold is answered under data_centers.",
+  "proof": {
+   "kind": "html",
+   "sample": "https://www.deq.louisiana.gov/public-notices"
+  }
+ }
+]

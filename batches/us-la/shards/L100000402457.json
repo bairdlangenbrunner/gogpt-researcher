@@ -1,0 +1,107 @@
+{
+ "meta": {
+  "plant_id": "L100000402457",
+  "plant_name": "Geismar cogeneration power station",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:21:28-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403900",
+   "unit_name": "GTG",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating, lists Plant 56787, generator GTG, status OP, nameplate 83.9 MW, operating year 2000, planned retirement June 2030. This re-confirms operating and the 2030 planned retirement, so nothing changes."
+    },
+    "Planned retire": {
+     "value": "2030",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same EIA-860M row (Plant 56787, generator GTG, status OP, nameplate 83.9 MW, operating year 2000, planned retirement June 2030) shows a planned retirement in June 2030, so the plan still holds. I found no newer notice of an earlier or later date."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power for this unit.\n\n- The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating, lists Plant 56787, generator GTG, status OP, nameplate 83.9 MW, operating year 2000, planned retirement June 2030. It is listed as a regular generating unit of the plant, not as a standby or emergency unit.\n- No document in the table or elsewhere says the unit is a backup unit, so the current value no stays.\n- The table does not use the words backup power, so this is implied, not stated."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating per EIA. No retirement notice, mothballing or owner change found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403900",
+   "concern_type": "CHP",
+   "question": "Is the Geismar unit combined heat and power, not no?",
+   "finding": "The EIA-860M table for October 2026 lists the plant's sector as Industrial CHP. A trade report from the plant's construction, at https://www.chemicalonline.com/doc/air-liquides-150-million-geismar-project-near-0001, calls the Air Liquide Geismar complex's plant a cogeneration plant and mentions steam. GEM shows CHP no.",
+   "recommendation": "Change CHP to yes for the Geismar unit, with the trade report as the CHP source.",
+   "note": "EIA table: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 56787, column Sector. The trade report loads and contains the words cogeneration and steam. I also searched for an Air Liquide page and found a 2000s company page for the same complex that also calls it a cogeneration plant.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.chemicalonline.com/doc/air-liquides-150-million-geismar-project-near-0001"
+   ],
+   "proposed_value": {
+    "CHP": "yes"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Planned retire",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Plant 56787 read from file."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "meta": {
+  "plant_id": "L100000407372",
+  "plant_name": "Washington Parish energy center",
+  "state": "Louisiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:26:25-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409544",
+   "unit_name": "CTG01",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M file for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating. Plant 55486, generator CTG01, status OP, nameplate 199.8 MW, operating November 2020, no planned retirement. The unit is still operating."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating and no retirement, mothballing or owner change found. Backup Power: I did not find a document that states whether this unit is backup power. The EIA table and the owner's news release do not address it. The value stays as it is."
+  },
+  {
+   "gem_unit_id": "G100000409543",
+   "unit_name": "CTG02",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M file for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating. Plant 55486, generator CTG02, status OP, nameplate 199.8 MW, operating November 2020, no planned retirement. The unit is still operating."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating and no retirement, mothballing or owner change found. Backup Power: I did not find a document that states whether this unit is backup power. The EIA table and the owner's news release do not address it. The value stays as it is."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000409544",
+   "concern_type": "existence",
+   "question": "Should the three cancelled Calpine units at Washington Parish Energy Center be added?",
+   "finding": "The EIA-860M file for October 2026, sheet Canceled or Postponed, lists plant 55486 with CTG1 at 200 MW, CTG2 at 200 MW and ST1 at 255 MW, a combined cycle design. The built plant is two simple cycle turbines, CTG01 and CTG02, at 199.8 MW each.",
+   "recommendation": "Leave as is and do not add units for the cancelled rows. They are the earlier combined cycle plan for the same site, and GEM already holds the two turbines that were built.",
+   "note": "Source: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Canceled or Postponed, rows for plant 55486. The Entergy news release at https://www.entergy.com/news/entergy-louisiana-acquires-washington-parish-energy-center says the plant is a peaking plant of two combustion turbines. The Sierra Club list was used only as a lead and is not cited. The scope-wide leads in the brief (Meta Hyperion, Franklin Farms, Pointe Coupee, plan cycles, queue requests, LNG projects) and the Cleco sale check are handled in the scope-wide review, not at this plant, which is not a Cleco plant.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.entergy.com/news/entergy-louisiana-acquires-washington-parish-energy-center"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating and Canceled or Postponed sheets for plant 55486."
+  },
+  {
+   "url": "https://www.entergy.com/news/entergy-louisiana-acquires-washington-parish-energy-center",
+   "used_for": [
+    "context"
+   ],
+   "outcome": "verified",
+   "note": "Entergy news release on buying the plant, peaking plant of two turbines."
+  }
+ ]
+}
