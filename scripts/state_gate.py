@@ -598,6 +598,17 @@ def gate_headers(lanes, header):
     under "Fuel Data Source Data Source", and every new-unit record keyed a
     link under "Unit name Data Source", a column that does not exist."""
     out, hset = [], set(header)
+    # Every lane, entity and qa included: a refs list instead of a mapping
+    # passed every gate and crashed the build (Idaho entity records, 2026-12-09).
+    for lane, rid, rec in iter_records(lanes):
+        refs = rec.get("refs")
+        if refs is None:
+            continue
+        if not isinstance(refs, dict):
+            out.append((rid, f"refs is a {type(refs).__name__}, not a mapping of key to links; "
+                             f"put evidence with no Data Source box under {EVIDENCE_KEY!r}"))
+        elif any(not isinstance(v, list) for v in refs.values()):
+            out.append((rid, "every refs value must be a list of links"))
     for lane, rid, rec in iter_records(lanes, VALUE_LANES):
         for r in [rec] + list(rec.get("units") or []):
             for col in r.get("fields") or {}:

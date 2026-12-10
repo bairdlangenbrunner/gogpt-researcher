@@ -161,7 +161,7 @@ from build_review_package import (_split_urls, additive_value, inline_value,  # 
                                   ref_col_for, validated_tier, value_cols_for)
 from geo import distance_m, fmt5, parse_coord, pin_link, pin_point, valid_point  # noqa: E402
 from paths import gogpt_scoped_csv  # noqa: E402
-from schema_constants import (ADDITIVE_TEXT_COLUMNS, EVIDENCE_KEY, INLINE_SOURCE_COLUMNS,  # noqa: E402
+from schema_constants import (ADDITIVE_TEXT_COLUMNS, EVIDENCE_KEY, IDENTITY_COLUMNS, INLINE_SOURCE_COLUMNS,  # noqa: E402
                               LOCATION_METHODS, RESEARCH_FIELDS, is_data_source_column,
                               milestone_label)
 from review_app.checklist import (  # noqa: E402
@@ -283,6 +283,10 @@ def values_equal(field: str, gem, research) -> bool:
         return norm_fuel(gem) == norm_fuel(research)
     if field == "Turbine/Engine Technology":
         return norm_tech(gem) == norm_tech(research)
+    if field in IDENTITY_COLUMNS:
+        # A name fix that only removes a double space or changes case is a real
+        # edit (the validation report asks for it); Alaska, 2026-12-09, lost one.
+        return str(gem).strip() == str(research).strip()
     return ws(gem).lower() == ws(research).lower()
 
 
