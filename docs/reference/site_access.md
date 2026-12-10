@@ -132,6 +132,35 @@ Add a row whenever a host needs more than plain curl, and copy anything country 
 | United States | sec.gov | Not a bot wall. Needs a declared name and email in the user agent, which `fetch.py` sends. | 2026-10-02 |
 | United States | conedison.gcs-web.com, spglobal.com | Akamai "Access Denied". The Chrome fingerprint passes. | 2026-10-02 |
 | United States (Wyoming) | openair.wyo.gov | Open Air, the Air Quality Division permit record, is an Oracle page set that answers only inside a session that has accepted its disclaimer; a plain request for a permit file under `/filestore/` is sent to the disclaimer page. `scopes/us-wy/harvest_permits.py` opens the session (GET `/disclaimer.jsf`, POST the agree button) and harvests permits. `fetch.py` reads a filestore address through the same session (note `openair_session`), so the filestore address is the one to cite and `url_verifier.py` passes on it. Files stream at about 100 KB/s, so a large permit takes a few minutes. | 2026-12-01 |
+| United States (Georgia) | air.gaepd.org | EPD's air permit search. A plain request works; search by facility name, and the Permit box matches the industry code prefix. `scopes/us-ga/harvest_permits.py`. | 2026-12-10 |
+| United States (Georgia) | epd.georgia.gov | Weekly air permit notices are PDFs at `/document/document/pa<MMYY>-<n>[a|b]/download`. The host answers 429 when asked quickly; walk slowly and retry. | 2026-12-10 |
+| United States (Georgia) | psc.ga.gov, services.psc.ga.gov | The commission's FACTS system. A plain request works; the filing list JSON needs `sortColumn=Filed&pageNumber=1`. `scopes/us-ga/harvest_psc.py`. | 2026-12-10 |
+| United States (Georgia) | ecorp.sos.ga.gov | Secretary of State business search. Needs the Chrome fingerprint; the search is a form post, no captcha. `scopes/us-ga/sos_lookup.py`. | 2026-12-10 |
+| United States | www.oasis.oati.com | OATI OASIS (Georgia Transmission, TVA and other utility queues). A framed application with no public queue file; needs certificate checks relaxed. A person exports the queue in a browser. | 2026-12-10 |
+| United States | cdxoarapps.epa.gov | EPA's RBLC moved here from `cfpub.epa.gov/rblc`, which now gives 404. The new page is a script dashboard with no data address found yet. | 2026-12-10 |
+| United States (North Carolina) | edocs.deq.nc.gov | DEQ's Laserfiche permit records. Get a session cookie, then post JSON to `SearchService.aspx/GetSearchListing`; PDFs come from `ElectronicFile.aspx` with plain requests. `scopes/us-nc/harvest_permits.py`. | 2026-12-10 |
+| United States (North Carolina) | files.nc.gov | The air permit workbooks (active and pending) open with plain curl. | 2026-12-10 |
+| United States (North Carolina) | starw1.ncuc.gov | Utilities Commission dockets behind Cloudflare. fetch.py earns the clearance cookie in Chrome and `scopes/us-nc/nc_lib.py` replays it with the Chrome fingerprint. The docket number search is a prefix match ("E-2 Sub 1349"). | 2026-12-10 |
+| United States | *.api.civicclerk.com | CivicClerk meeting portals have an open JSON API: 15 events per call, page with `$skip`. North Carolina tenants: rowancountync, davieconc, brunswickconc, caldwellconc, cumberlandconc, lenoirnc. | 2026-12-10 |
+| United States | webapi.legistar.com | Legistar's API refuses plain curl; the fetch ladder works. Gaston and Wake answer; fayettevillenc and gastonia are refused. | 2026-12-10 |
+| United States (North Carolina) | laserfiche.personcountync.gov | Person County's Laserfiche WebLink folder listing opens. | 2026-12-10 |
+| United States (North Carolina) | Duke Energy OASIS | Returns a 455-byte stub with an unverified certificate. The Berkeley Lab Queued Up workbook carries Duke's North Carolina requests as a lead list; the queue itself needs a free guest registration and an export by a person. | 2026-12-10 |
+| United States (Missouri) | efis.psc.mo.gov | The commission's EFIS case system. Needs the Chrome clearance cookie, then plain requests (POST `/Case`). `scopes/us-mo/harvest_psc.py`. | 2026-12-10 |
+| United States (Missouri) | dnr.mo.gov | Air permit lists and PDFs open with a plain request; PDFs sit under `/sites/dnr/files/vfc/`. | 2026-12-10 |
+| United States | webapi.legistar.com (client names) | Send a browser User-Agent and the exact client name (kansascity, leessummit, jacksonco); a wrong client name returns 403, which looks like a block but is not. | 2026-12-10 |
+| United States (Tennessee) | dataviewers.tdec.tn.gov | TDEC's air permit viewer: an Oracle APEX app behind an AWS firewall. Plain requests get an empty 202; after about 40 quick calls it answers a captcha (405). A Chrome-earned cookie replayed with the Chrome fingerprint works; pace calls (2.5 seconds or slower). The search is POST `wwv_flow.ajax` with `p_widget_action=QUICK_FILTER`, and the filter sticks to the session, so send a RESET between searches. `scopes/us-tn/tdec_lib.py`. | 2026-12-10 |
+| United States | tva.com | TVA's pages, environmental reviews and board materials. The Chrome fingerprint passes. Shared readers in `scopes/us-tn/tva_lib.py` for Alabama, Mississippi and Kentucky. | 2026-12-10 |
+| United States | webapi.legistar.com (format) | The API returns XML unless the call sends `Accept: application/json`. | 2026-12-10 |
+| United States (Colorado) | oitco.hylandcloud.com | CDPHE air permit records (Hyland). A direct POST to query 298 works with no browser. The service stops at 5,000 rows, so list by month and split full windows down to one day; February 2023 holds bulk-loaded days that cannot be listed. `scopes/us-co/harvest_permits.py`. | 2026-12-10 |
+| United States (Colorado) | www.dora.state.co.us | PUC E-Filings. Plain curl works, but give pages over 3 MB at least 300 seconds. The date list misses some older dockets; ask for application numbers one at a time. | 2026-12-10 |
+| United States (Colorado) | cdphe.colorado.gov, drive.google.com/embeddedfolderview | The permit public notice page and its embedded Google Drive folders open with plain curl. The in-progress permits Tableau dashboard loads empty; a person exports its table in a browser. | 2026-12-10 |
+| United States (Colorado) | www.weld.gov, www.larimer.gov, www.fortcollins.gov, www.c3gov.com | Refuse plain requests; the Chrome fingerprint passes. | 2026-12-10 |
+| United States (Nebraska) | ecmp.nebraska.gov | The state air permit record (Hyland OnBase public access), an open JSON API by direct POST, the same system as Oklahoma and Nevada. It replaced `deq-iis.ne.gov`, which times out on every route and has no Wayback copy. `scopes/us-ne/harvest_permits.py`. | 2026-12-10 |
+| United States (Nebraska) | powerreview.nebraska.gov | Power Review Board. Plain requests work, but the live pages list only recent applications; older documents come from the Wayback copy of the document folder. | 2026-12-10 |
+| United States (Nebraska) | www.nppd.com, docs.nppd.com, dwee.nebraska.gov | Plain requests work. | 2026-12-10 |
+| United States (Nebraska) | www.les.com, www.fremontne.gov, www.papillion.org | Refuse plain requests; the Chrome fingerprint passes. | 2026-12-10 |
+| United States (Nebraska) | grand-island.com | A client challenge that only the full Chrome load passes. The council packets are also on the city's Granicus archive, which opens plainly. | 2026-12-10 |
+| United States (Nebraska) | omaha.legistar.com, lincoln.legistar.com | The calendar page returns a 58-byte stub and the web API answered Access Denied, even from Chrome. Not yet tried with the exact client name and a browser User-Agent (the Missouri fix). | 2026-12-10 |
 | Global | power-technology.com, nsenergybusiness.com, offshore-technology.com | Bare 403. The Chrome fingerprint passes. | 2026-10-02 |
 
 ## Kansas air permits (KDHE Bureau of Air)
@@ -218,6 +247,45 @@ What this covers: permits and applications that went on public notice. A permit 
 - Washoe County air quality moved to nnph.org (Northern Nevada Public Health); its permit files sit behind Accela. Clark County minor-source permit files are by records request only.
 - lyon-county.org answers only without a browser User-Agent (`no_ua_retry`); cityofhenderson.com and cityofnorthlasvegas.com need TLS impersonation (`cf_impersonate`). The Legistar tenants are `clark` and `washoe-nv`.
 - NV Energy's own interconnection queue is on OASIS and not scripted; the Berkeley Lab queue file is the cross-check.
+
+## Texas (probed 2026-12-10)
+
+- TCEQ (tceq.texas.gov and its www2, www14, www15 and records hosts): in a declared cyber incident on 2026-12-10, so pages 404 or time out and the homepage is a temporary page. Read the Wayback copy of the pending permit lists, and the Central Registry open data on data.texas.gov for RNs and permit numbers. Recheck before concluding anything about a TCEQ record.
+- PUC Interchange, the Comptroller Chapter 313 and JETI lists, and data.texas.gov open with plain curl.
+
+## Pennsylvania (probed 2026-12-10)
+
+- DEP eFACTS (www.ahs.dep.pa.gov) is ASP.NET with an incomplete certificate chain. A name search works, a date range search does not, and the pager needs a Referer header.
+- DEP's open folder of issued air permit PDFs is at `files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/`. Brackets in file names must be percent-encoded. The folder is not complete (Homer City's operating permit is missing), so eFACTS stays the main record.
+- Allegheny County pages and PDFs need the browser-fingerprint route. Its Regulated Entities Portal shows a sign-in page.
+- The PUC document search takes a `ufprt` token and a POST. Its docket search is unusable.
+- The Legistar web API answers 403, so the county calendar pages are read instead.
+- The Lancaster County agenda center rate-limits and timed out for several minutes after repeated requests.
+
+## Ohio (probed 2026-12-10)
+
+- Ohio EPA eDocument's real host is `h14221.hylandcloudgov.com/PublicPortal`; `edocpub.epa.ohio.gov` gives a captcha. The public notice search at `ebiz.epa.ohio.gov/Notices` needs an OHID sign-in, so the draft-for-comment rows in eDocument stand in for it.
+- The PUCO and Power Siting Board docket system (`dis.puc.state.oh.us`) answers scripts with a 245-byte "Request Rejected" page that `fetch.py` takes for a success. The harvester passes with a real Chrome cookie; the Power Siting Board's own case pages are a second copy. Filing PDFs sit behind a reCAPTCHA that only the harvester's Chrome passes.
+- PJM's queue XML sometimes arrives cut short when PJM is busy; rerun `pull_queues.py` if it errors.
+
+## Louisiana (probed 2026-12-10)
+
+- LDEQ EDMS has an open JSON API at `/edmsv2/aiSearch/filter` and `/edmsv2/documentSearch/filter`; quote the facility keyword. Page images come through `ImageProvider.ashx` and are read with tesseract, because the whole-PDF download needs a reCAPTCHA check.
+- The Public Service Commission portal takes anonymous form posts only with a non-empty `sort` value.
+- St. Charles Parish is on Legistar: `webapi.legistar.com/v1/stcharlesgov`.
+- Calcasieu Parish Police Jury did not connect by any route on 2026-12-10, and Richland Parish Police Jury's domain is parked; a person reads or asks for their agendas.
+- Entergy Louisiana's site answers 403 to plain curl; the browser-fingerprint route and a Chrome render both work.
+
+### Indiana (probed 2026-12-10)
+
+- The Indiana Department of Environmental Management (IDEM) Virtual File Cabinet content server answers `IsJson=1` with `SearchQueryFormat=UNIVERSAL`. A query stops at 10,000 hits, so read it in monthly windows. The CAATS permit search page renders empty even in Chrome; the file cabinet holds the same permits.
+- The Indiana Utility Regulatory Commission portal checks its reCAPTCHA only in the browser, so its companion service needs no token. A search needs both date ends and returns 10 rows a page, and the filings list is slow (about 9 seconds a page). Wabash Valley Power is filed as "Association".
+- The Secretary of State business search (`bsd.sos.in.gov`) returns 403 to curl and to Chrome through `fetch.py`. A person looks up project companies in a browser.
+- The Marion County meetings site on Municode returns 403 to curl and 500 to `fetch.py`. Indianapolis, South Bend and Fort Wayne do not use Legistar.
+
+### Ohio (more, 2026-12-10)
+
+- Ohio EPA eDocument's real host is `h14221.hylandcloudgov.com/PublicPortal`; `edocpub.epa.ohio.gov` shows a captcha. `ebiz.epa.ohio.gov/Notices` needs an OHID sign-in, so a person reads it.
 
 ## Archive tips
 

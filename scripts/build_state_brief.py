@@ -1011,6 +1011,8 @@ def load_harvest(folder):
     for d in psc.get("dockets") or []:
         # Wyoming's docket system lists the number, company and date per company row
         comp = (d.get("companies") or [{}])[0]
+        if not isinstance(comp, dict):  # North Carolina lists company names as plain strings
+            comp = {"company": comp}
         d.setdefault("docket", comp.get("docket_number") or d.get("record") or "number not shown")
         d.setdefault("utility", d.get("company_list") or comp.get("company"))
         d.setdefault("filed", comp.get("filed"))
@@ -1125,6 +1127,63 @@ def load_existing_links(path, scope):
     return out
 
 
+# Permit, docket and queue numbers a past researcher left in Notes (Baird 2026-12-09, after the
+# Dan, Amalia and Baird check-in: a number in Notes marks the place the last researcher found
+# the plant's documents, so the agent looks it up in the issuing system before a general search).
+_NUM_KEYWORD = (r"(?:air\s+)?permit|application|registration|docket|case|plan approval|facility id|"
+                r"source id|AFS|AIRS|PTI|PTO|title v|PSD|NSR|certificate|CPCN|project|queue")
+_NUM_RX = re.compile(r"(?i)\b(?P<kw>" + _NUM_KEYWORD + r")s?\b\s*(?:no\.?|nos\.?|number|numbers|#|id|ids|\(?FIN\)?)?"
+                     r"\s*[:#]?\s*(?P<num>(?=[A-Z0-9./-]*\d)[A-Z]{0,6}[0-9][A-Z0-9./-]{2,}|[A-Z]{1,6}[-.]?\d[A-Z0-9./-]{2,})")
+_NUM_FIXED = [re.compile(r"\bRN\s?\d{9}\b"),          # Texas TCEQ regulated entity number
+              re.compile(r"\b\d{2}INR\d{4}\b")]         # ERCOT interconnection request
+_NUM_STRONG_KW = re.compile(r"(?i)registration|permit|docket|case|application|facility id")
+
+
+def notes_numbers(text):
+    """[(number, the words around it)] for each permit, docket, case, registration or queue
+    number in a Notes cell. Links, bare years and small numbers are left out."""
+    text = re.sub(r"https?://\S+", " ", text or "")
+    out = []
+
+    def add(num, s, e):
+        num = num.rstrip(".,/-")
+        if re.fullmatch(r"(19|20)\d{2}", num) or re.fullmatch(r"\d{1,3}(\.\d+)?", num):
+            return
+        if any(num == o[0] for o in out):
+            return
+        out.append((num, re.sub(r"\s+", " ", text[max(0, s - 60):e + 40]).strip()))
+
+    for rx in _NUM_FIXED:
+        for m in rx.finditer(text):
+            add(m.group(0).replace(" ", ""), m.start(), m.end())
+    for m in _NUM_RX.finditer(text):
+        n = m.group("num")
+        if re.fullmatch(r"\d{1,4}", n) and not _NUM_STRONG_KW.search(m.group("kw")):
+            continue
+        add(n, m.start(), m.end())
+    return out
+
+
+def notes_numbers_block(rows):
+    """The brief's section listing the record numbers in the plant's Notes (empty when none)."""
+    found = []
+    for r in rows:
+        for num, ctx in notes_numbers(r.get(H_NOTES)):
+            if num not in {f[0] for f in found}:
+                found.append((num, ctx))
+    if not found:
+        return []
+    L = ["## Record numbers in Notes: search these first", "",
+         "A past researcher left these numbers in Notes. Each one marks where that researcher found "
+         "the plant's documents. Look each one up in the system that issued it (the state air permit "
+         "search, the commission docket, the grid operator queue, the county or city planning portal) "
+         "before a general web search, and read what was filed since the plant's Last Updated date. "
+         "Use them alongside your other searches, not instead of them. Never stage a number as a value.", ""]
+    L += [f"- `{num}`: \"{ctx}\"" for num, ctx in found]
+    L.append("")
+    return L
+
+
 def gone_links_block(rows):
     """The brief's short section on a plant's gone links (empty list when none)."""
     if not rows:
@@ -1199,6 +1258,8 @@ def render_brief(plant_id, rows, header, mode, wl, notes_text, notes_path, scope
             L += ["Nothing was flagged for this plant. Check only that each unit's "
                   "status still holds, for example a cancelled project revived. Report "
                   "a status change only with its source.", ""]
+    if mode == "update":
+        L += notes_numbers_block(rows)
     L += gone_links_block(gone_links)
     L += ["## Fields to report on", "",
           "Report on these fields only, using the exact CSV headers as keys:", ""]

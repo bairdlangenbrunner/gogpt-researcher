@@ -1,0 +1,412 @@
+# Missouri local records, 2026-12-10
+
+Records filed since 2024-01-01. Every file address below is citable as it stands. A record is a lead: open it and cite it there.
+
+## Bodies read
+
+- Jefferson County council and planning and zoning commission (Big Hollow Energy Center at Festus, the county data center page): 4 meetings listed since the start date, 4 files read
+- St. Charles County council and planning and zoning commission (West Alton Energy Center, Sioux): 230 meetings listed since the start date, 134 files read
+- City of St. Joseph council and planning commission (Lake Road, Buchanan County data center leads): 314 meetings listed since the start date, 22 files read
+- Cass County commission and planning board (Dogwood, South Harper, Ralph Green, Peculiar data center leads): 80 meetings listed since the start date, 73 files read
+- Cole County commission (Fairgrounds, Moreau, Jefferson City): 80 meetings listed since the start date, 148 files read
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld): 120 meetings listed since the start date, 173 files read
+- Lee's Summit City Council and planning commission (Cerner and other data centers): 120 meetings listed since the start date, 205 files read
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit): 120 meetings listed since the start date, 235 files read
+- City of Springfield City Council, Planning and Zoning Commission and boards on CivicClerk (City Utilities plants, James River, Twitty, McCartney): 21 meetings listed since the start date, 30 files read
+- Greene County Commission briefing agendas (James River, Twitty, McCartney at Strafford): 2534 meetings listed since the start date, 38 files read
+- Greene County Commission minutes: 238 meetings listed since the start date, 0 files read
+- City of Joplin council agendas (State Line, Empire energy center): 67 meetings listed since the start date, 40 files read
+- Clay County Commission agendas and minutes (Google and other Northland data center leads): 2 meetings listed since the start date, 2 files read
+- St. Louis County Council (Castle Bluff, Meramec site at Oakville): 0 meetings listed since the start date, 0 files read
+- Audrain County Commission (Audrain generating station, Mexico, Vandalia): 0 meetings listed since the start date, 0 files read
+- Nodaway County (White Cloud, Mullin Creek, Nodaway power station at Barnard and Conception Junction): 0 meetings listed since the start date, 0 files read
+- Dunklin County Commission (St. Francis generating station at Kennett): 0 meetings listed since the start date, 0 files read
+- Nodaway County, second host: 0 meetings listed since the start date, 0 files read
+- Platte County (Airworld data center and Northland sites): 8 meetings listed since the start date, 4 files read
+- Boone County Commission and the City of Columbia (Columbia Energy Center, Hawthorn): 7 meetings listed since the start date, 7 files read
+- City of Independence (Blue Valley, Independence Power and Light): 0 meetings listed since the start date, 0 files read
+- Montgomery County (Amazon New Florence data center): 0 meetings listed since the start date, 0 files read
+- Jasper County (State Line, Empire energy center): 1 meetings listed since the start date, 1 files read
+- Buchanan County (Buchanan Bluffs near Frazier): 2 meetings listed since the start date, 2 files read
+- City of Peculiar (data center proposals): 2 meetings listed since the start date, 2 files read
+- City of Festus (Big Hollow): 0 meetings listed since the start date, 0 files read
+
+## Records that name a GEM plant
+
+### Fairgrounds power station (L100000409240)
+
+- City of Springfield City Council, Planning and Zoning Commission and boards on CivicClerk (City Utilities plants, James River, Twitty, McCartney), 2026-11-30, record: City Council Meeting 2026-11-30, https://springfieldmo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12595,plainText=false)
+  - Leads named: panda
+  - "Substitute Council Bill 2026-235 (Lee) A general ordinance amending Chapter 36 of the Springfield City Code, “Land Development Code,” Section 36-11.01, “Definitions,” by adding definitions related to data centers. 6.2."
+  - "Cameron reported staff continued development of a proposed regulatory framework addressing whether and under what conditions data centers could be permitted in Springfield."
+  - "Councilmember Hosmer requested information regarding pending litigation involving a proposed data center development."
+  - "Staff further confirmed the matter involved a potential data center developer asserting an ability to proceed with a development within the City under the existing regulations. 6."
+  - "Council Bill 2026-235 (Lee) A special ordinance amending Chapter 36 of the Springfield City Code, “Land Development Code,” Section 36-11.01, “Definitions,” by adding definitions related to data centers."
+
+### Hawthorn Station (L100000104016)
+
+- Cass County commission and planning board (Dogwood, South Harper, Ralph Green, Peculiar data center leads), 2026-09-02, packet: Board of Zoning Adjustments & Commission Meeting Agenda & Packet 09.02.2026 at 12:00 PM, https://www.casscounty.com/AgendaCenter/ViewFile/Agenda/_09022026-1144
+  - "RESOLUTION NO. 26-84 OF THE CASS COUNTY COMMISSION A RESOLUTION AUTHORIZING SIGNERS ON BANK ACCOUNTS HELD BY THE CASS COUNTY CIRCUIT CLERK BE IT HEREBY RESOLVED AND ORDERED BY THE COUNTY COMMISSION OF CASS COUNTY, MISSOURI, THAT, the following individuals are hereby authorized to act as signers on t"
+- Cass County commission and planning board (Dogwood, South Harper, Ralph Green, Peculiar data center leads), 2026-08-12, packet: Commission Meeting Agenda and Packet - 8.12.2026 at 12:00 p.m., https://www.casscounty.com/AgendaCenter/ViewFile/Agenda/_08122026-1135
+  - "Cass County Treasurer – Resolution No. 26-75 Approving the Cass County Authorized Signers on the Cass County Treasurer’s Certificates of Deposit with Hawthorn Bank Commissioner Fletcher made a motion to approve Resolution No. 26-75."
+- Cass County commission and planning board (Dogwood, South Harper, Ralph Green, Peculiar data center leads), 2026-08-05, packet: Commission Meeting Agenda and Packet - 8.5.2026 at 12:00 p.m., https://www.casscounty.com/AgendaCenter/ViewFile/Agenda/_08052026-1129
+  - "Cass County Treasurer – Resolution No. 26-75 Approving the Cass County Authorized Signers on the Cass County Treasurer’s Certificates of Deposit with Hawthorn Bank 8."
+  - "RESOLUTION NO. 26-75 OF THE CASS COUNTY COMMISSION APPROVING THE CASS COUNTY AUTHORIZED SIGNERS ON THE CASS COUNTY TREASURER’S CERTIFICATES OF DEPOSIT WITH HAWTHORN BANK BE IT HEREBY RESOLVED AND ORDERED BY THE COUNTY COMMISSION OF CASS COUNTY, MISSOURI, THAT, the County Commission hereby approves a"
+  - "Cheslik, and Deputy Treasurer James Langford, to be signers on the Cass County Treasurer’s Certificates of Deposit #846384 and #846420 at Hawthorn Bank."
+- Cole County commission (Fairgrounds, Moreau, Jefferson City), 2026-01-16, minutes: Daily Agenda 01-16-26 (PDF), https://www.colecounty.org/AgendaCenter/ViewFile/Minutes/_01162026-2709
+  - "CALL TO ORDER (4:00 p.m.) The Cole County Commission met with Presiding Commissioner Sam Bushman (Phone), Eastern District Commissioner Jeff Hoelscher, Western District Commissioner Harry Otto, Public Works Director Eric Landwehr, Auditor Jay Moore, Hawthorn Bank Gregg Bexten, Hawthorn Bank Jill Dob"
+- Lee's Summit City Council and planning commission (Cerner and other data centers), 2026-09-22, agenda: City Council - Regular Session 2026-09-22, https://lsmo.legistar1.com/lsmo/meetings/2026/9/4416_A_City_Council_-_Regular_Session_26-09-22_Final_Agenda.pdf
+  - "Hawthorn Equity, LLC., applicant Presenter:"
+  - "Application #PL2026-131 - Preliminary Development Plan - Hawthorn Assisted Living and Memory Care, 800 and 820 SE Battery Drive;"
+  - "Hawthorn Equity, LLC, applicant Presenter:"
+- Lee's Summit City Council and planning commission (Cerner and other data centers), 2026-09-22, minutes: City Council - Regular Session 2026-09-22, https://lsmo.legistar1.com/lsmo/meetings/2026/9/4416_M_City_Council_-_Regular_Session_26-09-22_Meeting_Minutes.pdf
+  - "Council Discussion Included: · Preview of next session o Property Tax Reform o Income Tax Reform o Data Center Regulations o Chamber of Origin · Lobbyist for data centers · Utility company - right-of-ways This Presentation was presented."
+  - "Hawthorn Equity, LLC., applicant Mr."
+  - "Application #PL2026-131 - Preliminary Development Plan - Hawthorn Assisted Living and Memory Care, 800 and 820 SE Battery Drive;"
+  - "Hawthorn Equity, LLC, applicant Mr."
+- Lee's Summit City Council and planning commission (Cerner and other data centers), 2026-08-13, agenda: Planning Commission 2026-08-13, https://lsmo.legistar1.com/lsmo/meetings/2026/8/4500_A_Planning_Commission_26-08-13_Final_Agenda.pdf
+  - "Hawthorn Equity, LLC., applicant Presenter:"
+  - "Hector Soto, Jr., AICP, Senior Planner B. 2026-7785 Appl. #PL2026-131 - PRELIMINARY DEVELOPMENT PLAN - Hawthorn Assisted Living and Memory Care, 800 and 820 SE Battery Dr;"
+  - "Hawthorn Equity, LLC, applicant Presenter:"
+- Lee's Summit City Council and planning commission (Cerner and other data centers), 2026-08-13, minutes: Planning Commission 2026-08-13, https://lsmo.legistar1.com/lsmo/meetings/2026/8/4500_M_Planning_Commission_26-08-13_Meeting_Minutes.pdf
+  - "Hawthorn Equity, LLC., applicant A motion was made by Commissioner Hatcher, seconded by Commissioner Arth, that this application be recommended for approval to the CIty Council - Regular session due back on 9/22/2026."
+  - "Application #PL2026-131 - Preliminary Development Plan - Hawthorn Assisted Living and Memory Care, 800 and 820 SE Battery Drive;"
+  - "Hawthorn Equity, LLC, applicant A motion was made by Commissioner Hatcher, seconded by Commissioner Jana-Ford, that this application be recommended for approval to the CIty Council - Regular session due back on 9/22/2026."
+- City of Springfield City Council, Planning and Zoning Commission and boards on CivicClerk (City Utilities plants, James River, Twitty, McCartney), 2026-11-30, record: City Council Meeting 2026-11-30, https://springfieldmo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12595,plainText=false)
+  - Leads named: panda
+  - "Substitute Council Bill 2026-235 (Lee) A general ordinance amending Chapter 36 of the Springfield City Code, “Land Development Code,” Section 36-11.01, “Definitions,” by adding definitions related to data centers. 6.2."
+  - "Cameron reported staff continued development of a proposed regulatory framework addressing whether and under what conditions data centers could be permitted in Springfield."
+  - "Councilmember Hosmer requested information regarding pending litigation involving a proposed data center development."
+  - "Staff further confirmed the matter involved a potential data center developer asserting an ability to proceed with a development within the City under the existing regulations. 6."
+  - "Council Bill 2026-235 (Lee) A special ordinance amending Chapter 36 of the Springfield City Code, “Land Development Code,” Section 36-11.01, “Definitions,” by adding definitions related to data centers."
+
+### Holden power station (L100000401726)
+
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2025-12-18, record: Council 2025-12-18, https://kansascity.legistar1.com/kansascity/meetings/2025/12/18839_A_Council_25-12-18_Docket_-_City_Council.pdf
+  - "Construction Co., for the Wastewater Backup Generators project; authorizing a maximum expenditure of $16,500,000.00; and recognizing this ordinance as having an accelerated effective date."
+  - "Support Ordinance #251053 251053 CS TO ORG ORD - COM Holden Kraus Keep our buses fully-funded!"
+
+### James River power station (L100000104019)
+
+- City of Springfield City Council, Planning and Zoning Commission and boards on CivicClerk (City Utilities plants, James River, Twitty, McCartney), 2026-11-30, record: City Council Meeting 2026-11-30, https://springfieldmo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12595,plainText=false)
+  - Leads named: panda
+  - "Substitute Council Bill 2026-235 (Lee) A general ordinance amending Chapter 36 of the Springfield City Code, “Land Development Code,” Section 36-11.01, “Definitions,” by adding definitions related to data centers. 6.2."
+  - "Cameron reported staff continued development of a proposed regulatory framework addressing whether and under what conditions data centers could be permitted in Springfield."
+  - "Councilmember Hosmer requested information regarding pending litigation involving a proposed data center development."
+  - "Staff further confirmed the matter involved a potential data center developer asserting an ability to proceed with a development within the City under the existing regulations. 6."
+  - "Council Bill 2026-235 (Lee) A special ordinance amending Chapter 36 of the Springfield City Code, “Land Development Code,” Section 36-11.01, “Definitions,” by adding definitions related to data centers."
+- City of Springfield City Council, Planning and Zoning Commission and boards on CivicClerk (City Utilities plants, James River, Twitty, McCartney), 2026-11-16, record: City Council Meeting 2026-11-16, https://springfieldmo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12558,plainText=false)
+  - Leads named: panda
+  - "Council Bill 2026-235 (Lee) A special ordinance amending Chapter 36 of the Springfield City Code, “Land Development Code,” Section 36-11.01, “Definitions,” by adding definitions related to data centers. 6.6."
+  - "Council Bill 2026-237 (Hosmer) A special ordinance delaying the acceptance and processing of applications relating to the provision of utilities as part of the evaluation, establishment, servicing, or expansion of a data center facility for a period ending on February 24, 2027; and directing the Cit"
+  - "Cameron reviewed the City's ongoing development of policies addressing data centers."
+  - "He explained City Council would consider proposed definitions for data centers and an 1 Page 7 of 502 extension of the temporary administrative delay on related applications later in the meeting."
+  - "Cameron outlined the anticipated schedule for further consideration of data center regulations."
+
+### Lake Road (MO) power station (L100000104021)
+
+- City of St. Joseph council and planning commission (Lake Road, Buchanan County data center leads), 2026-10-12, agenda: City Council Meeting agenda, https://www.stjosephmo.gov/AgendaCenter/ViewFile/Agenda/_10122026-3394
+  - "BILL # 266-26 AN ORDINANCE AUTHORIZING THE EXECUTION OF A REAL ESTATE SALES CONTRACT WITH DELUXE TRUCK STOP REAL ESTATE LLC (“DELUXE”) IN THE AMOUNT OF $300,000.00 WHEREBY THE CITY WILL TRANSFER OWNERSHIP OF THE OLD ANIMAL SHELTER, LOCATED AT 701 SW LOWER LAKE ROAD, TO DELUXE. 20."
+  - "BILL # 270-26 AN ORDINANCE AMENDING THE BUDGET AND APPROVING A CONTRACT WITH GBA, INC., TO PROVIDE THE CITY WITH CERTAIN SERVICES RELATED TO DATA CENTER DEVELOPMENT, INCLUDING RECOMMENDED ZONING REVISIONS AND DEVELOPMENT GUIDELINES, AMONG OTHER THINGS, IN AN AMOUNT NOT TO EXCEED $42,440.00. 23."
+  - "BILL # 271-26 AN ORDINANCE APPROVING A CONTRACT WITH RENEW MISSOURI ADVOCATES TO PROVIDE THE CITY WITH CERTAIN SERVICES RELATED TO DATA CENTER DEVELOPMENT, INCLUDING COMMUNITY OUTREACH AND ZONING LEGAL SERVICES, AMONG OTHER THINGS, IN AN AMOUNT NOT TO EXCEED $10,750.00. 24."
+- City of St. Joseph council and planning commission (Lake Road, Buchanan County data center leads), 2026-09-28, agenda: City Council Meeting agenda, https://www.stjosephmo.gov/AgendaCenter/ViewFile/Agenda/_09282026-3389
+  - "BILL # 266-26 AN ORDINANCE AUTHORIZING THE EXECUTION OF A REAL ESTATE SALES CONTRACT WITH DELUXE TRUCK STOP REAL ESTATE LLC (“DELUXE”) IN THE AMOUNT OF $300,000.00 WHEREBY THE CITY WILL TRANSFER OWNERSHIP OF THE OLD ANIMAL SHELTER, LOCATED AT 701 SW LOWER LAKE ROAD, TO DELUXE. 45."
+  - "BILL # 270-26 AN ORDINANCE AMENDING THE BUDGET AND APPROVING A CONTRACT WITH GBA, INC., TO PROVIDE THE CITY WITH CERTAIN SERVICES RELATED TO DATA CENTER DEVELOPMENT, INCLUDING RECOMMENDED ZONING REVISIONS AND DEVELOPMENT GUIDELINES, AMONG OTHER THINGS, IN AN AMOUNT NOT TO EXCEED $42,440.00. 49."
+  - "BILL # 271-26 AN ORDINANCE APPROVING A CONTRACT WITH RENEW MISSOURI ADVOCATES TO PROVIDE THE CITY WITH CERTAIN SERVICES RELATED TO DATA CENTER DEVELOPMENT, INCLUDING COMMUNITY OUTREACH AND ZONING LEGAL SERVICES, AMONG OTHER THINGS, IN AN AMOUNT NOT TO EXCEED $10,750.00. 50."
+
+### Meramec Power Plant (L100000104022)
+
+- St. Charles County council and planning and zoning commission (West Alton Energy Center, Sioux), 2026-03-18, agenda: PDF, https://www.sccmo.org/AgendaCenter/ViewFile/Agenda/_03182026-2137
+  - Leads named: Meramec
+  - "Meramec Specialty Company – Tom Dixon;"
+
+## Records that name a lead
+
+- St. Charles County council and planning and zoning commission (West Alton Energy Center, Sioux), 2026-10-14, agenda: PDF, https://www.sccmo.org/AgendaCenter/ViewFile/Agenda/_10142026-2232
+  - Leads named: Sioux Power
+  - "AMEREN SIOUX POWER PLANT TOUR FOLLOW UP – MICHAEL HURLBERT NEW BUSINESS ."
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Board of Adjustment, Regular Meeting, December 18, 2026 (Canceled), https://www.joplinmo.org/government/meetings-agendas/agenda-center/board-adjustment-regular-meeting-december-18-2026-0
+  - Leads named: Facebook
+  - "(RsMO 610.020) Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linke"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Print Agenda, https://www.joplinmo.org/government/meetings-agendas/agenda-center/board-adjustment-regular-meeting-december-18-2026-0?print=yes
+  - Leads named: Facebook
+  - "(RsMO 610.020) Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linke"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Planning and Zoning Commission, Regular Meeting December 14, 2026, https://www.joplinmo.org/government/meetings-agendas/agenda-center/planning-zoning-commission-regular-meeting-december-14
+  - Leads named: Facebook
+  - "(RsMO 610.020) Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linke"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Print Agenda, https://www.joplinmo.org/government/meetings-agendas/agenda-center/planning-zoning-commission-regular-meeting-december-14?print=yes
+  - Leads named: Facebook
+  - "(RsMO 610.020) Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linke"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Monday, December 14, 2026, Joplin City Council Work Session - Canceled, https://www.joplinmo.org/government/meetings-agendas/agenda-center/monday-december-14-2026-joplin-city-council-work-session
+  - Leads named: Facebook
+  - "Notice posted December 8, 2026, at 12:25 PM Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinM"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Print Agenda, https://www.joplinmo.org/government/meetings-agendas/agenda-center/monday-december-14-2026-joplin-city-council-work-session?print=yes
+  - Leads named: Facebook
+  - "Notice posted December 8, 2026, at 12:25 PM Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinM"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Amended Building Board of Appeals Friday, December 11, 2026 (Amended), https://www.joplinmo.org/government/meetings-agendas/agenda-center/building-board-appeals-friday-december-11-2026-amended
+  - Leads named: Facebook
+  - "(RsMO 610.020) Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linke"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Print Agenda, https://www.joplinmo.org/government/meetings-agendas/agenda-center/building-board-appeals-friday-december-11-2026-amended?print=yes
+  - Leads named: Facebook
+  - "(RsMO 610.020) Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linke"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Joplin Airport Board Meeting, December 10 2026, https://www.joplinmo.org/government/meetings-agendas/agenda-center/joplin-airport-board-meeting-december-10-2026
+  - Leads named: Facebook
+  - "Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linkedin YouTube © J"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Print Agenda, https://www.joplinmo.org/government/meetings-agendas/agenda-center/joplin-airport-board-meeting-december-10-2026?print=yes
+  - Leads named: Facebook
+  - "Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linkedin YouTube © J"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Joplin Sports Authority, Wednesday December 9 2026, Amended, https://www.joplinmo.org/government/meetings-agendas/agenda-center/joplin-sports-authority-wednesday-december-9-2026-amended
+  - Leads named: Facebook
+  - "Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linkedin YouTube © J"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Print Agenda, https://www.joplinmo.org/government/meetings-agendas/agenda-center/joplin-sports-authority-wednesday-december-9-2026-amended?print=yes
+  - Leads named: Facebook
+  - "Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linkedin YouTube © J"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Monday, December 7, 2026, City Council Meeting, https://www.joplinmo.org/government/meetings-agendas/agenda-center/monday-december-7-2026-city-council-meeting
+  - Leads named: Facebook
+  - "Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linkedin YouTube © J"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Print Agenda, https://www.joplinmo.org/government/meetings-agendas/agenda-center/monday-december-7-2026-city-council-meeting?print=yes
+  - Leads named: Facebook
+  - "Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linkedin YouTube © J"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Monday, December 7, 2026, Joplin City Council Informal Meeting, https://www.joplinmo.org/government/meetings-agendas/agenda-center/monday-december-7-2026-joplin-city-council-informal
+  - Leads named: Facebook
+  - "Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linkedin YouTube © J"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Print Agenda, https://www.joplinmo.org/government/meetings-agendas/agenda-center/monday-december-7-2026-joplin-city-council-informal?print=yes
+  - Leads named: Facebook
+  - "Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linkedin YouTube © J"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Notice of Possible Quorum, https://www.joplinmo.org/government/meetings-agendas/agenda-center/notice-possible-quorum
+  - Leads named: Facebook
+  - "Posted this 7th day of December 2026 at 8:20 AM Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJop"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Print Agenda, https://www.joplinmo.org/government/meetings-agendas/agenda-center/notice-possible-quorum?print=yes
+  - Leads named: Facebook
+  - "Posted this 7th day of December 2026 at 8:20 AM Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJop"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Proposition Action Implementation & Oversight Committee Quarterly Meeting, Dec. 2, 2026, https://www.joplinmo.org/government/meetings-agendas/agenda-center/proposition-action-implementation-oversight-committee
+  - Leads named: Facebook
+  - "(RsMO 610.020) Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linke"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Print Agenda, https://www.joplinmo.org/government/meetings-agendas/agenda-center/proposition-action-implementation-oversight-committee?print=yes
+  - Leads named: Facebook
+  - "(RsMO 610.020) Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linke"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Complete Streets Committee 11/19/26, https://www.joplinmo.org/government/meetings-agendas/agenda-center/complete-streets-committee-111926
+  - Leads named: Facebook
+  - "(RsMO 610.020) Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linke"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Print Agenda, https://www.joplinmo.org/government/meetings-agendas/agenda-center/complete-streets-committee-111926?print=yes
+  - Leads named: Facebook
+  - "(RsMO 610.020) Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linke"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Thursday, November 19 2026, Police and Fire Pension Board Meeting, https://www.joplinmo.org/government/meetings-agendas/agenda-center/thursday-november-19-2026-police-fire-pension-board
+  - Leads named: Facebook
+  - "(RsMO 610.020) Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linke"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Print Agenda, https://www.joplinmo.org/government/meetings-agendas/agenda-center/thursday-november-19-2026-police-fire-pension-board?print=yes
+  - Leads named: Facebook
+  - "(RsMO 610.020) Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linke"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Historic Preservation Commission Meeting 11/17/2026, https://www.joplinmo.org/government/meetings-agendas/agenda-center/historic-preservation-commission-meeting-11172026
+  - Leads named: Facebook
+  - "(RsMO 610.020) Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linke"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Print Agenda, https://www.joplinmo.org/government/meetings-agendas/agenda-center/historic-preservation-commission-meeting-11172026?print=yes
+  - Leads named: Facebook
+  - "(RsMO 610.020) Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJoplinMO Social media Facebook Linke"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: CVB Advisory Board Regular Meeting November 17, 2026, https://www.joplinmo.org/government/meetings-agendas/agenda-center/cvb-advisory-board-regular-meeting-november-17-2026
+  - Leads named: Facebook
+  - "Notice posted at 3:00 p.m. on this 16 th day of November 2026 Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Conta"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Print Agenda, https://www.joplinmo.org/government/meetings-agendas/agenda-center/cvb-advisory-board-regular-meeting-november-17-2026?print=yes
+  - Leads named: Facebook
+  - "Notice posted at 3:00 p.m. on this 16 th day of November 2026 Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Conta"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Board of Adjustment - April 19, 2024, https://www.joplinmo.org/media/file/archive/041924-boa-agenda
+  - Leads named: Facebook
+  - "Archived file 04.19.24 BOA Agenda.pdf File type Agenda Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us V"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Planning & Zoning Commission - April 8, 2024, https://www.joplinmo.org/media/file/archive/4-8-24agenda
+  - Leads named: Facebook
+  - "Archived file 4-8-24Agenda.pdf File type Agenda Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us VisitJop"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: A General Public Meeting - April 3, 2024, https://www.joplinmo.org/media/file/archive/040324-ap-implementation-agenda
+  - Leads named: Facebook
+  - "Archived file 04.03.24 AP Implementation Agenda.pdf File type Agenda Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedule"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: A General Public Meeting - April 2, 2024, https://www.joplinmo.org/media/file/archive/april-2024-agenda
+  - Leads named: Facebook
+  - "Archived file April 2024 Agenda.pdf File type Agenda Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us Vis"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: City Council Informal - April 2, 2024, https://www.joplinmo.org/media/file/archive/april-2-informal-agenda
+  - Leads named: Facebook
+  - "Archived file April 2 Informal Agenda.pdf File type Agenda Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact "
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: A General Public Meeting - March 26, 2024, https://www.joplinmo.org/media/file/archive/032624-capital-improvement-sales-tax-agenda
+  - Leads named: Facebook
+  - "Archived file 03.26.24 Capital Improvement Sales Tax Agenda.pdf File type Agenda Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Tran"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: City Tree Board - March 26, 2024, https://www.joplinmo.org/media/file/archive/march-2024-city-tree-board-agenda
+  - Leads named: Facebook
+  - "Archived file March 2024 CITY TREE BOARD AGENDA.pdf File type Agenda Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedule"
+- City of Joplin council agendas (State Line, Empire energy center), date not shown, agenda: Joplin Area Transportation Study Organization - March 28, 2024, https://www.joplinmo.org/media/file/archive/3-28-24-jatso-agenda
+  - Leads named: Facebook
+  - "Archived file 3-28-24 JATSO Agenda_.pdf File type Agenda Contact information 602 S Main St, Joplin, MO 64801, United States 417-624-0820 [email removed] Provide Feedback Hours of operation Mon to Fri 8:00am to 5:00pm Sat to Sun Closed Quicklinks Careers Service Directory Transit Schedules Contact Us"
+
+## Other power or data center mentions
+
+- St. Charles County council and planning and zoning commission (West Alton Energy Center, Sioux), 2026-12-02, minutes: Commission for Environmental Quality Meeting Documents (PDF), https://www.sccmo.org/AgendaCenter/ViewFile/Minutes/_12022026-2252
+  - "Charles County approved a moratorium on data centers."
+- St. Charles County council and planning and zoning commission (West Alton Energy Center, Sioux), 2026-08-27, minutes: PDF, https://www.sccmo.org/AgendaCenter/ViewFile/Minutes/_08272026-2205
+  - "Weatherization / NECAC Funding • $1.5 million in NECAC funding (from Google), tied to a data center approval in Montgomery County, is available for income-qualified weatherization/home-improvement assistance. • Believed to apply across all counties under the NECAC umbrella, including St."
+- St. Charles County council and planning and zoning commission (West Alton Energy Center, Sioux), 2026-07-13, agenda: PDF, https://www.sccmo.org/AgendaCenter/ViewFile/Agenda/_07132026-2191
+  - "BILL NO. 5504.PDF Bill No. 5505 Establishing a temporary moratorium on large-scale data centers to evaluate their impact on the county Documents:"
+- St. Charles County council and planning and zoning commission (West Alton Energy Center, Sioux), 2026-06-29, agenda: PDF, https://www.sccmo.org/AgendaCenter/ViewFile/Agenda/_06292026-2186
+  - "BILL NO. 5504.PDF Bill No. 5505 Establishing a temporary moratorium on large-scale data centers to evaluate their impact on the county Documents:"
+- St. Charles County council and planning and zoning commission (West Alton Energy Center, Sioux), 2026-04-08, minutes: PDF, https://www.sccmo.org/AgendaCenter/ViewFile/Minutes/_04082026-2152
+  - "He discussed that they are working on a data center project."
+- City of St. Joseph council and planning commission (Lake Road, Buchanan County data center leads), 2026-10-26, agenda: City Council Meeting agenda, https://www.stjosephmo.gov/AgendaCenter/ViewFile/Agenda/_10262026-3407
+  - "BILL # 270-26 AN ORDINANCE AMENDING THE BUDGET AND APPROVING A CONTRACT WITH GBA, INC., TO PROVIDE THE CITY WITH CERTAIN SERVICES RELATED TO DATA CENTER ISSUES, INCLUDING RECOMMENDED ZONING REVISIONS AND DEVELOPMENT GUIDELINES TO PROTECT ST."
+  - "BILL # 271-26 AN ORDINANCE APPROVING A CONTRACT WITH RENEW MISSOURI ADVOCATES TO PROVIDE THE CITY WITH CERTAIN SERVICES RELATED TO DATA CENTER ISSUES, INCLUDING COMMUNITY OUTREACH AND ZONING LEGAL SERVICES TO PROTECT ST."
+- City of St. Joseph council and planning commission (Lake Road, Buchanan County data center leads), 2026-08-17, agenda: City Council Meeting agenda, https://www.stjosephmo.gov/AgendaCenter/ViewFile/Agenda/_08172026-3368
+  - "BILL # 207-26 A RESOLUTION SPONSORED BY COUNCILMEMBER RUSSELL MOORE ESTABLISHING A CITIZENS DATA CENTER ADVISORY COMMITTEE TO PROVIDE FEEDBACK AND RECOMMENDATIONS TO THE PLANNING COMMISSION AND CITY COUNCIL ON DATA CENTER DEVELOPMENT CONSIDERATIONS. * * * * * * * * * * * * End of Consent Agenda * * "
+- City of St. Joseph council and planning commission (Lake Road, Buchanan County data center leads), 2026-07-20, agenda: City Council Meeting agenda, https://www.stjosephmo.gov/AgendaCenter/ViewFile/Agenda/_07202026-3347
+  - "BILL # 184-26 AN EMERGENCY ORDINANCE TEMPORARILY SUSPENDING THE ACCEPTANCE AND PROCESSING OF APPLICATIONS RELATING TO THE DEVELOPMENT, CONSTRUCTION, OR EXPANSION OF DATA CENTER FACILITIES WITHIN CITY LIMITS AND DIRECTING THE CITY MANAGER TO PROVIDE RECOMMENDED ACTIONS TO ADDRESS THE UNIQUE CHARACTER"
+- Cass County commission and planning board (Dogwood, South Harper, Ralph Green, Peculiar data center leads), 2026-11-04, packet: Commission Meeting Agenda & Packet 11.04.2026 at 12:00 PM, https://www.casscounty.com/AgendaCenter/ViewFile/Agenda/_11042026-1171
+  - "(c) "Disaster" means an event that renders any portion of a data center's infrastructure used in connection with the Agreement both inoperable and unrecoverable."
+  - "GUARDIAN RFID COMMAND CLOUD CLOUD SERVER RECOVERY In the event of a Disaster, GUARDIAN RFID will recover the Customer's data (including Inmate Data) and continue to provide GUARDIAN RFID Command Cloud at a recovered or alternate operational data center within the times defined in the table below fol"
+- Cass County commission and planning board (Dogwood, South Harper, Ralph Green, Peculiar data center leads), 2026-09-16, packet: Commission Meeting Agenda & Packet 09.16.2026 at 12:00 PM, https://www.casscounty.com/AgendaCenter/ViewFile/Agenda/_09162026-1150
+  - "Labor to accomplish these updates has been taken into consideration while generating this agreement and will be covered by CSC."
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2026-12-10, record: Council 2026-12-10, https://kansascity.legistar1.com/kansascity/meetings/2026/12/19679_A_Council_26-12-10_Docket_-_City_Council.pdf
+  - "Ambassador Drive from District B3-3 to District M2-3 to allow an existing data center to remain."
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2026-11-12, record: Council 2026-11-12, https://kansascity.legistar1.com/kansascity/meetings/2026/11/19622_A_Council_26-11-12_Docket_-_City_Council.pdf
+  - "Director of City Planning and Development Department Approving a development plan on about 0.23 acres generally located at the northwest corner of 10th Street and Central Avenue in District DC-15, allowing for the creation of a 384-foot structure which will contain ground-floor retail and a data cen"
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2026-11-12, minutes: Council 2026-11-12, https://kansascity.legistar1.com/kansascity/meetings/2026/11/19622_M_Council_26-11-12_Meeting_Minutes.pdf
+  - "Director of City Planning and Development Department Approving a development plan on about 0.23 acres generally located at the northwest corner of 10th Street and Central Avenue in District DC-15, allowing for the creation of a 384-foot structure which will contain ground-floor retail and a data cen"
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2026-11-10, agenda: Neighborhood Planning and Development Committee 2026-11-10, https://kansascity.legistar1.com/kansascity/meetings/2026/11/19620_A_Neighborhood_Planning_and_Development_Committee_26-11-10_Agenda_-_Committees.pdf
+  - "Director of City Planning and Development Department Approving a development plan on about 0.23 acres generally located at the northwest corner of 10th Street and Central Avenue in District DC-15 allowing for the creation of a 384 foot structure which will contain ground floor retail and a data cent"
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2026-10-20, agenda: Neighborhood Planning and Development Committee 2026-10-20, https://kansascity.legistar1.com/kansascity/meetings/2026/10/19549_A_Neighborhood_Planning_and_Development_Committee_26-10-20_Agenda_-_Committees.pdf
+  - "Director of City Planning and Development Department Approving a development plan on about 0.23 acres generally located at the northwest corner of 10th Street and Central Avenue in District DC-15 allowing for the creation of a 384 foot structure which will contain ground floor retail and a data cent"
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2026-09-29, agenda: Neighborhood Planning and Development Committee 2026-09-29, https://kansascity.legistar1.com/kansascity/meetings/2026/9/19516_A_Neighborhood_Planning_and_Development_Committee_26-09-29_Agenda_-_Committees.pdf
+  - "Director of City Planning and Development Department Approving a development plan on about 0.23 acres generally located at the northwest corner of 10th Street and Central Avenue in District DC-15 allowing for the creation of a 384 foot structure which will contain ground floor retail and a data cent"
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2026-09-24, record: Council 2026-09-24, https://kansascity.legistar1.com/kansascity/meetings/2026/9/19483_A_Council_26-09-24_Docket_-_City_Council.pdf
+  - "Director of City Planning and Development Department Approving a development plan on about 0.23 acres generally located at the northwest corner of 10th Street and Central Avenue in District DC-15 allowing for the creation of a 384 foot structure which will contain ground floor retail and a data cent"
+  - "Docket Memo_CD-CPC-2026-00074 Development Plan_CD-CPC-2026-00074_934 Central Data Center_8-3-26 Staff Report_CD-CPC-2026-00074_934 Central Data Center_8-5-26 Staff Presentation CPC_08-05-26_934 Central Data Center Development Plan Dispo CPC_CD-CPC-2026-00074_934 Central Data Center_8-5-26 Letters of"
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2026-09-24, minutes: Council 2026-09-24, https://kansascity.legistar1.com/kansascity/meetings/2026/9/19483_M_Council_26-09-24_Meeting_Minutes.pdf
+  - "Director of City Planning and Development Department Approving a development plan on about 0.23 acres generally located at the northwest corner of 10th Street and Central Avenue in District DC-15 allowing for the creation of a 384 foot structure which will contain ground floor retail and a data cent"
+  - "Docket Memo_CD-CPC-2026-00074 Development Plan_CD-CPC-2026-00074_934 Central Data Center_8-3-26 Staff Report_CD-CPC-2026-00074_934 Central Data Center_8-5-26 Staff Presentation CPC_08-05-26_934 Central Data Center Development Plan Dispo CPC_CD-CPC-2026-00074_934 Central Data Center_8-5-26 Letters of"
+  - "Mayor Quinton Lucas RESOLUTION - Directing the City Manager to align agencies that provide economic development incentives involved in the development and regulation of data centers to ensure uniform adherence to evolving best standards and practices."
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2026-01-29, record: Council 2026-01-29, https://kansascity.legistar1.com/kansascity/meetings/2026/1/18913_A_Council_26-01-29_Docket_-_City_Council.pdf
+  - "Mayor Pro Tem Ryana Parks-Shaw, Councilmember Melissa Patterson Hazley, and Councilmember Nathan Willett RESOLUTION - Directing the City Manager to review Chapters 17 and 78 of the Code of Ordinances, as well as the City’s economic incentive policies, to evaluate the impact of data center infrastruc"
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2026-01-29, minutes: Council 2026-01-29, https://kansascity.legistar1.com/kansascity/meetings/2026/1/18913_M_Council_26-01-29_Meeting_Minutes.pdf
+  - "Mayor Pro Tem Ryana Parks-Shaw, Councilmember Melissa Patterson Hazley, and Councilmember Nathan Willett RESOLUTION - Directing the City Manager to review Chapters 17 and 78 of the Code of Ordinances, as well as the City’s economic incentive policies, to evaluate the impact of data center infrastruc"
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2026-01-27, agenda: Neighborhood Planning and Development Committee 2026-01-27, https://kansascity.legistar1.com/kansascity/meetings/2026/1/18900_A_Neighborhood_Planning_and_Development_Committee_26-01-27_Agenda_-_Committees.pdf
+  - "Mayor Pro Tem Ryana Parks-Shaw and Councilmember Melissa Patterson Hazley RESOLUTION - Directing the City Manager to review Chapters 17 and 78 of the Code of Ordinances, as well as the City’s economic incentive policies, to evaluate the impact of data center infrastructure development on the City’s "
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2026-01-27, minutes: Neighborhood Planning and Development Committee 2026-01-27, https://kansascity.legistar1.com/kansascity/meetings/2026/1/18900_M_Neighborhood_Planning_and_Development_Committee_26-01-27_Meeting_Minutes.pdf
+  - "Mayor Pro Tem Ryana Parks-Shaw, Councilmember Melissa Patterson Hazley, and Councilmember Nathan Willett RESOLUTION - Directing the City Manager to review Chapters 17 and 78 of the Code of Ordinances, as well as the City’s economic incentive policies, to evaluate the impact of data center infrastruc"
+  - "This ordinance approves directing the City Manager to review Chapters 17 and 78 of the Code of Ordinances and the City’s economic incentive policies to evaluate the impacts of data center development on environmental quality, utility infrastructure, and local economic growth."
+  - "The review will assess potential effects on electricity and water systems, associated impacts on ratepayers, and the return on investment generated by incentive-supported data center projects, including job creation."
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2026-01-15, record: Council 2026-01-15, https://kansascity.legistar1.com/kansascity/meetings/2026/1/18891_A_Council_26-01-15_Docket_-_City_Council.pdf
+  - "Mayor Pro Tem Ryana Parks-Shaw and Councilmember Melissa Patterson Hazley RESOLUTION - Directing the City Manager to review Chapters 17 and 78 of the Code of Ordinances, as well as the City’s economic incentive policies, to evaluate the impact of data center infrastructure development on the City’s "
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2026-01-15, minutes: Council 2026-01-15, https://kansascity.legistar1.com/kansascity/meetings/2026/1/18891_M_Council_26-01-15_Meeting_Minutes.pdf
+  - "Mayor Pro Tem Ryana Parks-Shaw, Councilmember Melissa Patterson Hazley, and Councilmember Nathan Willett RESOLUTION - Directing the City Manager to review Chapters 17 and 78 of the Code of Ordinances, as well as the City’s economic incentive policies, to evaluate the impact of data center infrastruc"
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2026-01-13, minutes: Neighborhood Planning and Development Committee 2026-01-13, https://kansascity.legistar1.com/kansascity/meetings/2026/1/18888_M_Neighborhood_Planning_and_Development_Committee_26-01-13_Meeting_Minutes.pdf
+  - "This ordinance approves amendments to Chapter 88 of the Zoning and Development Code, revising use tables and creating new sections to establish standards for Large Format Uses and Data Centers, as well as adding definitions for these uses and Green Roofs."
+  - "Large Format Uses are defined as industrial facilities with a continuous building footprint of 500,000 square feet or more, and Data Centers are defined as buildings dedicated to digital data operations, with those exceeding 500,000 square feet classified as Large Format Uses."
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2026-01-06, agenda: Neighborhood Planning and Development Committee 2026-01-06, https://kansascity.legistar1.com/kansascity/meetings/2026/1/18855_A_Neighborhood_Planning_and_Development_Committee_26-01-06_Agenda_-_Committees.pdf
+  - "Managing Data Center Energy Demand and Residential Customer Impact. 2."
+  - "Responses to Community Inquiries Regarding Data Centers. 3."
+  - "Responses to Community Inquiries Regarding Data Centers. 4."
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2026-01-06, minutes: Neighborhood Planning and Development Committee 2026-01-06, https://kansascity.legistar1.com/kansascity/meetings/2026/1/18855_M_Neighborhood_Planning_and_Development_Committee_26-01-06_Meeting_Minutes.pdf
+  - "Managing Data Center Energy Demand and Residential Customer Impact. 2."
+  - "Responses to Community Inquiries Regarding Data Centers. 3."
+  - "Responses to Community Inquiries Regarding Data Centers. 4."
+- Kansas City City Council and City Plan Commission (Northeast, Hawthorn, Kansas City data centers, Airworld), 2025-12-18, minutes: Council 2025-12-18, https://kansascity.legistar1.com/kansascity/meetings/2025/12/18839_M_Council_25-12-18_Meeting_Minutes.pdf
+  - "Construction Co., for the Wastewater Backup Generators project; authorizing a maximum expenditure of $16,500,000.00; and recognizing this ordinance as having an accelerated effective date."
+- Lee's Summit City Council and planning commission (Cerner and other data centers), 2025-10-23, minutes: Planning Commission 2025-10-23, https://lsmo.legistar1.com/lsmo/meetings/2025/10/4237_M_Planning_Commission_25-10-23_Meeting_Minutes.pdf
+  - "Roundtable Commissioner Trafton asked if The City of Lee's Summit has a data center."
+  - "Deputy Director Aimee Nassif confirmed there is one data center at Summit Technology Campus. 8."
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-12-07, agenda: County Legislature 2026-12-07, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/12/10322_A_County_Legislature_26-12-07_Meeting_Agenda_%28Short%29.pdf
+  - "Perfection) 6166 AN ORDINANCE implementing a 90-day extension to the 180-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Code provi"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-12-07, record: County Legislature 2026-12-07, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/12/10322_M_County_Legislature_26-12-07_JOURNAL.pdf
+  - "(PERFECTED) 6166 A motion was made by Jeanie Lauer, seconded by Jalen Anderson, to adopt Ordinance, implementing a 90-day extension to the 180-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpo"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-11-30, record: County Legislature 2026-11-30, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/11/10317_M_County_Legislature_26-11-30_JOURNAL.pdf
+  - "(Assigned to the Justice & Law Enforcement Committee.) 6166 Implementing a 90-day extension to the 180-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and "
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-11-16, agenda: County Legislature 2026-11-16, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/11/10311_A_County_Legislature_26-11-16_Meeting_Agenda_%28Short%29.pdf
+  - "Meeting ) 22450 A RESOLUTION establishing guiding principles and objectives for the regulation of small to mid-sized data centers, and high-capacity computing facilities (hyper-scale data centers), and battery energy storage systems within Jackson County, Missouri, as a statement of legislative inte"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-11-16, record: County Legislature 2026-11-16, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/11/10311_M_County_Legislature_26-11-16_JOURNAL.pdf
+  - "Consent Agenda. 22450 A RESOLUTION establishing guiding principles and objectives for the regulation of small to mid-sized data centers, and high-capacity computing facilities (hyper-scale data centers), and battery energy storage systems within Jackson County, Missouri, as a statement of legislativ"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-11-09, agenda: County Legislature 2026-11-09, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/11/10305_A_County_Legislature_26-11-09_Meeting_Agenda_%28Short%29.pdf
+  - "(Introduced by Venessa Huskey) 22450 A RESOLUTION establishing guiding principles and objectives for the regulation of small to mid-sized data centers, and high-capacity computing facilities (hyper-scale data centers), and battery energy storage systems within Jackson County, Missouri, as a statemen"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-11-09, record: County Legislature 2026-11-09, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/11/10305_M_County_Legislature_26-11-09_JOURNAL.pdf
+  - "(Assigned to the Justice & Law Enforcement Committee.) 22450 Establishing guiding principles and objectives for the regulation of small to mid-sized data centers, and high-capacity computing facilities (hyper-scale data centers), and battery energy storage systems within Jackson County, Missouri, as"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-06-22, agenda: County Legislature 2026-06-22, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/6/10161_A_County_Legislature_26-06-22_Meeting_Agenda_%28Short%29.pdf
+  - "(PERFECTED) 6074 AN ORDINANCE implementing a 180-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Code provisions related to such ap"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-06-15, agenda: County Legislature 2026-06-15, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/6/10151_A_County_Legislature_26-06-15_Meeting_Agenda_%28Short%29.pdf
+  - "(PERFECTED) 6074 AN ORDINANCE implementing a 180-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Code provisions related to such ap"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-06-15, record: County Legislature 2026-06-15, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/6/10151_M_County_Legislature_26-06-15_JOURNAL.pdf
+  - "(PERFECTED) 6074 AN ORDINANCE implementing a 180-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Code provisions related to such ap"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-06-08, agenda: County Legislature 2026-06-08, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/6/10147_A_County_Legislature_26-06-08_Meeting_Agenda_%28Short%29.pdf
+  - "Manuel Abarca IV 6074 AN ORDINANCE implementing a 180-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Code provisions related to su"
+  - "Perfection) The Land Use Committee will have a public hearing regarding Ordinance #6081 on Monday, June 22, 2026 at 2:15 p.m. in the Kansas City Legislative Assembly Area. 6087 AN ORDINANCE establishing a temporary moratorium on new data center development projects within Jackson County, Missouri, a"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-06-08, record: County Legislature 2026-06-08, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/6/10147_M_County_Legislature_26-06-08_JOURNAL.pdf
+  - "Smith, seconded by Donna Peyton, to perfect Ordinance #6074 implementing a 180-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Code"
+  - "Smith assumed the Chair. 6087 Establishing a temporary moratorium on new data center development projects within Jackson County, Missouri, and establishing requirements for future data center project review with an effective date and severability clause."
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-06-01, agenda: County Legislature 2026-06-01, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/6/10139_A_County_Legislature_26-06-01_Meeting_Agenda_%28Short%29.pdf
+  - "Ordinance #6074 - AN ORDINANCE implementing a 120-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Code provisions related to such a"
+  - "Smith) Ordinance #6087 - AN ORDINANCE establishing a temporary moratorium on new data center development projects within Jackson County, Missouri, and establishing requirements for future data center project review with an effective date and severability clause."
+  - "Perfection) Jackson County Missouri Page 2 Printed on 5/28/2026 County Legislature Meeting Agenda Monday, June 1, 2026 6087 AN ORDINANCE establishing a temporary moratorium on new data center development projects within Jackson County, Missouri, and establishing requirements for future data center p"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-06-01, record: County Legislature 2026-06-01, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/6/10139_M_County_Legislature_26-06-01_JOURNAL.pdf
+  - "Beto Martinez Greg Naumar McKenna Nickens spoke in favor of a moratorium on data centers but not for BESS."
+  - "(Legislature As A Whole - 16th Perfection) 6074 AN ORDINANCE implementing a 120-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Cod"
+  - "Smith (ADOPTED) 6087 AN ORDINANCE establishing a temporary moratorium on new data center development projects within Jackson County, Missouri, and establishing requirements for future data center project review with an effective date and severability clause."
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-05-21, agenda: County Legislature 2026-05-21, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/5/10137_A_County_Legislature_26-05-21_Meeting_Agenda_%28Short%29.pdf
+  - "(Legislature As A Whole - 15th Perfection) 6074 AN ORDINANCE implementing a 120-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Cod"
+  - "Perfection) 6087 AN ORDINANCE establishing a temporary moratorium on new data center development projects within Jackson County, Missouri, and establishing requirements for future data center project review."
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-05-21, record: County Legislature 2026-05-21, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/5/10137_M_County_Legislature_26-05-21_JOURNAL.pdf
+  - "(Legislature As A Whole - 15th Perfection) 6074 AN ORDINANCE implementing a 120-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Cod"
+  - "Perfection) 6087 AN ORDINANCE establishing a temporary moratorium on new data center development projects within Jackson County, Missouri, and establishing requirements for future data center project review."
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-05-18, agenda: County Legislature 2026-05-18, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/5/10134_A_County_Legislature_26-05-18_Meeting_Agenda_%28Short%29.pdf
+  - "(Legislature As A Whole - 14th Perfection) 6074 AN ORDINANCE implementing a 120-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Cod"
+  - "(Introduced by Venessa Huskey) 6087 AN ORDINANCE establishing a temporary moratorium on new data center development projects within Jackson County, Missouri, and establishing requirements for future data center project review."
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-05-18, record: County Legislature 2026-05-18, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/5/10134_M_County_Legislature_26-05-18_JOURNAL.pdf
+  - "(Legislature As A Whole - 14th Perfection) 6074 AN ORDINANCE implementing a 120-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Cod"
+  - "No objection to the consideration of Ordinance #6087 - not on printed agenda. 6087 AN ORDINANCE establishing a temporary moratorium on new data center development projects within Jackson County, Missouri, and establishing requirements for future data center project review."
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-05-11, agenda: County Legislature 2026-05-11, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/5/10131_A_County_Legislature_26-05-11_Meeting_Agenda_%28Short%29.pdf
+  - "(Legislature As A Whole - 13th Perfection) 6074 AN ORDINANCE implementing a 120-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Cod"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-05-11, record: County Legislature 2026-05-11, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/5/10131_M_County_Legislature_26-05-11_JOURNAL.pdf
+  - "Smith, seconded by Jalen Anderson, to discharge to Legislature As A Whole, Ordinance #6074 implementing a 120-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term poli"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-04-29, agenda: County Legislature 2026-04-29, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/4/10130_A_County_Legislature_26-04-29_Meeting_Agenda_%28Short%29.pdf
+  - "(Legislature As A Whole - 12th Perfection) 6074 AN ORDINANCE implementing a 120-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Cod"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-04-29, record: County Legislature 2026-04-29, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/4/10130_M_County_Legislature_26-04-29_JOURNAL.pdf
+  - "(Legislature As A Whole - 12th Perfection) 6074 AN ORDINANCE implementing a 120-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Cod"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-04-27, agenda: County Legislature 2026-04-27, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/4/10125_A_County_Legislature_26-04-27_Meeting_Agenda_%28Short%29.pdf
+  - "(Legislature As A Whole - 11th Perfection) 6074 AN ORDINANCE implementing a 120-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Cod"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-04-27, record: County Legislature 2026-04-27, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/4/10125_M_County_Legislature_26-04-27_JOURNAL.pdf
+  - "(Legislature As A Whole - 11th Perfection) 6074 AN ORDINANCE implementing a 120-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Cod"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-04-20, agenda: County Legislature 2026-04-20, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/4/10122_A_County_Legislature_26-04-20_Meeting_Agenda_%28Short%29.pdf
+  - "(Legislature As A Whole - 10th Perfection) 6074 AN ORDINANCE implementing a 120-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Cod"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-04-20, record: County Legislature 2026-04-20, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/4/10122_M_County_Legislature_26-04-20_JOURNAL.pdf
+  - "(Legislature As A Whole - 10th Perfection) 6074 AN ORDINANCE implementing a 120-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Cod"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-04-13, agenda: County Legislature 2026-04-13, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/4/10114_A_County_Legislature_26-04-13_Meeting_Agenda_%28Short%29.pdf
+  - "Perfection) 6074 AN ORDINANCE implementing a 120-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Code provisions related to such ap"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-04-13, record: County Legislature 2026-04-13, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/4/10114_M_County_Legislature_26-04-13_JOURNAL.pdf
+  - "Consent Agenda. 6074 AN ORDINANCE implementing a 120-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a long-term policy and accompanying County Code provisions related to suc"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-04-06, agenda: County Legislature 2026-04-06, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/4/10102_A_County_Legislature_26-04-06_Meeting_Agenda_%28Short%29.pdf
+  - "Meeting ) 9 CONSENT AGENDA 10 INTRODUCTION OF PROPOSED ORDINANCES AND ASSIGNMENT TO COMMITTEE 6074 AN ORDINANCE implementing a 120-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of develo"
+- Jackson County Legislature (Greenwood, Blue Valley, Independence, Lee's Summit), 2026-04-06, record: County Legislature 2026-04-06, https://jacksonco.legistar1.com/jacksoncounty/meetings/2026/4/10102_M_County_Legislature_26-04-06_JOURNAL.pdf
+  - "Meeting ) 9 CONSENT AGENDA None. 10 INTRODUCTION OF PROPOSED ORDINANCES AND ASSIGNMENT TO COMMITTEE 6074 Implementing a 120-day moratorium on the processing of data center land use applications and Battery Energy Storage System land use applications by Jackson County for the purpose of developing a "
+- City of Springfield City Council, Planning and Zoning Commission and boards on CivicClerk (City Utilities plants, James River, Twitty, McCartney), 2026-12-01, record: Board of Adjustment 2026-12-01, https://springfieldmo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12577,plainText=false)
+  - "MW SPRINGFIELD SIGN Date: 2055 E."
+- City of Springfield City Council, Planning and Zoning Commission and boards on CivicClerk (City Utilities plants, James River, Twitty, McCartney), 2026-11-30, record: City Council Meeting 2026-11-30, https://springfieldmo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12594,plainText=false)
+  - "Substitute Council Bill 2026-235 (Lee) A general ordinance amending Chapter 36 of the Springfield City Code, “Land Development Code,” Section 36-11.01, “Definitions,” by adding definitions related to data centers. 6.2."
+- City of Springfield City Council, Planning and Zoning Commission and boards on CivicClerk (City Utilities plants, James River, Twitty, McCartney), 2026-11-19, record: Planning and Zoning Commission Meeting 2026-11-19, https://springfieldmo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12545,plainText=false)
+  - "Definition of Data Centers Text Amendment Citywide Applicant:"
+  - "Justin Crighton states that this is a request to add specific definitions for data center to the Land Development Code."
+  - "He noted an administrative delay was previously adopted by City Council due to the absence of clear definitions for "data center" in current regulations, hindering classification and the development of regulatory standards."
+  - "Data Center, Accessory Data Center (internal use, <20% gross floor area, <1 megawatt), Micro Data Center (<5 megawatts AND <=10,000 sq ft), Large Load Data Center (>=5 megawatts OR >10,000 sq ft), and Maximum Power Demand."
+  - "Tonya Claiborn, 727 South West Avenue expressed satisfaction with the definitions but noted concern over the "micro" data center category (1-5 megawatts), arguing that even 1 megawatt consumes substantial power Page 7 of 79 (equivalent to 800-1000 households) and necessitates water cooling, raising "
+- City of Springfield City Council, Planning and Zoning Commission and boards on CivicClerk (City Utilities plants, James River, Twitty, McCartney), 2026-11-16, record: City Council Meeting 2026-11-16, https://springfieldmo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12555,plainText=false)
+  - "Council Bill 2026-235 (Lee) A special ordinance amending Chapter 36 of the Springfield City Code, “Land Development Code,” Section 36-11.01, “Definitions,” by adding definitions related to data centers. 6.6."
+  - "Council Bill 2026-237 (Hosmer) A special ordinance delaying the acceptance and processing of applications relating to the provision of utilities as part of the evaluation, establishment, servicing, or expansion of a data center facility for a period ending on February 24, 2027; and directing the Cit"
+- City of Springfield City Council, Planning and Zoning Commission and boards on CivicClerk (City Utilities plants, James River, Twitty, McCartney), 2026-10-26, record: City Council Meeting 2026-10-26, https://springfieldmo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12483,plainText=false)
+  - "Council Bill 2026-235 (Lee) A special ordinance amending Chapter 36 of the Springfield City Code, “Land Development Code,” Section 36-11.01, “Definitions,” by adding definitions related to data centers. 12.3."
+  - "Council Bill 2026-237 (Hosmer) A special ordinance delaying the acceptance and processing of applications relating to the provision of utilities as part of the evaluation, establishment, servicing, or expansion of a data center facility for a period ending on February 24, 2027; and directing the Cit"
+- City of Springfield City Council, Planning and Zoning Commission and boards on CivicClerk (City Utilities plants, James River, Twitty, McCartney), 2026-10-26, record: City Council Meeting 2026-10-26, https://springfieldmo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12484,plainText=false)
+  - "Council Bill 2026-235 (Lee) A special ordinance amending Chapter 36 of the Springfield City Code, “Land Development Code,” Section 36-11.01, “Definitions,” by adding definitions related to data centers. 12.3."
+  - "Council Bill 2026-237 (Hosmer) A special ordinance delaying the acceptance and processing of applications relating to the provision of utilities as part of the evaluation, establishment, servicing, or expansion of a data center facility for a period ending on February 24, 2027; and directing the Cit"
+  - "Cameron reported two items were being prepared in relation to the administrative delay on data centers."
+  - "One would establish a legal definition of a data center, and the other would extend the administrative delay through February 24, 2027."
+  - "Cameron also reported staff were finalizing the data center community input findings."
+- Greene County Commission briefing agendas (James River, Twitty, McCartney at Strafford), date not shown, agenda: Brief Agenda for 08/25/26, https://greenecountymo.gov/files/files.php?id=46614
+  - "EAB Data Center Study, Commission Discussion and Possible Vote:"
+- Greene County Commission briefing agendas (James River, Twitty, McCartney at Strafford), date not shown, agenda: Brief Agenda for 07/23/26, https://greenecountymo.gov/files/files.php?id=46509
+  - "Reconsideration and Amendment of EAB Data Center Study Other:"
+- Greene County Commission briefing agendas (James River, Twitty, McCartney at Strafford), date not shown, agenda: Brief Agenda for 07/07/26, https://greenecountymo.gov/files/files.php?id=46446
+  - "EAB Data Center Study Discussion and Possible Vote:"
+
+## Not read by a script
+
+- Clinton County (Turney Energy Center), Stoddard County (Essex), Pike County (Peno Creek), Johnson County (Holden), Randolph County (Moberly, Thomas Hill): clintoncountymo.com, clintoncountymo.gov and similar spellings gave no connection from this network on 2026-12-10 through the fetch ladder and no Wayback or archive.today copy exists; a web search found no official Clinton County site (the county newspaper posts commission minutes on Issuu). A person asks each county clerk for the commission agendas and minutes that name the plant, and for Clinton County any Turney Energy Center permit hearing records.
+- City of St. Louis Board of Aldermen and the City of Kansas City, Kansas side (Kansas side is scope us-ks): the St. Louis Board of Aldermen posts bills on a site the fetch ladder reads as a page, not a list; the sweep name-searches it for data center and power bills

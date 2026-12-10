@@ -1,0 +1,949 @@
+{
+ "meta": {
+  "task": "mo-datacenters-permits",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-10T13:00:00",
+  "done": true,
+  "urls_attempted": 21,
+  "urls_verified": 21,
+  "searched": [
+   "Read the equipment tables of every Missouri data center permit in the harvest and counted generators myself.",
+   "Searched all 2,131 permit rows for data center names the harvest word list missed and found Edged Kansas City.",
+   "Matched all 133 unmatched facilities to the Energy Information Administration Missouri plant list and GEM.",
+   "Read the Marshall, Fulton peaking and Independence Power Station permits the harvest had not opened.",
+   "Searched the web for Airworld, Project Mica, Nebius, Meta and on-site gas at Missouri data centers.",
+   "Read the local records harvest and tried county and city sites for Clinton, Montgomery, Pike, Stoddard, Johnson, Randolph, Nodaway, St. Louis and Independence."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Airworld Kansas City Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Missouri",
+    "Local area (taluk, county)": "Platte",
+    "City": "Kansas City",
+    "Other Name(s)": "Blitz Data Center; Airworld Data Center",
+    "Latitude": "39.29606",
+    "Longitude": "-94.67600",
+    "Location accuracy": "approximate",
+    "Owner(s)": "RP 11155N Airworld Owner LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+    ],
+    "Owners Data Source": [
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+    ],
+    "links": [
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf",
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2026/04/main/airworld-blitz-data-center-kansas-city-2026-03-061.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Division of Air Quality construction permit issued October 29, 2025 for RP 11155N. Airworld Owner LLC at 11155 N. Airworld Drive, Kansas City. The project description says 'sixteen (16) 3,000 kW Gen-Alliance diesel emergency generators' and Table 1 lists EP-01 to EP-16 at 3 MW (new) and EG-01 to EG-12 as existing generators of 1,250 kW (A2 to A7) and 2,000 kW (B1 to B6)."
+    },
+    {
+     "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/04/main/airworld-blitz-data-center-kansas-city-2026-03-061.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Division of Air Quality letter of April 15, 2026 to Blitz Data Center. It says the engineering and construction work on the Blitz Data Center is ending and rented portable engines of 3 MW blocks are allowed as nonroad engines for under 12 months. Those rented engines are not counted."
+    }
+   ],
+   "tier": "high",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "construction",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2026/04/main/airworld-blitz-data-center-kansas-city-2026-03-061.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the permit, the April 2026 letter and a Platte County newspaper story; none gives a date the new generators start."
+   },
+   "researcher_notes": "A Division of Air Quality permit of October 29, 2025 covers the Airworld data center at 11155 N. Airworld Drive, Kansas City. The permit says the site already had 12 emergency generators (EG-01 to EG-12, Table 1: six at 1,250 kW and six at 2,000 kW, 19.5 MW) and approves sixteen new 3 MW diesel generators (EP-01 to EP-16, 48.0 MW). The site total is 67.5 MW, which is above the 50 MW threshold only when the existing group is counted. The permit harvest summed only the new group at 48.0 MW and set the site aside. A Division letter of April 15, 2026 allows rented portable engines for under 12 months; those are not counted. The point is from the Census address match for the street address in the permit and is approximate. A Platte County newspaper story of November 5, 2025 says Lambda plans to run an AI data center in the building, starting at 24 MW of load. The permit names the owner company RP 11155N. Airworld Owner LLC. No source says Lambda owns the generators, so Lambda is not named as owner.",
+   "action": "Create the Airworld Kansas City Data Center power station with the three unit rows below.",
+   "units": [
+    {
+     "unit_name": "EG1-6",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "6",
+      "Capacity Per Engine": "1.25",
+      "Capacity (MW)": "7.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+      ],
+      "Status Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+      ],
+      "Captive Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Division of Air Quality construction permit issued October 29, 2025 for RP 11155N. Airworld Owner LLC at 11155 N. Airworld Drive, Kansas City. The project description says 'sixteen (16) 3,000 kW Gen-Alliance diesel emergency generators' and Table 1 lists EP-01 to EP-16 at 3 MW (new) and EG-01 to EG-12 as existing generators of 1,250 kW (A2 to A7) and 2,000 kW (B1 to B6)."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2025",
+       "period": "October",
+       "sources": [
+        "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "The 2025 permit, Table 1, lists emission points EG-01 to EG-06 as existing emergency generators of 1,250 kW each at the data center, and says they were there under the previous owners. The permit gives no fuel for them; the permit calls them diesel emergency generators with diesel belly tanks. Six at 1.25 MW is 7.5 MW."
+    },
+    {
+     "unit_name": "EG7-12",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "6",
+      "Capacity Per Engine": "2.0",
+      "Capacity (MW)": "12.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+      ],
+      "Status Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+      ],
+      "Captive Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Division of Air Quality construction permit issued October 29, 2025 for RP 11155N. Airworld Owner LLC at 11155 N. Airworld Drive, Kansas City. The project description says 'sixteen (16) 3,000 kW Gen-Alliance diesel emergency generators' and Table 1 lists EP-01 to EP-16 at 3 MW (new) and EG-01 to EG-12 as existing generators of 1,250 kW (A2 to A7) and 2,000 kW (B1 to B6)."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2025",
+       "period": "October",
+       "sources": [
+        "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "The 2025 permit, Table 1, lists EG-07 to EG-12 as existing emergency generators of 2,000 kW each. Six at 2.0 MW is 12.0 MW."
+    },
+    {
+     "unit_name": "EP1-16",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "16",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "48.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+      ],
+      "Status Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/04/main/airworld-blitz-data-center-kansas-city-2026-03-061.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+      ],
+      "Captive Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Division of Air Quality construction permit issued October 29, 2025 for RP 11155N. Airworld Owner LLC at 11155 N. Airworld Drive, Kansas City. The project description says 'sixteen (16) 3,000 kW Gen-Alliance diesel emergency generators' and Table 1 lists EP-01 to EP-16 at 3 MW (new) and EG-01 to EG-12 as existing generators of 1,250 kW (A2 to A7) and 2,000 kW (B1 to B6)."
+      },
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/04/main/airworld-blitz-data-center-kansas-city-2026-03-061.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Division of Air Quality letter of April 15, 2026 to Blitz Data Center. It says the engineering and construction work on the Blitz Data Center is ending and rented portable engines of 3 MW blocks are allowed as nonroad engines for under 12 months. Those rented engines are not counted."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "construction",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://dnr.mo.gov/sites/dnr/files/vfc/2026/04/main/airworld-blitz-data-center-kansas-city-2026-03-061.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "The 2025 permit, project description, approves sixteen 3 MW diesel emergency generators, EP-01 to EP-16, 48.0 MW. The April 15, 2026 letter to Blitz Data Center says the construction work is ending and commissioning starts June 1, 2026, so the status is construction."
+    }
+   ],
+   "record_id": "us-mo:new:airworld-kansas-city-data-center-power-station",
+   "dedup": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched GEM's Missouri rows by name and by county (Platte for Airworld, Clay for Edged); the nearest GEM plants are Northeast and Hawthorn in Jackson County and Mullin and White Cloud in Nodaway County, none at these addresses. No other add in this part is in the same county."
+   }
+  },
+  {
+   "plant_name": "Edged Kansas City Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Missouri",
+    "Local area (taluk, county)": "Clay",
+    "City": "Kansas City",
+    "Other Name(s)": "Edged Energy Kansas City",
+    "Latitude": "39.15699",
+    "Longitude": "-94.46187",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Edged [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+    ],
+    "Owners Data Source": [
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+    ],
+    "links": [
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf",
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2024/01/main/edged-energy-kansas-city-2023-10-033.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Edged Kansas City LLC's October 2026 letter to the Division of Air Quality asks whether 48 additional Tier 4 625 kWe Volvo emergency engines need a permit. It says 16 plus 24 engines at 625 kWe and one 640 kWe engine are on site now, 89 engines in total after the project."
+    },
+    {
+     "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2024/01/main/edged-energy-kansas-city-2023-10-033.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Division of Air Quality letter of December 2023 to Edged Energy Kansas City at 3420 N. Arlington Avenue says the data center proposed eight Tier 4 diesel 625 kWe Volvo emergency engines and needs no construction permit."
+    }
+   ],
+   "tier": "high",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2026",
+     "period": "October",
+     "sources": [
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the 2023 letter and the 2026 letter; neither gives the year the engines were installed."
+   },
+   "researcher_notes": "Edged Kansas City is a data center at 3420 N. Arlington Avenue, Kansas City, in Clay County. A December 2023 letter from the Division of Air Quality found that eight 625 kWe emergency engines need no construction permit. Edged's October 2026 letter to the Division says 41 engines are on site now (40 at 625 kWe and one at 640 kWe, 25.64 MW) and asks about 48 more at 625 kWe (30.0 MW). The site total after the project is 89 engines and 55.64 MW. The harvest word list missed this site because no permit was issued, only a no-permit-needed letter and a pending request. The existing owner Edged is in the entity system as 'Edged'. The point is the Census address match for the street address and is approximate.",
+   "action": "Create the Edged Kansas City Data Center power station with the three unit rows below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "40",
+      "Capacity Per Engine": "0.625",
+      "Capacity (MW)": "25.00",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+      ],
+      "Status Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+      ],
+      "Captive Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Edged Kansas City LLC's October 2026 letter to the Division of Air Quality asks whether 48 additional Tier 4 625 kWe Volvo emergency engines need a permit. It says 16 plus 24 engines at 625 kWe and one 640 kWe engine are on site now, 89 engines in total after the project."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "The October 2026 letter, first paragraph, lists sixteen TWD1673GE and twenty-four TWD1683GE engines of 625 kWe already on site. Forty at 0.625 MW is 25.0 MW. The 2023 letter approved only the first eight, so the other engines were added later."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "0.64",
+      "Capacity (MW)": "0.64",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+      ],
+      "Status Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+      ],
+      "Captive Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Edged Kansas City LLC's October 2026 letter to the Division of Air Quality asks whether 48 additional Tier 4 625 kWe Volvo emergency engines need a permit. It says 16 plus 24 engines at 625 kWe and one 640 kWe engine are on site now, 89 engines in total after the project."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "The same paragraph lists one Tier 2 Volvo TWD1645GE of 640 kWe already on site."
+    },
+    {
+     "unit_name": "3",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "48",
+      "Capacity Per Engine": "0.625",
+      "Capacity (MW)": "30.00",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+      ],
+      "Status Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+      ],
+      "Captive Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Edged Kansas City LLC's October 2026 letter to the Division of Air Quality asks whether 48 additional Tier 4 625 kWe Volvo emergency engines need a permit. It says 16 plus 24 engines at 625 kWe and one 640 kWe engine are on site now, 89 engines in total after the project."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "The same paragraph says Edged proposes 48 more Tier 4 Volvo TWD1683GE engines of 625 kWe. Forty-eight at 0.625 MW is 30.0 MW. The letter is an October 2026 request, so the engines are not built."
+    }
+   ],
+   "record_id": "us-mo:new:edged-kansas-city-data-center-power-station",
+   "dedup": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched GEM's Missouri rows by name and by county (Platte for Airworld, Clay for Edged); the nearest GEM plants are Northeast and Hawthorn in Jackson County and Mullin and White Cloud in Nodaway County, none at these addresses. No other add in this part is in the same county."
+   }
+  }
+ ],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "Project Spade Data Center New Florence",
+   "gem_plant_id": "",
+   "watch_case": "under_threshold",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Kinetic Site Ventures LLC",
+   "capacity_mw": "35.0",
+   "refs": {
+    "links": [
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2026/09/main/project-spade-data-center-new-florence-construction-application-submitted-july-2026-new.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/09/main/project-spade-data-center-new-florence-construction-application-submitted-july-2026-new.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Pending Division of Air Quality application 2026-07-034 by Kinetic Site Ventures LLC. Page 1 says eleven (11) 3-megawatt diesel generators, four (4) 500-kW diesel generators and two 597 bhp firewater pumps; Form 1.2 lists EP01 to EP11 at 3.0 MW and EP12 to EP15 at 500 kW."
+    }
+   ],
+   "researcher_notes": "The harvest counted 30 engines and 70 MW. The permit table says 11 generators of 3.0 MW (33.0 MW) and 4 of 500 kW (2.0 MW), which is 35.0 MW. The two firewater pumps are 597 horsepower each, mechanical, and are not counted. The applicant address in the form is Google's Mountain View office, so this is a Google site. It is under the 50 MW threshold. Watch for a revised application, because the project is a greenfield campus of which this is the first permit."
+  },
+  {
+   "plant_name": "Marshall Energy Center",
+   "gem_plant_id": "",
+   "watch_case": "under_threshold",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Missouri Joint Municipal Electric Utility Commission",
+   "capacity_mw": "114.0",
+   "refs": {
+    "links": [
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality construction permit 062025-009 issued June 26, 2025 to the Missouri Joint Municipal Electric Utility Commission, doing business as Missouri Electric Commission, at 308 N. Grant Avenue, Marshall. Page 1: 'two nominal 22 MW (each) and two nominal 35 MW (each) dual fuel fired simple cycle combustion turbine generator'. Phase 2 must start construction by June 15, 2029."
+    }
+   ],
+   "researcher_notes": "The plant is four dual fuel simple cycle turbines, 22, 22, 35 and 35 MW, 114 MW in all, built in two phases. Each turbine is below 50 MW and they are industrial Solar Titan turbines, not aeroderivative sets, so the per-unit threshold is not met. The Energy Information Administration lists the same plant as 122.2 MW. The plant has no GEM row. Ask Baird whether a plant of four turbines each under 50 MW belongs in the tracker."
+  },
+  {
+   "plant_name": "Hannibal Energy Center",
+   "gem_plant_id": "",
+   "watch_case": "under_threshold",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Missouri Joint Municipal Electric Utility Commission",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://muddyrivernews.com/top-stories/hannibal-board-of-public-works-to-take-part-in-new-development-in-regional-electricity-generation/20250819065557/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://muddyrivernews.com/top-stories/hannibal-board-of-public-works-to-take-part-in-new-development-in-regional-electricity-generation/20250819065557/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Muddy River News story of August 19, 2025 on the Hannibal Board of Public Works power purchase agreement with the Missouri Electric Commission says phase one is one gas turbine generator in Fulton and two in Hannibal, 79 MW of new generation."
+    }
+   ],
+   "researcher_notes": "The Energy Information Administration lists Hannibal Energy Center as two 38 MW units for 2029. The news story gives 79 MW for the Fulton unit and the two Hannibal units together. No Division of Air Quality permit or application for Hannibal is in the issued or pending lists. Each unit is under 50 MW."
+  }
+ ],
+ "qa": [],
+ "coverage": {
+  "sources": {
+   "dnr-issued": {
+    "status": "searched",
+    "how": "Read all 2,131 rows of the issued and pending lists since 2023 in scopes/us-mo/work/permits/rows.json, searched them by name for data center, Google, Meta, Lambda, Edged, Kinetic, Nebius, Mica, QTS and similar words, read the permit PDFs for each data center site, and settled the 133 unmatched facilities by matching each to the Energy Information Administration's October 2026 plant list for Missouri (operating, planned, retired and canceled sheets) and to GEM's Missouri rows.",
+    "found": "Most of the 133 are old municipal and cooperative diesel or small gas plants, coal and nuclear plants GEM already holds under other names, landfill gas and small boiler sites. Every gas or oil unit of 50 MW or more in the Energy Information Administration list for Missouri is already in GEM. Adds found: Airworld Kansas City (67.5 MW with existing generators) and Edged Kansas City (55.64 MW). Watch items under the 50 MW unit threshold: Project Spade (35 MW), Marshall Energy Center (22, 22, 35 and 35 MW turbines), Hannibal Energy Center (two 38 MW units). Fulton Peaking Plant is one Solar Titan 130 of about 18 MW and is below the threshold. Independence Power Partners Station 1 is Blue Valley Phase I (already in GEM). Columbia Energy Center (four 40.7 MW turbines), Chillicothe (two 40 MW turbines), Higginsville (one 40 MW turbine), Unionville (two 26.6 MW units), the University of Missouri combined heat and power plant, Columbia city, Trenton, Kennett, Malden, West Plains and the other municipal plants are below the 50 MW unit threshold. Thomas Hill, Labadie, Rush Island, Iatan, New Madrid, Sikeston, Sibley, Montrose, Asbury and Meramec are coal plants GEM holds. Callaway is nuclear. Maryland Heights and St. Joseph Landfill are landfill gas. Howard Bend, Viaduct, Kansas City International and Missouri City units are retired or below the threshold in the Energy Information Administration list.",
+    "read": [
+     "scopes/us-mo/work/permits/rows.json",
+     "scopes/us-mo/work/permits/_unmatched.md",
+     "batches/us-mo/harvest/facilities.json",
+     "scopes/us-mo/work/permits/docs",
+     "work/eia/october_generator2026.xlsx"
+    ],
+    "date": "2026-12-10"
+   },
+   "dnr-pending": {
+    "status": "searched",
+    "how": "Read every pending row and the application PDFs for Project Spade, Amazon, Walmart North, White Cloud, Edged Kansas City LLC, the Marshall, Fulton and Independence permits.",
+    "found": "The pending Edged Kansas City LLC application (2026-10-005) and the Fulton peaking plant (2026-05-029) were not read by the harvest; both read here. Pending Mullin Creek and Turney are on other agents' lists.",
+    "read": [
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf",
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2026/09/main/project-spade-data-center-new-florence-construction-application-submitted-july-2026-new.pdf",
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2026/04/main/walmart-north-data-center-pineville-application-complete-april-2026.pdf",
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf",
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2026/06/main/mpua-mumeuc-fulton-peaking-plant%20construction-permit-application-complete-june-2026.pdf",
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2026/07/main/white-cloud-generating-barnard-cp-application-complete-july-2026.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "dnr-permit-page": {
+    "status": "searched",
+    "how": "Opened the permit PDFs behind the data center, Marshall, Fulton and Independence rows with fetch.py and verified each with url_verifier.py.",
+    "found": "Equipment tables read for every data center site; counts and sums are in the data_centers answers.",
+    "read": [
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf",
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2026/04/main/airworld-blitz-data-center-kansas-city-2026-03-061.pdf",
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2025/09/main/tierpoint-st-louis-092025-009.pdf",
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/warrenton-data-center-102026-007.pdf",
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2022/12/main/cerner-lees-summit-data-center-op112022-003.pdf",
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2022/06/main/sprint-lees-summit-data-center-102002-016.pdf",
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2026/07/main/independence-pwer-station-072026-012.pdf",
+     "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-planning-records": {
+    "status": "searched",
+    "how": "Read the harvest's saved records for this body and tried the hand routes for bodies the script could not read.",
+    "found": "Read the 119 saved records from 26 bodies. They show data center moratoria and policy (Jackson County moratorium ordinance 6074 and its 90-day extension 6166, St. Charles County Bill 5505, St. Joseph, Springfield and Kansas City data center rules, Greene County data center study) and no record names a gas or oil generator, a backup fleet or a new data center site that the permits had not already shown. The harvest said no official Clinton County site exists; the official site is clintoncomo.org, found and read: its commissioners page and public documents page list no agendas or minutes. Montgomery County's site (montgomerycountymo.org) loads and posts no agenda archive. Independence's Nebius FAQ page (independencemo.gov) names Independence Power Partners and 800 MW at Blue Valley. Not reachable: Stoddard, Johnson and Randolph counties (no host answers on any spelling), St. Louis Board of Aldermen and the Independence, St. Louis and Clay Legistar interfaces (Access Denied for every client name tried), Nodaway County (no host answers). Pike County's only address answers as the economic development authority and has no agendas. Every route is in scopes/us-mo/access_attempts.jsonl.",
+    "read": [
+     "batches/us-mo/harvest/local_records.json",
+     "https://clintoncomo.org/government/courthouse/commissioners/",
+     "https://www.independencemo.gov/community-faqs/nebius-data-center-faqs",
+     "https://www.montgomerycountymo.org/"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-legistar-api": {
+    "status": "searched",
+    "how": "Read the harvest's saved records for this body and tried the hand routes for bodies the script could not read.",
+    "found": "Read the 119 saved records from 26 bodies. They show data center moratoria and policy (Jackson County moratorium ordinance 6074 and its 90-day extension 6166, St. Charles County Bill 5505, St. Joseph, Springfield and Kansas City data center rules, Greene County data center study) and no record names a gas or oil generator, a backup fleet or a new data center site that the permits had not already shown. The harvest said no official Clinton County site exists; the official site is clintoncomo.org, found and read: its commissioners page and public documents page list no agendas or minutes. Montgomery County's site (montgomerycountymo.org) loads and posts no agenda archive. Independence's Nebius FAQ page (independencemo.gov) names Independence Power Partners and 800 MW at Blue Valley. Not reachable: Stoddard, Johnson and Randolph counties (no host answers on any spelling), St. Louis Board of Aldermen and the Independence, St. Louis and Clay Legistar interfaces (Access Denied for every client name tried), Nodaway County (no host answers). Pike County's only address answers as the economic development authority and has no agendas. Every route is in scopes/us-mo/access_attempts.jsonl.",
+    "read": [
+     "batches/us-mo/harvest/local_records.json",
+     "https://clintoncomo.org/government/courthouse/commissioners/",
+     "https://www.independencemo.gov/community-faqs/nebius-data-center-faqs",
+     "https://www.montgomerycountymo.org/"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-civicclerk-api": {
+    "status": "searched",
+    "how": "Read the harvest's saved records for this body and tried the hand routes for bodies the script could not read.",
+    "found": "Read the 119 saved records from 26 bodies. They show data center moratoria and policy (Jackson County moratorium ordinance 6074 and its 90-day extension 6166, St. Charles County Bill 5505, St. Joseph, Springfield and Kansas City data center rules, Greene County data center study) and no record names a gas or oil generator, a backup fleet or a new data center site that the permits had not already shown. The harvest said no official Clinton County site exists; the official site is clintoncomo.org, found and read: its commissioners page and public documents page list no agendas or minutes. Montgomery County's site (montgomerycountymo.org) loads and posts no agenda archive. Independence's Nebius FAQ page (independencemo.gov) names Independence Power Partners and 800 MW at Blue Valley. Not reachable: Stoddard, Johnson and Randolph counties (no host answers on any spelling), St. Louis Board of Aldermen and the Independence, St. Louis and Clay Legistar interfaces (Access Denied for every client name tried), Nodaway County (no host answers). Pike County's only address answers as the economic development authority and has no agendas. Every route is in scopes/us-mo/access_attempts.jsonl.",
+    "read": [
+     "batches/us-mo/harvest/local_records.json",
+     "https://clintoncomo.org/government/courthouse/commissioners/",
+     "https://www.independencemo.gov/community-faqs/nebius-data-center-faqs",
+     "https://www.montgomerycountymo.org/"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-agenda-center": {
+    "status": "searched",
+    "how": "Read the harvest's saved records for this body and tried the hand routes for bodies the script could not read.",
+    "found": "Read the 119 saved records from 26 bodies. They show data center moratoria and policy (Jackson County moratorium ordinance 6074 and its 90-day extension 6166, St. Charles County Bill 5505, St. Joseph, Springfield and Kansas City data center rules, Greene County data center study) and no record names a gas or oil generator, a backup fleet or a new data center site that the permits had not already shown. The harvest said no official Clinton County site exists; the official site is clintoncomo.org, found and read: its commissioners page and public documents page list no agendas or minutes. Montgomery County's site (montgomerycountymo.org) loads and posts no agenda archive. Independence's Nebius FAQ page (independencemo.gov) names Independence Power Partners and 800 MW at Blue Valley. Not reachable: Stoddard, Johnson and Randolph counties (no host answers on any spelling), St. Louis Board of Aldermen and the Independence, St. Louis and Clay Legistar interfaces (Access Denied for every client name tried), Nodaway County (no host answers). Pike County's only address answers as the economic development authority and has no agendas. Every route is in scopes/us-mo/access_attempts.jsonl.",
+    "read": [
+     "batches/us-mo/harvest/local_records.json",
+     "https://clintoncomo.org/government/courthouse/commissioners/",
+     "https://www.independencemo.gov/community-faqs/nebius-data-center-faqs",
+     "https://www.montgomerycountymo.org/"
+    ],
+    "date": "2026-12-10"
+   },
+   "jeffco-data-center": {
+    "status": "searched",
+    "how": "Read the harvest's saved records for this body and tried the hand routes for bodies the script could not read.",
+    "found": "Read the 119 saved records from 26 bodies. They show data center moratoria and policy (Jackson County moratorium ordinance 6074 and its 90-day extension 6166, St. Charles County Bill 5505, St. Joseph, Springfield and Kansas City data center rules, Greene County data center study) and no record names a gas or oil generator, a backup fleet or a new data center site that the permits had not already shown. The harvest said no official Clinton County site exists; the official site is clintoncomo.org, found and read: its commissioners page and public documents page list no agendas or minutes. Montgomery County's site (montgomerycountymo.org) loads and posts no agenda archive. Independence's Nebius FAQ page (independencemo.gov) names Independence Power Partners and 800 MW at Blue Valley. Not reachable: Stoddard, Johnson and Randolph counties (no host answers on any spelling), St. Louis Board of Aldermen and the Independence, St. Louis and Clay Legistar interfaces (Access Denied for every client name tried), Nodaway County (no host answers). Pike County's only address answers as the economic development authority and has no agendas. Every route is in scopes/us-mo/access_attempts.jsonl.",
+    "read": [
+     "batches/us-mo/harvest/local_records.json",
+     "https://clintoncomo.org/government/courthouse/commissioners/",
+     "https://www.independencemo.gov/community-faqs/nebius-data-center-faqs",
+     "https://www.montgomerycountymo.org/"
+    ],
+    "date": "2026-12-10"
+   }
+  },
+  "queues": {},
+  "ids_followup": {},
+  "data_centers": {
+   "project-spade-data-cente-new-florence": {
+    "decision": "below_threshold",
+    "note": "The harvest said 30 engines and 70 MW. I read the permit application: Form 1.2 and the project summary list eleven 3.0 MW generators and four 500 kW generators, 35.0 MW, plus two 597 horsepower firewater pumps that are not counted. It is below the threshold, so it is a watch item, not an add. The applicant is Kinetic Site Ventures LLC with Google as the contact.",
+    "checked": "2026-12-10",
+    "summed_nameplate_mw": 35.0,
+    "watch_name": "Project Spade Data Center New Florence"
+   },
+   "walmart-north-data-cente-pineville": {
+    "decision": "below_threshold",
+    "note": "The 2026 intermediate operating permit application and the 2021 permit list eight diesel emergency generators of 3,208 horsepower each (mechanical). 8 at 3,208 horsepower is about 19 MW of electrical output at the usual ratio, well under 50 MW. The permit gives no electrical rating.",
+    "checked": "2026-12-10",
+    "summed_nameplate_mw": 19.0
+   },
+   "white-cloud-generating-l-barnard": {
+    "decision": "already_in_gem",
+    "note": "The application describes twelve simple-cycle natural gas turbines of a nominal 50 MW each, 600 MW, with two emergency diesel fire pumps. GEM's White Cloud Acres power station has 12 engines of 50.2 MW, 602.4 MW, so the fleet size matches. It is a gas plant that serves a data center, not a backup fleet, and Backup Power no is right.",
+    "checked": "2026-12-10",
+    "plant_id": "L100001088958"
+   },
+   "independence-power-partn-city-of-independence": {
+    "decision": "already_in_gem",
+    "note": "Division of Air Quality permit 072026-012, issued July 31, 2026 for Independence Power Station 1, approves fifteen Solar Titan 130 turbines of 17.8 MW (267.5 MW) plus a 500 kW emergency generator. GEM's Blue Valley Phase I has 15 engines of 17.8 MW, 267 MW, so it agrees. The city's Nebius FAQ says the data center needs at least 800 MW from the plant. Backup Power no is right because this is the plant's own routine power. The permit is issued, which the plant agent may use for a status check.",
+    "checked": "2026-12-10",
+    "plant_id": "L100000104014"
+   },
+   "amazon-new-florence": {
+    "decision": "already_in_gem",
+    "note": "I counted the permit's equipment table myself. Table 1 lists 476 CAT 3516E generators at 2.75 MW (1,309.0 MW), 4 CAT 3512C at 1.6 MW, 1 CAT C13 at 400 kW and 2 CAT C9 at 250 kW. That is 483 generators and 1,316.3 MW, not 484 as the harvest said. GEM's unit has 476 engines at 2.75 MW and 1,309.0 MW, and its Notes mention the seven auxiliary engines. The 7.3 MW difference is those seven engines, so no change is needed unless the plant agent wants them counted.",
+    "checked": "2026-12-10",
+    "plant_id": "L100001088998"
+   },
+   "airworld-blitz-data-cent-kansas-city": {
+    "decision": "add",
+    "note": "The harvest called this 48.0 MW. The permit's Table 1 also lists twelve existing generators (six at 1,250 kW, six at 2,000 kW, 19.5 MW). New plus existing is 67.5 MW, above 50 MW. Rented portable engines are excluded.",
+    "checked": "2026-12-10",
+    "record_id": "us-mo:new:airworld-kansas-city-data-center-power-station"
+   },
+   "sprint-lee-s-summit-data-lee-s-summit": {
+    "decision": "below_threshold",
+    "note": "The 2002 permit covers five 2,000 kW standby generators, 10.0 MW, and it says four were installed and a fifth was planned. Under the threshold. The harvest said 18 MW; the permit says 10 MW at most.",
+    "checked": "2026-12-10",
+    "summed_nameplate_mw": 10.0
+   },
+   "cerner-lee-s-summit-data-lee-s-summit": {
+    "decision": "below_threshold",
+    "note": "The 2022 operating permit lists 17 emergency generators of 1,750 to 2,500 kW. I added them from the permit's equipment list: 33.75 MW. The harvest said the permit covers no generators; that was wrong. Under the threshold.",
+    "checked": "2026-12-10",
+    "summed_nameplate_mw": 33.75
+   },
+   "tierpoint-llc-data-cente-st-louis": {
+    "decision": "below_threshold",
+    "note": "The September 2025 permit covers five 2.0 MW and five 3.5 MW generators, 27.5 MW. The harvest said no generators; the permit lists Gen-01 to Gen-10. The 3.5 MW group is installed later. Under the threshold.",
+    "checked": "2026-12-10",
+    "summed_nameplate_mw": 27.5
+   },
+   "warrenton-data-center-warrenton": {
+    "decision": "below_threshold",
+    "note": "The October 2026 permit covers four 3.0 MW generators and two 0.3 MW firewater pump engines, 12.6 MW. The harvest said no generators; the permit lists EU-01 to EU-06. Under the threshold.",
+    "checked": "2026-12-10",
+    "summed_nameplate_mw": 12.6
+   },
+   "edged-kansas-city-clay": {
+    "decision": "add",
+    "note": "Found outside the harvest's data center word list: Edged Kansas City at 3420 N. Arlington Avenue has 41 emergency engines now and asks for 48 more, 55.64 MW in all.",
+    "checked": "2026-12-10",
+    "record_id": "us-mo:new:edged-kansas-city-data-center-power-station"
+   },
+   "google-project-mica-clay": {
+    "decision": "nothing_found",
+    "note": "Searched the Division of Air Quality issued and pending lists (every row in the harvest) for Google, Mica, Project Mica and Kansas City Northland; no permit or application. News pages say the campus is a 500-acre site in the Northland and give no on-site generation. No generators found.",
+    "checked": "2026-12-10"
+   },
+   "google-kansas-city-east": {
+    "decision": "nothing_found",
+    "note": "Searched the same lists for Google and the east Kansas City site; no permit or application. No generators found.",
+    "checked": "2026-12-10"
+   },
+   "meta-kansas-city-north": {
+    "decision": "nothing_found",
+    "note": "Searched the same lists for Meta, Facebook and Kansas City North; no permit or application. No generators found.",
+    "checked": "2026-12-10"
+   },
+   "nebius-independence": {
+    "decision": "already_in_gem",
+    "note": "Nebius's Independence campus has no permit of its own. Its power is the Blue Valley plant, which GEM already holds, and Division of Air Quality permit 072026-012 covers Phase I. The city's Nebius FAQ says the project needs at least 800 MW from Independence Power Partners.",
+    "checked": "2026-12-10",
+    "plant_id": "L100000104014"
+   },
+   "lambda-airworld": {
+    "decision": "already_in_gem",
+    "note": "Lambda is the planned tenant of the Airworld building. It is covered in the Airworld record, not a second site.",
+    "checked": "2026-12-10",
+    "record_id": "us-mo:new:airworld-kansas-city-data-center-power-station"
+   },
+   "kinetic-spade-or-other-new-florence": {
+    "decision": "nothing_found",
+    "note": "The Division of Air Quality lists only two sites at New Florence: Amazon (139-0055) and Project Spade (139-0056).",
+    "checked": "2026-12-10"
+   }
+  },
+  "irp_plans": {}
+ },
+ "source_log": [
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/09/main/project-spade-data-center-new-florence-construction-application-submitted-july-2026-new.pdf",
+   "used_for": [
+    "Project Spade"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf",
+   "used_for": [
+    "Amazon New Florence"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf",
+   "used_for": [
+    "Airworld"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/04/main/airworld-blitz-data-center-kansas-city-2026-03-061.pdf",
+   "used_for": [
+    "Airworld"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/04/main/walmart-north-data-center-pineville-application-complete-april-2026.pdf",
+   "used_for": [
+    "Walmart"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2021/11/main/walmart-data-center-pineville-op2021-030.pdf",
+   "used_for": [
+    "Walmart"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2025/09/main/tierpoint-st-louis-092025-009.pdf",
+   "used_for": [
+    "TierPoint"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/warrenton-data-center-102026-007.pdf",
+   "used_for": [
+    "Warrenton"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2022/12/main/cerner-lees-summit-data-center-op112022-003.pdf",
+   "used_for": [
+    "Cerner"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2022/06/main/sprint-lees-summit-data-center-102002-016.pdf",
+   "used_for": [
+    "Sprint"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/07/main/independence-pwer-station-072026-012.pdf",
+   "used_for": [
+    "Blue Valley"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf",
+   "used_for": [
+    "Marshall"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/06/main/mpua-mumeuc-fulton-peaking-plant%20construction-permit-application-complete-june-2026.pdf",
+   "used_for": [
+    "Fulton"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2024/01/main/edged-energy-kansas-city-2023-10-033.pdf",
+   "used_for": [
+    "Edged"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf",
+   "used_for": [
+    "Edged"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/07/main/white-cloud-generating-barnard-cp-application-complete-july-2026.pdf",
+   "used_for": [
+    "White Cloud"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://www.independencemo.gov/community-faqs/nebius-data-center-faqs",
+   "used_for": [
+    "Nebius"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://plattecountylandmark.com/2025/11/05/state-of-the-art-ai-factory-to-locate-here/",
+   "used_for": [
+    "Airworld tenant"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://clintoncomo.org/government/courthouse/commissioners/",
+   "used_for": [
+    "Clinton County"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  },
+  {
+   "url": "https://muddyrivernews.com/top-stories/hannibal-board-of-public-works-to-take-part-in-new-development-in-regional-electricity-generation/20250819065557/",
+   "used_for": [
+    "Hannibal"
+   ],
+   "outcome": "verified",
+   "note": "Run through url_verifier.py; passed."
+  }
+ ]
+}

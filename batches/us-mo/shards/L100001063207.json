@@ -1,0 +1,116 @@
+{
+ "meta": {
+  "plant_id": "L100001063207",
+  "plant_name": "Evergy Metro 2025 IRP power station 4",
+  "state": "Missouri",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:37:57-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001072600",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Status Detail": {
+     "value": "The 2026 integrated resource plan update filed in May 2026 no longer selects a half combined cycle for 2037. It selects half combined cycles in 2032, 2040 and 2042.\n\nhttps://efis.psc.mo.gov/Document/Display/876123",
+     "refs": [
+      "https://efis.psc.mo.gov/Document/Display/876123"
+     ],
+     "verifications": [
+      {
+       "url": "https://efis.psc.mo.gov/Document/Display/876123",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "irp": true,
+     "note": "Open https://efis.psc.mo.gov/Document/Display/876123 and go to page 4, Executive Summary, which says 'SCGTs are selected in 2035 and 2038, ½ CCGTs are selected in 2040 and 2042'. Page 115 repeats this. Add this line at the top of the Status Detail box. The status is not changed here. See the question on this record."
+    },
+    "Capacity (MW)": {
+     "value": "355.0",
+     "refs": [
+      "https://www.efis.psc.mo.gov/Document/Display/822210?utm"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.efis.psc.mo.gov/Document/Display/822210?utm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "irp": true,
+     "note": "Re-verified. Open https://www.efis.psc.mo.gov/Document/Display/822210?utm and go to the Executive Summary and Section 12. The 2025 plan describes half combined cycle builds of 355 MW. This is the source already in GEM."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Equipment Manufacturer/Model",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Operator(s)",
+    "CHP",
+    "Latest Activity",
+    "Retired year",
+    "Planned retire",
+    "Cancellation year",
+    "City",
+    "Conversion/replacement?"
+   ],
+   "notes": "This unit is a plan option in the Evergy Missouri Metro resource plan, not a built or permitted project. No turbine make, operator or site was named.\n\nLocation: - Neither the Evergy Missouri Metro 2026 plan nor the 2025 plan names a site for this unit. The plan only lists a generic half combined cycle plant.\n- GEM's point 38.97816, -93.49634 is an approximate placeholder. I found no address, parcel or permit that places the plant, so I did not move it and could not fill City."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001072600",
+   "concern_type": "Status",
+   "question": "Should Evergy Metro 2025 IRP power station 4, a 2025 plan unit for 2037 that the May 2026 plan drops, become the 440 MW simple cycle in 2038?",
+   "finding": "Evergy Missouri Metro's May 2026 plan update no longer selects a half combined cycle in 2037. Page 4 says 'SCGTs are selected in 2035 and 2038, ½ CCGTs are selected in 2040 and 2042', and page 115 repeats it. GEM holds this record as a 355 MW combined cycle in 2037.",
+   "recommendation": "Reuse this record for the 440 MW simple cycle in 2038 and cite page 115 of the May 2026 update; keep it announced. If the project manager prefers not to reuse old records, cancel it with the year 2026 instead.",
+   "note": "Open the May 2026 update at https://efis.psc.mo.gov/Document/Display/876123.\n\nWhere to find it:\n- Page 4, Executive Summary: 'SCGTs are selected in 2035 and 2038, ½ CCGTs are selected in 2040 and 2042'.\n- Page 115, section 12.3.3, lists the preferred plan year by year: Mullin Creek 2 in 2031, a half combined cycle of 355 MW in 2032, simple cycles of 440 MW in 2035 and 2038, half combined cycles of 355 MW in 2040 and 2042, and a 148 MW engine unit in 2044.\n\nHow the records fit together:\n- The 2032 half combined cycle is Buchanan Bluffs unit 2, already in GEM.\n- The 2040 unit is Evergy Metro 2025 IRP power station 6, which matches and stays as it is.\n- Placeholders 3, 4 and 5 can carry the 2035, 2038 and 2042 units. The 2044 engine unit is a new record in this batch.\n- The Status Detail line on this record already records that the 2026 plan drops the 2037 unit.\n\nThe plan names no site, so the point stays approximate. Amalia Llano last updated this unit on October 27, 2026.",
+   "refs": [
+    "https://efis.psc.mo.gov/Document/Display/876123"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "440",
+    "Start year": "2038",
+    "Turbine/Engine Technology": "gas turbine"
+   },
+   "irp": true
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://efis.psc.mo.gov/Document/Display/876123",
+   "used_for": [
+    "Status",
+    "Start year",
+    "Status Detail",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Opened and read; the 2026 Annual Update plan, PDF."
+  },
+  {
+   "url": "https://www.efis.psc.mo.gov/Document/Display/822210?utm",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "The existing source in GEM; the 2025 Annual Update plan, PDF."
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "plant_id": "L100001088998",
+  "plant_name": "Amazon Data Services STL100 Data Center power station",
+  "state": "Missouri",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:38:20-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001101262",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2026,
+       "period": "March",
+       "sources": [
+        "https://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf"
+       ],
+       "note": "The permit application to the Missouri Department of Natural Resources is dated March 14, 2026."
+      }
+     ],
+     "note": "Status is unchanged at pre-construction.\n\nWhere to find it:\n- Open the air permit application at https://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf. The cover page says the date is March 14, 2026.\n- Section 1, Permit Application Summary, says 'The facility will commence construction once authorized under a Section (6) construction permit.'\n- The state permit list still shows this permit as pending, so construction of the engines is not yet authorized."
+    },
+    "Status Detail": {
+     "value": "Amazon Data Services applied to the Missouri Department of Natural Resources on March 14, 2026 for a construction permit for 483 diesel emergency generators at the New Florence campus. The permit was still pending in the state list on December 10, 2026.\n\nhttps://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf",
+     "refs": [
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "New line for the top of Status Detail.\n\nWhere to find it:\n- Open https://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf. The cover page gives the date March 14, 2026.\n- Section 1, Permit Application Summary, lists 476 generators of 2.75 MW, four of 1.6 MW, one of 400 kW and two of 250 kW. Table 1 on page 3 of the emissions calculations gives the total as 483.\n- The brief's harvest note says 484 engines. The permit text and its own total say 483, so 483 is used here."
+    },
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The permit describes every generator as an emergency generator, so Backup Power stays yes.\n\nWhere to find it:\n- Open https://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf. Section 2.1, Diesel-Fired Emergency Generators, is the heading for the whole fleet.\n- The section on federal engine rules says 'The engines will be used to provide electrical power during emergency situations.'"
+    }
+   },
+   "not_found": [
+    "Start year",
+    "Operator(s)",
+    "CHP"
+   ],
+   "notes": "Amalia Llano's values of 476 engines, 2.75 MW each, 1,309 MW and CAT 3516E all agree with the permit's main group of generators, so none were changed. The permit also lists 7 small auxiliary engines, four CAT 3512C at 1.6 MW, one CAT C13 at 400 kW and two CAT C9 at 250 kW. Together the 483 engines add up to 1,316.3 MW. Her note in the database already mentions the auxiliary engines. The application names no start year and no operator. A data center directory says the first building is targeted for 2027, but that is not a primary source."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001101262",
+   "concern_type": "Status",
+   "question": "Has construction of the Amazon New Florence campus started, so the status should be construction?",
+   "finding": "A data center directory page says construction began in April 2026 and lists several buildings as under construction. No primary document confirms this. The air permit for the generators is still pending.",
+   "recommendation": "Leave the status as pre-construction. Change it to construction only after a second independent report, such as a county record or an Amazon statement, gives a start of work.",
+   "note": "The directory page is https://baxtel.com/campus/amazon-project-green-campus. Its text says 'Construction began in April 2026, and Amazon targets its first facility to be operational in 2027.' The Amazon announcement at https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs mentions thousands of construction jobs but gives no start date. I did not find a second publisher.",
+   "refs": [
+    "https://baxtel.com/campus/amazon-project-green-campus"
+   ],
+   "proposed_value": {
+    "Status": "construction"
+   }
+  },
+  {
+   "gem_unit_id": "G100001101262",
+   "concern_type": "other",
+   "question": "Should the 7 auxiliary engines in the New Florence permit be counted in the engine total?",
+   "finding": "The permit lists 483 engines, 476 of 2.75 MW and 7 smaller ones, for 1,316.3 MW. GEM shows 476 engines and 1,309 MW.",
+   "recommendation": "Leave GEM as is, because the 2.75 MW engines are the main fleet and the difference is 7.3 MW. If the reviewer wants the full fleet, change capacity to 1316.3 and say so in Notes.",
+   "note": "Open https://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf and see Table 1 on page 3 of the calculations section, which gives Total 483. The permit also does not say how many construction phases there are. Amazon's directory entry says 17 buildings in two phases, and Amalia Llano's note already records that.",
+   "refs": [
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf",
+   "used_for": [
+    "Status",
+    "Status Detail",
+    "Backup Power",
+    "Number Of Engines"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and read in full from the harvested copy. Confirms 476 engines of CAT 3516E at 2.75 MW and 483 engines in total."
+  },
+  {
+   "url": "https://baxtel.com/campus/amazon-project-green-campus",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Directory page, not a primary source. Says construction began April 2026."
+  },
+  {
+   "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Amazon announcement. No construction start date."
+  },
+  {
+   "url": "https://spectrumlocalnews.com/mo/st-louis/news/2026/06/15/amazon--10-billion-data-center-montgomery-county-missouri",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "News story. Gives build completion of 2032, no start of work."
+  }
+ ]
+}

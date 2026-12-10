@@ -1,0 +1,239 @@
+[
+ {
+  "id": "dnr-issued",
+  "role": "permit_record",
+  "name": "Missouri DNR Air Pollution Control Program, issued air permits list (every permit, searchable by facility name, county and city)",
+  "url": "https://dnr.mo.gov/air/business-industry/permits/issued",
+  "what": "The complete record of issued construction (permit to construct), operating (Part 70 and others) and portable plant permits, about 9,000 rows, 40 to a page, sorted by issue date. Plain page requests work; no sign-in. Use scopes/us-mo/work/permits/*.md and batches/us-mo/harvest/facilities.json from scopes/us-mo/harvest_permits.py, which reads every row since 2023 and a name search for each plant, lead and data center word, then reads the permit PDFs (linked as iframe data-src under dnr.mo.gov/sites/dnr/files/vfc/). A permit page address is dnr.mo.gov/air/business-industry/air-permits/<slug>.",
+  "proof": {
+   "kind": "html",
+   "expect": "Permit"
+  }
+ },
+ {
+  "id": "dnr-pending",
+  "role": "permit_record",
+  "name": "Missouri DNR pending air permit applications list (applications deemed complete, not yet issued)",
+  "url": "https://dnr.mo.gov/air/business-industry/permits/pending",
+  "what": "About 290 pending construction permit applications with the application PDF behind each row (the document-search page). This is where projects such as White Cloud Generating, Project Spade and the Fulton peaking plant appear before a permit. Read by scopes/us-mo/work/permits/*.md and batches/us-mo/harvest/facilities.json from scopes/us-mo/harvest_permits.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "Permit"
+  }
+ },
+ {
+  "id": "dnr-permit-page",
+  "role": "permit_record",
+  "name": "Missouri DNR air permit document (PDF, review of application for authority to construct)",
+  "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/07/main/white-cloud-generating-barnard-cp-application-complete-july-2026.pdf",
+  "what": "One real permit application PDF (White Cloud Generating, twelve simple-cycle turbines of 50 MW each). The harvester finds each PDF on its permit page and saves its text. Read by scopes/us-mo/harvest_permits.py, and searched by name for every GEM plant and every lead.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "dnr-public-notices",
+  "role": "permit_notices",
+  "name": "Missouri DNR public notices and comment periods (air permit drafts, hearings)",
+  "url": "https://dnr.mo.gov/air/what-were-doing/public-notices",
+  "what": "Draft permits to construct that went to public comment, with county and dates (Mullin Creek's comment period ran October 30 to December 9, 2026). A notice list holds only permits that went to notice, so the issued and pending lists above are the complete record.",
+  "proof": {
+   "kind": "html",
+   "expect": "Public Notice"
+  }
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO air facility search (SIC 4911 electric services in Missouri)",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=MO&p_sic=4911&p_act=Y",
+  "what": "Cross-check of permitted electric generation sites, read by harvest_permits.py (83 Missouri rows). A lead list only.",
+  "proof": {
+   "kind": "json",
+   "expect": "Results"
+  }
+ },
+ {
+  "id": "efis-cases",
+  "name": "Missouri Public Service Commission EFIS electric case search (certificates of convenience and necessity, resource plans, large load tariffs)",
+  "url": "https://efis.psc.mo.gov/Case/NewSearch",
+  "what": "EFIS sits behind a bot check. fetch.py earns a clearance cookie through real Chrome, then plain requests work: GET /Case/NewSearch for the form and its anti-forgery token, POST /Case with UtilityTypeList[0].Id=5 (electric), CaseTypeList[0].Id (4 application for certificate, 8 closed certificate, 19 merger, sale or transfer, 21 other, 22 other closed, 36 securitization) and Description (a word in the filing title). Use batches/us-mo/harvest/psc_dockets.md from scopes/us-mo/harvest_psc.py, which also reads every plan case and the 13 seed cases (Ameren and Evergy certificate and plan cases, EA-2027-0163).",
+  "proof": {
+   "kind": "html",
+   "expect": "Case"
+  }
+ },
+ {
+  "id": "efis-docket",
+  "name": "EFIS docket sheet (every filing of one case)",
+  "url": "https://efis.psc.mo.gov/Case/Display/109559",
+  "what": "A case's filings in order, each linking to /Case/FilingDisplay/<id>, which lists attachments as /Document/Display/<id>. The sample is Ameren Missouri's 2026 Utility Resource Filing, EO-2027-0098.",
+  "proof": {
+   "kind": "html",
+   "expect": "EO-2027-0098"
+  }
+ },
+ {
+  "id": "efis-filed-pdf",
+  "name": "EFIS filed document (PDF)",
+  "url": "https://efis.psc.mo.gov/Document/Display/891848",
+  "what": "A public attachment is the PDF itself (this one is chapter 1 of Ameren's 2026 plan). Documents marked Confidential or Highly Confidential are not public and are never needed.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "queues-miso",
+  "name": "MISO generator interconnection queue (Ameren Missouri, AMMO zone)",
+  "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/",
+  "what": "Use batches/us-mo/harvest/queues.json from pull_queues.py --state MO (settings in scopes/us-mo/queues.json): MISO 4,124 rows, 148 in Missouri.",
+  "proof": {
+   "kind": "html",
+   "expect": "Queue"
+  }
+ },
+ {
+  "id": "queues-spp",
+  "name": "SPP generator interconnection active request list (Evergy, Liberty, AECI, City Utilities, Independence, Kansas City BPU)",
+  "url": "https://opsportal.spp.org/Studies/GIActive",
+  "what": "Same reader: SPP 1,018 rows, 67 in Missouri, including the ERAS rows (expedited resource adequacy studies) that name gas projects before a full study.",
+  "proof": {
+   "kind": "html",
+   "expect": "Request"
+  }
+ },
+ {
+  "id": "irp-plans",
+  "name": "Resource plans of Missouri's planners (Ameren, Evergy Metro and West, Liberty, City Utilities, AECI, municipal agencies)",
+  "url": "https://efis.psc.mo.gov/Case/Display/109559",
+  "what": "scopes/us-mo/irp_plans.json lists the newest plan of each planner (Ameren 2026 plan, Evergy 2026 annual updates, Liberty 2025 triennial, City Utilities 2025 overview, the municipal and agency plans), read in full by irp_plans.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "EO-2027-0098"
+  },
+  "human_wall": "Missouri Public Utility Alliance and Missouri Joint Municipal Electric Utility Commission keep their 2025 plan behind a members sign-in and mjmeuc.com does not answer. A person asks MPUA for the plan, or the sweep reads the Public Service Commission filings and city council records that quote it. Associated Electric publishes no plan."
+ },
+ {
+  "id": "ameren-irp-2026",
+  "name": "Ameren Missouri 2026 IRP chapters (public site)",
+  "url": "https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx",
+  "what": "Chapters 1 to 11 and the summary sheet of the September 28, 2026 plan; the site sits behind a clearance check that fetch.py handles.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "local-planning-records",
+  "role": "local_records",
+  "name": "Missouri city, county and planning records (agendas, packets, minutes, ordinances) for every county with a plant, project or data center lead",
+  "url": "https://kansascity.legistar.com/Calendar.aspx",
+  "what": "scopes/us-mo/harvest_local.py reads Legistar (Kansas City, Lee's Summit, Jackson County), CivicClerk (Springfield), Agenda Center (St. Charles, Jefferson, St. Joseph, Cass and Cole counties) and 17 index pages (Greene, Joplin, Clay, St. Louis County, Audrain, Nodaway, Platte, Boone, Independence, Montgomery, Jasper, Buchanan, Peculiar, Festus and others). Output batches/us-mo/harvest/local_records.md. These records are opened for every lead and every in-development plant in the scope.",
+  "proof": {
+   "kind": "html",
+   "expect": "Legislation"
+  },
+  "human_wall": "Clinton, Dunklin, Stoddard, Pike, Johnson and Randolph counties and the St. Louis Board of Aldermen post no machine readable agendas that answered. A person opens each county clerk page or asks the clerk for the agendas that name a power plant or data center."
+ },
+ {
+  "id": "local-legistar-api",
+  "role": "local_records",
+  "name": "Legistar web API (Kansas City, Lee's Summit, Jackson County)",
+  "url": "https://webapi.legistar.com/v1/kansascity/events?$top=1",
+  "what": "JSON of meetings with agenda and minutes file addresses. It needs a browser User-Agent; a wrong client name returns 403. These records are opened for every lead and every in-development plant in the scope.",
+  "proof": {
+   "kind": "json",
+   "expect": "EventBodyName"
+  },
+  "human_wall": "Legistar's web service answers Access Denied to every route for the Missouri clients (Independence, St. Louis and Clay County), and Independence and St. Louis do not use Legistar for their records. A person reads the meetings on the city and county pages instead: https://www.independencemo.gov/public-meetings and https://www.stlouis-mo.gov/government/departments/aldermen/ ."
+ },
+ {
+  "id": "local-civicclerk-api",
+  "role": "local_records",
+  "name": "CivicClerk API (City of Springfield council and boards)",
+  "url": "https://springfieldmo.api.civicclerk.com/v1/Events?$top=1",
+  "what": "JSON of events with published agenda, packet and minutes files read through /v1/Meetings/GetMeetingFileStream(fileId=...). These records are opened for every lead and every in-development plant in the scope.",
+  "proof": {
+   "kind": "json",
+   "expect": "eventName"
+  }
+ },
+ {
+  "id": "local-agenda-center",
+  "role": "local_records",
+  "name": "CivicPlus Agenda Center (St. Charles County, example of the five counties that use it)",
+  "url": "https://www.sccmo.org/AgendaCenter",
+  "what": "Category pages list each meeting's agenda, packet and minutes. These records are opened for every lead and every in-development plant in the scope.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda Center"
+  }
+ },
+ {
+  "id": "jeffco-data-center",
+  "role": "local_records",
+  "name": "Jefferson County Missouri data center information updates",
+  "url": "https://www.jeffcomo.gov/715/Data-Center-Information",
+  "what": "County page for data center proposals (Festus and Big Hollow area). A lead. These records are opened for every lead and every in-development plant in the scope.",
+  "proof": {
+   "kind": "html",
+   "expect": "Data Center"
+  }
+ },
+ {
+  "id": "evergy-irp-page",
+  "name": "Evergy integrated resource planning page (landing)",
+  "url": "https://www.evergy.com/ways-to-save/integrated-resource-planning",
+  "what": "Landing page for Evergy plans; the filed volumes are in EFIS.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "kcbpu-irp",
+  "name": "Kansas City Board of Public Utilities integrated resource plan page (Kansas side, separate scope us-ks)",
+  "url": "https://bpu.com/about/integrated-resource-plan/",
+  "what": "2024, 2019 and 2014 plans. Read only for the share of a Missouri plant.",
+  "proof": {
+   "kind": "html",
+   "expect": "Integrated Resource Plan"
+  }
+ },
+ {
+  "id": "mpua-building-mo-power",
+  "name": "MPUA Building MO Power (Marshall, Hannibal, Fulton gas projects)",
+  "url": "https://www.mpua.org/page/buildingmopower",
+  "what": "Pages for the municipal gas projects; groundbreakings July 2025 (Marshall) and June 10, 2026 (Fulton).",
+  "proof": {
+   "kind": "html",
+   "expect": "Marshall"
+  }
+ },
+ {
+  "id": "aeci-new-gas",
+  "name": "Associated Electric Cooperative new gas generation pages (Turney Energy Center)",
+  "url": "https://www.aeci.org/new-gas-generation",
+  "what": "Turney (Missouri) and Ripley (Oklahoma) simple-cycle plants of 420 to 445 MW.",
+  "proof": {
+   "kind": "html",
+   "expect": "Turney"
+  }
+ },
+ {
+  "id": "cu-irp",
+  "name": "City Utilities of Springfield 2025 IRP overview (PDF)",
+  "url": "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+  "what": "The plan the US IRPs tab links.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "mjmeuc-site",
+  "name": "Missouri Joint Municipal Electric Utility Commission website",
+  "url": "https://www.mjmeuc.com/",
+  "what": "The site did not answer from the fetch ladder on December 10, 2026 on either spelling. See the access ledger for the saved copies tried.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "mjmeuc.com did not answer. A person opens it from a browser, or reads the same projects on the MPUA pages above and in the Department of Natural Resources permit lists, which cover Marshall, Hannibal and Fulton."
+ }
+]

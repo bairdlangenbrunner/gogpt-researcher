@@ -1,0 +1,3167 @@
+{
+ "scope": "us-va",
+ "generated": "2026-12-10T08:37:42",
+ "sources_listed": 36,
+ "summary": {
+  "opened": 36,
+  "partial": 0,
+  "could_not_open": 35,
+  "incomplete_give_ups": 35,
+  "other_cited_pages_that_load": 2
+ },
+ "opened": [
+  {
+   "source_id": "pjm-queue",
+   "source_name": "PJM interconnection queue, the planning queues XML (serial rows, every status)",
+   "address": "https://www.pjm.com/planning/service-requests/interconnection-queues",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 4,
+    "proof_bytes": 23243331,
+    "saved_copy": "scopes/us-va/work/access/pjm-queue.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.pjm.com/planning/service-requests/interconnection-queues",
+     "date": "2026-12-01",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "4 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "pjm-queue"
+    },
+    {
+     "url": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+     "date": "2026-12-01T10:04:52",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "pjm-queue"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:04:52"
+  },
+  {
+   "source_id": "pjm-cycle",
+   "source_name": "PJM transition cycle and cycle projects list (the AF, AH and C01 rows)",
+   "address": "https://www.pjm.com/planning/service-requests/interconnection-queues",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 6,
+    "proof_bytes": 3738211,
+    "saved_copy": "scopes/us-va/work/access/pjm-cycle.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.pjm.com/planning/service-requests/interconnection-queues",
+     "date": "2026-12-01",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "6 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "pjm-cycle"
+    },
+    {
+     "url": "https://www.pjm.com/m/ProjectTransition/GenerateXMLTransitionProjectsAll",
+     "date": "2026-12-01T10:05:27",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route direct_post",
+     "origin": "access_proof",
+     "source_id": "pjm-cycle"
+    },
+    {
+     "url": "https://www.pjm.com/m/ProjectTransition/GenerateXMLTransitionProjectsAll",
+     "date": "2026-12-01T10:05:27",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "route direct_post",
+     "origin": "access_proof",
+     "source_id": "pjm-cycle"
+    }
+   ],
+   "worked_via": "the site's own data call (route direct_post)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:05:27"
+  },
+  {
+   "source_id": "scc-case-list",
+   "source_name": "Virginia State Corporation Commission docket search, case list (Breeze API behind the docket search page)",
+   "address": "https://www.scc.virginia.gov/docketsearch",
+   "role": "",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 2,
+    "proof_bytes": 421,
+    "saved_copy": "scopes/us-va/work/access/scc-case-list.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.scc.virginia.gov/DocketSearchAPI/breeze/CASES_ESTABDATE/GetCasesEstDate?$filter=Case_Number%20eq%20%27PUR-2026-00151%27",
+     "date": "2026-12-01T10:05:30",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "scc-case-list"
+    },
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch/FilterPdfSearch",
+     "date": "2026-12-01T11:25:48",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch",
+     "date": "2026-12-01",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "2 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "scc-case-list"
+    }
+   ],
+   "worked_via": "the fetch ladder (OK)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T11:25:48"
+  },
+  {
+   "source_id": "scc-case-documents",
+   "source_name": "SCC case documents list (every filing in a case)",
+   "address": "https://www.scc.virginia.gov/docketsearch",
+   "role": "",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 4,
+    "proof_bytes": 486,
+    "saved_copy": "scopes/us-va/work/access/scc-case-documents.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.scc.virginia.gov/DocketSearchAPI/breeze/CaseDetails/GetDocuments?$filter=MATTER_NO%20eq%20147281&$select=Document_Name,Date_Filed,DocID,FileName",
+     "date": "2026-12-01T10:05:31",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "scc-case-documents"
+    },
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch",
+     "date": "2026-12-01",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "scc-case-documents"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:05:31"
+  },
+  {
+   "source_id": "scc-filing-pdf",
+   "source_name": "SCC filed document PDFs",
+   "address": "https://www.scc.virginia.gov/docketsearch",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 7,
+    "proof_bytes": 146780521,
+    "saved_copy": "scopes/us-va/work/access/scc-filing-pdf.pdf"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch",
+     "date": "2026-12-01",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "7 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "scc-filing-pdf"
+    },
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF",
+     "date": "2026-12-01T10:05:31",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "scc-filing-pdf"
+    },
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8b%25401%21.PDF",
+     "date": "2026-11-25T09:13:01",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 000; status 404; no Wayback copy",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8b%25601%21.PDF",
+     "date": "2026-11-25T09:13:02",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 000; status 404; no Wayback copy",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8b%25501%21.PDF",
+     "date": "2026-11-25T09:13:04",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 000; status 404; no Wayback copy",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8bq101%21.PDF",
+     "date": "2026-11-25T09:14:06",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 000; status 404; no Wayback copy",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8bhy01%21.PDF",
+     "date": "2026-11-25T09:14:54",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 000; not a PDF (application/pdf); no Wayback copy",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8b%24201%21.PDF",
+     "date": "2026-11-25T09:14:55",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 000; not a PDF (application/pdf); no Wayback copy",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8b%24b01%21.PDF",
+     "date": "2026-11-25T09:15:00",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 000; not a PDF (application/pdf); no Wayback copy",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8b%24701%21.PDF",
+     "date": "2026-11-25T09:15:11",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 000; not a PDF (application/pdf); no Wayback copy",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8b%24801%21.PDF",
+     "date": "2026-11-25T09:15:12",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 000; not a PDF (application/pdf); no Wayback copy",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8b%24901%21.PDF",
+     "date": "2026-11-25T09:15:22",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 000; not a PDF (application/pdf); no Wayback copy",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8b%24%4001%21.PDF",
+     "date": "2026-11-25T09:15:25",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 000; not a PDF (application/pdf); no Wayback copy",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:05:31"
+  },
+  {
+   "source_id": "scc-fulltext",
+   "source_name": "SCC full-text search across filed documents",
+   "address": "https://www.scc.virginia.gov/docketsearch",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 2,
+    "proof_bytes": 8824,
+    "saved_copy": "scopes/us-va/work/access/scc-fulltext.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch",
+     "date": "2026-12-01T10:05:57",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "scc-fulltext"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:05:57"
+  },
+  {
+   "source_id": "scc-business-entities",
+   "source_name": "SCC Clerk's Information System, business entity search (the project companies behind queue rows and merchant plants)",
+   "address": "https://cis.scc.virginia.gov/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 1,
+    "proof_bytes": 29231,
+    "saved_copy": "scopes/us-va/work/access/scc-business-entities.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://cis.scc.virginia.gov/",
+     "date": "2026-12-01T10:05:57",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "scc-business-entities"
+    },
+    {
+     "url": "https://cis.scc.virginia.gov/Cookie/CookieConsent?sessionExpired=False",
+     "date": "2026-12-01T10:05:57",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "scc-business-entities"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "The search form needs a reCAPTCHA token that no script passes; Baird looks up the listed companies by hand in a browser from the list in batches/us-va/drafts_for_baird.md. No script signs in or solves the check.",
+   "depends_on": [],
+   "date": "2026-12-01T10:05:57"
+  },
+  {
+   "source_id": "deq-dc-permits",
+   "source_name": "DEQ Issued Air Permits for Data Centers (every data center engine permit, about 195 rows, with permit PDFs)",
+   "address": "https://www.deq.virginia.gov/news-info/shortcuts/permits/air/issued-air-permits-for-data-centers",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 3,
+    "proof_bytes": 272022,
+    "saved_copy": "scopes/us-va/work/access/deq-dc-permits.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.deq.virginia.gov/news-info/shortcuts/permits/air/issued-air-permits-for-data-centers",
+     "date": "2026-12-01T10:05:58",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "deq-dc-permits"
+    },
+    {
+     "url": "https://www.deq.virginia.gov/news-info/shortcuts/permits/air/issued-air-permits-for-data-centers",
+     "date": "2026-12-01",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "3 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "deq-dc-permits"
+    }
+   ],
+   "worked_via": "the fetch ladder (route cf_impersonate)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:05:58"
+  },
+  {
+   "source_id": "deq-title-v",
+   "source_name": "DEQ Issued Title V Permits (231 rows, with permit PDFs)",
+   "address": "https://www.deq.virginia.gov/news-info/shortcuts/permits/air/issued-title-v-permits",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 9,
+    "proof_bytes": 266916,
+    "saved_copy": "scopes/us-va/work/access/deq-title-v.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.deq.virginia.gov/news-info/shortcuts/permits/air/issued-title-v-permits",
+     "date": "2026-12-01T10:05:58",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "deq-title-v"
+    },
+    {
+     "url": "https://www.deq.virginia.gov/news-info/shortcuts/permits/air/issued-title-v-permits",
+     "date": "2026-12-01",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "9 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "deq-title-v"
+    }
+   ],
+   "worked_via": "the fetch ladder (route cf_impersonate)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:05:58"
+  },
+  {
+   "source_id": "deq-active-applications",
+   "source_name": "DEQ Active Air Permit Applications, the weekly spreadsheet (every pending application statewide)",
+   "address": "https://www.deq.virginia.gov/permits/air",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 2,
+    "proof_bytes": 302691,
+    "saved_copy": "scopes/us-va/work/access/deq-active-applications.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.deq.virginia.gov/permits/air",
+     "date": "2026-12-01T10:05:59",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "deq-active-applications"
+    },
+    {
+     "url": "https://www.deq.virginia.gov/news-info/shortcuts/permits/air",
+     "date": "2026-12-01T10:05:59",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "deq-active-applications"
+    },
+    {
+     "url": "https://www.deq.virginia.gov/permits/air",
+     "date": "2026-12-01",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "2 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "deq-active-applications"
+    }
+   ],
+   "worked_via": "the fetch ladder (route cf_impersonate)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:05:59"
+  },
+  {
+   "source_id": "deq-project-pages",
+   "source_name": "DEQ project pages for contested permits (Chesterfield Energy Reliability Center, Expedition Generating Station, the controversial permits list)",
+   "address": "https://www.deq.virginia.gov/news-info/shortcuts/topics-of-interest/expedition-generating-station",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 3,
+    "proof_bytes": 178335,
+    "saved_copy": "scopes/us-va/work/access/deq-project-pages.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.deq.virginia.gov/news-info/shortcuts/topics-of-interest/expedition-generating-station",
+     "date": "2026-12-01T10:06:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "deq-project-pages"
+    },
+    {
+     "url": "https://www.deq.virginia.gov/news-info/shortcuts/topics-of-interest/expedition-generating-station",
+     "date": "2026-12-01",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "3 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "deq-project-pages"
+    }
+   ],
+   "worked_via": "the fetch ladder (route cf_impersonate)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:00"
+  },
+  {
+   "source_id": "deq-permit-pdf",
+   "source_name": "DEQ published permit documents",
+   "address": "https://www.deq.virginia.gov/home/showpublisheddocument/40327/639307671416699939",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 9,
+    "proof_bytes": 419871,
+    "saved_copy": "scopes/us-va/work/access/deq-permit-pdf.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/40327/639307671416699939",
+     "date": "2026-12-01T10:06:00",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate, pdf_via_ladder",
+     "origin": "access_proof",
+     "source_id": "deq-permit-pdf"
+    },
+    {
+     "url": "https://www.deq.virginia.gov/Home/Components/Calendar/Event/5628/130",
+     "date": "2026-11-25T09:13:30",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; DEQ notice event page behind an Akamai interstitial; chrome impersonation and --render both blocked",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "the fetch ladder (route cf_impersonate, pdf_via_ladder)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:00"
+  },
+  {
+   "source_id": "deq-public-notices",
+   "source_name": "DEQ air permit public notices",
+   "address": "https://www.deq.virginia.gov/permits/public-notices/air",
+   "role": "permit_notices",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 1,
+    "proof_bytes": 182780,
+    "saved_copy": "scopes/us-va/work/access/deq-public-notices.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.deq.virginia.gov/permits/public-notices/air",
+     "date": "2026-12-01T10:06:02",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "deq-public-notices"
+    },
+    {
+     "url": "https://www.deq.virginia.gov/news-info/shortcuts/public-notices/air",
+     "date": "2026-12-01T10:06:02",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate",
+     "origin": "access_proof",
+     "source_id": "deq-public-notices"
+    },
+    {
+     "url": "https://www.deq.virginia.gov/permits/public-notices/air",
+     "date": "2026-12-01",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "1 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "deq-public-notices"
+    }
+   ],
+   "worked_via": "the fetch ladder (route cf_impersonate)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:02"
+  },
+  {
+   "source_id": "deq-geohub",
+   "source_name": "DEQ GeoHub (map layers, including permitted facilities)",
+   "address": "https://geohub-vadeq.hub.arcgis.com/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 2,
+    "proof_bytes": 80891,
+    "saved_copy": "scopes/us-va/work/access/deq-geohub.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://geohub-vadeq.hub.arcgis.com/",
+     "date": "2026-12-01T10:06:03",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "deq-geohub"
+    },
+    {
+     "url": "https://geohub-vadeq.hub.arcgis.com/",
+     "date": "2026-12-01",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "2 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "deq-geohub"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:03"
+  },
+  {
+   "source_id": "va-permit-transparency",
+   "source_name": "Virginia Permit Transparency (open DEQ air applications and permits closed in the last 30 days)",
+   "address": "https://permits.virginia.gov/Permit/Search",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 1,
+    "proof_bytes": 150821,
+    "saved_copy": "scopes/us-va/work/access/va-permit-transparency.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://permits.virginia.gov/Permit/Search",
+     "date": "2026-12-01T10:06:03",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route direct_get, insecure_tls, warm_cookie",
+     "origin": "access_proof",
+     "source_id": "va-permit-transparency"
+    },
+    {
+     "url": "https://permits.virginia.gov/Permit/Search",
+     "date": "2026-12-01T10:06:03",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "route direct_get, insecure_tls, warm_cookie",
+     "origin": "access_proof",
+     "source_id": "va-permit-transparency"
+    },
+    {
+     "url": "https://permits.virginia.gov/Permit/Search",
+     "date": "2026-12-01",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "1 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "va-permit-transparency"
+    }
+   ],
+   "worked_via": "the site's own data call (route direct_get, insecure_tls, warm_cookie)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:03"
+  },
+  {
+   "source_id": "epa-echo",
+   "source_name": "EPA Enforcement and Compliance History Online (ECHO) facility search and detailed facility reports",
+   "address": "https://echo.epa.gov/facilities/facility-search",
+   "role": "",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 3,
+    "proof_bytes": 158334,
+    "saved_copy": "scopes/us-va/work/access/epa-echo.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://echo.epa.gov/facilities/facility-search",
+     "date": "2026-12-01",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "3 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "epa-echo"
+    },
+    {
+     "url": "https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=110000378733",
+     "date": "2026-12-01T10:06:04",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "epa-echo"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:04"
+  },
+  {
+   "source_id": "epa-rblc",
+   "source_name": "EPA RACT/BACT/LAER Clearinghouse (RBLC), Virginia determinations",
+   "address": "https://cdxoarapps.epa.gov/oar-rblc/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 1,
+    "proof_bytes": 738,
+    "saved_copy": "scopes/us-va/work/access/epa-rblc.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://cdxoarapps.epa.gov/oar-rblc/",
+     "date": "2026-12-01T10:06:06",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "epa-rblc"
+    },
+    {
+     "url": "https://cdxoarapps.epa.gov/oar-rblc/",
+     "date": "2026-12-01",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "1 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "epa-rblc"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:06"
+  },
+  {
+   "source_id": "epa-campd",
+   "source_name": "EPA Clean Air Markets Program Data (CAMPD) unit-level emissions and operating data",
+   "address": "https://campd.epa.gov/",
+   "role": "",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 3,
+    "proof_bytes": 67676,
+    "saved_copy": "scopes/us-va/work/access/epa-campd.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://campd.epa.gov/",
+     "date": "2026-12-01",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "3 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "epa-campd"
+    },
+    {
+     "url": "https://api.epa.gov/easey/streaming-services/emissions/apportioned/annual?api_key=DEMO_KEY&year=2024&stateCode=VA",
+     "date": "2026-12-01T10:06:06",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "epa-campd"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "The DEMO_KEY route is rate limited; a full pull needs a free API key from https://www.epa.gov/power-sector/cam-api-portal, which Baird registers by hand and stores outside the repo. No script registers or signs in for him.",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:06"
+  },
+  {
+   "source_id": "dominion-irp",
+   "source_name": "Dominion Energy Virginia integrated resource plans (2026 update, 2025 update, 2024 plan)",
+   "address": "https://www.dominionenergy.com/about/our-company/irp",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 2,
+    "proof_bytes": 211962,
+    "saved_copy": "scopes/us-va/work/access/dominion-irp.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.dominionenergy.com/about/our-company/irp",
+     "date": "2026-12-01T10:06:07",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "dominion-irp"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:07"
+  },
+  {
+   "source_id": "dominion-investors",
+   "source_name": "Dominion Energy investor materials (earnings slides, 10-K and 10-Q)",
+   "address": "https://investors.dominionenergy.com/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 2,
+    "proof_bytes": 735018,
+    "saved_copy": "scopes/us-va/work/access/dominion-investors.pdf"
+   },
+   "routes_tried": [
+    {
+     "url": "https://s2.q4cdn.com/510812146/files/content_files/2026-10-30-DE-IR-3Q-2026-earnings-call-slides-vTC.pdf",
+     "date": "2026-12-01T10:06:08",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "dominion-investors"
+    },
+    {
+     "url": "https://investors.dominionenergy.com/",
+     "date": "2026-12-01",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "2 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "dominion-investors"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:08"
+  },
+  {
+   "source_id": "appalachian-power",
+   "source_name": "Appalachian Power resource plans and news (Clinch River, any new gas)",
+   "address": "https://www.appalachianpower.com/community/projects/irp/powering-our-future",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 6,
+    "proof_bytes": 170157,
+    "saved_copy": "scopes/us-va/work/access/appalachian-power.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.appalachianpower.com/community/projects/irp/powering-our-future",
+     "date": "2026-12-01T10:06:09",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "appalachian-power"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:09"
+  },
+  {
+   "source_id": "odec",
+   "source_name": "Old Dominion Electric Cooperative (Louisa, Marsh Run, Rock Springs, Wildcat Point)",
+   "address": "https://www.odec.com/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 2,
+    "proof_bytes": 92758,
+    "saved_copy": "scopes/us-va/work/access/odec.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.odec.com/",
+     "date": "2026-12-01T10:06:09",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "odec"
+    },
+    {
+     "url": "https://www.odec.com/our-generation/",
+     "date": "2026-12-02T10:32:35",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.odec.com/our-generation/",
+     "date": "2026-12-02T10:32:35",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "no saved copy",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.odec.com/our-generation/",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: 404 page not found.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-02T10:32:35",
+     "detail": "no saved copy"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-02T10:32:35"
+  },
+  {
+   "source_id": "cooperatives-municipals",
+   "source_name": "Virginia distribution cooperatives and municipal electric utilities (plans and generation filings)",
+   "address": "https://www.vmdaec.com/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 10,
+    "proof_bytes": 110645,
+    "saved_copy": "scopes/us-va/work/access/cooperatives-municipals.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.vmdaec.com/",
+     "date": "2026-12-01T10:06:10",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "cooperatives-municipals"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:10"
+  },
+  {
+   "source_id": "tenaska",
+   "source_name": "Tenaska news and project pages (Tenaska Virginia, Expedition, Excursion)",
+   "address": "https://www.tenaska.com/news/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 1,
+    "proof_bytes": 120136,
+    "saved_copy": "scopes/us-va/work/access/tenaska.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.tenaska.com/news/",
+     "date": "2026-12-01T10:06:11",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route disk_cache",
+     "origin": "access_proof",
+     "source_id": "tenaska"
+    }
+   ],
+   "worked_via": "the fetch ladder (route disk_cache)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:11"
+  },
+  {
+   "source_id": "ferc-elibrary",
+   "source_name": "FERC eLibrary (ownership filings, section 203 applications, market-based rate notices)",
+   "address": "https://elibrary.ferc.gov/eLibrary/search",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 1,
+    "proof_bytes": 22640,
+    "saved_copy": "scopes/us-va/work/access/ferc-elibrary.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://elibrary.ferc.gov/eLibrary/search",
+     "date": "2026-12-01T10:06:11",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_clearance",
+     "origin": "access_proof",
+     "source_id": "ferc-elibrary"
+    }
+   ],
+   "worked_via": "the fetch ladder (route cf_clearance)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:11"
+  },
+  {
+   "source_id": "nrg",
+   "source_name": "NRG Energy investor filings (Doswell after the LS Power sale, the NRG data center projects)",
+   "address": "https://www.nrg.com/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 2,
+    "proof_bytes": 210103,
+    "saved_copy": "scopes/us-va/work/access/nrg.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.nrg.com/",
+     "date": "2026-12-01T10:06:12",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "nrg"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:12"
+  },
+  {
+   "source_id": "sec-edgar",
+   "source_name": "SEC EDGAR full-text search (Dominion, AEP, NRG, Blackstone and data center developers)",
+   "address": "https://efts.sec.gov/LATEST/search-index?q=%22Chesterfield%20Energy%20Reliability%20Center%22&forms=10-K,10-Q,8-K",
+   "role": "",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 3,
+    "proof_bytes": 6389,
+    "saved_copy": "scopes/us-va/work/access/sec-edgar.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://efts.sec.gov/LATEST/search-index?q=%22Chesterfield%20Energy%20Reliability%20Center%22&forms=10-K,10-Q,8-K",
+     "date": "2026-12-01T10:06:12",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route sec_declared_ua",
+     "origin": "access_proof",
+     "source_id": "sec-edgar"
+    }
+   ],
+   "worked_via": "the fetch ladder (route sec_declared_ua)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:12"
+  },
+  {
+   "source_id": "eia-860m",
+   "source_name": "EIA-860M newest monthly generator file",
+   "address": "https://www.eia.gov/electricity/data/eia860m/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 2,
+    "proof_bytes": 93626,
+    "saved_copy": "scopes/us-va/work/access/eia-860m.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/",
+     "date": "2026-12-01T10:06:13",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "eia-860m"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:13"
+  },
+  {
+   "source_id": "eia-860",
+   "source_name": "EIA-860 annual survey, ownership and plant tables",
+   "address": "https://www.eia.gov/electricity/data/eia860/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 2,
+    "proof_bytes": 67543,
+    "saved_copy": "scopes/us-va/work/access/eia-860.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860/",
+     "date": "2026-12-01T10:06:13",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "eia-860"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:13"
+  },
+  {
+   "source_id": "eip-oil-gas-watch",
+   "source_name": "Environmental Integrity Project Oil and Gas Watch, Virginia power plant projects",
+   "address": "https://oilandgaswatch.org/",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 1,
+    "proof_bytes": 21612,
+    "saved_copy": "scopes/us-va/work/access/eip-oil-gas-watch.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://oilandgaswatch.org/",
+     "date": "2026-12-01T10:06:14",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route disk_cache",
+     "origin": "access_proof",
+     "source_id": "eip-oil-gas-watch"
+    },
+    {
+     "url": "https://oilandgaswatch.org/",
+     "date": "2026-12-01",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "1 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "eip-oil-gas-watch"
+    }
+   ],
+   "worked_via": "the fetch ladder (route disk_cache)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:14"
+  },
+  {
+   "source_id": "possible-updates-sheet",
+   "source_name": "Possible updates sheet, Virginia rows",
+   "address": "https://docs.google.com/spreadsheets/d/1GAXwGdI0UFeW9mFSxJhhR6MRBW7VDtlWBqsooVZyUzs",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 1,
+    "proof_bytes": 0,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://docs.google.com/spreadsheets/d/1GAXwGdI0UFeW9mFSxJhhR6MRBW7VDtlWBqsooVZyUzs",
+     "date": "2026-12-01T10:06:14",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route gws-gem",
+     "origin": "access_proof",
+     "source_id": "possible-updates-sheet"
+    },
+    {
+     "url": "https://docs.google.com/spreadsheets/d/1GAXwGdI0UFeW9mFSxJhhR6MRBW7VDtlWBqsooVZyUzs",
+     "date": "2026-12-01",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "1 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "possible-updates-sheet"
+    }
+   ],
+   "worked_via": "the fetch ladder (route gws-gem)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:14"
+  },
+  {
+   "source_id": "captive-lng-sheet",
+   "source_name": "Captive LNG sheet, Virginia rows",
+   "address": "https://docs.google.com/spreadsheets/d/19YvVT918PYHq_DkdvKWtoXYJ2Xl7l7R3",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 1,
+    "proof_bytes": 0,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://docs.google.com/spreadsheets/d/19YvVT918PYHq_DkdvKWtoXYJ2Xl7l7R3",
+     "date": "2026-12-01T10:06:14",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route gws-gem",
+     "origin": "access_proof",
+     "source_id": "captive-lng-sheet"
+    },
+    {
+     "url": "https://docs.google.com/spreadsheets/d/19YvVT918PYHq_DkdvKWtoXYJ2Xl7l7R3",
+     "date": "2026-12-01",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "1 items listed as read in the run's answers",
+     "origin": "coverage",
+     "source_id": "captive-lng-sheet"
+    }
+   ],
+   "worked_via": "the fetch ladder (route gws-gem)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:14"
+  },
+  {
+   "source_id": "data-centers",
+   "source_name": "Data center gas generation in Virginia",
+   "address": "https://www.datacenterdynamics.com/en/search/?q=Virginia%20gas%20turbines",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 8,
+    "proof_bytes": 107775,
+    "saved_copy": "scopes/us-va/work/access/data-centers.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.datacenterdynamics.com/en/search/?q=Virginia%20gas%20turbines",
+     "date": "2026-12-01T10:06:15",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_clearance",
+     "origin": "access_proof",
+     "source_id": "data-centers"
+    }
+   ],
+   "worked_via": "the fetch ladder (route cf_clearance)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:15"
+  },
+  {
+   "source_id": "state-news",
+   "source_name": "Virginia news for power plant announcements (Cardinal News, Virginia Mercury, Richmond Times-Dispatch, Daily Progress, Danville Register and Bee, InsideNoVa, Loudoun Times-Mirror, Prince William Times, Loudoun Now, Fauquier Now, WTOP, VPM, WHRO, SWVA Today, Virginia Business, Utility Dive, RTO Insider, Data Center Dynamics)",
+   "address": "https://cardinalnews.org/?s=gas+plant",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 22,
+    "proof_bytes": 311604,
+    "saved_copy": "scopes/us-va/work/access/state-news.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://cardinalnews.org/?s=gas+plant",
+     "date": "2026-12-01T10:06:23",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route disk_cache",
+     "origin": "access_proof",
+     "source_id": "state-news"
+    }
+   ],
+   "worked_via": "the fetch ladder (route disk_cache)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:23"
+  },
+  {
+   "source_id": "local-planning-records",
+   "source_name": "County, city and town planning records (agendas, packets, minutes, conditional and special use permits, rezonings, site plans, tax abatements)",
+   "address": "https://www.cumberlandcounty.virginia.gov/AgendaCenter",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 7,
+    "proof_bytes": 266963,
+    "saved_copy": "scopes/us-va/work/access/local-planning-records.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter",
+     "date": "2026-12-01T10:06:23",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "local-planning-records"
+    }
+   ],
+   "worked_via": "the fetch ladder (route curl)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "Bodies that post nothing online are listed under not_posted in local_records.json with the clerk's public contact; Baird or the reviewer emails each clerk for the records that name the plant, from the drafts in batches/us-va/drafts_for_baird.md. No script signs in.",
+   "depends_on": [],
+   "date": "2026-12-01T10:06:23"
+  },
+  {
+   "source_id": "local-land-use-portals",
+   "source_name": "County land use and permit portals (Tyler EnerGov, Accela Citizen Access, eTRAKiT)",
+   "address": "https://loudouncountyvaeg.tylerhost.net/prod/selfservice",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 1762,
+    "bytes_saved": 313777,
+    "items_listed_as_read": 3,
+    "proof_bytes": 27440,
+    "saved_copy": "scopes/us-va/work/access/local-land-use-portals.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://loudouncountyvaeg.tylerhost.net/prod/selfservice",
+     "date": "2026-12-01T10:06:23",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "local-land-use-portals"
+    },
+    {
+     "url": "loudouncountyvaeg.tylerhost.net/prod/selfservice",
+     "date": "2026-12-01T13:30:11",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "1762 documents saved; harvest_local: text taken from the page or portal",
+     "origin": "downloads",
+     "source_id": "local-land-use-portals"
+    }
+   ],
+   "worked_via": "a harvester script (1762 documents saved; harvest_local: text taken from the page or portal)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "Prince William County's land use portal answered every search with a server error and its eService site blocks automated browsers; Baird runs the Digital Gateway and data center searches there in a browser if the harvester still fails, from the list in drafts_for_baird.md. No script signs in.",
+   "depends_on": [],
+   "date": "2026-12-01T13:30:11"
+  }
+ ],
+ "partial": [],
+ "could_not_open": [
+  {
+   "source_id": "",
+   "source_name": "cited page on chickahominypower.com",
+   "address": "https://chickahominypower.com/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://chickahominypower.com/",
+     "date": "2026-12-02T10:32:35",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 421",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://chickahominypower.com/",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: fetch.py returned 421 Misdirected Request from a web host serving a different domain. A Wayback snapshot exists from August 2026 but was not needed. Existing link kept.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-02T10:32:35",
+   "missing_routes": [
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on cityofchesapeake.net",
+   "address": "https://www.cityofchesapeake.net/AgendaCenter/Search/?term=%22generator%22&CIDs=all&startDate=01/01/2024&endDate=11/25/2026&dateRange=&dateSelector=",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.cityofchesapeake.net/AgendaCenter/Search/?term=%22generator%22&CIDs=all&startDate=01/01/2024&endDate=11/25/2026&dateRange=&dateSelector=",
+     "date": "2026-11-25T09:59:36",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 200",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-25T09:59:36",
+   "missing_routes": [
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on fluvanna.gov",
+   "address": "https://www.fluvanna.gov/bos/page/county-code-4th-edition-2016",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.fluvanna.gov/bos/page/county-code-4th-edition-2016",
+     "date": "2026-11-30T17:20:22",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 403",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.fluvanna.gov/bos/page/county-code-4th-edition-2016",
+     "date": "2026-11-30T17:20:04",
+     "route": "render",
+     "result": "fail",
+     "detail": "status 403",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.fluvanna.gov/bos/page/county-code-4th-edition-2016",
+     "date": "2026-11-30T17:20:37",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 403; local records index page failed three times",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T17:20:37",
+   "missing_routes": [
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf",
+     "date": "2026-11-25T09:09:43",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 000; local records listing failed",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-25T09:09:43",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D5ZPNY658051/$file/A1%20RA%20PC%20Worksession.pptx",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D5ZPNY658051/$file/A1%20RA%20PC%20Worksession.pptx",
+     "date": "2026-11-30T15:59:31",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T15:59:31",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D6BP2A626A69/$file/A1%20RA%20PC%20Worksession.pptx",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D6BP2A626A69/$file/A1%20RA%20PC%20Worksession.pptx",
+     "date": "2026-11-30T15:58:56",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T15:58:56",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D6BPFP645E5A/$file/Z-458-23-1%20Applicant%20Submittal.pdf",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D6BPFP645E5A/$file/Z-458-23-1%20Applicant%20Submittal.pdf",
+     "date": "2026-11-30T15:58:44",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 200",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D6BPFP645E5A/$file/Z-458-23-1%20Applicant%20Submittal.pdf",
+     "date": "2026-11-30T15:58:44",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T15:58:44",
+   "missing_routes": [
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D9FLNS576430/$file/4.%2008.20.2024%20Z-458-23-1%20(Armstrong)%20Revised%20Traffic%20Impact%20Analysis.pdf",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D9FLNS576430/$file/4.%2008.20.2024%20Z-458-23-1%20(Armstrong)%20Revised%20Traffic%20Impact%20Analysis.pdf",
+     "date": "2026-11-30T15:53:11",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 200",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D9FLNS576430/$file/4.%2008.20.2024%20Z-458-23-1%20(Armstrong)%20Revised%20Traffic%20Impact%20Analysis.pdf",
+     "date": "2026-11-30T15:53:11",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T15:53:11",
+   "missing_routes": [
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D9FLQD578118/$file/3.%2005.03.2024%20Z-458-23-1%20(Armstrong)%20Submission.pdf",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D9FLQD578118/$file/3.%2005.03.2024%20Z-458-23-1%20(Armstrong)%20Submission.pdf",
+     "date": "2026-11-30T15:52:58",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 200",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D9FLQD578118/$file/3.%2005.03.2024%20Z-458-23-1%20(Armstrong)%20Submission.pdf",
+     "date": "2026-11-30T15:52:58",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T15:52:58",
+   "missing_routes": [
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DBDQFD690E7D/$file/1.%20Case%20No.%20Z-466-24-1%20River%20Knolls-%20initial%20application%20submission.pdf",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DBDQFD690E7D/$file/1.%20Case%20No.%20Z-466-24-1%20River%20Knolls-%20initial%20application%20submission.pdf",
+     "date": "2026-11-30T15:48:52",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 200",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DBDQFD690E7D/$file/1.%20Case%20No.%20Z-466-24-1%20River%20Knolls-%20initial%20application%20submission.pdf",
+     "date": "2026-11-30T15:48:52",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T15:48:52",
+   "missing_routes": [
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DCFJ7D4BC81C/$file/Culpeper%20Tech%20Zone%20Transmission%20Project%20Resolution-DRAFT.docx",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DCFJ7D4BC81C/$file/Culpeper%20Tech%20Zone%20Transmission%20Project%20Resolution-DRAFT.docx",
+     "date": "2026-11-30T15:02:37",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T15:02:37",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DCFT247531E2/$file/4.%2008.20.2024%20Z-458-23-1%20(Armstrong)%20Revised%20Traffic%20Impact%20Analysis.pdf",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DCFT247531E2/$file/4.%2008.20.2024%20Z-458-23-1%20(Armstrong)%20Revised%20Traffic%20Impact%20Analysis.pdf",
+     "date": "2026-11-30T15:08:38",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 200",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DCFT247531E2/$file/4.%2008.20.2024%20Z-458-23-1%20(Armstrong)%20Revised%20Traffic%20Impact%20Analysis.pdf",
+     "date": "2026-11-30T15:08:38",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T15:08:38",
+   "missing_routes": [
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DCRTZU79D8D2/$file/1-9-2025%20Z466-24-1%20River%20Knolls%20Rezoning%20TM%202-23.pptx",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DCRTZU79D8D2/$file/1-9-2025%20Z466-24-1%20River%20Knolls%20Rezoning%20TM%202-23.pptx",
+     "date": "2026-11-30T15:08:05",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T15:08:05",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DCRU2Z7A03FF/$file/1-9-2025%20Z-467-24-1%20BOS%20Initiated%20Rezoning.pptx",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DCRU2Z7A03FF/$file/1-9-2025%20Z-467-24-1%20BOS%20Initiated%20Rezoning.pptx",
+     "date": "2026-11-30T15:08:20",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T15:08:20",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DCRU3M7A1AE0/$file/1-9-2025%20Z-464-24-1%20Jenkins%20Rezoning%20TM%2034-70B.pptx",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DCRU3M7A1AE0/$file/1-9-2025%20Z-464-24-1%20Jenkins%20Rezoning%20TM%2034-70B.pptx",
+     "date": "2026-11-30T15:07:27",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T15:07:27",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DE9S7771410E/$file/VL%20-%201A%20BUDGET%20SUPPLEMENT.Library.Culpeper%20Library%20Foundation.Service%20Contracts%20%26%20Databases_Site%20Improvements.03042025.doc",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DE9S7771410E/$file/VL%20-%201A%20BUDGET%20SUPPLEMENT.Library.Culpeper%20Library%20Foundation.Service%20Contracts%20%26%20Databases_Site%20Improvements.03042025.doc",
+     "date": "2026-11-30T15:00:23",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T15:00:23",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DKBNAP5F038D/$file/Appendix%20B.%20JB%20redline.docx",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DKBNAP5F038D/$file/Appendix%20B.%20JB%20redline.docx",
+     "date": "2026-11-30T14:48:06",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T14:48:06",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DKBNAR5F04F3/$file/Article%2020.%20JB%20redline.docx",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DKBNAR5F04F3/$file/Article%2020.%20JB%20redline.docx",
+     "date": "2026-11-30T14:48:06",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T14:48:06",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DNRMKQ5BA70A/$file/VL%20-%205A%20BUDGET%20SUPPLEMENT.Airport%20Grant%20appropriation.North%20Holding%20Bay%20%26%203-Phase%20Power%20project.12022025.doc",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DNRMKQ5BA70A/$file/VL%20-%205A%20BUDGET%20SUPPLEMENT.Airport%20Grant%20appropriation.North%20Holding%20Bay%20%26%203-Phase%20Power%20project.12022025.doc",
+     "date": "2026-11-30T14:40:13",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T14:40:13",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DQLTHZ7780CD/$file/26.02.03%20BOS%20Control%20Sheet%20Subdivision%20Waiver-1.doc",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DQLTHZ7780CD/$file/26.02.03%20BOS%20Control%20Sheet%20Subdivision%20Waiver-1.doc",
+     "date": "2026-11-30T14:39:39",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T14:39:39",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DQLTJ3778204/$file/26.02.03%20BOS%20Staff%20Cover%20Letter.docx.doc",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DQLTJ3778204/$file/26.02.03%20BOS%20Staff%20Cover%20Letter.docx.doc",
+     "date": "2026-11-30T14:39:39",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T14:39:39",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DQSRQ36F0977/$file/26.02.03%20BOS%20Presentation%20Southard%20Subdivsion%20Waiver.pptx",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DQSRQ36F0977/$file/26.02.03%20BOS%20Presentation%20Southard%20Subdivsion%20Waiver.pptx",
+     "date": "2026-11-30T14:40:05",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T14:40:05",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DR8LKU56FB94/$file/26.02.11%20State%20and%20Local%20Solar%20Policy%20Review.pptx",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DR8LKU56FB94/$file/26.02.11%20State%20and%20Local%20Solar%20Policy%20Review.pptx",
+     "date": "2026-11-30T14:37:29",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T14:37:29",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DUHRZ4705C8A/$file/YEAT%20SUBSTATION%20HUB%20v2%20(1).pptx",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DUHRZ4705C8A/$file/YEAT%20SUBSTATION%20HUB%20v2%20(1).pptx",
+     "date": "2026-11-30T14:25:03",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T14:25:03",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DUHRZ7706026/$file/Richardsville%20Coalition%20BOS%20Presentation%20V4.pptx",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DUHRZ7706026/$file/Richardsville%20Coalition%20BOS%20Presentation%20V4.pptx",
+     "date": "2026-11-30T14:25:02",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T14:25:02",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/coa/Board.nsf",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/coa/Board.nsf",
+     "date": "2026-11-25T09:09:43",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 000; local records listing failed",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-25T09:09:43",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/tocva/Board.nsf",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/tocva/Board.nsf",
+     "date": "2026-11-25T09:24:02",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 000; local records listing failed",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-25T09:24:02",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/tocva/Board.nsf/pfiles/DCYM3V593A7A/$file/1.Staff_Report_Townhome%20Access_PC-PH_v1.docx",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/tocva/Board.nsf/pfiles/DCYM3V593A7A/$file/1.Staff_Report_Townhome%20Access_PC-PH_v1.docx",
+     "date": "2026-11-30T16:34:37",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T16:34:37",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on go.boarddocs.com",
+   "address": "https://go.boarddocs.com/va/tocva/Board.nsf/pfiles/DCYM5359551B/$file/2.Sec._27_53.___Residential_district_R_2_Redline.docx",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://go.boarddocs.com/va/tocva/Board.nsf/pfiles/DCYM5359551B/$file/2.Sec._27_53.___Residential_district_R_2_Redline.docx",
+     "date": "2026-11-30T16:34:38",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 200; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-30T16:34:38",
+   "missing_routes": [
+    "fetch_ladder",
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on greensvillecountyva.gov",
+   "address": "https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2025/Agenda/Board%20of%20Supervisors%20Agenda%20-%2010062025.pdf?t=202609281006210",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2025/Agenda/Board%20of%20Supervisors%20Agenda%20-%2010062025.pdf?t=202609281006210",
+     "date": "2026-12-01T11:06:05",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 404",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2025/Agenda/Board%20of%20Supervisors%20Agenda%20-%2010062025.pdf?t=202609281006210",
+     "date": "2026-12-01T11:06:05",
+     "route": "harvester",
+     "result": "fail",
+     "detail": "status 404; local record",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-01T11:06:05",
+   "missing_routes": [
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on ieefa.org",
+   "address": "https://ieefa.org/chickahominy-natural-gas-plant-canceled-after-six-year-battle/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://ieefa.org/chickahominy-natural-gas-plant-canceled-after-six-year-battle/",
+     "date": "2026-12-02T10:32:35",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://ieefa.org/chickahominy-natural-gas-plant-canceled-after-six-year-battle/",
+     "date": "2026-12-02T10:32:35",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "3 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://ieefa.org/chickahominy-natural-gas-plant-canceled-after-six-year-battle/",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Live page returns 404. Checked with the verifier, which found the Wayback snapshot cited above.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-02T10:32:35",
+     "detail": "3 saved copies"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-02T10:32:35",
+   "missing_routes": [
+    "render",
+    "host_variant",
+    "site_api",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on opencorporates.com",
+   "address": "https://opencorporates.com/companies/us_va",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://opencorporates.com/companies/us_va",
+     "date": "2026-11-25T09:00:14",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 403",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://opencorporates.com/companies/us_va",
+     "date": "2026-11-25T09:00:14",
+     "route": "render",
+     "result": "fail",
+     "detail": "status 403",
+     "origin": "fetch_failures",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-11-25T09:00:14",
+   "missing_routes": [
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on pointonecorp.com",
+   "address": "https://www.pointonecorp.com/remington-data-center",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.pointonecorp.com/remington-data-center",
+     "date": "2026-12-02T10:32:35",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.pointonecorp.com/remington-data-center",
+     "date": "2026-12-02T10:32:35",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "5 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.pointonecorp.com/remington-data-center",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: The live page returns a 404 error. The saved copy of February 11, 2026 was read in full and is listed below.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-02T10:32:35",
+     "detail": "5 saved copies"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-02T10:32:35",
+   "missing_routes": [
+    "render",
+    "host_variant",
+    "site_api",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on sierraclub.org",
+   "address": "https://www.sierraclub.org/press-releases/2021/07/sierra-club-developers-make-right-decision-abandon-troubled-c4gt-power-plant",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.sierraclub.org/press-releases/2021/07/sierra-club-developers-make-right-decision-abandon-troubled-c4gt-power-plant",
+     "date": "2026-12-02T10:32:35",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 302",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.sierraclub.org/press-releases/2021/07/sierra-club-developers-make-right-decision-abandon-troubled-c4gt-power-plant",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: Existing database link. Returned HTTP 302 with no body through curl, browser impersonation and the clearance route. Not dead; kept in place and not cited.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-02T10:32:35",
+   "missing_routes": [
+    "render",
+    "host_variant",
+    "site_api",
+    "wayback",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on vantage-dc.com",
+   "address": "https://vantage-dc.com/data-center-locations/north-america/fredericksburg-va",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://vantage-dc.com/data-center-locations/north-america/fredericksburg-va",
+     "date": "2026-12-02T10:32:35",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://vantage-dc.com/data-center-locations/north-america/fredericksburg-va",
+     "date": "2026-12-02T10:32:35",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "20 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://vantage-dc.com/data-center-locations/north-america/fredericksburg-va",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: The existing link in the database no longer loads. The saved copy of October 27, 2026 was read and is listed below.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-02T10:32:35",
+     "detail": "20 saved copies"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-02T10:32:35",
+   "missing_routes": [
+    "render",
+    "host_variant",
+    "site_api",
+    "archive_today",
+    "other_copy"
+   ],
+   "complete": false
+  }
+ ],
+ "staging_newest": "2026-12-08T09:20:41"
+}

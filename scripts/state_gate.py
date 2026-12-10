@@ -132,6 +132,16 @@ Hard gates (any failure exits 1)
               a records request). Human walls are listed as info. Baird
               2026-11-03: "I want to be ASSURED that you're able to access
               any documents and websites that are helpful or relevant."
+  access-ledger
+              scopes/<tag>/access_ledger.json, written by access_ledger.py from the proof, retry,
+              fetch failure, download and hand-recorded attempt files, lists every source of
+              scopes/<tag>/coverage.json in one of its sections (opened, opened only in part,
+              could not open). The gate fails when the ledger is missing, is more than a day
+              older than the newest staging file, omits a listed source, or has a could-not-open
+              row without every route that applies (fetch ladder, render, host variants, the
+              site's own data call, Wayback, archive.today, another copy; plus a harvester for a
+              portal). Hard for batches assembled from 2026-12-10 on (--strict-access-ledger for
+              older ones), advisory before.
   permit-system
               scopes/<tag>/coverage.json names the scope's complete permit
               record system: an entry with `role` "permit_record" whose
@@ -1877,6 +1887,70 @@ def gate_access_proof(batch, index, coverage_dir=None, now=None):
     return out, info
 
 
+ACCESS_LEDGER_FROM = "2026-12-10"   # batches assembled from this date on must carry a complete access ledger
+
+
+def access_ledger_strict(lanes_meta, flag=False):
+    """The access-ledger gate is hard for a batch assembled from ACCESS_LEDGER_FROM on (any
+    lane's `generated`), or under --strict-access-ledger."""
+    if flag:
+        return True
+    gen = max((str((m or {}).get("generated") or "")[:10] for m in (lanes_meta or {}).values()), default="")
+    return gen >= ACCESS_LEDGER_FROM
+
+
+def gate_access_ledger(batch, index, coverage_dir=None):
+    """scopes/<tag>/access_ledger.json (written by access_ledger.py) exists, is not more than a
+    day older than the newest file in the batch's staging, lists every source of the scope's
+    list in one of its three sections, and gives every could-not-open row every route that
+    applies. Returns (offenders, info)."""
+    import access_ledger as al
+    if narrow_focus(index):
+        return [], [f"skipped: narrow batch ({narrow_focus(index)}); the statewide batch carries the ledger"]
+    tag = Path(batch).name
+    lp = scope_dir(tag) / al.LEDGER_JSON
+    shown = f"scopes/{scope_base(tag)}/{al.LEDGER_JSON}"
+    if not lp.exists():
+        return [(shown, f"missing: run `python scripts/access_ledger.py --scope {tag}`")], []
+    try:
+        led = json.loads(lp.read_text(encoding="utf-8"))
+    except (ValueError, OSError) as e:
+        return [(shown, f"does not parse: {e}")], []
+    out, info = [], []
+    staging = Path(batch) / "staging"
+    newest = max((p.stat().st_mtime for p in staging.glob("**/*") if p.is_file()), default=None) if staging.is_dir() else None
+    try:
+        made = datetime.datetime.fromisoformat(str(led.get("generated"))).timestamp()
+    except ValueError:
+        made = lp.stat().st_mtime
+    if newest is not None and newest - made > 86400:
+        out.append((shown, "is more than a day older than the newest staging file: run access_ledger.py again"))
+    listed = set()
+    for sec in al.SECTIONS:
+        for r in led.get(sec) or []:
+            if r.get("source_id"):
+                listed.add(r["source_id"])
+    lcp = coverage_list_path(batch, coverage_dir)
+    wanted = None
+    if lcp.exists():
+        try:
+            wanted = json.loads(lcp.read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            wanted = None
+    for w in wanted or []:
+        if w.get("id") not in listed:
+            out.append((w.get("id"), f"in no section of the ledger: {w.get('name')} ({w.get('url')})"))
+    for r in led.get("could_not_open") or []:
+        miss = al.missing_routes(r.get("routes_tried") or [], bool(r.get("portal")))
+        if miss:
+            out.append((r.get("source_id") or r.get("address"),
+                        "could not open, but these routes are not recorded: " + ", ".join(miss)
+                        + " (record each with access_ledger.py --add, or mark it `na` with the reason)"))
+    s = led.get("summary") or {}
+    info.append(f"opened {s.get('opened', 0)}, in part {s.get('partial', 0)}, could not open {s.get('could_not_open', 0)}")
+    return out, info
+
+
 LOCAL_RECORDS_HOW =re.compile(r"every (?:lead|site|project|in-development)|each (?:lead|site|project)", re.I)
 LOCAL_RECORDS_FROM = "2026-11-04"   # watch items in batches assembled from this date on must show it
 # Words that show a city, county or township record was opened, not only state or news sources.
@@ -2517,6 +2591,11 @@ def run(args):
     add("statewide-coverage", True, sc, info=sc_info)
     apf, apf_info = gate_access_proof(batch, index)
     add("access-proof", True, apf, info=apf_info)
+    strict_al = access_ledger_strict(lanes_meta, args.strict_access_ledger)
+    al_off, al_info = gate_access_ledger(batch, index)
+    add("access-ledger", strict_al, al_off,
+        info=al_info + ([] if strict_al else ["advisory: a batch assembled before 2026-12-10; "
+                                              "--strict-access-ledger makes it hard"]))
     ps, ps_info = gate_permit_system(batch)
     add("permit-system", True, ps, info=ps_info)
     dd, dd_info = gate_dedup(lanes, batch)
@@ -2610,6 +2689,8 @@ def main():
                     help="fail on a watch item with no city or county record named, whatever the batch's date")
     ap.add_argument("--strict-proof", action="store_true",
                     help="fail on a searched source with no `read` list or `date`, whatever the batch's date")
+    ap.add_argument("--strict-access-ledger", action="store_true",
+                    help="fail on a missing or incomplete access ledger, whatever the batch's date")
     ap.add_argument("--no-qc", action="store_true",
                     help="skip qc_checks.py --staged on the lane files")
     ap.add_argument("--json", action="store_true")

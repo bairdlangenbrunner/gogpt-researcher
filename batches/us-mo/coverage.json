@@ -1,0 +1,1200 @@
+{
+ "sources": {
+  "dnr-issued": {
+   "status": "searched",
+   "how": "Read all 2,131 rows of the issued and pending lists since 2023 in scopes/us-mo/work/permits/rows.json, searched them by name for data center, Google, Meta, Lambda, Edged, Kinetic, Nebius, Mica, QTS and similar words, read the permit PDFs for each data center site, and settled the 133 unmatched facilities by matching each to the Energy Information Administration's October 2026 plant list for Missouri (operating, planned, retired and canceled sheets) and to GEM's Missouri rows.",
+   "found": "Most of the 133 are old municipal and cooperative diesel or small gas plants, coal and nuclear plants GEM already holds under other names, landfill gas and small boiler sites. Every gas or oil unit of 50 MW or more in the Energy Information Administration list for Missouri is already in GEM. Adds found: Airworld Kansas City (67.5 MW with existing generators) and Edged Kansas City (55.64 MW). Watch items under the 50 MW unit threshold: Project Spade (35 MW), Marshall Energy Center (22, 22, 35 and 35 MW turbines), Hannibal Energy Center (two 38 MW units). Fulton Peaking Plant is one Solar Titan 130 of about 18 MW and is below the threshold. Independence Power Partners Station 1 is Blue Valley Phase I (already in GEM). Columbia Energy Center (four 40.7 MW turbines), Chillicothe (two 40 MW turbines), Higginsville (one 40 MW turbine), Unionville (two 26.6 MW units), the University of Missouri combined heat and power plant, Columbia city, Trenton, Kennett, Malden, West Plains and the other municipal plants are below the 50 MW unit threshold. Thomas Hill, Labadie, Rush Island, Iatan, New Madrid, Sikeston, Sibley, Montrose, Asbury and Meramec are coal plants GEM holds. Callaway is nuclear. Maryland Heights and St. Joseph Landfill are landfill gas. Howard Bend, Viaduct, Kansas City International and Missouri City units are retired or below the threshold in the Energy Information Administration list.",
+   "read": [
+    "scopes/us-mo/work/permits/rows.json",
+    "scopes/us-mo/work/permits/_unmatched.md",
+    "batches/us-mo/harvest/facilities.json",
+    "scopes/us-mo/work/permits/docs",
+    "work/eia/october_generator2026.xlsx"
+   ],
+   "date": "2026-12-10"
+  },
+  "dnr-pending": {
+   "status": "searched",
+   "how": "Read every pending row and the application PDFs for Project Spade, Amazon, Walmart North, White Cloud, Edged Kansas City LLC, the Marshall, Fulton and Independence permits.",
+   "found": "The pending Edged Kansas City LLC application (2026-10-005) and the Fulton peaking plant (2026-05-029) were not read by the harvest; both read here. Pending Mullin Creek and Turney are on other agents' lists.",
+   "read": [
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2026/05/main/amazon-data-center-new-florence-complete-application-may-2026.pdf",
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2026/09/main/project-spade-data-center-new-florence-construction-application-submitted-july-2026-new.pdf",
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2026/04/main/walmart-north-data-center-pineville-application-complete-april-2026.pdf",
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2026/11/main/edged-kansas-city-llc-application-complete-oct-2026.pdf",
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2026/06/main/mpua-mumeuc-fulton-peaking-plant%20construction-permit-application-complete-june-2026.pdf",
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2026/07/main/white-cloud-generating-barnard-cp-application-complete-july-2026.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "dnr-permit-page": {
+   "status": "searched",
+   "how": "Opened the permit PDFs behind the data center, Marshall, Fulton and Independence rows with fetch.py and verified each with url_verifier.py.",
+   "found": "Equipment tables read for every data center site; counts and sums are in the data_centers answers.",
+   "read": [
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2025/10/main/airworld-data-center-kansas-city-102025-010.pdf",
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2026/04/main/airworld-blitz-data-center-kansas-city-2026-03-061.pdf",
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2025/09/main/tierpoint-st-louis-092025-009.pdf",
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2026/10/main/warrenton-data-center-102026-007.pdf",
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2022/12/main/cerner-lees-summit-data-center-op112022-003.pdf",
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2022/06/main/sprint-lees-summit-data-center-102002-016.pdf",
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2026/07/main/independence-pwer-station-072026-012.pdf",
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "local-planning-records": {
+   "status": "searched",
+   "how": "Read the harvest's saved records for this body and tried the hand routes for bodies the script could not read. Read batches/us-mo/harvest/local_records.md in full and searched it for power plant words; opened Johnson County's CivicPlus Agenda Center and searched 222 commission agendas for turbine, power plant, generating station, data center, Evergy and natural gas; looked for the official sites of Clinton, Audrain, Dunklin, Nodaway and Pike counties.",
+   "found": "Read the 119 saved records from 26 bodies. They show data center moratoria and policy (Jackson County moratorium ordinance 6074 and its 90-day extension 6166, St. Charles County Bill 5505, St. Joseph, Springfield and Kansas City data center rules, Greene County data center study) and no record names a gas or oil generator, a backup fleet or a new data center site that the permits had not already shown. The harvest said no official Clinton County site exists; the official site is clintoncomo.org, found and read: its commissioners page and public documents page list no agendas or minutes. Montgomery County's site (montgomerycountymo.org) loads and posts no agenda archive. Independence's Nebius FAQ page (independencemo.gov) names Independence Power Partners and 800 MW at Blue Valley. Not reachable: Stoddard, Johnson and Randolph counties (no host answers on any spelling), St. Louis Board of Aldermen and the Independence, St. Louis and Clay Legistar interfaces (Access Denied for every client name tried), Nodaway County (no host answers). Pike County's only address answers as the economic development authority and has no agendas. Every route is in scopes/us-mo/access_attempts.jsonl. No local record names a gas plant GEM lacks. The Joplin leads named Facebook are the social media link in the page footer, not a company. The St. Charles tour of the Sioux plant is the West Alton lead GEM holds. Johnson County agendas mention Holden only as a street name. Clinton County's real site is clintoncomo.org, which posts no agendas or minutes; Audrain and Dunklin post none either; Nodaway and Pike sites are economic development pages.",
+   "read": [
+    "batches/us-mo/harvest/local_records.json",
+    "https://clintoncomo.org/government/courthouse/commissioners/",
+    "https://www.independencemo.gov/community-faqs/nebius-data-center-faqs",
+    "https://www.montgomerycountymo.org/",
+    "batches/us-mo/harvest/local_records.md",
+    "https://jocomo.gov/agendacenter",
+    "https://audraincounty.org/county-commission",
+    "https://dunklincounty.gov/commission/"
+   ],
+   "date": "2026-12-10"
+  },
+  "local-legistar-api": {
+   "status": "searched",
+   "how": "Read the harvest's saved records for this body and tried the hand routes for bodies the script could not read. Read the harvested Legistar results (Kansas City, Lee's Summit, Jackson County) in local_records.md.",
+   "found": "Read the 119 saved records from 26 bodies. They show data center moratoria and policy (Jackson County moratorium ordinance 6074 and its 90-day extension 6166, St. Charles County Bill 5505, St. Joseph, Springfield and Kansas City data center rules, Greene County data center study) and no record names a gas or oil generator, a backup fleet or a new data center site that the permits had not already shown. The harvest said no official Clinton County site exists; the official site is clintoncomo.org, found and read: its commissioners page and public documents page list no agendas or minutes. Montgomery County's site (montgomerycountymo.org) loads and posts no agenda archive. Independence's Nebius FAQ page (independencemo.gov) names Independence Power Partners and 800 MW at Blue Valley. Not reachable: Stoddard, Johnson and Randolph counties (no host answers on any spelling), St. Louis Board of Aldermen and the Independence, St. Louis and Clay Legistar interfaces (Access Denied for every client name tried), Nodaway County (no host answers). Pike County's only address answers as the economic development authority and has no agendas. Every route is in scopes/us-mo/access_attempts.jsonl. No power plant lead beyond the plants GEM already holds; data center items belong to the data center task.",
+   "read": [
+    "batches/us-mo/harvest/local_records.json",
+    "https://clintoncomo.org/government/courthouse/commissioners/",
+    "https://www.independencemo.gov/community-faqs/nebius-data-center-faqs",
+    "https://www.montgomerycountymo.org/",
+    "batches/us-mo/harvest/local_records.md"
+   ],
+   "date": "2026-12-10"
+  },
+  "local-civicclerk-api": {
+   "status": "searched",
+   "how": "Read the harvest's saved records for this body and tried the hand routes for bodies the script could not read. Read the harvested Springfield CivicClerk results in local_records.md.",
+   "found": "Read the 119 saved records from 26 bodies. They show data center moratoria and policy (Jackson County moratorium ordinance 6074 and its 90-day extension 6166, St. Charles County Bill 5505, St. Joseph, Springfield and Kansas City data center rules, Greene County data center study) and no record names a gas or oil generator, a backup fleet or a new data center site that the permits had not already shown. The harvest said no official Clinton County site exists; the official site is clintoncomo.org, found and read: its commissioners page and public documents page list no agendas or minutes. Montgomery County's site (montgomerycountymo.org) loads and posts no agenda archive. Independence's Nebius FAQ page (independencemo.gov) names Independence Power Partners and 800 MW at Blue Valley. Not reachable: Stoddard, Johnson and Randolph counties (no host answers on any spelling), St. Louis Board of Aldermen and the Independence, St. Louis and Clay Legistar interfaces (Access Denied for every client name tried), Nodaway County (no host answers). Pike County's only address answers as the economic development authority and has no agendas. Every route is in scopes/us-mo/access_attempts.jsonl. Springfield council items are about its data center ordinance; no new power plant.",
+   "read": [
+    "batches/us-mo/harvest/local_records.json",
+    "https://clintoncomo.org/government/courthouse/commissioners/",
+    "https://www.independencemo.gov/community-faqs/nebius-data-center-faqs",
+    "https://www.montgomerycountymo.org/",
+    "batches/us-mo/harvest/local_records.md"
+   ],
+   "date": "2026-12-10"
+  },
+  "local-agenda-center": {
+   "status": "searched",
+   "how": "Read the harvest's saved records for this body and tried the hand routes for bodies the script could not read. Read the harvested Agenda Center results (St. Charles, Jefferson, St. Joseph, Cass, Cole) in local_records.md and opened Johnson County's Agenda Center the same way.",
+   "found": "Read the 119 saved records from 26 bodies. They show data center moratoria and policy (Jackson County moratorium ordinance 6074 and its 90-day extension 6166, St. Charles County Bill 5505, St. Joseph, Springfield and Kansas City data center rules, Greene County data center study) and no record names a gas or oil generator, a backup fleet or a new data center site that the permits had not already shown. The harvest said no official Clinton County site exists; the official site is clintoncomo.org, found and read: its commissioners page and public documents page list no agendas or minutes. Montgomery County's site (montgomerycountymo.org) loads and posts no agenda archive. Independence's Nebius FAQ page (independencemo.gov) names Independence Power Partners and 800 MW at Blue Valley. Not reachable: Stoddard, Johnson and Randolph counties (no host answers on any spelling), St. Louis Board of Aldermen and the Independence, St. Louis and Clay Legistar interfaces (Access Denied for every client name tried), Nodaway County (no host answers). Pike County's only address answers as the economic development authority and has no agendas. Every route is in scopes/us-mo/access_attempts.jsonl. No power plant lead beyond the plants GEM holds. St. Charles County passed a temporary data center moratorium in July 2026.",
+   "read": [
+    "batches/us-mo/harvest/local_records.json",
+    "https://clintoncomo.org/government/courthouse/commissioners/",
+    "https://www.independencemo.gov/community-faqs/nebius-data-center-faqs",
+    "https://www.montgomerycountymo.org/",
+    "batches/us-mo/harvest/local_records.md",
+    "https://jocomo.gov/agendacenter"
+   ],
+   "date": "2026-12-10"
+  },
+  "jeffco-data-center": {
+   "status": "searched",
+   "how": "Read the harvest's saved records for this body and tried the hand routes for bodies the script could not read. Read the harvested Jefferson County pages in local_records.md.",
+   "found": "Read the 119 saved records from 26 bodies. They show data center moratoria and policy (Jackson County moratorium ordinance 6074 and its 90-day extension 6166, St. Charles County Bill 5505, St. Joseph, Springfield and Kansas City data center rules, Greene County data center study) and no record names a gas or oil generator, a backup fleet or a new data center site that the permits had not already shown. The harvest said no official Clinton County site exists; the official site is clintoncomo.org, found and read: its commissioners page and public documents page list no agendas or minutes. Montgomery County's site (montgomerycountymo.org) loads and posts no agenda archive. Independence's Nebius FAQ page (independencemo.gov) names Independence Power Partners and 800 MW at Blue Valley. Not reachable: Stoddard, Johnson and Randolph counties (no host answers on any spelling), St. Louis Board of Aldermen and the Independence, St. Louis and Clay Legistar interfaces (Access Denied for every client name tried), Nodaway County (no host answers). Pike County's only address answers as the economic development authority and has no agendas. Every route is in scopes/us-mo/access_attempts.jsonl. Four meetings read; Big Hollow is already in GEM. Data center items belong to the data center task.",
+   "read": [
+    "batches/us-mo/harvest/local_records.json",
+    "https://clintoncomo.org/government/courthouse/commissioners/",
+    "https://www.independencemo.gov/community-faqs/nebius-data-center-faqs",
+    "https://www.montgomerycountymo.org/",
+    "batches/us-mo/harvest/local_records.md"
+   ],
+   "date": "2026-12-10"
+  },
+  "efis-cases": {
+   "status": "searched",
+   "how": "Read the harvested case list (88 electric cases since 2023 plus seeds) in psc_dockets.json and the saved filings under scopes/us-mo/work/psc, then opened EFIS case pages and documents through the fetch ladder (cf_clearance cookie works).",
+   "found": "All 57 generation cases that match no GEM plant were settled. Fuel cell case EA-2027-0113 (notice of intended filing, 500 MW of Ameren fuel cells in the plan) is not gas or oil generation as fuel cells do not burn the gas. Evergy Missouri West gas notice EA-2026-0155 closed June 23, 2026 with no application and its gas plant is Mullin Creek under EA-2026-0154. The rest are renewable and battery certificates, transmission, resource plan updates, special planning issue cases, decommissioning and large load tariff cases with no gas plant. Buchanan Bluffs unit 2 is settled as already in GEM: EA-2026-0343 asks for a certificate for a 710 MW combined cycle unit 2 in Buchanan County.",
+   "read": [
+    "batches/us-mo/harvest/psc_dockets.json",
+    "https://efis.psc.mo.gov/Document/Display/892454",
+    "https://efis.psc.mo.gov/Document/Display/893992",
+    "https://efis.psc.mo.gov/Document/Display/860798",
+    "https://efis.psc.mo.gov/Document/Display/863072"
+   ],
+   "date": "2026-12-10"
+  },
+  "efis-docket": {
+   "status": "searched",
+   "how": "Opened docket sheets and filing pages for EA-2027-0113, EA-2026-0155, EA-2026-0343, EA-2025-0344 and EO-2027-0098 through the fetch ladder.",
+   "found": "Docket sheet pages load with the clearance cookie and list each filing with its document address.",
+   "read": [
+    "https://efis.psc.mo.gov/Case/Display/109873",
+    "https://efis.psc.mo.gov/Case/Display/109559"
+   ],
+   "date": "2026-12-10"
+  },
+  "efis-filed-pdf": {
+   "status": "searched",
+   "how": "Opened filed documents 860798, 863072, 880163, 891848, 892454 and 893992 as text.",
+   "found": "Public attachments open as text through the fetch ladder; none needed a sign-in.",
+   "read": [
+    "https://efis.psc.mo.gov/Document/Display/891848",
+    "https://efis.psc.mo.gov/Document/Display/892454"
+   ],
+   "date": "2026-12-10"
+  },
+  "queues-miso": {
+   "status": "searched",
+   "how": "Downloaded the MISO open JSON (4,124 requests) again and read the harvest queues.json; checked each of the 26 Missouri requests that show no fuel against the MISO row, the interconnection.fyi page, Ameren's 2026 resource plan and the commission cases.",
+   "found": "Of 26 hidden-fuel and gas requests: J4253 is the Hannibal plant (add), J3996 and J4241 are West Alton, R1047 is Castle Bluff, J4335 and J4366 are in Minnesota, S1086 is the Ringer Solar plant, and 18 stay fuel not published with the reason on each.",
+   "read": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "batches/us-mo/harvest/queues.json",
+    "https://www.interconnection.fyi/project/miso-e0060"
+   ],
+   "date": "2026-12-10"
+  },
+  "queues-spp": {
+   "status": "searched",
+   "how": "Downloaded the SPP active request CSV (updated December 9, 2026) again and read the harvest queues.json for all gas, thermal and fuel-not-shown Missouri rows.",
+   "found": "15 gas or thermal rows: Blue Valley, McCartney, State Line, Empire energy center and Mullin Creek rows are already in GEM; the two ASGI rows at the Marshall Miami substation are the Marshall Energy Center (add); three rows under 50 MW are below threshold.",
+   "read": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+    "batches/us-mo/harvest/queues.json"
+   ],
+   "date": "2026-12-10"
+  },
+  "mpua-building-mo-power": {
+   "status": "searched",
+   "how": "Fetched the page through the fetch ladder and read it in full.",
+   "found": "Marshall Energy Center (four turbines, under construction), the Fulton Energy Center (one Titan 130, about 16.5 MW, groundbreaking June 10, 2026, under the bar and not on the EIA list) and the Hannibal Energy Center (four Titan 350, land bought) are described. Marshall and Hannibal are staged as adds; the City Utilities and Kelson Central Missouri items are for the plans task.",
+   "read": [
+    "https://www.mpua.org/page/buildingmopower"
+   ],
+   "date": "2026-12-10"
+  },
+  "aeci-new-gas": {
+   "status": "searched",
+   "how": "Read the searches and the Associated Electric pages named in the access ledger; Turney is already in GEM as Turney Energy Center power station.",
+   "found": "Turney is held. AECI's Unionville oil turbines (EIA plant 6563) are staged as an add.",
+   "read": [
+    "https://www.aeci.org/new-gas-generation",
+    "https://www.aeci.org/turneyenergycenter"
+   ],
+   "date": "2026-12-10"
+  },
+  "mjmeuc-site": {
+   "status": "blocked",
+   "how": "Tried mjmeuc.com and the Missouri Public Utility Alliance mirror pages.",
+   "found": "mjmeuc.com does not resolve; the MPUA Building MO Power page carries the same projects and was used instead.",
+   "read": [
+    "https://www.mpua.org/page/buildingmopower"
+   ],
+   "date": "2026-12-10",
+   "access": "fetch.py returned status 000 with no answer for https://www.mjmeuc.com/ and http://mjmeuc.com/ on December 10, 2026. The Wayback lookup lists no snapshot for either address, and archive.today holds none. The alliance's Building MO Power page and the Marshall air permit carry the same projects and were read instead."
+  },
+  "epa-echo": {
+   "status": "searched",
+   "how": "The permit harvester read the federal ECHO list of active Missouri electric generation sites, 83 rows, and the data center and permit search matched each row to a GEM plant, an EIA plant or a permit.",
+   "found": "The rows GEM lacks are small municipal and cooperative plants, landfill gas sites and plants already settled elsewhere in this batch: Columbia Energy Center and Unionville are on the watch list as frame turbines under 50 MW, Chillicothe is an add, and the Butler, West Plains, Macon, Malden, Shelbina and Nevada municipal plants sum to 47.4 MW or less each in the EIA-860 list for 2024.",
+   "read": [
+    "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=MO&p_sic=4911&p_act=Y"
+   ],
+   "date": "2026-12-10"
+  },
+  "irp-plans": {
+   "status": "searched",
+   "how": "Every plan listed in scopes/us-mo/irp_plans.json was read in full, preferred and alternative plans, and each is answered under irp_plans.",
+   "found": "Eleven planners answered. New placeholder adds for Ameren (four) and Evergy (two), cards on the 2023 Ameren and 2025 Evergy placeholders, retirement cards for the four Ameren oil units and the Springfield turbines, and watch items for contingency and small options. The alliance plan is behind a members sign-in and is answered from its public pages.",
+   "read": [
+    "https://bpu.com/wp-content/uploads/2026/08/2024-BPU_IRP_Report-2024-FINAL.pdf",
+    "https://cdn.ymaws.com/mpua.org/resource/collection/80C6E64F-F5C5-4EB9-A216-5943C87AB18B/MJMEUC_Audit_2025.pdf",
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf",
+    "https://efis.psc.mo.gov/Document/Display/825712",
+    "https://efis.psc.mo.gov/Document/Display/853617",
+    "https://efis.psc.mo.gov/Document/Display/868469",
+    "https://efis.psc.mo.gov/Document/Display/876123",
+    "https://efis.psc.mo.gov/Document/Display/876126",
+    "https://efis.psc.mo.gov/Document/Display/876127",
+    "https://efis.psc.mo.gov/Document/Display/876128",
+    "https://efis.psc.mo.gov/Document/Display/876130",
+    "https://efis.psc.mo.gov/Document/Display/876133",
+    "https://efis.psc.mo.gov/Document/Display/876134",
+    "https://efis.psc.mo.gov/Document/Display/876135",
+    "https://independencemo.gov/sites/default/files/2024-09/DKMT%20IPL%20Strategic%20Plan%20Report%20August%2012%202024.cleaned.pdf",
+    "https://mpua.org/page/buildingmopower",
+    "https://mpua.org/page/mjmeuc",
+    "https://www.aeci.org/new-gas-generation",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch1.ashx",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch4.ashx",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch6.ashx",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx",
+    "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+    "https://www.como.gov/wp-content/uploads/2021/09/CWL-2021-Integrated-Resource-Plan.pdf",
+    "https://www.kcc.ks.gov/news-7-7-25",
+    "https://www.sikestonbmu.org/cmsAdmin/uploads/3/sikeston-presentation_townhall-3_updated-12-2-2024.pdf",
+    "https://www.sikestonbmu.org/newsDetail.php?BMU-s-Power-Supply-Study-59",
+    "scopes/us-mo/work/irp/ameren-missouri/ chapters 1 to 11 (text copies of the addresses above)"
+   ],
+   "date": "2026-12-10"
+  },
+  "ameren-irp-2026": {
+   "status": "searched",
+   "how": "Read chapters 1 to 11 of the September 2026 plan from the public site, rendering the picture tables in chapter 4 page 14, chapter 9 pages 9 and 27 and chapter 10 pages 17 and 20.",
+   "found": "Preferred Plan M adds 800 MW at Castle Bluff by 2027 and 800 MW at Big Hollow by 2028 (both in GEM), 300 MW simple cycle with no site by 2029, West Alton 2,100 MW combined cycle by 2031 (in GEM, ch1 page 8, ch6 page 18, ch10 page 23, three units in 2031), 1,400 MW combined cycles by the end of 2032, 2035 and 2042, 500 MW of gas fuel cells by 2030, and three 800 MW simple cycles at 2043, 2043 and 2045 (chapter 9 table 9.6, table 10.4 page 20). Alternatives A to Z and AA, BB, ZZ in tables 9.6 and 9.12 only shift sizes, years and the choice of simple cycle, fuel cell or nothing in place of West Alton; none adds a named site. Four oil units retire 12/31/2032. Staged: four placeholder plants, three placeholder edits, four retirement questions, one fuel cell question.",
+   "read": [
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch1.ashx",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch4.ashx",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch6.ashx",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx",
+    "scopes/us-mo/work/irp/ameren-missouri/ chapters 1 to 11 (text copies of the addresses above)"
+   ],
+   "date": "2026-12-10"
+  },
+  "evergy-irp-page": {
+   "status": "searched",
+   "how": "The landing page points to the filed volumes on the commission's EFIS system; the May 2026 annual updates for Metro and Missouri West were read there in full.",
+   "found": "Metro preferred plan ACAA and Missouri West preferred plan ADAA, answered under irp_plans.",
+   "read": [
+    "https://www.evergy.com/ways-to-save/integrated-resource-planning",
+    "https://efis.psc.mo.gov/Document/Display/876123",
+    "https://efis.psc.mo.gov/Document/Display/876130"
+   ],
+   "date": "2026-12-10"
+  },
+  "kcbpu-irp": {
+   "status": "searched",
+   "how": "Read the 2024 plan report for the Missouri share.",
+   "found": "The board holds 17 percent of Dogwood in Cass County, Missouri, about 116 MW, and the plan selects no new thermal plant. Its Kansas plants belong to the Kansas batch. Nothing staged.",
+   "read": [
+    "https://bpu.com/wp-content/uploads/2026/08/2024-BPU_IRP_Report-2024-FINAL.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "cu-irp": {
+   "status": "searched",
+   "how": "Read the 2025 plan overview, 30 pages, from the saved text and rendered figures 22 and 26 to read them.",
+   "found": "Base case adds LM6000 hydrogen capable turbines of 357 MW in 2039 (GEM placeholder, matches), solar, batteries and bilateral capacity. McCartney unit 3 (150 MW of three LM6000 turbines, 2026 and 2027) is already in GEM. Every scenario adds 137 to 624 MW of gas. The John Twitty gas turbines retire in 2033 and the James River turbines in 2038. Staged: two retirement year questions.",
+   "read": [
+    "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId="
+   ],
+   "date": "2026-12-10"
+  },
+  "dnr-public-notices": {
+   "status": "searched",
+   "how": "The permit harvester read the Department of Natural Resources public notices list for air permit comment periods and hearings, and the parts checked each notice against GEM and the batch.",
+   "found": "Two open notices: the draft construction permit for Evergy's Mullin Creek Generating Station, comment period October 30 to December 9, 2026, which the Mullin Creek plant file uses in its Status Detail line, and a statewide operating permit rule change that names no plant.",
+   "read": [
+    "https://dnr.mo.gov/air/what-were-doing/public-notices",
+    "https://dnr.mo.gov/calendar/event/314691",
+    "https://dnr.mo.gov/calendar/event/314571"
+   ],
+   "date": "2026-12-10"
+  }
+ },
+ "queues": {
+  "MISO S1197": {
+   "decision": "fuel_not_published",
+   "evidence": "Surplus-type request in Scott County at the Bullion 161 kV substation, queued October 28, 2026, no size shown, in service January 2028 (MISO download, row S1197). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO S1198": {
+   "decision": "fuel_not_published",
+   "evidence": "Surplus-type request in Scott County at the Bullion 161 kV substation, queued October 5, 2026, no size shown, in service January 2028 (MISO download, row S1198). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO S1186": {
+   "decision": "fuel_not_published",
+   "evidence": "Request queued May 27, 2026 with no county, size or point shown, in service January 2028 (row S1186). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO S1189": {
+   "decision": "fuel_not_published",
+   "evidence": "Request queued June 2, 2026 with no county, size or point shown, in service November 2028 (row S1189). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO S1191": {
+   "decision": "fuel_not_published",
+   "evidence": "Request queued July 10, 2026 with no county, size or point shown, in service October 2029 (row S1191). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO S1152": {
+   "decision": "fuel_not_published",
+   "evidence": "Request queued April 15, 2026 with no county, size or point shown, in service July 2028 (row S1152). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO S1091": {
+   "decision": "fuel_not_published",
+   "evidence": "Request in Cape Girardeau County at the Adna 345 kV substation, queued February 19, 2025, no size shown, in service June 2026 (row S1091). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO J4497": {
+   "decision": "fuel_not_published",
+   "evidence": "300 MW request in Sullivan County, queued September 8, 2026, in service July 1, 2029, study cycle DPP-2026 (row J4497). The plan's 300 MW simple cycle turbine addition for 2029 has no site yet, so this could be it, but nothing says so. The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO J4488": {
+   "decision": "fuel_not_published",
+   "evidence": "500 MW request queued September 10, 2026, in service June 2030, study cycle DPP-2026 (row J4488). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO J4464": {
+   "decision": "fuel_not_published",
+   "evidence": "600 MW request queued September 9, 2026, in service May 31, 2029, study cycle DPP-2026 (row J4464). The interconnection.fyi page for it also shows no fuel. The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO J4264": {
+   "decision": "fuel_not_published",
+   "evidence": "1,000 MW request queued August 20, 2026, in service June 2031, study cycle DPP-2026 (row J4264). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO J4487": {
+   "decision": "fuel_not_published",
+   "evidence": "300 MW request queued September 12, 2026, in service August 2031, study cycle DPP-2026 (row J4487). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO S1155": {
+   "decision": "fuel_not_published",
+   "evidence": "200 MW request queued March 13, 2026, in service May 2028, state Missouri, no point shown (row S1155). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO J4469": {
+   "decision": "fuel_not_published",
+   "evidence": "89 MW request queued September 8, 2026 with an in service date of December 19, 1984, which is a data error (row J4469). The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO J1488": {
+   "decision": "fuel_not_published",
+   "evidence": "500 MW request at a tap on the McCredie to Montgomery 345 kV line in Randolph County, study cycle DPP-2019, status Done, in service March 2024 (row J1488). The harvest matched it to the Amazon New Florence plant only because of the word Montgomery in the line name; a backup diesel fleet needs no 345 kV generator request, and the point is in Randolph County, not Montgomery County. The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO J1490": {
+   "decision": "fuel_not_published",
+   "evidence": "1,000 MW request at a tap on the McCredie to Montgomery 345 kV line in Randolph County, study cycle DPP-2019, status Done, in service March 2024 (row J1490). The harvest matched it to the Amazon New Florence plant only because of the word Montgomery in the line name; it is not that site. The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO R1057": {
+   "decision": "fuel_not_published",
+   "evidence": "Replacement request at the Rush Island 345 kV switchyard in Jefferson County, status Done, no size (row R1057). Ameren's plan says Big Hollow, the 800 MW simple cycle plant GEM holds as Big Hollow Energy Center, is built on the former Rush Island site, so this is probably an old-plant connection change, but the queue gives no fuel or size. The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO R1058": {
+   "decision": "fuel_not_published",
+   "evidence": "Replacement request at the Rush Island 345 kV switchyard in Jefferson County, status Done, no size (row R1058). Ameren's plan says Big Hollow is built on the former Rush Island site, so this is probably an old-plant connection change. The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO R1059": {
+   "decision": "fuel_not_published",
+   "evidence": "98.8 MW replacement request at the Meramec 138 kV switchyard in St. Louis County, status Done, in service December 31, 2025 (row R1059). It sits at the Castle Bluff site, but no document ties this 98.8 MW to a gas unit. The MISO queue download shows this request with no fuel and no study details. Ameren Missouri's 2026 resource plan (chapter 10, strategy selection) adds gas turbines and combined cycle plants but names no site that fits this request, and no Missouri Public Service Commission case or air permit names it. It cannot be tied to a gas or oil project.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ]
+  },
+  "MISO R1047": {
+   "decision": "already_in_gem",
+   "evidence": "824 MW replacement request at the Meramec 138 kV substation, status Done, in service December 31, 2025 (MISO row R1047). Ameren's 2026 plan, chapter 10, says the 800 MW dual fuel simple cycle plant at Castle Bluff, the site of the former Meramec coal plant, is under construction. GEM holds it as Castle Bluff Energy Center, four units of 848 MW in all.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ],
+   "plant_id": "L100001023661"
+  },
+  "MISO J4241": {
+   "decision": "already_in_gem",
+   "evidence": "2,220 MW request in St. Charles County at the Sioux 345 kV point, queued May 28, 2026, study cycle DPP-2026 (row J4241). It repeats the size and point of J3996, the 2,220 MW gas combined cycle request for Ameren's West Alton plant, so it is most likely the same project entered again. Ameren's plan, chapter 10, puts 2,100 MW of combined cycle at West Alton, which GEM holds as West Alton Energy Center.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ],
+   "plant_id": "L100001047876"
+  },
+  "MISO J3996": {
+   "decision": "already_in_gem",
+   "evidence": "2,220 MW gas combined cycle request in St. Charles County at the Sioux point, study cycle DPP-2025, in service January 2030 (MISO row J3996, fuel shown as gas, combined cycle). This is the West Alton combined cycle plant Ameren describes in chapter 10 of its 2026 plan; GEM holds it as West Alton Energy Center, 2,100 MW.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ],
+   "plant_id": "L100001047876"
+  },
+  "MISO J4335": {
+   "decision": "other_state",
+   "evidence": "343 MW request at the Alexandria to Bison 345 kV point in Clay County, owner Missouri River Energy Services, queued September 3, 2026 (MISO row J4335). Alexandria to Bison is a Minnesota and North Dakota line, Clay County here is Clay County, Minnesota, and the owner is a Minnesota and Dakotas agency. It is not in Missouri.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO J4366": {
+   "decision": "other_state",
+   "evidence": "343 MW request at the Alexandria to Bison 345 kV point in Clay County, owner Missouri River Energy Services, queued September 12, 2026 (MISO row J4366). Alexandria to Bison is a Minnesota and North Dakota line and Clay County here is Clay County, Minnesota. It is not in Missouri.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO S1086": {
+   "decision": "not_gas_or_oil",
+   "evidence": "225 MW surplus request in Stoddard County on the Stoddard to Morley 161 kV line, in service December 2026 (MISO row S1086). Ameren Missouri's certificate application for the Vanduser switching station says the Ringer Solar project, MISO J1034, is a 225 MW solar plant in Stoddard County connecting on the Morley to Stoddard line (application, paragraphs 8 and 9). The size and place match, so this is solar.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://efis.psc.mo.gov/Document/Display/863072"
+   ]
+  },
+  "SPP GEN-2025-SR18": {
+   "decision": "already_in_gem",
+   "evidence": "50 MW surplus thermal request by Independence Power and Light at the Blue Valley 161 kV substation, interconnection agreement signed, in service November 2029 (SPP active list, row GEN-2025-SR18). It is an added output at the Blue Valley plant, which GEM holds as Blue Valley Power Plant.",
+   "urls": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ],
+   "plant_id": "L100000104014"
+  },
+  "SPP GEN-2024-207": {
+   "decision": "already_in_gem",
+   "evidence": "778.6 MW gas request by the City of Independence at the Blue Valley to Blumil 161 kV line, in service May 2029 (row GEN-2024-207). It matches the 850 MW phase II unit GEM holds at Blue Valley Power Plant; the two figures differ by the summer and winter rating.",
+   "urls": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ],
+   "plant_id": "L100000104014"
+  },
+  "SPP GEN-2024-206": {
+   "decision": "already_in_gem",
+   "evidence": "226.3 MW gas request by the City of Independence at Blue Valley 161 kV, in service May 2026 (row GEN-2024-206). It matches phase I, the 267 MW unit GEM holds at Blue Valley Power Plant; the figures differ by rating.",
+   "urls": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ],
+   "plant_id": "L100000104014"
+  },
+  "SPP GEN-2024-088": {
+   "decision": "already_in_gem",
+   "evidence": "145 MW gas request by Springfield City Utilities at McCartney 161 kV, in service December 2026 (row GEN-2024-088). It is McCartney unit MGS3, 146.7 MW under construction in GEM.",
+   "urls": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ],
+   "plant_id": "L100000401817"
+  },
+  "SPP GEN-2020-064": {
+   "decision": "already_in_gem",
+   "evidence": "64 MW thermal request by Liberty (EDE) at the Stateline CC 161 kV substation in Joplin, interconnection agreement signed, in service October 2020 (row GEN-2020-064, fuel CT). The point is the State Line combined cycle plant, which GEM holds as State Line Combined Cycle power station. It is a 2020 addition at that plant. No document was found that names a separate new unit.",
+   "urls": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ],
+   "plant_id": "L100000401555"
+  },
+  "SPP GEN-2001-040": {
+   "decision": "already_in_gem",
+   "evidence": "50 MW combustion turbine request by Liberty at the LaRussell Energy Center 161 kV, commercial operation April 2003 (row GEN-2001-040). The LaRussell Energy Center is the Empire energy center in Jasper County, held in GEM with units 1 to 4.",
+   "urls": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ],
+   "plant_id": "L100000401905"
+  },
+  "SPP GEN-2001-030": {
+   "decision": "already_in_gem",
+   "evidence": "50 MW combustion turbine request by Liberty at the LaRussell Energy Center 161 kV, commercial operation April 2003 (row GEN-2001-030). It is the second of the two 2003 turbines at the Empire energy center, which GEM holds.",
+   "urls": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ],
+   "plant_id": "L100000401905"
+  },
+  "SPP ERAS-2025-034": {
+   "decision": "already_in_gem",
+   "evidence": "250 MW combustion turbine request by Liberty at State Line 161 kV, expedited study, in service December 2029 (row ERAS-2025-034). It matches unit 3, 250 MW pre-construction, at State Line Combined Cycle power station in GEM.",
+   "urls": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ],
+   "plant_id": "L100000401555"
+  },
+  "SPP ERAS-2025-013": {
+   "decision": "already_in_gem",
+   "evidence": "460.2 MW combustion turbine request by Evergy at the Mullin Creek 345 kV substation, expedited study, in service April 2029 (row ERAS-2025-013). It is one of the two Mullin Creek turbines GEM holds at 443 MW each.",
+   "urls": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ],
+   "plant_id": "L100001042998"
+  },
+  "SPP ERAS-2025-007": {
+   "decision": "already_in_gem",
+   "evidence": "460.2 MW combustion turbine request by Evergy at the Mullin Creek 345 kV substation, expedited study, in service January 2030 (row ERAS-2025-007). It is the second Mullin Creek turbine GEM holds at 443 MW.",
+   "urls": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ],
+   "plant_id": "L100001042998"
+  },
+  "SPP ASGI-2024-008": {
+   "decision": "add",
+   "evidence": "86 MW gas request by Evergy at the Marshall Miami 161 kV substation, in service April 2028 (row ASGI-2024-008, town shown as Coloumbia, which is the Columbia address of the Missouri Electric Commission). It is phase 2 of Marshall Energy Center, two Titan 350 turbines of 38 MW each (86 MW winter), staged as a new plant.",
+   "urls": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ],
+   "record_id": "us-mo:new:marshall-energy-center"
+  },
+  "SPP ASGI-2024-007": {
+   "decision": "add",
+   "evidence": "48 MW gas request by Evergy at the Marshall Miami 13.2 kV substation, in service April 2026, Saline County (row ASGI-2024-007). It is phase 1 of Marshall Energy Center, two Titan 250 turbines of 23.1 MW each, staged as a new plant.",
+   "urls": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ],
+   "record_id": "us-mo:new:marshall-energy-center"
+  },
+  "SPP GEN-2020-061": {
+   "decision": "below_threshold",
+   "evidence": "29 MW gas request by Evergy Missouri West at the Pleasant Hill 345 kV substation, in service 2021 (row GEN-2020-061). It is 29 MW, under the 50 MW bar, and its point is the Pleasant Hill substation near the Dogwood plant.",
+   "urls": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ]
+  },
+  "SPP GEN-2016-014": {
+   "decision": "below_threshold",
+   "evidence": "10 MW combustion turbine request at the LaRussell Energy Center 161 kV, operating since 2003 (row GEN-2016-014). Under 50 MW and an addition at the Empire energy center GEM already holds.",
+   "urls": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ]
+  },
+  "SPP GEN-2016-013": {
+   "decision": "below_threshold",
+   "evidence": "10 MW combustion turbine request at the LaRussell Energy Center 161 kV, operating since 2003 (row GEN-2016-013). Under 50 MW and an addition at the Empire energy center GEM already holds.",
+   "urls": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ]
+  },
+  "MISO J4253": {
+   "decision": "add",
+   "evidence": "86 MW request queued July 30, 2026, in service April 1, 2029, Ameren Missouri as transmission owner, study cycle DPP-2026 (MISO row J4253). The size and date match MISO request E0060, MJMEUC Combustion Turbines, 86 MW at the Hannibal MJMEUC point in Marion County, April 1, 2029 (interconnection.fyi). That is the Missouri Joint Municipal Electric Utility Commission's Hannibal Energy Center, staged as a new plant.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-e0060"
+   ],
+   "record_id": "us-mo:new:hannibal-energy-center"
+  }
+ },
+ "ids_followup": {
+  "2122": {
+   "decision": "add",
+   "evidence": "Two 40 MW gas turbines operating since 1986, 80 MW in all (EIA-860M October 2026, Operating sheet, plant 2122, rows GT1 and GT2). Staged as the new plant Chillicothe power station, record us-mo:new:chillicothe-power-station. The five 2 MW oil engines add only 10 MW and are left out. The 2026 state operating permit lists four turbine engines, 1A, 1B, 2A and 2B, two per generating unit, the twin pack layout, so the set is summed to 80 MW.",
+   "gem_plant_id": ""
+  },
+  "2123": {
+   "decision": "below_threshold",
+   "evidence": "EIA-860M October 2026, Operating sheet, plant 2123 Columbia (MO), the city's Peabody-area municipal plant: one 12.5 MW gas turbine from 1963, one 35 MW gas steam turbine from 1970, and small oil and landfill gas engines of 1 to 2 MW. No unit reaches 50 MW and the mixed units are not a matching set.",
+   "gem_plant_id": ""
+  },
+  "2131": {
+   "decision": "below_threshold",
+   "evidence": "EIA-860M October 2026, Operating sheet, plant 2131 Higginsville: one 40 MW gas turbine from 1996 and small oil engines of 0.8 to 5.5 MW, most out of service. The one turbine is under 50 MW and there is no second gas turbine to sum with it.",
+   "gem_plant_id": ""
+  },
+  "50969": {
+   "decision": "below_threshold",
+   "evidence": "EIA-860M October 2026, plant 50969, the University of Missouri combined heat and power plant: steam turbines of 12.5, 19.8 and 14.5 MW, two 17.3 MW gas turbines, a 9 MW steam turbine under construction for 2027 and small standby oil engines. No unit nears 50 MW and the units are mixed steam and gas turbines, not one set.",
+   "gem_plant_id": ""
+  },
+  "55447": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "Columbia Energy Center, four GE Frame 6B turbines (model 'General Electric/PG6581(B)' in the state operating permit at https://dnr.mo.gov/sites/dnr/files/vfc/2019/02/main/columbiaenergyctr2015op.pdf), 48 MW each in the permit and 40.7 MW each in EIA-860M October 2026, plant 55447. Frame turbines are not summed, so no unit reaches 50 MW. Put on the watch list as Columbia Energy Center."
+  },
+  "6563": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "Unionville, two GE MS 5000 frame turbines of 22.5 MW in the 2016 state operating permit at https://dnr.mo.gov/sites/dnr/files/vfc/2019/02/main/aeci-unionville2016opf.pdf and 26.6 MW in EIA-860M October 2026, plant 6563. Frame turbines are not summed, so no unit reaches 50 MW. Put on the watch list as Unionville power station."
+  },
+  "69869": {
+   "decision": "add",
+   "evidence": "Four Titan 350 generators planned (Missouri Public Utility Alliance Building MO Power page, December 2026 update; EIA-860M lists two 38 MW units for 2029). Land is bought. Staged as the new plant Hannibal Energy Center, record us-mo:new:hannibal-energy-center.",
+   "gem_plant_id": ""
+  },
+  "69890": {
+   "decision": "add",
+   "evidence": "Four dual fuel Solar Titan turbines, two of about 22 MW and two of about 35 MW, permitted June 26, 2025 and under construction (Department of Natural Resources permit 062025-009; EIA-860M plant 69890). Staged as the new plant Marshall Energy Center, record us-mo:new:marshall-energy-center.",
+   "gem_plant_id": ""
+  }
+ },
+ "data_centers": {
+  "project-spade-data-cente-new-florence": {
+   "decision": "below_threshold",
+   "note": "The harvest said 30 engines and 70 MW. I read the permit application: Form 1.2 and the project summary list eleven 3.0 MW generators and four 500 kW generators, 35.0 MW, plus two 597 horsepower firewater pumps that are not counted. It is below the threshold, so it is a watch item, not an add. The applicant is Kinetic Site Ventures LLC with Google as the contact.",
+   "checked": "2026-12-10",
+   "summed_nameplate_mw": 35.0,
+   "watch_name": "Project Spade Data Center New Florence",
+   "fleet": [
+    {
+     "count": 11,
+     "mw_each": 3.0
+    },
+    {
+     "count": 4,
+     "mw_each": 0.5
+    }
+   ],
+   "source": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/09/main/project-spade-data-center-new-florence-construction-application-submitted-july-2026-new.pdf"
+  },
+  "walmart-north-data-cente-pineville": {
+   "decision": "below_threshold",
+   "note": "The 2026 intermediate operating permit application and the 2021 permit list eight diesel emergency generators of 3,208 horsepower each (mechanical). 8 at 3,208 horsepower is about 19 MW of electrical output at the usual ratio, well under 50 MW. The permit gives no electrical rating.",
+   "checked": "2026-12-10",
+   "summed_nameplate_mw": 19.0
+  },
+  "white-cloud-generating-l-barnard": {
+   "decision": "already_in_gem",
+   "note": "The application describes twelve simple-cycle natural gas turbines of a nominal 50 MW each, 600 MW, with two emergency diesel fire pumps. GEM's White Cloud Acres power station has 12 engines of 50.2 MW, 602.4 MW, so the fleet size matches. It is a gas plant that serves a data center, not a backup fleet, and Backup Power no is right.",
+   "checked": "2026-12-10",
+   "plant_id": "L100001088958"
+  },
+  "independence-power-partn-city-of-independence": {
+   "decision": "already_in_gem",
+   "note": "Division of Air Quality permit 072026-012, issued July 31, 2026 for Independence Power Station 1, approves fifteen Solar Titan 130 turbines of 17.8 MW (267.5 MW) plus a 500 kW emergency generator. GEM's Blue Valley Phase I has 15 engines of 17.8 MW, 267 MW, so it agrees. The city's Nebius FAQ says the data center needs at least 800 MW from the plant. Backup Power no is right because this is the plant's own routine power. The permit is issued, which the plant agent may use for a status check.",
+   "checked": "2026-12-10",
+   "plant_id": "L100000104014"
+  },
+  "amazon-new-florence": {
+   "decision": "already_in_gem",
+   "note": "I counted the permit's equipment table myself. Table 1 lists 476 CAT 3516E generators at 2.75 MW (1,309.0 MW), 4 CAT 3512C at 1.6 MW, 1 CAT C13 at 400 kW and 2 CAT C9 at 250 kW. That is 483 generators and 1,316.3 MW, not 484 as the harvest said. GEM's unit has 476 engines at 2.75 MW and 1,309.0 MW, and its Notes mention the seven auxiliary engines. The 7.3 MW difference is those seven engines, so no change is needed unless the plant agent wants them counted.",
+   "checked": "2026-12-10",
+   "plant_id": "L100001088998"
+  },
+  "airworld-blitz-data-cent-kansas-city": {
+   "decision": "add",
+   "note": "The harvest called this 48.0 MW. The permit's Table 1 also lists twelve existing generators (six at 1,250 kW, six at 2,000 kW, 19.5 MW). New plus existing is 67.5 MW, above 50 MW. Rented portable engines are excluded.",
+   "checked": "2026-12-10",
+   "record_id": "us-mo:new:airworld-kansas-city-data-center-power-station"
+  },
+  "sprint-lee-s-summit-data-lee-s-summit": {
+   "decision": "below_threshold",
+   "note": "The 2002 permit covers five 2,000 kW standby generators, 10.0 MW, and it says four were installed and a fifth was planned. Under the threshold. The harvest said 18 MW; the permit says 10 MW at most.",
+   "checked": "2026-12-10",
+   "summed_nameplate_mw": 10.0
+  },
+  "cerner-lee-s-summit-data-lee-s-summit": {
+   "decision": "below_threshold",
+   "note": "The 2022 operating permit lists 17 emergency generators of 1,750 to 2,500 kW. I added them from the permit's equipment list: 33.75 MW. The harvest said the permit covers no generators; that was wrong. Under the threshold.",
+   "checked": "2026-12-10",
+   "summed_nameplate_mw": 33.75
+  },
+  "tierpoint-llc-data-cente-st-louis": {
+   "decision": "below_threshold",
+   "note": "The September 2025 permit covers five 2.0 MW and five 3.5 MW generators, 27.5 MW. The harvest said no generators; the permit lists Gen-01 to Gen-10. The 3.5 MW group is installed later. Under the threshold.",
+   "checked": "2026-12-10",
+   "summed_nameplate_mw": 27.5
+  },
+  "warrenton-data-center-warrenton": {
+   "decision": "below_threshold",
+   "note": "The October 2026 permit covers four 3.0 MW generators and two 0.3 MW firewater pump engines, 12.6 MW. The harvest said no generators; the permit lists EU-01 to EU-06. Under the threshold.",
+   "checked": "2026-12-10",
+   "summed_nameplate_mw": 12.6
+  },
+  "edged-kansas-city-clay": {
+   "decision": "add",
+   "note": "Found outside the harvest's data center word list: Edged Kansas City at 3420 N. Arlington Avenue has 41 emergency engines now and asks for 48 more, 55.64 MW in all.",
+   "checked": "2026-12-10",
+   "record_id": "us-mo:new:edged-kansas-city-data-center-power-station"
+  },
+  "google-project-mica-clay": {
+   "decision": "nothing_found",
+   "note": "Searched the Division of Air Quality issued and pending lists (every row in the harvest) for Google, Mica, Project Mica and Kansas City Northland; no permit or application. News pages say the campus is a 500-acre site in the Northland and give no on-site generation. No generators found.",
+   "checked": "2026-12-10"
+  },
+  "google-kansas-city-east": {
+   "decision": "nothing_found",
+   "note": "Searched the same lists for Google and the east Kansas City site; no permit or application. No generators found.",
+   "checked": "2026-12-10"
+  },
+  "meta-kansas-city-north": {
+   "decision": "nothing_found",
+   "note": "Searched the same lists for Meta, Facebook and Kansas City North; no permit or application. No generators found.",
+   "checked": "2026-12-10"
+  },
+  "nebius-independence": {
+   "decision": "already_in_gem",
+   "note": "Nebius's Independence campus has no permit of its own. Its power is the Blue Valley plant, which GEM already holds, and Division of Air Quality permit 072026-012 covers Phase I. The city's Nebius FAQ says the project needs at least 800 MW from Independence Power Partners.",
+   "checked": "2026-12-10",
+   "plant_id": "L100000104014"
+  },
+  "lambda-airworld": {
+   "decision": "add",
+   "note": "Lambda is the planned tenant of the Airworld building. It is covered in the Airworld record, not a second site.",
+   "checked": "2026-12-10",
+   "record_id": "us-mo:new:airworld-kansas-city-data-center-power-station"
+  },
+  "kinetic-spade-or-other-new-florence": {
+   "decision": "nothing_found",
+   "note": "The Division of Air Quality lists only two sites at New Florence: Amazon (139-0055) and Project Spade (139-0056). Montgomery County's site posts no county commission agenda or minutes archive; a News Tribune article of June 24, 2026 reports the Montgomery County Commission's tax decisions on the two New Florence campuses and names no other site.",
+   "checked": "2026-12-10"
+  }
+ },
+ "irp_plans": {
+  "plan Union Electric Company d/b/a Ameren Missouri": {
+   "status": "read",
+   "how": "Read the 2026 filing chapters 1 to 11 from the saved text, and rendered the picture tables in chapter 4 page 14, chapter 9 pages 9 and 27 and chapter 10 pages 17 and 20 to read them.",
+   "found": "Preferred Plan M adds 800 MW at Castle Bluff by 2027 and 800 MW at Big Hollow by 2028 (both in GEM), 300 MW simple cycle with no site by 2029, West Alton 2,100 MW combined cycle by 2031 (in GEM, ch1 page 8, ch6 page 18, ch10 page 23, three units in 2031), 1,400 MW combined cycles by the end of 2032, 2035 and 2042, 500 MW of gas fuel cells by 2030, and three 800 MW simple cycles at 2043, 2043 and 2045 (chapter 9 table 9.6, table 10.4 page 20). Alternatives A to Z and AA, BB, ZZ in tables 9.6 and 9.12 only shift sizes, years and the choice of simple cycle, fuel cell or nothing in place of West Alton; none adds a named site. Four oil units retire 12/31/2032. Staged: four placeholder plants, three placeholder edits, four retirement questions, one fuel cell question.",
+   "read": [
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch1.ashx",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch4.ashx",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch6.ashx",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx",
+    "scopes/us-mo/work/irp/ameren-missouri/ chapters 1 to 11 (text copies of the addresses above)"
+   ],
+   "date": "2026-12-10",
+   "pages": "All eleven chapters of the 2026 filing. The preferred plan is in chapter 10 pages 17 to 23 and table 10.4 on page 20; the alternative plans A to Z, AA, BB and ZZ are in chapter 9 tables 9.6 and 9.12, pages 12 to 14 and 27; unit sizes are in table 9.5 on page 9; oil retirements in chapter 4 table 4.4 on page 14.",
+   "evidence": "Read the 2026 filing chapters 1 to 11 from the saved text, and rendered the picture tables in chapter 4 page 14, chapter 9 pages 9 and 27 and chapter 10 pages 17 and 20 to read them. Preferred Plan M adds 800 MW at Castle Bluff by 2027 and 800 MW at Big Hollow by 2028 (both in GEM), 300 MW simple cycle with no site by 2029, West Alton 2,100 MW combined cycle by 2031 (in GEM, ch1 page 8, ch6 page 18, ch10 page 23, three units in 2031), 1,400 MW combined cycles by the end of 2032, 2035 and 2042, 500 MW of gas fuel cells by 2030, and three 800 MW simple cycles at 2043, 2043 and 2045 (chapter 9 table 9.6, table 10.4 page 20). Alternatives A to Z and AA, BB, ZZ in tables 9.6 and 9.12 only shift sizes, years and the choice of simple cycle, fuel cell or nothing in place of West Alton; none adds a named site. Four oil units retire 12/31/2032. Staged: four placeholder plants, three placeholder edits, four retirement questions, one fuel cell question.",
+   "additions": [
+    {
+     "what": "Castle Bluff 800 MW simple cycle by 2027",
+     "plant_id": "L100001023661"
+    },
+    {
+     "what": "Big Hollow 800 MW simple cycle by 2028",
+     "plant_id": "L100001047875"
+    },
+    {
+     "what": "300 MW simple cycle with no site by the end of 2029",
+     "record_id": "us-mo:new:ameren-2026-irp-power-station-1"
+    },
+    {
+     "what": "West Alton 2,100 MW combined cycle in 2031",
+     "plant_id": "L100001047876"
+    },
+    {
+     "what": "1,400 MW combined cycle by the end of 2032",
+     "record_id": "us-mo:new:ameren-2026-irp-power-station-2"
+    },
+    {
+     "what": "1,400 MW combined cycle listed as CC 2036",
+     "plant_id": "L100001063087"
+    },
+    {
+     "what": "1,400 MW combined cycle by the end of 2042",
+     "record_id": "us-mo:new:ameren-2026-irp-power-station-3"
+    },
+    {
+     "what": "800 MW simple cycle listed as SC 2043, first",
+     "plant_id": "L100001063085"
+    },
+    {
+     "what": "800 MW simple cycle listed as SC 2043, second",
+     "plant_id": "L100001063086"
+    },
+    {
+     "what": "800 MW simple cycle listed as SC 2045",
+     "record_id": "us-mo:new:ameren-2026-irp-power-station-4"
+    }
+   ],
+   "options": [
+    {
+     "what": "500 MW of natural gas fuel cells by 2031",
+     "why_not": "Gas fuel cells make power without burning the gas and are out of scope for this tracker (Baird 2026-11-17)."
+    },
+    {
+     "what": "Alternative plans A to Z, AA, BB and ZZ",
+     "why_not": "They only shift the sizes, years and choice of simple cycle, fuel cell or nothing in place of West Alton, and name no site; the preferred plan is recorded."
+    }
+   ],
+   "read_by_hand": "The two-page summary sheet did not load through the harvester; its saved text copy was read by hand and lists only the same preferred plan totals as chapter 10."
+  },
+  "plan Evergy Missouri Metro": {
+   "status": "read",
+   "how": "Read the May 2026 annual update, public copy, sections 1 to 14 from the saved text, including every alternative plan in sections 10 and 11.",
+   "found": "Preferred plan ACAA: Mullin Creek 2 simple cycle 440 MW in 2031, a half combined cycle of 355 MW in 2032 shared with Missouri West (Buchanan Bluffs unit 2, in GEM), simple cycles of 440 MW in 2035 and 2038, half combined cycles of 355 MW in 2040 and 2042 and a 148 MW engine unit in 2044 (page 4, page 115). The 2025 placeholders for 2033, 2037 and 2039 are no longer selected. Higher large load plans BCAA to ECAA add more half combined cycles (page 106 to 109). Staged: one new placeholder, four placeholder questions, one question on Mullin Creek, one contingency watch item.",
+   "read": [
+    "https://efis.psc.mo.gov/Document/Display/876123",
+    "https://efis.psc.mo.gov/Document/Display/876126",
+    "https://efis.psc.mo.gov/Document/Display/876127",
+    "https://efis.psc.mo.gov/Document/Display/876128"
+   ],
+   "date": "2026-12-10",
+   "pages": "All sections 1 to 14 of the May 2026 update; preferred plan on pages 4 and 115, section 12.3.3; alternative plans in sections 10 and 11, pages 106 to 109.",
+   "evidence": "Read the May 2026 annual update, public copy, sections 1 to 14 from the saved text, including every alternative plan in sections 10 and 11. Preferred plan ACAA: Mullin Creek 2 simple cycle 440 MW in 2031, a half combined cycle of 355 MW in 2032 shared with Missouri West (Buchanan Bluffs unit 2, in GEM), simple cycles of 440 MW in 2035 and 2038, half combined cycles of 355 MW in 2040 and 2042 and a 148 MW engine unit in 2044 (page 4, page 115). The 2025 placeholders for 2033, 2037 and 2039 are no longer selected. Higher large load plans BCAA to ECAA add more half combined cycles (page 106 to 109). Staged: one new placeholder, four placeholder questions, one question on Mullin Creek, one contingency watch item.",
+   "additions": [
+    {
+     "what": "Mullin Creek 2 simple cycle 440 MW in 2031",
+     "plant_id": "L100001042998"
+    },
+    {
+     "what": "Half combined cycle 355 MW in 2032, shared",
+     "plant_id": "L100001088986"
+    },
+    {
+     "what": "Simple cycle 440 MW in 2035",
+     "plant_id": "L100001063205"
+    },
+    {
+     "what": "Simple cycle 440 MW in 2038",
+     "plant_id": "L100001063207"
+    },
+    {
+     "what": "Half combined cycle 355 MW in 2040",
+     "plant_id": "L100001063210"
+    },
+    {
+     "what": "Half combined cycle 355 MW in 2042",
+     "plant_id": "L100001063208"
+    },
+    {
+     "what": "148 MW engine unit in 2044",
+     "record_id": "us-mo:new:evergy-metro-2026-irp-power-station-1"
+    }
+   ],
+   "options": [
+    {
+     "what": "Higher large load plans BCAA to ECAA, extra half combined cycles and simple cycles",
+     "why_not": "Contingency plans for more data center load, not the preferred plan; recorded as the watch item Evergy Metro 2026 IRP large load contingency gas options."
+    }
+   ],
+   "read_by_hand": "Document 876128, a three-page cover filing, did not load through the harvester; its saved text copy was read by hand and holds no resource additions."
+  },
+  "plan Evergy Missouri West": {
+   "status": "read",
+   "how": "Read the May 2026 annual update, public copy, sections 1 to 14 from the saved text, including the alternative plans in sections 10 and 11.",
+   "found": "Preferred plan ADAA: approved Viola (355 MW share, 2029) and McNew (355 MW share, 2030) combined cycles, both in Kansas and both already in GEM as Chisholm Trail and McNew; Mullin Creek 1 at 440 MW in 2030; a half combined cycle of 355 MW in 2032 shared with Metro (Buchanan Bluffs unit 2, in GEM); half combined cycles in 2036 and 2040; Jeffrey 2 coal to gas conversion in 2035 (Kansas, in GEM); Lake Road 4 and 6 retire March 2038. Contingency plans add up to five more half combined cycles. Staged: one new placeholder, one placeholder question, one retirement question, one contingency watch item.",
+   "read": [
+    "https://efis.psc.mo.gov/Document/Display/876130",
+    "https://efis.psc.mo.gov/Document/Display/876133",
+    "https://efis.psc.mo.gov/Document/Display/876134",
+    "https://efis.psc.mo.gov/Document/Display/876135",
+    "https://www.kcc.ks.gov/news-7-7-25"
+   ],
+   "date": "2026-12-10",
+   "pages": "All sections 1 to 14 of the May 2026 update; preferred plan on pages 11 and 113, section 12.3; retirements on page 81; alternative plans in sections 10 and 11.",
+   "evidence": "Read the May 2026 annual update, public copy, sections 1 to 14 from the saved text, including the alternative plans in sections 10 and 11. Preferred plan ADAA: approved Viola (355 MW share, 2029) and McNew (355 MW share, 2030) combined cycles, both in Kansas and both already in GEM as Chisholm Trail and McNew; Mullin Creek 1 at 440 MW in 2030; a half combined cycle of 355 MW in 2032 shared with Metro (Buchanan Bluffs unit 2, in GEM); half combined cycles in 2036 and 2040; Jeffrey 2 coal to gas conversion in 2035 (Kansas, in GEM); Lake Road 4 and 6 retire March 2038. Contingency plans add up to five more half combined cycles. Staged: one new placeholder, one placeholder question, one retirement question, one contingency watch item.",
+   "additions": [
+    {
+     "what": "Viola combined cycle share, 2029, Kansas",
+     "plant_id": "L100001043000"
+    },
+    {
+     "what": "McNew combined cycle share, 2030, Kansas",
+     "plant_id": "L100001023601"
+    },
+    {
+     "what": "Mullin Creek 1 simple cycle 440 MW in 2030",
+     "plant_id": "L100001042998"
+    },
+    {
+     "what": "Half combined cycle 355 MW in 2032, shared",
+     "plant_id": "L100001088986"
+    },
+    {
+     "what": "Half combined cycle 355 MW in 2036",
+     "record_id": "us-mo:new:evergy-missouri-west-2026-irp-power-station-1"
+    },
+    {
+     "what": "Half combined cycle 355 MW in 2040",
+     "plant_id": "L100001063215"
+    },
+    {
+     "what": "Jeffrey 2 coal to gas conversion in 2035, Kansas",
+     "plant_id": "L100000103922"
+    }
+   ],
+   "options": [
+    {
+     "what": "Large load plan FDAA, up to five more half combined cycles and a simple cycle",
+     "why_not": "A contingency plan, not the preferred plan; recorded as the watch item Evergy Missouri West 2026 IRP large load contingency gas options."
+    }
+   ],
+   "read_by_hand": "Document 876135, a three-page cover filing, did not load through the harvester; its saved text copy was read by hand and holds no resource additions."
+  },
+  "plan The Empire District Electric Company d/b/a Liberty": {
+   "status": "read",
+   "how": "Read volumes 1 to 7 of the April 2025 plan and the October 2025 notice from the saved text, and the March 2026 annual update in full.",
+   "found": "Preferred plan 4 adds a 240 MW gas frame turbine in 2029 (State Line unit 3, 250 MW in case EA-2025-0299, in GEM) and another 240 MW in 2036 (GEM placeholder Liberty 2025 IRP power station 2, matches), engines of 24, 8, 8 and 10 MW from 2041 to 2044 and a 27 MW Riverton replacement in Kansas in 2026. The Riverton 12 and State Line net zero scenarios retire or convert the combined cycles in 2045 and 2050 and add no new gas site. Staged: one watch item for the engines, no change to the two GEM records.",
+   "read": [
+    "https://efis.psc.mo.gov/Document/Display/853617",
+    "https://efis.psc.mo.gov/Document/Display/868469",
+    "https://efis.psc.mo.gov/Document/Display/825712"
+   ],
+   "date": "2026-12-10",
+   "pages": "Volumes 1 to 7 of the April 2025 plan, the October 2025 notice and the March 2026 annual update in full; preferred plan 4 in volume 6 and update table 6.1 on page 23.",
+   "evidence": "Read volumes 1 to 7 of the April 2025 plan and the October 2025 notice from the saved text, and the March 2026 annual update in full. Preferred plan 4 adds a 240 MW gas frame turbine in 2029 (State Line unit 3, 250 MW in case EA-2025-0299, in GEM) and another 240 MW in 2036 (GEM placeholder Liberty 2025 IRP power station 2, matches), engines of 24, 8, 8 and 10 MW from 2041 to 2044 and a 27 MW Riverton replacement in Kansas in 2026. The Riverton 12 and State Line net zero scenarios retire or convert the combined cycles in 2045 and 2050 and add no new gas site. Staged: one watch item for the engines, no change to the two GEM records.",
+   "additions": [
+    {
+     "what": "240 MW frame turbine in 2029 at State Line",
+     "plant_id": "L100000401555"
+    },
+    {
+     "what": "240 MW turbine in 2036",
+     "plant_id": "L100001063162"
+    }
+   ],
+   "options": [
+    {
+     "what": "Gas engines of 24, 8, 8 and 10 MW from 2041 to 2044",
+     "why_not": "Small additions at unnamed sites, none at 50 MW; recorded as the watch item Liberty distributed engine additions 2041 to 2044."
+    },
+    {
+     "what": "27 MW Riverton replacement in 2026",
+     "why_not": "In Kansas and under 50 MW, so it belongs to neither this batch nor the tracker threshold."
+    }
+   ]
+  },
+  "plan City Utilities of Springfield": {
+   "status": "read",
+   "how": "Read the 2025 plan overview, 30 pages, from the saved text and rendered figures 22 and 26 to read them.",
+   "found": "Base case adds LM6000 hydrogen capable turbines of 357 MW in 2039 (GEM placeholder, matches), solar, batteries and bilateral capacity. McCartney unit 3 (150 MW of three LM6000 turbines, 2026 and 2027) is already in GEM. Every scenario adds 137 to 624 MW of gas. The John Twitty gas turbines retire in 2033 and the James River turbines in 2038. Staged: two retirement year questions.",
+   "read": [
+    "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId="
+   ],
+   "date": "2026-12-10",
+   "pages": "All 30 pages of the 2025 plan overview, including figures 22 and 26, which are pictures and were rendered; retirements and additions on page 22.",
+   "evidence": "Read the 2025 plan overview, 30 pages, from the saved text and rendered figures 22 and 26 to read them. Base case adds LM6000 hydrogen capable turbines of 357 MW in 2039 (GEM placeholder, matches), solar, batteries and bilateral capacity. McCartney unit 3 (150 MW of three LM6000 turbines, 2026 and 2027) is already in GEM. Every scenario adds 137 to 624 MW of gas. The John Twitty gas turbines retire in 2033 and the James River turbines in 2038. Staged: two retirement year questions.",
+   "additions": [
+    {
+     "what": "LM6000 turbines 357 MW in 2039",
+     "plant_id": "L100001082558"
+    },
+    {
+     "what": "McCartney unit 3, three LM6000 turbines",
+     "plant_id": "L100000401817"
+    }
+   ],
+   "options": [
+    {
+     "what": "Scenario plans adding 137 to 624 MW of gas",
+     "why_not": "Scenario results with no site or year beyond the base case, which is recorded; no separate project is named."
+    }
+   ]
+  },
+  "plan Associated Electric Cooperative": {
+   "status": "read",
+   "how": "Looked for a plan on the cooperative site, in the Public Service Commission docket list and by search. Read the new gas generation page.",
+   "found": "No resource plan is public. The cooperative is building three simple cycle plants of 420 to 445 MW, two in Oklahoma and one in Missouri. The Missouri plant is Turney in Clinton County, already in GEM. Ripley and Bristow in Oklahoma are already in GEM under Oklahoma. Nothing staged.",
+   "read": [
+    "https://www.aeci.org/new-gas-generation"
+   ],
+   "date": "2026-12-10",
+   "pages": "No plan is published. The cooperative's new gas generation page was read in full.",
+   "evidence": "Looked for a plan on the cooperative site, in the Public Service Commission docket list and by search. Read the new gas generation page. No resource plan is public. The cooperative is building three simple cycle plants of 420 to 445 MW, two in Oklahoma and one in Missouri. The Missouri plant is Turney in Clinton County, already in GEM. Ripley and Bristow in Oklahoma are already in GEM under Oklahoma. Nothing staged.",
+   "additions": [
+    {
+     "what": "Turney simple cycle, Clinton County",
+     "plant_id": "L100001023583"
+    },
+    {
+     "what": "Ripley simple cycle, Oklahoma",
+     "plant_id": "L100001023579"
+    },
+    {
+     "what": "Bristow simple cycle, Oklahoma",
+     "plant_id": "L100001089274"
+    }
+   ],
+   "options": []
+  },
+  "plan Independence Power and Light": {
+   "status": "read",
+   "how": "Read the August 2024 consultant strategic plan report from the saved text.",
+   "found": "It is not a resource plan. It says reuse of the Blue Valley site could give about 80 MW, replacing its six turbines could add up to 28 MW through the expedited process, and a request for up to 300 MW of capacity was issued. GEM holds Blue Valley phase 1 (267 MW) and phase 2 (850 MW), which are larger and come from permit and city records read by the other agents. Nothing staged here.",
+   "read": [
+    "https://independencemo.gov/sites/default/files/2024-09/DKMT%20IPL%20Strategic%20Plan%20Report%20August%2012%202024.cleaned.pdf"
+   ],
+   "date": "2026-12-10",
+   "pages": "The whole August 2024 strategic plan report.",
+   "evidence": "Read the August 2024 consultant strategic plan report from the saved text. It is not a resource plan. It says reuse of the Blue Valley site could give about 80 MW, replacing its six turbines could add up to 28 MW through the expedited process, and a request for up to 300 MW of capacity was issued. GEM holds Blue Valley phase 1 (267 MW) and phase 2 (850 MW), which are larger and come from permit and city records read by the other agents. Nothing staged here.",
+   "additions": [
+    {
+     "what": "Blue Valley site reuse",
+     "plant_id": "L100000104014"
+    }
+   ],
+   "options": []
+  },
+  "plan Columbia Water and Light": {
+   "status": "read",
+   "how": "Read the 2021 plan summary and the sections on existing resources and the Columbia Energy Center uprate from the saved text.",
+   "found": "No new gas plant is selected. Some scenarios select an 18 MW engine peaker in 2030. The plan finds uprating the Columbia Energy Center turbines costs more than new capacity. Staged: one watch item below the threshold.",
+   "read": [
+    "https://www.como.gov/wp-content/uploads/2021/09/CWL-2021-Integrated-Resource-Plan.pdf"
+   ],
+   "date": "2026-12-10",
+   "pages": "The 2021 plan summary, the existing resource section and the Columbia Energy Center uprate section.",
+   "evidence": "Read the 2021 plan summary and the sections on existing resources and the Columbia Energy Center uprate from the saved text. No new gas plant is selected. Some scenarios select an 18 MW engine peaker in 2030. The plan finds uprating the Columbia Energy Center turbines costs more than new capacity. Staged: one watch item below the threshold.",
+   "additions": [],
+   "options": [
+    {
+     "what": "18 MW engine peaker in 2030 in some scenarios",
+     "why_not": "A scenario result under 50 MW; recorded as the watch item Columbia Water and Light reciprocating engine peaker."
+    }
+   ]
+  },
+  "plan Kansas City Board of Public Utilities (Kansas)": {
+   "status": "read",
+   "how": "Read the 2024 plan from the saved text for the Missouri share.",
+   "found": "The board holds 17 percent of Dogwood in Cass County, Missouri, about 116 MW, and the plan selects no new thermal plant. Its Kansas plants belong to the Kansas batch. Nothing staged.",
+   "read": [
+    "https://bpu.com/wp-content/uploads/2026/08/2024-BPU_IRP_Report-2024-FINAL.pdf"
+   ],
+   "date": "2026-12-10",
+   "pages": "The whole 2024 plan report, read for the Missouri share.",
+   "evidence": "Read the 2024 plan from the saved text for the Missouri share. The board holds 17 percent of Dogwood in Cass County, Missouri, about 116 MW, and the plan selects no new thermal plant. Its Kansas plants belong to the Kansas batch. Nothing staged.",
+   "additions": [
+    {
+     "what": "17 percent share of Dogwood",
+     "plant_id": "L100000401549"
+    }
+   ],
+   "options": []
+  },
+  "plan Missouri Public Utility Alliance and Missouri Joint Municipal Electric Utility Commission": {
+   "status": "read",
+   "how": "The 2025 resource plan is behind the members sign-in. Tried the alliance and commission pages, the old and new Building MO Power addresses, mjmeuc.com, two web searches and the public 2025 audit report and market newsletter. Recorded each route in the access ledger.",
+   "found": "The plan document was not opened. The public audit report and the December 2026 Building MO Power page give the plan's projects: Marshall Energy Center (114 MW permit nominal, 134 MW winter, four turbines, not in GEM, staged as an add), Hannibal Energy Center (up to four Titan 350 at 43 MW winter, staged as an add), Fulton Energy Center (one Titan 130 at 16 MW, watch item), Central Missouri Project (two Titan 350, watch item) and the Dogwood expansion of two simple cycle units (staged as two new units at Dogwood). A person needs to ask the alliance for the plan document.",
+   "read": [
+    "https://mpua.org/page/buildingmopower",
+    "https://cdn.ymaws.com/mpua.org/resource/collection/80C6E64F-F5C5-4EB9-A216-5943C87AB18B/MJMEUC_Audit_2025.pdf",
+    "https://dnr.mo.gov/sites/dnr/files/vfc/2025/06/main/marshall-energy-center-062025-009.pdf",
+    "https://mpua.org/page/mjmeuc"
+   ],
+   "date": "2026-12-10",
+   "pages": "The plan itself is behind the members sign-in. Read in its place: the whole Building MO Power page with its December 2026 updates, and the 2025 audit report, page 12 on the turbine projects.",
+   "evidence": "The 2025 resource plan is behind the members sign-in. Tried the alliance and commission pages, the old and new Building MO Power addresses, mjmeuc.com, two web searches and the public 2025 audit report and market newsletter. Recorded each route in the access ledger. The plan document was not opened. The public audit report and the December 2026 Building MO Power page give the plan's projects: Marshall Energy Center (114 MW permit nominal, 134 MW winter, four turbines, not in GEM, staged as an add), Hannibal Energy Center (up to four Titan 350 at 43 MW winter, staged as an add), Fulton Energy Center (one Titan 130 at 16 MW, watch item), Central Missouri Project (two Titan 350, watch item) and the Dogwood expansion of two simple cycle units (staged as two new units at Dogwood). A person needs to ask the alliance for the plan document.",
+   "additions": [
+    {
+     "what": "Marshall Energy Center four turbines",
+     "record_id": "us-mo:new:marshall-energy-center"
+    },
+    {
+     "what": "Hannibal Energy Center four turbines",
+     "record_id": "us-mo:new:hannibal-energy-center"
+    },
+    {
+     "what": "Dogwood two new simple cycle units",
+     "plant_id": "L100000401549"
+    }
+   ],
+   "options": [
+    {
+     "what": "Fulton Energy Center, one Titan 130 of 16 MW",
+     "why_not": "One turbine of 16 MW at one site, under 50 MW; recorded as the watch item Fulton Energy Center."
+    },
+    {
+     "what": "Central Missouri Project, two Titan 350 turbines",
+     "why_not": "No site, owner approval or date; recorded as the watch item Central Missouri Project."
+    }
+   ],
+   "human_wall": "The 2025 resource plan of the Missouri Joint Municipal Electric Utility Commission is only on the alliance's members site. A person needs to ask the alliance or the commission for a copy of the plan document."
+  },
+  "plan Sikeston Board of Municipal Utilities": {
+   "status": "read",
+   "how": "Read the power supply study page and the December 2024 town hall deck, using optical character recognition because the file is a picture. The 2024 open house file is a table of solar sites.",
+   "found": "The deck says a regionally owned combined cycle gas turbine is the best option and a decision was expected in 2025. No decision, size or site was found, and the alternatives table is an image that the text copy did not read. Staged: one watch item.",
+   "read": [
+    "https://www.sikestonbmu.org/cmsAdmin/uploads/3/sikeston-presentation_townhall-3_updated-12-2-2024.pdf",
+    "https://www.sikestonbmu.org/newsDetail.php?BMU-s-Power-Supply-Study-59"
+   ],
+   "date": "2026-12-10",
+   "pages": "The power supply study page and all pages of the December 2024 town hall deck, read with character recognition; the regional combined cycle is on page 8.",
+   "evidence": "Read the power supply study page and the December 2024 town hall deck, using optical character recognition because the file is a picture. The 2024 open house file is a table of solar sites. The deck says a regionally owned combined cycle gas turbine is the best option and a decision was expected in 2025. No decision, size or site was found, and the alternatives table is an image that the text copy did not read. Staged: one watch item.",
+   "additions": [],
+   "options": [
+    {
+     "what": "Share of a regionally owned combined cycle",
+     "why_not": "No decision, size or site was found; recorded as the watch item Sikeston Board of Municipal Utilities regional combined cycle."
+    }
+   ]
+  }
+ },
+ "dedup": {
+  "us-mo:new:ameren-2026-irp-power-station-1": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked the Ameren 2023 placeholders numbered 1 to 3, West Alton, Castle Bluff and Big Hollow. The new record is a different unit in the 2026 plan, see the questions on the placeholders. The distance check lists Ameren 2023 IRP power station 3, City Utilities 2025 IRP power station and Evergy Missouri West 2025 IRP power station 1 at 0 kilometers only because every placeholder with no site sits on the same central Missouri point; each is a different unit of a different plan year, as the questions on those placeholders explain."
+  },
+  "us-mo:new:ameren-2026-irp-power-station-2": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked the Ameren 2023 placeholders numbered 1 to 3, West Alton, Castle Bluff and Big Hollow. The new record is a different unit in the 2026 plan, see the questions on the placeholders. The distance check lists Ameren 2023 IRP power station 3, City Utilities 2025 IRP power station and Evergy Missouri West 2025 IRP power station 1 at 0 kilometers only because every placeholder with no site sits on the same central Missouri point; each is a different unit of a different plan year, as the questions on those placeholders explain."
+  },
+  "us-mo:new:ameren-2026-irp-power-station-3": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked the Ameren 2023 placeholders numbered 1 to 3, West Alton, Castle Bluff and Big Hollow. The new record is a different unit in the 2026 plan, see the questions on the placeholders. The distance check lists Ameren 2023 IRP power station 3, City Utilities 2025 IRP power station and Evergy Missouri West 2025 IRP power station 1 at 0 kilometers only because every placeholder with no site sits on the same central Missouri point; each is a different unit of a different plan year, as the questions on those placeholders explain."
+  },
+  "us-mo:new:ameren-2026-irp-power-station-4": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked the Ameren 2023 placeholders numbered 1 to 3, West Alton, Castle Bluff and Big Hollow. The new record is a different unit in the 2026 plan, see the questions on the placeholders. The distance check lists Ameren 2023 IRP power station 3, City Utilities 2025 IRP power station and Evergy Missouri West 2025 IRP power station 1 at 0 kilometers only because every placeholder with no site sits on the same central Missouri point; each is a different unit of a different plan year, as the questions on those placeholders explain."
+  },
+  "us-mo:new:evergy-metro-2026-irp-power-station-1": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked Evergy Metro 2025 placeholders 3 to 6 and Buchanan Bluffs. A 148 MW engine unit matches none of them. The distance check lists Ameren 2023 IRP power station 3, City Utilities 2025 IRP power station and Evergy Missouri West 2025 IRP power station 1 at 0 kilometers only because every placeholder with no site sits on the same central Missouri point; each is a different unit of a different plan year, as the questions on those placeholders explain."
+  },
+  "us-mo:new:evergy-missouri-west-2026-irp-power-station-1": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked Evergy Missouri West 2025 placeholder 1 (2040), Mullin Creek and Buchanan Bluffs. The 2036 half combined cycle matches none of them. The distance check lists Ameren 2023 IRP power station 3, City Utilities 2025 IRP power station and Evergy Missouri West 2025 IRP power station 1 at 0 kilometers only because every placeholder with no site sits on the same central Missouri point; each is a different unit of a different plan year, as the questions on those placeholders explain."
+  },
+  "us-mo:new:marshall-energy-center": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM plant in Saline County. The only GEM plant with Marshall Energy Center in a name is the Michigan plants MEC North and MEC South, which are in another state. The nearest Missouri gas plants (Audrain, Nodaway) are over 60 miles away. No other batch record in Saline County. The name check found Marshall energy facility, L100000402323, a gas plant in Calvert City, Kentucky, a different plant in another state."
+  },
+  "us-mo:new:hannibal-energy-center": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM plant in Marion County. The nearest GEM plants are in Pike County (Peno Creek, 40 km south) and Audrain. No other batch record in Marion County. The name check found Long Ridge Energy Terminal Power Plant, L100000402409, also called Hannibal power station, in Hannibal, Ohio, a different plant in another state."
+  },
+  "us-mo:new:chillicothe-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM plant in Livingston County. Nearest GEM plants are Nodaway power station and Holden, both over 100 km away. The name check found Chillicothe Paper Power Plant, L100000104104, a paper mill plant in Chillicothe, Ohio, a different plant in another state."
+  },
+  "us-mo:new:airworld-kansas-city-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM plant in Platte County holds a data center fleet. The nearest GEM plants are Nearman Creek and Quindaro in Wyandotte County, Kansas, 14 and 16.5 kilometers away, and Northeast (MO) power station in Jackson County, 21.7 kilometers away, all utility plants. The unfiltered export has no Airworld, Blitz or Lambda entry and no other add is in Platte County."
+  },
+  "us-mo:new:edged-kansas-city-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "The nearest GEM plant is Hawthorn Station, L100000104016, the Evergy utility plant on Front Street 3.2 kilometers away, then Northeast (MO) power station, L100000409246, 9.3 kilometers away. Neither is a data center. The unfiltered export has no Edged entry and no other add is in Clay County."
+  }
+ }
+}

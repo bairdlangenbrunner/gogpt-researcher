@@ -1,0 +1,108 @@
+{
+ "meta": {
+  "plant_id": "L100001063085",
+  "plant_name": "Ameren 2023 IRP power station 1",
+  "state": "Missouri",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:38:20-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001072452",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://s21.q4cdn.com/448935352/files/doc_downloads/2025/03/25-02-28-2025-Change-in-Preferred-Plan-Report-Public.pdf",
+      "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+     ],
+     "verifications": [
+      {
+       "url": "https://s21.q4cdn.com/448935352/files/doc_downloads/2025/03/25-02-28-2025-Change-in-Preferred-Plan-Report-Public.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "irp": true,
+     "note": "Backup Power stays no, but the plan only implies it.\n\nWhere to find it:\n- Open https://s21.q4cdn.com/448935352/files/doc_downloads/2025/03/25-02-28-2025-Change-in-Preferred-Plan-Report-Public.pdf and go to page 3. The bullets list this unit as new gas generation that Ameren Missouri adds to serve customers, with no mention of backup duty.\n- Open https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx and go to page 23. It says Ameren's new simple cycle units provide 'periodic generation during times of peak demand', which is grid duty and not backup for a single site.\n- No document describes this specific unit's duty because it has no design yet."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Latitude",
+    "Longitude",
+    "City",
+    "Operator(s)",
+    "CHP"
+   ],
+   "notes": "Status, capacity, fuel, technology, start year and owner were checked against Ameren's February 2025 change report and the 2026 plan and were left as they are. The 2026 plan does not name a turbine maker, a site, an operator or a city for this unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001072452",
+   "concern_type": "Capacity (MW)",
+   "question": "Should Ameren 2023 IRP power station 1 change from 600 MW in 2037 to the 800 MW simple cycle in 2042 that Ameren's 2026 plan selects?",
+   "finding": "The placeholder holds 600 MW as a gas turbine in 2037 from the 2023 plan. The 2026 plan has no 600 MW unit. It has three 800 MW simple cycles after 2040, listed as SC 2043, SC 2043 and SC 2045 in table 9.6, and table 9.5 on page 9 sizes a simple cycle at 800 MW.",
+   "recommendation": "Edit this record to 800 MW, start year 2042 and cite the 2026 plan, chapter 10 page 19 and table 9.6. Keep the name and keep the IRP box ticked.",
+   "note": "This placeholder came from Ameren's 2023 plan as changed in February 2025. Ameren's 2026 plan no longer lists a unit of this size and year. The picture tables of the 2026 plan were rendered and read for this card.\n\nWhere to find the new values:\n- Open chapter 9 at https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx and go to page 12. Table 9.6, row M, the preferred plan, reads 'SC300 2030, CC2100 2032, CC 2033, CC 2036, Nuke 2040, CC 2043, SC 2043, SC 2043, SC 2045'.\n- Table 9.5 on page 9 of the same chapter sizes a combined cycle at 1,400 MW and a simple cycle at 800 MW.\n- Open chapter 10 at https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx and go to page 19 and Table 10.4 on page 20. They give the same additions by the end of each year. The plan's years count from the start of the year, so a unit listed for 2043 is in service by the end of 2042.\n\nHow the records fit together:\n- This record becomes the first of the two simple cycles the plan lists as SC 2043.\n- The other plan units are new records in this batch: the 300 MW simple cycle with no site, a 1,400 MW combined cycle by the end of 2032, a 1,400 MW combined cycle by the end of 2042 and the third 800 MW simple cycle in 2044. West Alton, Castle Bluff and Big Hollow are already in GEM.\n- The plan names no site for this unit, so the point stays approximate.\n\nAmalia Llano last updated this unit on October 27, 2026 and kept it announced. The status does not change.",
+   "refs": [
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx",
+    "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "800",
+    "Start year": "2042"
+   },
+   "irp": true
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://s21.q4cdn.com/448935352/files/doc_downloads/2025/03/25-02-28-2025-Change-in-Preferred-Plan-Report-Public.pdf",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Start year",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Existing source. Page 3 gives the placeholder sizes and years."
+  },
+  {
+   "url": "https://www.ameren.com/-/media/files/our-company/irp/2026/ch9.ashx",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Ameren 2026 plan, chapter 9, Table 9.6 row M on page 13."
+  },
+  {
+   "url": "https://www.ameren.com/-/media/files/our-company/irp/2026/ch10.ashx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Ameren 2026 plan, chapter 10, pages 18 and 23."
+  }
+ ]
+}

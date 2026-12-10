@@ -1,0 +1,144 @@
+{
+  "_about": "Queue settings for pull_queues.py --state MO, written 2026-12-10. name is the State/Province value in the GEM export. Missouri sits in two markets. MISO (Midwest ISO) covers Ameren Missouri (Union Electric) in the east and St. Louis area, the Columbia and Hannibal area municipal systems and some cooperatives, so MISO rows with state MO or owner Ameren Missouri (AMMO) are kept. SPP (Southwest Power Pool) covers Evergy Missouri Metro and Missouri West, Liberty (Empire District), Associated Electric Cooperative (AECI), City Utilities of Springfield, Independence Power and Light and Kansas City Board of Public Utilities (the Kansas City, Kansas side is a separate scope, us-ks), with the SPP list showing nearest town or county and state. owner is the transmission owner text for state-blank MISO rows (AMMO is Ameren Missouri). shared_owner is empty. pjm_states is empty. Associated Electric Cooperative and the Evergy territory in Kansas appear in the SPP list under Kansas or Missouri states, so a Kansas row is not kept here. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer. Every match still says check. A county-only match is never a known match. The patterns were set from plant names on 2026-12-10 and not yet compared with the live lists; the first pull_queues run should be read by hand and the patterns corrected.",
+  "state": "MO",
+  "name": "Missouri",
+  "markets": [
+    "MISO",
+    "SPP"
+  ],
+  "owner": "ammo\\b|ameren missouri|union electric|ameren illinois missouri|missouri river energy|columbia water|city utilities|springfield|aeci|associated electric|evergy missouri|empire district|liberty utilities|independence power|kansas city (board|power)|\\bkcpl\\b|\\bkcp&l\\b|\\bgmo\\b",
+  "shared_owner": "",
+  "pjm_states": [],
+  "known": {
+    "L100001088998": [
+      "amazon|new florence"
+    ],
+    "L100000402335": [
+      "audrain"
+    ],
+    "L100001047875": [
+      "big hollow"
+    ],
+    "L100000104014": [
+      "blue valley"
+    ],
+    "L100001088986": [
+      "buchanan bluffs|frazier"
+    ],
+    "L100001023661": [
+      "castle bluff"
+    ],
+    "L100000401549": [
+      "dogwood"
+    ],
+    "L100000401905": [
+      "empire energy|riverton|sarcoxie"
+    ],
+    "L100000401725": [
+      "essex"
+    ],
+    "L100000409240": [
+      "fairgrounds"
+    ],
+    "L100000402030": [
+      "greenwood"
+    ],
+    "L100000104016": [
+      "hawthorn"
+    ],
+    "L100000401726": [
+      "holden"
+    ],
+    "L100000104019": [
+      "james river"
+    ],
+    "L100000104029": [
+      "twitty"
+    ],
+    "L100000104021": [
+      "lake road"
+    ],
+    "L100000401817": [
+      "mccartney"
+    ],
+    "L100000104022": [
+      "meramec"
+    ],
+    "L100000409232": [
+      "mexico"
+    ],
+    "L100000409231": [
+      "moberly"
+    ],
+    "L100000409230": [
+      "moreau"
+    ],
+    "L100001042998": [
+      "mullin creek"
+    ],
+    "L100000401727": [
+      "nodaway"
+    ],
+    "L100000409246": [
+      "northeast"
+    ],
+    "L100000402339": [
+      "peno creek"
+    ],
+    "L100000402032": [
+      "ralph green"
+    ],
+    "L100000402033": [
+      "south harper"
+    ],
+    "L100000401728": [
+      "st\\.? francis|campbell"
+    ],
+    "L100000401555": [
+      "state line"
+    ],
+    "L100001023583": [
+      "turney"
+    ],
+    "L100001047876": [
+      "west alton"
+    ],
+    "L100001088958": [
+      "white cloud"
+    ]
+  },
+  "known_names": {
+    "L100001088998": "Amazon Data Services STL100 Data Center power station",
+    "L100000402335": "Audrain generating station",
+    "L100001047875": "Big Hollow Energy Center",
+    "L100000104014": "Blue Valley Power Plant",
+    "L100001088986": "Buchanan Bluffs Energy Center",
+    "L100001023661": "Castle Bluff Energy Center",
+    "L100000401549": "Dogwood energy facility",
+    "L100000401905": "Empire energy center",
+    "L100000401725": "Essex power station",
+    "L100000409240": "Fairgrounds power station",
+    "L100000402030": "Greenwood (MO) power station",
+    "L100000104016": "Hawthorn Station",
+    "L100000401726": "Holden power station",
+    "L100000104019": "James River power station",
+    "L100000104029": "John Twitty Energy Center",
+    "L100000104021": "Lake Road (MO) power station",
+    "L100000401817": "McCartney power station",
+    "L100000104022": "Meramec Power Plant",
+    "L100000409232": "Mexico power station",
+    "L100000409231": "Moberly power station",
+    "L100000409230": "Moreau power station",
+    "L100001042998": "Mullin Creek Generating Station",
+    "L100000401727": "Nodaway power station",
+    "L100000409246": "Northeast (MO) power station",
+    "L100000402339": "Peno Creek power station",
+    "L100000402032": "Ralph Green power station",
+    "L100000402033": "South Harper power station",
+    "L100000401728": "St Francis energy facility",
+    "L100000401555": "State Line Combined Cycle power station",
+    "L100001023583": "Turney Energy Center power station",
+    "L100001047876": "West Alton Energy Center",
+    "L100001088958": "White Cloud Acres power station"
+  }
+}

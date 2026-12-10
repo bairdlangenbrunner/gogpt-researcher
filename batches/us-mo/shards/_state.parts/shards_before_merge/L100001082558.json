@@ -1,0 +1,198 @@
+{
+ "meta": {
+  "plant_id": "L100001082558",
+  "plant_name": "City Utilities 2025 IRP power station",
+  "state": "Missouri",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:40:12-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001092940",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId="
+     ],
+     "verifications": [
+      {
+       "url": "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "irp": true,
+     "note": "Backup Power:\n- City Utilities' 2025 resource plan overview at https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId= says 'Hydrogen-capable combustion turbines provide flexible, dispatchable' generation and lists the additions as part of the utility's resource mix in the Base Case section. That is utility system duty, not backup for one customer, so Backup Power stays no. The plan does not use the word backup either way."
+    },
+    "Start year": {
+     "value": "2039",
+     "refs": [
+      "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId="
+     ],
+     "verifications": [
+      {
+       "url": "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "irp": true,
+     "note": "Start year:\n- The plan overview at https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId= lists under Additions: 'LM6000 hydrogen-capable combustion turbines in 2039'. The Event Year is 2039 and the Source Year is 2025. The human adds a new scheduled event."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE Vernova: LM6000",
+     "refs": [
+      "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId="
+     ],
+     "verifications": [
+      {
+       "url": "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "irp": true,
+     "note": "Model:\n- The same plan overview names LM6000 turbines for the 2039 addition, matching GEM."
+    }
+   },
+   "not_found": [
+    "Capacity (MW): the overview does not give 357 MW; it gives 137 MW to 624 MW of hydrogen-capable additions across scenarios",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Latest Activity (project is not stale: 2025 plan)"
+   ],
+   "notes": "The 2025 plan overview names LM6000 turbines in 2039 but does not give the count, site or the 357 MW GEM carries. That figure comes from the US IRPs tab note, which was not opened as a source."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Springfield",
+   "refs": [
+    "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+    "https://www.google.com/maps/search/?api=1&query=37.21744,-93.29092"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=37.21744,-93.29092",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "City:\n- The plan overview at https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId= is City Utilities of Springfield, Missouri, and says its resources are in the Springfield area. The plan does not name a site for the 2039 turbines, so City is the utility's home city."
+  },
+  "Latitude": {
+   "value": "37.21744",
+   "refs": [
+    "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+    "https://www.google.com/maps/search/?api=1&query=37.21744,-93.29092"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "low",
+   "independent": false,
+   "note": "Location:\n- The plan names no site. GEM's point near 38.34, -92.49 is about 120 km from Springfield, in central Missouri away from any City Utilities site. A census address match for City Utilities at 301 E Central St, Springfield, gives 37.21744, -93.29092. This is a downtown office point and only a placeholder. Pin: https://www.google.com/maps/search/?api=1&query=37.21744,-93.29092"
+  },
+  "Longitude": {
+   "value": "-93.29092",
+   "refs": [
+    "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+    "https://www.google.com/maps/search/?api=1&query=37.21744,-93.29092"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "low",
+   "independent": false,
+   "note": "See Latitude."
+  },
+  "Location accuracy": {
+   "value": "approximate",
+   "refs": [
+    "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+    "https://www.google.com/maps/search/?api=1&query=37.21744,-93.29092"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "low",
+   "independent": false,
+   "note": "Approximate because no site is named."
+  }
+ },
+ "location": {
+  "method": "address",
+  "location_route": "No site is named in the plan, so the point is the utility's headquarters address in Springfield, found by census geocoding.",
+  "moved_m": 120000,
+  "control_points": [],
+  "fit_m": null,
+  "image": "",
+  "needs_review": true,
+  "review_note": "A placeholder point. Needs an open-area point near a City Utilities generating site once one is named. The satellite look was not run."
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.cityutilities.net/DocumentCenter/View/1210/Integrated-Resource-Plan-Overview---2025-PDF?bidId=",
+   "used_for": [
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Read by the harvest and re-checked with the URL check."
+  },
+  {
+   "url": "https://www.google.com/maps/search/?api=1&query=37.21744,-93.29092",
+   "used_for": [
+    "Latitude",
+    "Longitude"
+   ],
+   "outcome": "verified",
+   "note": "Pin link loads."
+  }
+ ]
+}
