@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "plant_id": "L100001084658",
+  "plant_name": "Rock Hill Generating Station",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:51:25-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001096151",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "June 2, 2026: the Spencer County commissioners passed on first reading a rezoning ordinance for one parcel. Their legal note names the Rock Hill Generating Station.\n\nhttps://www.in.gov/dA/71b88d2ce9/06-02-2026-Commissioners-Meeting.pdf?language_id=1",
+     "refs": [
+      "https://www.in.gov/dA/71b88d2ce9/06-02-2026-Commissioners-Meeting.pdf?language_id=1"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.in.gov/dA/71b88d2ce9/06-02-2026-Commissioners-Meeting.pdf?language_id=1",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "A new Status Detail line records the latest local step. The status stays announced.\n\nWhat the record says:\n- Open the commissioners meeting minutes of June 2, 2026 at https://www.in.gov/dA/71b88d2ce9/06-02-2026-Commissioners-Meeting.pdf?language_id=1 . Under New Business, Ordinance 2026-06 rezones Parcel No. 74-11-35-300-017.000-017. The note below it reads 'any legal advice provided here is specific to Rock Hill Generating Station'.\n- The minutes do not say the parcel is the plant site, so the link is implied by the note."
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology (the developer says combustion turbine generators with selective catalytic reduction but never says simple cycle or combined cycle; no air permit application, commission filing or queue entry was found that names the design)",
+    "Backup Power (no document found that states it; the developer's pages do not mention backup power)",
+    "Equipment Manufacturer/Model (no maker named)",
+    "Latitude and Longitude (see the question)"
+   ],
+   "notes": "The project is still at the development stage. A Tenaska page says Tenaska Development is developing about 700 MW near Rockport in Spencer County. No air permit, certificate petition or queue entry for it was found in the Indiana records read."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001096151",
+   "concern_type": "Start year",
+   "question": "Is 2027 the construction start rather than the start of operation?",
+   "finding": "The developer says the earliest construction start would be in 2027, after a two to three year development period. The unit's start year is 2027.",
+   "recommendation": "Change the start year to blank, or to 2029 or later only when a document gives an operating date. Keep the status as announced.",
+   "note": "Open https://rockhillgenerating.com/ . The home page says 'we anticipate a two- to three-year development period' and 'the earliest construction start date would be in 2027'. The PJM queue entries for this area (AH1-740 and AH1-745, 707 MW each) are both withdrawn, so they give no support.",
+   "refs": [
+    "https://rockhillgenerating.com/"
+   ],
+   "proposed_value": {
+    "Start year": ""
+   }
+  },
+  {
+   "gem_unit_id": "G100001096151",
+   "concern_type": "location",
+   "question": "Where is the Rock Hill site, since the point is only approximate?",
+   "finding": "The only site clue found is rezoning of Parcel No. 74-11-35-300-017.000-017 in Spencer County on June 2, 2026. No street address or coordinates were found.",
+   "recommendation": "Leave the point as it is. A person with the county parcel map should look up the parcel and place the point there.",
+   "note": "The minutes are at https://www.in.gov/dA/71b88d2ce9/06-02-2026-Commissioners-Meeting.pdf?language_id=1 . I tried the geocoder with the parcel number and it found no match. The developer's pages at https://rockhillgenerating.com/ and https://rockhillgenerating.com/faqs/ give no address. The air permit and commission records have no filing for this project yet, so there is no site map. I did not move the point.",
+   "refs": [
+    "https://www.in.gov/dA/71b88d2ce9/06-02-2026-Commissioners-Meeting.pdf?language_id=1"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://rockhillgenerating.com/",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Read through the repo fetcher."
+  },
+  {
+   "url": "https://rockhillgenerating.com/faqs/",
+   "used_for": [
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Says combustion turbine generators; design not stated."
+  },
+  {
+   "url": "https://www.in.gov/dA/71b88d2ce9/06-02-2026-Commissioners-Meeting.pdf?language_id=1",
+   "used_for": [
+    "Status Detail",
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Spencer County commissioners minutes; text read by OCR."
+  }
+ ]
+}

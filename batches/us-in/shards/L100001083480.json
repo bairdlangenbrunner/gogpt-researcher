@@ -1,0 +1,123 @@
+{
+ "meta": {
+  "plant_id": "L100001083480",
+  "plant_name": "Indiana Michigan Power Company IRP EGR Settlement power station",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:55:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094435",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Status Detail": {
+     "value": "September 2025: Indiana Michigan Power filed its expedited generation resource plan with the Indiana Utility Regulatory Commission on September 26, 2025, in cause 46301. The commission approved the settlement on January 28, 2026. It limits new gas combustion turbines to up to 1,650 MW.",
+     "refs": [
+      "https://www.in.gov/iurc/files/ord_46301_012826.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.in.gov/iurc/files/ord_46301_012826.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status history.\n- Open https://www.in.gov/iurc/files/ord_46301_012826.pdf and go to PDF page 1. The first paragraph of the order says 'On September 26, 2025, Indiana Michigan Power Company filed' its petition. The order is approved January 28, 2026.\n- On PDF page 12 the order says the settlement limits 'new natural gas combustion turbines to up to 1,650 MW in the Plan'. PDF page 18 repeats 'up to 1,650 MW of new natural gas combustion turbines'.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "September",
+       "sources": [
+        "https://www.in.gov/iurc/files/ord_46301_012826.pdf"
+       ],
+       "note": "Indiana Michigan Power filed its expedited generation resource plan with the commission on September 26, 2025."
+      }
+     ],
+     "irp": true
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "City",
+    "Start year",
+    "Latitude",
+    "Longitude",
+    "Latest Activity"
+   ],
+   "notes": "This is a placeholder for the settlement cap of 1,650 MW of new gas turbines. No site, turbine maker or backup power fact is stated for it. The 2024 resource plan of Indiana Michigan Power lists 2,190 MW of new combustion turbines in its preferred portfolio. I did not read that plan end to end in this pass."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094435",
+   "concern_type": "scope",
+   "question": "How does the 1,650 MW EGR placeholder relate to Rockport and Sycamore?",
+   "finding": "The January 2026 order caps new gas combustion turbines under the plan at 1,650 MW and drops new combined cycle units. The 1,520 MW Rockport plant is a combined cycle and is a separate commission case. The 918 MW Sycamore project is a separate case and was approved December 9, 2026.",
+   "recommendation": "Keep this placeholder as the unspent settlement cap, do not merge Rockport or Sycamore into it, and add a Notes line that Sycamore was approved in cause 46389 on December 9, 2026 and Rockport is cause 46443. Ask the project manager whether to reduce the 1,650 MW by the Sycamore capacity.",
+   "note": "Where to check.\n- Settlement order, https://www.in.gov/iurc/files/ord_46301_012826.pdf, PDF page 12, the sentence 'limiting new natural gas combustion turbines to up to 1,650 MW in the Plan', and 'withdrawing proposals for new natural gas combined cycle units under the Plan'.\n- Sycamore order, https://www.in.gov/iurc/files/ord_46389_120926.pdf, PDF page 3, Description of the Project. It says Sycamore is 'a 918 MW natural gas and ultra-low sulfur distillate' facility of four General Electric 7F.05 combustion turbines in Sullivan County with commercial operation for Indiana Michigan Power on March 31, 2029. The order does not say whether Sycamore counts against the 1,650 MW cap.\n- Rockport order, https://www.in.gov/iurc/files/ord_46443_112526.pdf, the case title 'CONSTRUCTION OF THE 1,520 MW ROCKPORT ENERGY CENTER (ROCKPORT NGCC)'. The filings in that case say first power by December 15, 2029 for up to 900 MW and the remaining combined cycle by September 30, 2030, with turbines and generators from GE Vernova. GEM already has Rockport Plant Unit 3 at 690 MW and Rock Hill at 700 MW in Spencer County. Those records may need a check against the 1,520 MW figure.\n- GEM lists Sycamore Riverside Energy Center as four units of 232.5 MW, which is 930 MW. The order says 918 MW. That is for the owner of that record.",
+   "refs": [
+    "https://www.in.gov/iurc/files/ord_46301_012826.pdf",
+    "https://www.in.gov/iurc/files/ord_46389_120926.pdf",
+    "https://www.in.gov/iurc/files/ord_46443_112526.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001094435",
+   "concern_type": "location",
+   "question": "Can the point for this EGR settlement placeholder be placed anywhere better?",
+   "finding": "The settlement covers resources bought over 2026 to 2030 for several sites, so no single site exists. GEM's point near 40.73744, -84.93790 is only a placeholder.",
+   "recommendation": "Leave the coordinates and approximate accuracy alone. City stays blank.",
+   "note": "The settlement order at https://www.in.gov/iurc/files/ord_46301_012826.pdf names no site. The permit harvest for this plant found no air permit. The Backup Power box and the equipment maker also stay blank because no document names them for the placeholder. The Sycamore and Rockport documents name GE turbines, but those are other plants.",
+   "refs": [
+    "https://www.in.gov/iurc/files/ord_46301_012826.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Indiana Michigan Power Co",
+   "role": "owner",
+   "lookup_result": "Already the owner on this GEM record, so no new entity was needed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.in.gov/iurc/files/ord_46301_012826.pdf",
+   "used_for": [
+    "Status Detail",
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Order approved January 28, 2026."
+  },
+  {
+   "url": "https://www.in.gov/iurc/files/ord_46389_120926.pdf",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Sycamore order of December 9, 2026."
+  },
+  {
+   "url": "https://www.in.gov/iurc/files/ord_46443_112526.pdf",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Rockport order of November 25, 2026, case title only."
+  }
+ ]
+}

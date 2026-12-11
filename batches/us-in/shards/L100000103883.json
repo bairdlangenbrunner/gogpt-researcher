@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "plant_id": "L100000103883",
+  "plant_name": "Eagle Valley Station",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:50:40-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402199",
+   "unit_name": "EGVS",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 991, generators GT1 207.0 MW, GT2 207.0 MW and STG1 230.0 MW, status OP, operating year 2018. The three together are 644 MW, matching GEM. The unit is still listed as operating, with no planned retirement year. This re-checks the current status and changes nothing."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the EIA table. An IBJ article at https://www.ibj.com/articles/aes-indianas-martinsville-plant-back-online-after-nearly-a-year-of-repairs says the plant is back online at full capacity after repairs. Its date could not be read, so no Status Detail line was staged."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "rows read from the file"
+  },
+  {
+   "url": "https://www.ibj.com/articles/aes-indianas-martinsville-plant-back-online-after-nearly-a-year-of-repairs",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Passes for the words full capacity; article date not read."
+  }
+ ]
+}

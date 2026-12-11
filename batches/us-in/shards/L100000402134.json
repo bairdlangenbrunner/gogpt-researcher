@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "plant_id": "L100000402134",
+  "plant_name": "Sugar Creek power station",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:51:14-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401898",
+   "unit_name": "CC1, timepoint 1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.in.gov/dA/df7ab11f8e/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf?language_id=1"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.in.gov/dA/df7ab11f8e/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf?language_id=1",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "irp": false,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2003,
+       "period": "",
+       "sources": [
+        "https://www.in.gov/dA/df7ab11f8e/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf?language_id=1"
+       ],
+       "note": "The plan says the combustion turbines were available in 2002 and the combined cycle in 2003."
+      }
+     ],
+     "note": "Still operating.\n\n- The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating, plant 55364: CT01 and CT02 at 214.0 MW each, steam turbine ST1 at 237.0 MW, all status operating, Vigo County, owner Northern Indiana Pub Serv Co.\n- The NIPSCO 2024 resource plan (https://www.in.gov/dA/df7ab11f8e/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf?language_id=1), section 4.1.3 Sugar Creek, says the gas CTs and combined cycle 'were available for commercial operation in 2002 and 2003, respectively' and 'Sugar Creek was purchased by NIPSCO in July 2008'. It adds that the plant completed a technology upgrade in fall 2023.\n- No retirement, mothballing or sale was found."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Backup Power",
+    "Conversion/replacement?"
+   ],
+   "notes": "Operating. The planned 2036 retirement could not be confirmed or contradicted."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401898",
+   "concern_type": "Planned retire",
+   "question": "Does the 2036 planned retirement for Sugar Creek still hold?",
+   "finding": "I found no document that gives a 2036 retirement. The NIPSCO 2024 plan lists Sugar Creek among resources that continue, and it discusses a hydrogen retrofit there.",
+   "recommendation": "Ask the project manager where the 2036 date came from. If there is no source, clear it.",
+   "note": "I searched the plan at https://www.in.gov/dA/df7ab11f8e/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf?language_id=1 for Sugar Creek together with retire and 2036 and found no match. The plan's section 4.1.3 describes the plant as the newest thermal plant in the NIPSCO fleet.",
+   "refs": [
+    "https://www.in.gov/dA/df7ab11f8e/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf?language_id=1"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401898",
+   "concern_type": "conversion-link",
+   "question": "Was Sugar Creek CC1 a conversion or replacement of an earlier unit?",
+   "finding": "The plant was built new as a combined cycle plant. The plan says turbines ran from 2002 and 2003, and NIPSCO bought it in July 2008. No earlier unit was found.",
+   "recommendation": "Leave Conversion/replacement? blank and drop the 'timepoint 1' wording if the project manager agrees.",
+   "note": "See section 4.1.3 of https://www.in.gov/dA/df7ab11f8e/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf?language_id=1. The air permit harvest also shows the first construction permit 167-12208-00123, issued May 9, 2001.",
+   "refs": [
+    "https://www.in.gov/dA/df7ab11f8e/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf?language_id=1"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401898",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that states Backup Power for Sugar Creek?",
+   "finding": "No document found mentions backup power for this plant. It is a grid combined cycle plant.",
+   "recommendation": "Leave Backup Power as no. Nothing was found, so the data source box stays empty.",
+   "note": "I read the plan at https://www.in.gov/dA/df7ab11f8e/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf?language_id=1 and the EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the harvested air permit list. None describes a backup role.",
+   "refs": [
+    "https://www.in.gov/dA/df7ab11f8e/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf?language_id=1",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401898",
+   "concern_type": "Status",
+   "question": "Is the Environmental Integrity Project 'proposed' label for Sugar Creek wrong?",
+   "finding": "The plant is operating per EIA and NIPSCO. The 'proposed' label likely comes from the new Midcontinent grid queue requests at the Sugar Creek substation.",
+   "recommendation": "Leave the status as operating. Ignore the label.",
+   "note": "I could not read the Environmental Integrity Project page, which loads by script. The queue requests J3999 and J4495 name the Sugar Creek to Cayuga 345 kilovolt line as the connection point, so they are new projects on the grid, not this plant. See the harvest at batches/us-in/harvest/queues.md.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 55364 rows read."
+  },
+  {
+   "url": "https://www.in.gov/dA/df7ab11f8e/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf?language_id=1",
+   "used_for": [
+    "Status",
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/ce3bc114-66b0-447f-bcb2-a32059965b67",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "Not fetched; the sister facility page showed only a script shell."
+  }
+ ]
+}

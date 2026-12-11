@@ -1,0 +1,95 @@
+{
+ "meta": {
+  "plant_id": "L100001083500",
+  "plant_name": "AES Indiana 2025 IRP power station 6",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:47:09-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094466",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Status Detail": {
+     "value": "Status Detail:\nOctober 2025: AES Indiana filed its 2025 integrated resource plan, which first lists reciprocating engine banks as a possible new resource. This placeholder stands for that plan's engine bank.\n\nhttps://vault.aes.com/sites/aesvault.com/files/2025-10/AES%20Indiana%202025%20IRP%20-%20Vol%202%20103025.pdf",
+     "refs": [
+      "https://vault.aes.com/sites/aesvault.com/files/2025-10/AES%20Indiana%202025%20IRP%20-%20Vol%202%20103025.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://vault.aes.com/sites/aesvault.com/files/2025-10/AES%20Indiana%202025%20IRP%20-%20Vol%202%20103025.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the AES Indiana 2025 integrated resource plan, Volume 2 at https://vault.aes.com/sites/aesvault.com/files/2025-10/AES%20Indiana%202025%20IRP%20-%20Vol%202%20103025.pdf and go to PDF page 276 (Attachment 1-2, page 262 of 440). The table headed 'Reference case: Resource additions' has a row 'Gas Reciprocating Engines'. It shows 54 MW in the Low data center case and 108 MW in the Mid data center case by 2040. The file name carries the date 103025, so the plan was filed on October 30 or 31, 2025. Volume 1 at https://vault.aes.com/sites/aesvault.com/files/2025-10/AES%20IN%20IRP%20Vol%201%20-%20Report%20103025%20923.pdf lists 'Reciprocating Internal Combustion Engines (RICE Engines)' as a modeled resource.\n\nThis dates the announced step to October 2025.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "October",
+       "sources": [
+        "https://vault.aes.com/sites/aesvault.com/files/2025-10/AES%20Indiana%202025%20IRP%20-%20Vol%202%20103025.pdf"
+       ],
+       "note": "the plan was filed with the commission at the end of October 2025"
+      }
+     ],
+     "irp": true
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "City",
+    "Start year",
+    "Latest Activity",
+    "Number Of Engines"
+   ],
+   "notes": "The plan table shows reciprocating engine banks of 54 MW or 108 MW by 2040, which fits the 54 MW and 2040 now in GEM. No engine maker, backup power statement or city appears for this plan placeholder. The plan was filed in October 2025, so Latest Activity stays blank."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094466",
+   "concern_type": "location",
+   "question": "Can this plan placeholder stay without a city or coordinates?",
+   "finding": "The AES Indiana plan names no site for its reciprocating engine bank. No air permit or commission case matched it.",
+   "recommendation": "Leave the point and the blank city as they are until AES Indiana files a certificate case naming a site.",
+   "note": "I read the plan at https://vault.aes.com/sites/aesvault.com/files/2025-10/AES%20IN%20IRP%20Vol%201%20-%20Report%20103025%20923.pdf and https://vault.aes.com/sites/aesvault.com/files/2025-10/AES%20Indiana%202025%20IRP%20-%20Vol%202%20103025.pdf and the permit harvest for this plant, which found no match. No location ladder rung could place a plan-only resource. The Vol 2 table at PDF page 276 shows 108 MW of engines in the Mid data center case, while GEM holds 54 MW. The Low case shows 54 MW, so leave GEM as is.",
+   "refs": [
+    "https://vault.aes.com/sites/aesvault.com/files/2025-10/AES%20Indiana%202025%20IRP%20-%20Vol%202%20103025.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://vault.aes.com/sites/aesvault.com/files/2025-10/AES%20Indiana%202025%20IRP%20-%20Vol%202%20103025.pdf",
+   "used_for": [
+    "Status Detail",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "PDF page 276 resource additions table"
+  },
+  {
+   "url": "https://vault.aes.com/sites/aesvault.com/files/2025-10/AES%20IN%20IRP%20Vol%201%20-%20Report%20103025%20923.pdf",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "lists RICE engines as modeled resource"
+  }
+ ]
+}

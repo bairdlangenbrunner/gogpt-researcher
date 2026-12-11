@@ -1,0 +1,183 @@
+{
+ "meta": {
+  "plant_id": "L100001083815",
+  "plant_name": "Project Maize power station",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:50:57-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001095037",
+   "unit_name": "1",
+   "findings": {
+    "Number Of Engines": {
+     "value": "66",
+     "refs": [
+      "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83939933&dDocName=83948048&Rendition=web&allowInterrupt=1&noSaveAs=1"
+     ],
+     "verifications": [
+      {
+       "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83939933&dDocName=83948048&Rendition=web&allowInterrupt=1&noSaveAs=1",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "reverified": true,
+     "note": "Open the final air permit 091-49561-00195, issued March 19, 2026, at https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83939933&dDocName=83948048&Rendition=web&allowInterrupt=1&noSaveAs=1. Search the text for the unit list: 'Sixty-six (66) diesel-fired critical emergency generators, identified as GEN1 through GEN66', each 'with an output horsepower rating of 4,043 hp (3,014.9 kW)'. That is 66 engines, as GEM shows."
+    },
+    "Capacity Per Engine": {
+     "value": "3.0",
+     "refs": [
+      "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83939933&dDocName=83948048&Rendition=web&allowInterrupt=1&noSaveAs=1"
+     ],
+     "verifications": [
+      {
+       "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83939933&dDocName=83948048&Rendition=web&allowInterrupt=1&noSaveAs=1",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "reverified": true,
+     "note": "Open the final air permit 091-49561-00195, issued March 19, 2026, at https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83939933&dDocName=83948048&Rendition=web&allowInterrupt=1&noSaveAs=1. Search the text for the unit list: 'Sixty-six (66) diesel-fired critical emergency generators, identified as GEN1 through GEN66', each 'with an output horsepower rating of 4,043 hp (3,014.9 kW)'. Each engine is 3,014.9 kW, which rounds to 3.0 MW."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model (no document names the engine maker; the permits give only 4,043 or 4,060 horsepower ratings and 2024 model year; searched the final permit, the September 2026 draft permit, the company FAQ and news)",
+    "Latest Activity (project is moving, left alone)"
+   ],
+   "notes": "The permit harvest found the final permit and a September 2026 draft modification. The final permit still matches GEM's 66 engines at about 3.0 MW each. The draft modification adds a second fleet of 66 larger engines, listed as a new unit. The plant is still marked under construction on the IDEM permitted sources list, so the status stays construction."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001095037",
+   "concern_type": "Capacity (MW)",
+   "question": "Does the first fleet use 3.0 MW or 2.75 MW engines?",
+   "finding": "The final permit at https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83939933&dDocName=83948048&Rendition=web&allowInterrupt=1&noSaveAs=1 gives 4,043 hp (3,014.9 kW) for each of GEN1 to GEN66. The September 2026 draft at https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014329&dDocName=84022473&Rendition=web&allowInterrupt=1&noSaveAs=1, page 6, describes the same GEN1 to GEN66 as '2,750 kWe' and 4,060 bhp.",
+   "recommendation": "Leave 66 engines at 3.0 MW for now and recheck when the draft modification becomes final.",
+   "note": "The difference changes the first fleet from about 199 MW to 181.5 MW. The final permit is the issued document, so it wins until the modification is issued.",
+   "refs": [
+    "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83939933&dDocName=83948048&Rendition=web&allowInterrupt=1&noSaveAs=1",
+    "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014329&dDocName=84022473&Rendition=web&allowInterrupt=1&noSaveAs=1"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [
+  {
+   "gem_plant_id": "L100001083815",
+   "plant_name": "Project Maize power station",
+   "unit_name": "2",
+   "fields": {
+    "Unit name": "2",
+    "Fuel": "fossil liquids: diesel",
+    "Capacity (MW)": "230.3",
+    "Status": "pre-construction",
+    "Turbine/Engine Technology": "internal combustion",
+    "Number Of Engines": "66",
+    "Capacity Per Engine": "3.49",
+    "Owner(s)": "Lavender Fields Holdings LLC [100%]",
+    "Backup Power": "yes",
+    "Captive industry use": "power",
+    "Captive industry type": "data center",
+    "Captive non-industry use": "none"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014329&dDocName=84022473&Rendition=web&allowInterrupt=1&noSaveAs=1"
+    ],
+    "Capacity Data Source": [
+     "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014329&dDocName=84022473&Rendition=web&allowInterrupt=1&noSaveAs=1"
+    ],
+    "Status Data Source": [
+     "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014329&dDocName=84022473&Rendition=web&allowInterrupt=1&noSaveAs=1"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014329&dDocName=84022473&Rendition=web&allowInterrupt=1&noSaveAs=1"
+    ],
+    "Owners Data Source": [
+     "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014329&dDocName=84022473&Rendition=web&allowInterrupt=1&noSaveAs=1"
+    ],
+    "Backup Power Data Source": [
+     "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014329&dDocName=84022473&Rendition=web&allowInterrupt=1&noSaveAs=1"
+    ],
+    "Captive Data Source": [
+     "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014329&dDocName=84022473&Rendition=web&allowInterrupt=1&noSaveAs=1"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014329&dDocName=84022473&Rendition=web&allowInterrupt=1&noSaveAs=1",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": 2026,
+     "period": "June",
+     "sources": [
+      "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014329&dDocName=84022473&Rendition=web&allowInterrupt=1&noSaveAs=1"
+     ],
+     "note": "The draft permit says the application to modify the source was received on June 29, 2026."
+    }
+   ],
+   "researcher_notes": "A second fleet of 66 diesel engines is proposed at the Project Maize data center in Michigan City. It is not in GEM yet.\n\nWhere it is stated:\n- Open the draft Significant Source Modification 091-50515-00195 from September 2026 at https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014329&dDocName=84022473&Rendition=web&allowInterrupt=1&noSaveAs=1. Page 6 of the document lists 'Sixty-six (66) diesel-fired emergency generators, identified as GEN67 through GEN132, approved in 2026 for construction'. It says 'Each genset has a rated maximum output of 3,490 kWe'.\n- The same text says the owner Lavender Fields Holdings, LLC 'has applied to add 67 diesel-fired critical emergency generators', and 'An application to modify the source was received on June 29, 2026.'\n\nCapacity:\n- 66 engines at 3.49 MW is 230.3 MW. The 67th generator is a 125 kW ancillary unit and is left out.\n\nStatus:\n- The permit is still a draft that is open for public comment until November 23, 2026, so the unit is pre-construction, dated by the June 29, 2026 application.\n- A Michigan City council record dated November 4, 2026 at https://michigancityin.gov/wp-content/uploads/2026/10/11-04-26.pdf mentions the extension of the comment period for the Part 70 operating permit.\n\nNot found: the engine maker.",
+   "checks": [
+    39
+   ]
+  }
+ ],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83939933&dDocName=83948048&Rendition=web&allowInterrupt=1&noSaveAs=1",
+   "used_for": [
+    "Number Of Engines",
+    "Capacity Per Engine"
+   ],
+   "outcome": "verified",
+   "note": "Final permit 49561, March 19, 2026."
+  },
+  {
+   "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014329&dDocName=84022473&Rendition=web&allowInterrupt=1&noSaveAs=1",
+   "used_for": [
+    "newunits"
+   ],
+   "outcome": "verified",
+   "note": "Draft modification 50515, September 2026."
+  },
+  {
+   "url": "https://permits.air.idem.in.gov/49561f.pdf",
+   "used_for": [
+    "Number Of Engines"
+   ],
+   "outcome": "verified",
+   "note": "Same final permit at the older address."
+  },
+  {
+   "url": "https://michigancityin.gov/wp-content/uploads/2026/10/11-04-26.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Council minutes November 4, 2026."
+  }
+ ]
+}

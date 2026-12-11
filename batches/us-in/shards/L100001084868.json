@@ -1,0 +1,163 @@
+{
+ "meta": {
+  "plant_id": "L100001084868",
+  "plant_name": "Life Cycle Power Lebanon Power Plant",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:55:00-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001096425",
+   "unit_name": "1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83928020&dDocName=83936131&Rendition=web&allowInterrupt=1&noSaveAs=1"
+     ],
+     "verifications": [
+      {
+       "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83928020&dDocName=83936131&Rendition=web&allowInterrupt=1&noSaveAs=1",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power.\n- Open the February 20, 2026 air permit application at https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83928020&dDocName=83936131&Rendition=web&allowInterrupt=1&noSaveAs=1 and go to PDF page 4, Section 1 Introduction. It says the plant 'is intended to provide bridge power solely to a proposed data center until a permanent utility connection becomes available'.\n- Bridge power is routine power for the data center, not backup power. So the box stays no."
+    },
+    "Planned retire": {
+     "value": "2027",
+     "refs": [
+      "https://bluewaterhealthyliving.com/news/national-news/indiana/meta-data-center-in-lebanon-plans-temporary-off-grid-gas-facility/"
+     ],
+     "verifications": [
+      {
+       "url": "https://bluewaterhealthyliving.com/news/national-news/indiana/meta-data-center-in-lebanon-plans-temporary-off-grid-gas-facility/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Planned retirement.\n- A company vice president told IndyStar that the generators 'will be operational through the end of 2027 after which they will be demobilized and moved offsite'. The article is at https://bluewaterhealthyliving.com/news/national-news/indiana/meta-data-center-in-lebanon-plans-temporary-off-grid-gas-facility/ in the paragraph that starts 'Geoff Bland'.\n- That is a projected retirement year. The human adds it as a new scheduled event."
+    }
+   },
+   "not_found": [
+    "Major area",
+    "Status",
+    "Latest Activity"
+   ],
+   "notes": "The final permit matches GEM on engine count, model and 133.9 MW. Major area has no source that is not a county, so it stays blank. Latest Activity is not filled because the project is moving."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Lebanon",
+   "refs": [
+    "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014571&dDocName=84022715&Rendition=web&allowInterrupt=1&noSaveAs=1"
+   ],
+   "verifications": [
+    {
+     "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014571&dDocName=84022715&Rendition=web&allowInterrupt=1&noSaveAs=1",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "City.\n- Open the final permit at https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014571&dDocName=84022715&Rendition=web&allowInterrupt=1&noSaveAs=1 and go to the first page. The line 'Source Location: 3602 W SR 32, Lebanon, IN 46052' places the plant in Lebanon."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001096425",
+   "concern_type": "Start year",
+   "question": "Is the start year 2026 or 2027 for the Lebanon engines?",
+   "finding": "The application says 32 engines would be installed in July 2026 and the other 33 in May 2027. The Oil and Gas Watch page expects operation in 2026 and GEM says 2027. No document I found shows the engines running.",
+   "recommendation": "Leave the start year at 2027 until a document shows the first engines running. Then change it to the year they began.",
+   "note": "Where to check.\n- Application, https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83928020&dDocName=83936131&Rendition=web&allowInterrupt=1&noSaveAs=1, PDF page 5, Section 2: 'the Lebanon Facility will include a total of 65 natural gas-fired Caterpillar G3516H engines ... 32 engines are planned to be installed in July 2026, and the remaining 33 engines are planned to be installed in May 2027'.\n- IDEM issued the final permit on September 25, 2026. The permitted sources list marks it Under Construction, but that is a permit label and not proof that work began, so the status stays pre-construction.\n- The Oil and Gas Watch page, https://oilandgaswatch.org/facility/e7247fff-3b9f-4e34-82d6-1395f2b2d751, did not load the expected text in the checker, so I did not use it.",
+   "refs": [
+    "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83928020&dDocName=83936131&Rendition=web&allowInterrupt=1&noSaveAs=1",
+    "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014571&dDocName=84022715&Rendition=web&allowInterrupt=1&noSaveAs=1"
+   ],
+   "proposed_value": {
+    "Start year": "2026"
+   }
+  },
+  {
+   "gem_unit_id": "G100001096425",
+   "concern_type": "Capacity (MW)",
+   "question": "Will the Lebanon site have 65 engines or only 32?",
+   "finding": "The permit allows 65 Caterpillar G3516H engines, which is 133.9 MW. The company told IndyStar there will likely be only 32 because the data center is closer to its grid connection.",
+   "recommendation": "Leave 65 engines and 133.9 MW because the final permit says 65. Add a Notes line about the company statement and check again in 2027.",
+   "note": "Where to check.\n- Final permit, https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014571&dDocName=84022715&Rendition=web&allowInterrupt=1&noSaveAs=1, section on the facility description: 'Sixty-five (65) natural gas-fired Caterpillar G3516H generators'.\n- News story, https://bluewaterhealthyliving.com/news/national-news/indiana/meta-data-center-in-lebanon-plans-temporary-off-grid-gas-facility/: 'LCP's permit application requests placing 65 generators on site, but Bland told IndyStar there will likely only be 32 generators'. Thirty-two engines would be about 65.9 MW, still above the 50 MW threshold.\n- The permit lists 2,060 kW electrical output per engine in the application tables, which matches 2.1 MW per engine in GEM.",
+   "refs": [
+    "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014571&dDocName=84022715&Rendition=web&allowInterrupt=1&noSaveAs=1",
+    "https://bluewaterhealthyliving.com/news/national-news/indiana/meta-data-center-in-lebanon-plans-temporary-off-grid-gas-facility/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Life Cycle Power",
+   "role": "owner",
+   "lookup_result": "Already the owner on this GEM record, so no new entity was needed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83928020&dDocName=83936131&Rendition=web&allowInterrupt=1&noSaveAs=1",
+   "used_for": [
+    "Backup Power",
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "February 20, 2026 permit application."
+  },
+  {
+   "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014571&dDocName=84022715&Rendition=web&allowInterrupt=1&noSaveAs=1",
+   "used_for": [
+    "City",
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Final permit 50087 issued September 25, 2026."
+  },
+  {
+   "url": "https://bluewaterhealthyliving.com/news/national-news/indiana/meta-data-center-in-lebanon-plans-temporary-off-grid-gas-facility/",
+   "used_for": [
+    "Planned retire",
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Page needed the browser route. It reprints an IndyStar story."
+  },
+  {
+   "url": "https://www.indystar.com/story/news/environment/2026/07/16/indiana-data-center-gas-generators-power-electricity/90901372007/",
+   "used_for": [
+    "existing source"
+   ],
+   "outcome": "verified",
+   "note": "Existing start year source loads."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/e7247fff-3b9f-4e34-82d6-1395f2b2d751",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "failed",
+   "note": "The page loaded without the expected text. I did not rely on it."
+  }
+ ]
+}

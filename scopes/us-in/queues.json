@@ -1,0 +1,122 @@
+{
+  "_about": "Queue settings for pull_queues.py --state IN. name is the State/Province value in the GEM export. Indiana sits in two markets: MISO (Duke Energy Indiana, NIPSCO, AES Indiana (Indianapolis Power & Light), CenterPoint Energy Indiana South (SIGECO, also written Vectren), Hoosier Energy, Wabash Valley, Indiana Municipal Power Agency) and PJM (Indiana Michigan Power, the AEP zone in the northeast and a corner of the north). MISO's JSON had 443 rows with state IN on 2026-12-10 (11 gas, 2 combined cycle, 218 solar, 105 battery, 12 with no fuel shown). owner is the transmission owner text MISO shows for Indiana owners, so state-blank rows of those owners are kept as leads, fuel unknown. shared_owner holds owners whose blank rows can belong to other states (Ameren Illinois, American Transmission Company, ITC, MidAmerican, Great River Energy and the generic Duke Energy Corporation label), so they are counted and not kept. pjm_states is the PJM State values kept. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer. Every match still says check. A county-only match is never a known match. TVA and the Louisville LG&E and KU area do not serve Indiana; Indiana Michigan Power (PJM) and Duke Energy Indiana (MISO) are the two big owners. Plans: the commission and the utilities' own resource plans list projects that are in no queue yet, so every plan is read separately.",
+  "state": "IN",
+  "name": "Indiana",
+  "markets": [
+    "MISO",
+    "PJM"
+  ],
+  "owner": "duke energy indiana|northern indiana public service|\\bnipsco\\b|\\bnips\\b|hoosier energy|indianapolis power|\\baes indiana|southern indiana gas|centerpoint energy indiana|vectren|wabash valley|indiana municipal power|\\bimpa\\b|\\bwvpa\\b",
+  "shared_owner": "ameren|american transmission|^itc|midamerican|great river|^duke energy corporation|northern states|entergy|\\bmetc\\b|alliant|otter tail",
+  "pjm_states": [
+    "IN"
+  ],
+  "known": {
+    "L100000103880": [
+      "cayuga"
+    ],
+    "L100000103889": [
+      "gibson"
+    ],
+    "L100000103893": [
+      "petersburg"
+    ],
+    "L100000103896": [
+      "schahfer"
+    ],
+    "L100000103895": [
+      "rockport"
+    ],
+    "L100000103885": [
+      "edwardsport"
+    ],
+    "L100000103891": [
+      "merom"
+    ],
+    "L100000103886": [
+      "culley"
+    ],
+    "L100000103878": [
+      "a\\.? ?b\\.? brown",
+      "brown (generating|station|unit)"
+    ],
+    "L100000401876": [
+      "henry county"
+    ],
+    "L100000401879": [
+      "wheatland"
+    ],
+    "L100000401878": [
+      "noblesville"
+    ],
+    "L100000402134": [
+      "sugar creek"
+    ],
+    "L100000401562": [
+      "lawrence county station",
+      "lawrence generating"
+    ],
+    "L100000402005": [
+      "worthington"
+    ],
+    "L100000401550": [
+      "vermillion"
+    ],
+    "L100000402012": [
+      "anderson"
+    ],
+    "L100000402014": [
+      "harding"
+    ],
+    "L100000103883": [
+      "eagle valley"
+    ],
+    "L100001023645": [
+      "sycamore"
+    ],
+    "L100001025708": [
+      "maple creek"
+    ],
+    "L100001083815": [
+      "lavender"
+    ],
+    "L100001083816": [
+      "amazon"
+    ],
+    "L100001084658": [
+      "rock hill",
+      "tenaska"
+    ],
+    "L100001084868": [
+      "life cycle"
+    ]
+  },
+  "known_set": "2026-12-10, planning pass before the first scripted run; the run that checks the patterns fills in the project numbers each one matched. Expected: gas rows for Duke Energy Indiana at Cayuga, Gibson, Edwardsport and Noblesville, NIPSCO at Schahfer and Michigan City, Rockport (I&M, PJM) for the 1,520 MW Rockport energy center in IURC cause 46443, and Hoosier Energy rows at Lawrence County and Worthington. Data center loads (Amazon in New Carlisle and Portage, Lavender Fields in Michigan City) are not queue entries and are answered from permits and commission cases.",
+  "known_names": {
+    "L100000103880": "Cayuga Generating Station",
+    "L100000103889": "Gibson Generating Station",
+    "L100000103893": "Petersburg Generating Station",
+    "L100000103896": "Schahfer Generating Station",
+    "L100000103895": "Rockport Plant",
+    "L100000103885": "Edwardsport power station",
+    "L100000103891": "Merom Generating Station",
+    "L100000103886": "F. B. Culley power station",
+    "L100000103878": "A. B. Brown power station",
+    "L100000401876": "Henry County power station",
+    "L100000401879": "Wheatland generating facility",
+    "L100000401878": "Noblesville power station",
+    "L100000402134": "Sugar Creek power station",
+    "L100000401562": "Lawrence County Station",
+    "L100000402005": "Worthington Generation power station",
+    "L100000401550": "Vermillion energy facility",
+    "L100000402012": "Anderson power station",
+    "L100000402014": "Harding Street power station",
+    "L100000103883": "Eagle Valley Station",
+    "L100001023645": "Sycamore Riverside Energy Center",
+    "L100001025708": "Maple Creek Energy Project",
+    "L100001083815": "Project Maize power station",
+    "L100001083816": "Project Rainier power station",
+    "L100001084658": "Rock Hill Generating Station",
+    "L100001084868": "Life Cycle Power Lebanon Power Plant"
+  }
+}

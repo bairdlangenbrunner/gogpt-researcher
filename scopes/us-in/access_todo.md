@@ -1,0 +1,10 @@
+# Access to-do: us-in
+
+Written 2026-12-10 23:45:30. 6 sources could not be opened and have had every route a script can run. Two routes are left for a person or a research agent. Look for the site's own data call (the JSON or XHR request the page makes, an API, RSS, a sitemap, a bulk download, or a document address built from the site's naming pattern), and look for the same document somewhere else (a federal or regional copy, the utility's site, the county or city site, a news story that attaches it, a filing that quotes it). Record each try with `python scripts/access_ledger.py --add --scope us-in --source <id> --url <address> --route site_api|other_copy --result ok|partial|fail|na --detail "..."`.
+
+- Indiana Secretary of State business search (INBiz, who is behind a project company) (https://bsd.sos.in.gov/PublicBusinessSearch). Still to try: the site's own data call, another copy of the document. Id: inbiz.
+- cited page on indianaeconomicdigest.net (https://indianaeconomicdigest.net/MobileContent/Default/Top-Story/Article/NIPSCO-looking-to-build-massive-natural-gas-plant-in-Jasper-County-to-serve-data-centers/-3/5309/119990). Still to try: the site's own data call, another copy of the document.
+- cited page on kindle-energy.com (https://kindle-energy.com/about-us/about-kindle-energy/). Still to try: the site's own data call, another copy of the document.
+- cited page on knoxcounty.in.gov (https://knoxcounty.in.gov/county-commissioners-2020). Still to try: the site's own data call, another copy of the document.
+- cited page on maplecreekenergy.com (https://maplecreekenergy.com/news/advanced-powers-640-mw-maple-creek-development-secures-ge-vernova-h-class-equipment-accelerating-development-timeline). Still to try: the site's own data call, another copy of the document.
+- cited page on sycamoreriverside.invenergy.com (https://sycamoreriverside.invenergy.com/assets/img/INV_ProjectFactSheet_Dev_SycamoreRiverside_v1-002.pdf). Still to try: the site's own data call, another copy of the document.

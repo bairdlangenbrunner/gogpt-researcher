@@ -1,0 +1,215 @@
+{
+ "meta": {
+  "plant_id": "L100000402012",
+  "plant_name": "Anderson power station",
+  "state": "Indiana",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T22:47:09-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403004",
+   "unit_name": "ACT3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "EIA-860M table for October 2026 (release of November 24, 2026), Operating sheet, plant 7336 Anderson, generator ACT3: status OP, nameplate 85.9 MW, operating June 2004, no planned retirement. The 2026 IMPA plan at https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf also lists Anderson Station as running seven units, with Unit 3 a GE 7EA turbine, in its fleet section. No retirement, mothballing or owner change found."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating. No document states a Backup Power value for this unit; the air permit lists the three simple cycle turbines as grid generation, so GEM's no stands unchanged."
+  },
+  {
+   "gem_unit_id": "G100001094473",
+   "unit_name": "GT",
+   "findings": {
+    "Status Detail": {
+     "value": "Status Detail:\nAugust 2024: IMPA filed its petition for a certificate of public convenience and necessity for the new Anderson combustion turbine. The commission issued the certificate on April 9, 2025. IMPA entered the MISO expedited queue in August 2025.\n\nhttps://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf",
+     "refs": [
+      "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the 2026 IMPA integrated resource plan at https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf and go to PDF page 10, the paragraph that starts 'In the case of ERAS'. It says 'a roughly 250 MW simple cycle combustion turbine. This filing was made on August 21, 2024 and the CPCN was issued on April 9th, 2025.' PDF page 20 repeats it under 'Key events since last IRP'. The plan also says 'IMPA is building a dual fuel combustion turbine'. The petition is the earliest official application found, so the pre-construction step is dated August 2024.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2024,
+       "period": "August",
+       "sources": [
+        "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+       ],
+       "note": "IMPA filed its certificate petition on August 21, 2024"
+      }
+     ],
+     "irp": true
+    },
+    "Fuel": {
+     "value": "fossil gas: natural gas, fossil liquids: fuel oil",
+     "refs": [
+      "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The 2026 IMPA plan at https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf, in the capacity discussion (search 'dual fuel strategy at the new CT site'), says IMPA is building a dual fuel combustion turbine that runs on fuel oil as a hedge. GEM lists only natural gas. This replaces the dead 2023 plan link as the source."
+    },
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The 2026 IMPA plan at https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf, PDF page 20, key events list: certificate issued April 2025, interconnection agreement sent to FERC April 2026. No construction start is reported. This replaces the dead 2023 plan link."
+    },
+    "Capacity (MW)": {
+     "value": "253.3",
+     "refs": [
+      "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The 2026 IMPA plan at https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf, PDF page 10, calls the unit 'roughly 250 MW'. It does not state 253.3 MW, so the value is only implied. The MISO expedited queue list at https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf?v=20250925100448 is already cited."
+    },
+    "Turbine/Engine Technology": {
+     "value": "gas turbine",
+     "refs": [
+      "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The 2026 IMPA plan at https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf, PDF page 10, says 'simple cycle combustion turbine'."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Start year",
+    "Latest Activity"
+   ],
+   "notes": "The 2026 plan confirms the certificate and the dual fuel design. It names no turbine maker and no start year. A web search found no source naming the maker, so GEM's GE Vernova stands on the old queue note only. Latest Activity stays blank since the project moved in 2026."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094473",
+   "concern_type": "Equipment Manufacturer/Model",
+   "question": "Is there a document that names GE Vernova as the maker of the new Anderson turbine?",
+   "finding": "The 2026 IMPA plan at https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf describes a roughly 250 MW dual fuel simple cycle turbine but names no maker. A web search found no other source.",
+   "recommendation": "Keep GE Vernova and ask the project manager whether the source for it can be found in the MISO queue record E0046.",
+   "note": "The source box for the maker still holds only the dead 2023 plan link.",
+   "refs": [
+    "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "operating sheet row ACT3"
+  },
+  {
+   "url": "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf",
+   "used_for": [
+    "Status",
+    "Fuel",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "live replacement for the dead 2023 plan link"
+  },
+  {
+   "url": "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf?v=20250925100448",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "already cited"
+  },
+  {
+   "url": "https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf",
+   "used_for": [
+    "Fuel",
+    "Status"
+   ],
+   "outcome": "dead",
+   "note": "link no longer opens; replaced by the 2026 plan"
+  },
+  {
+   "url": "https://web.archive.org/web/20240802075026/https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf",
+   "used_for": [
+    "Fuel",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the 2023 plan from August 2, 2024. The live address returns 404. The newer 2026 plan replaces it."
+  }
+ ]
+}

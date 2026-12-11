@@ -1,0 +1,136 @@
+# Indiana air permit harvest, 2026-12-10
+
+Permitted sources list: 4628 sources. VFC permit documents since 1/1/2025: 18022. Public notices (air): 33. Power-like: 116. Matched to GEM plants: 48. Unmatched: 68. Sweep: 200 read, 9 kept.
+
+VFC calls: 1226.
+
+## Matches per GEM plant
+
+- A. B. Brown power station (L100000103878): SIGECO AB Brown Generating Station (sid-129-00010, checked by hand)
+- AES Indiana 2025 IRP power station 1 (L100001062193): no facility matched
+- AES Indiana 2025 IRP power station 2 (L100001082571): no facility matched
+- AES Indiana 2025 IRP power station 3 (L100001082573): no facility matched
+- AES Indiana 2025 IRP power station 4 (L100001083498): no facility matched
+- AES Indiana 2025 IRP power station 5 (L100001083499): no facility matched
+- AES Indiana 2025 IRP power station 6 (L100001083500): no facility matched
+- Anderson power station (L100000402012): Indiana Municipal Power Agency Anderson Station (sid-095-00051, checked by hand)
+- Cayuga Generating Station (L100000103880): Duke Energy Indiana LLC Cayuga Generating Station (sid-165-00001, checked by hand); Duke Energy Indiana LLC Cayuga Generating Station Unit 4 (sid-165-00086, a related source id, check it is this plant)
+- Chesco Marshall County Plant (L100001084863): no facility matched
+- Cleveland Cliffs Burns Harbor (L100000409275): Cleveland-Cliffs Burns Harbor LLC (sid-127-00001, checked by hand)
+- Eagle Valley Station (L100000103883): AES Indiana Eagle Valley Generating Station (sid-109-00004, checked by hand)
+- Edwardsport power station (L100000103885): Duke Energy Indiana LLC Edwardsport Generating Station (sid-083-00003, checked by hand); VCNA Prairie Indiana Incorporated P015 Edwardsport (sid-083-00053, matched by a hand-checked name, check it is this plant); Edwardsport Construction Company LLC (sid-083-00065, matched by a hand-checked name, check it is this plant)
+- F. B. Culley power station (L100000103886): SIGECO - FB Culley Generating Station (sid-173-00001, checked by hand)
+- Fort Wayne Data Center power station (L100001083798): Hatchworks LLC (sid-003-00530, checked by hand)
+- Gary Works power station (L100000407459): US Steel Corporation Gary Works (sid-089-00121, checked by hand)
+- Georgetown power station (L100000401563): AES Indiana Georgetown Substation Generating Plant (sid-097-00352, checked by hand)
+- Gibson Generating Station (L100000103889): Duke Energy Indiana LLC - Gibson Generating Station (sid-051-00013, checked by hand)
+- Harding Street power station (L100000402014): Indianapolis Power & Light Company DBA AES Indiana - Harding Street Station (sid-097-00033, checked by hand); INDIANAPOLIS POWER & LIGHT CO HARDING STREET SUBSTATION (sid-097-00420, a related source id, check it is this plant)
+- Henry County power station (L100000401876): Duke Energy Indiana LLC - Henry County Generating Station (sid-065-00032, checked by hand)
+- Hoosier Energy 2023 IRP power station 1 (L100001062351): no facility matched
+- Hoosier Energy 2023 IRP power station 2 (L100001062352): no facility matched
+- Hoosier Energy 2023 IRP power station 3 (L100001062353): no facility matched
+- Hoosier Energy 2023 IRP power station 4 (L100001062354): no facility matched
+- IMPA 2023 IRP power station 2 (L100001062401): no facility matched
+- IMPA 2023 IRP power station 3 (L100001083504): no facility matched
+- IMPA 2023 IRP power station 4 (L100001083505): no facility matched
+- Indiana Michigan Power Company IRP EGR Settlement power station (L100001083480): no facility matched
+- Ironside Energy CHP power station (L100000407494): Ironside Energy LLC contractor of Cleveland-Cliffs Steel LLC (sid-089-00448, checked by hand)
+- Lawrence County Station (L100000401562): Hoosier Energy REC Inc - Lawrence Generating Station (sid-093-00028, checked by hand)
+- Lawrenceburg power station (L100000401568): Lawrenceburg Power LLC (sid-029-00033, checked by hand)
+- Life Cycle Power Lebanon Power Plant (L100001084868): Life Cycle Power (sid-011-00094, checked by hand)
+- Malden Project power station (L100001083527): no facility matched
+- Maple Creek Energy Project (L100001025708): Maple Creek Energy LLC (sid-153-00056, checked by hand); Maple Creek Energy II LLC (sid-153-00064, matched by a hand-checked name, check it is this plant)
+- Merom Generating Station (L100000103891): Hallador Power Company LLC Merom Generating Station (sid-153-00005, checked by hand); Merom Transload Facility (sid-153-00042, matched by a hand-checked name, check it is this plant)
+- Montpelier Electric generating station (L100000402036): Montpelier Generating Station LLC (sid-179-00026, checked by hand)
+- NIPSCO 2024 IRP power station 1 (L100001082563): no facility matched
+- NIPSCO 2024 IRP power station 2 (L100001082564): no facility matched
+- Noblesville power station (L100000401878): Duke Energy Indiana LLC - Noblesville Generating Station (sid-057-00004, checked by hand)
+- North Lake Energy power station (L100000407444): no facility matched
+- Petersburg Generating Station (L100000103893): AES Indiana Petersburg Generating Station (sid-125-00002, checked by hand); Texas Gas Transmission LLC Petersburg Compressor Station (sid-125-00005, matched by a hand-checked name, check it is this plant); Mulzer Crushed Stone Inc (Petersburg) (sid-125-00048, matched by a hand-checked name, check it is this plant)
+- Project Maize power station (L100001083815): Lavender Fields Holdings LLC (sid-091-00195, checked by hand)
+- Project Rainier power station (L100001083816): Amazon Data Services Incorporated (sid-127-00169, a related source id, check it is this plant); Amazon Data Services Incorporated (sid-141-00642, checked by hand); Amazon Data Services Incorporated (sid-141-00650, checked by hand)
+- Rock Hill Generating Station (L100001084658): no facility matched
+- Rockport Plant (L100000103895): Indiana Michigan Power Company DBA AEP Rockport Plant (sid-147-00020, checked by hand); Cleveland-Cliffs Steel Corporation, Rockport Works (sid-147-00041, matched by a hand-checked name, check it is this plant)
+- SABIC Innovative Plastics Mt. Vernon power station (L100000402458): SABIC Innovative Plastics US LLC (sid-129-00002, checked by hand)
+- Schahfer Generating Station (L100000103896): Northern Indiana Public Service Company LLC RM Schahfer Generating Station (sid-073-00008, checked by hand)
+- St Joseph energy center (L100000402303): Saint Joseph Energy Center LLC (sid-141-00579, checked by hand); St Joseph Energy Center Water Treatment Plant (sid-141-00648, matched by a hand-checked name, check it is this plant)
+- Sugar Creek power station (L100000402134): Northern Indiana Public Service Company LLC Sugar Creek Generating Station (sid-167-00123, checked by hand)
+- Sycamore Riverside Energy Center (L100001023645): Sycamore Riverside Energy LLC (sid-153-00062, checked by hand)
+- Vermillion energy facility (L100000401550): Duke Energy Indiana LLC Vermillion Generating Station (sid-165-00022, checked by hand)
+- WVPA 2023 IRP power station 1 (L100001062359): no facility matched
+- WVPA 2023 IRP power station 2 (L100001062360): no facility matched
+- Wabash River Generating Station (L100000103899): Duke Energy Indiana, LLC- Wabash River Generating Station (sid-167-00021, checked by hand)
+- Wheatland generating facility (L100000401879): Duke Energy Indiana LLC. - Wheatland Generating Station (sid-083-00041, checked by hand)
+- Whiting Clean Energy power station (L100000402521): Whiting Clean Energy Inc (sid-089-00449, checked by hand)
+- Worthington Generation power station (L100000402005): Citizens Gas Worthington (sid-055-00027, a related source id, check it is this plant); Hoosier Energy REC Incorporated Worthington Generating Station (sid-055-00034, checked by hand)
+
+## Unmatched power-like facilities
+
+- AES Indiana Morris Street Operating Center (Indianapolis, Marion County; IDEM permitted sources)
+- ALCOA Power Generating Inc Warrick Power Plant (Newburgh, Warrick County; IDEM permitted sources)
+- Amazon Data Services, Inc. (?, Tipton County; IDEM public notices)
+- Beemsterboer Slag Corporation contractor of Cleveland Cliffs Steel LLC (East Chicago, Lake County; IDEM permitted sources)
+- Beemsterboer Slag Corporation contractor of Cleveland-Cliffs Burns Harbor LLC (Burns Harbor, Porter County; IDEM permitted sources)
+- Blue Power LLC (Brazil, Clay County; IDEM permitted sources)
+- BP Products North America Inc Whiting Business Unit (Whiting, Lake County; IDEM permitted sources)
+- Caterpillar Reman Powertrain Indiana Inc (Franklin, Johnson County; IDEM permitted sources)
+- Cleveland Cliffs New Carlisle LLC (New Carlisle, St Joseph County; IDEM permitted sources)
+- Cleveland-Cliffs Burns Harbor LLC - Gary Plate (Gary, Lake County; IDEM permitted sources)
+- Cleveland-Cliffs Steel LLC (East Chicago, Lake County; IDEM permitted sources)
+- Cleveland-Cliffs Steel LLC (East Chicago, Lake County; IDEM permitted sources)
+- Cokenergy LLC contractor of Cleveland-Cliffs Steel LLC (East Chicago, Lake County; IDEM permitted sources)
+- Comcast of Indiana Michigan LLC (Mishawaka, St Joseph County; IDEM permitted sources)
+- Continental Broadband lndiana LLC (?, Hamilton County; VFC)
+- EnPower Incorporated (Indianapolis, Marion County; IDEM permitted sources)
+- Federal Mogul Powertrain LLC (South Bend, St Joseph County; IDEM permitted sources)
+- Fritz Enterprises Incorporated contractor of Cleveland-Cliffs Burns Harbor LLC (Burns Harbor, Porter County; IDEM permitted sources)
+- Fritz Enterprises Incorporated Contractor of Cleveland-Cliffs Steel LLC (East Chicago, Lake County; IDEM permitted sources)
+- General Electric Company (Lafayette, Tippecanoe County; IDEM permitted sources)
+- Generate Jasper Upgrader LLC (Fair Oaks, Jasper County; IDEM permitted sources)
+- Hitachi Global Air Power US LLC (Michigan City, La Porte County; IDEM permitted sources)
+- Holcim US Incorporated contractor of Cleveland-Cliffs Steel LLC (East Chicago, Lake County; IDEM permitted sources)
+- IDEM source 063-00131 (name not on the permitted sources list) (?, Hendricks County; VFC)
+- IDEM source 073-00077 (name not on the permitted sources list) (?, Jasper County; VFC)
+- IDEM source 089-00739 (name not on the permitted sources list) (?, Lake County; VFC)
+- IDEM source 091-00197 (name not on the permitted sources list) (?, La Porte County; VFC)
+- IDEM source 091-00200 (name not on the permitted sources list) (?, La Porte County; VFC)
+- IDEM source 129-00077 (name not on the permitted sources list) (?, Posey County; VFC)
+- IDEM source 141-00655 (name not on the permitted sources list) (?, St Joseph County; VFC)
+- IDEM source 153-00066 (name not on the permitted sources list) (?, Sullivan County; VFC)
+- Indiana Flame Service contractor of Cleveland-Cliffs Burns Harbor LLC (Burns Harbor, Porter County; IDEM permitted sources)
+- Indiana Harbor Coke Company LP contractor of Cleveland-Cliffs Steel LLC (East Chicago, Lake County; IDEM permitted sources)
+- Indiana Municipal Power Agency Richmond Station (Centerville, Wayne County; IDEM permitted sources)
+- Indiana-Kentucky Electric Corporation - Clifty Creek Station (Madison, Jefferson County; IDEM permitted sources)
+- Industrial Dielectrics Incorporated dba IDI Composites International (Noblesville, Hamilton County; IDEM permitted sources)
+- Integrated Power Services (Princeton, Gibson County; IDEM permitted sources)
+- Integrated Power Services, LLC (Evansville, Vanderburgh County; IDEM permitted sources)
+- Magna Powertrain Muncie (Muncie, Delaware County; IDEM permitted sources)
+- Marion Municipal Utilities (Marion, Grant County; IDEM permitted sources)
+- Microsoft LPO Campus (?, Tipton County; IDEM public notices)
+- Mid-Continent Coal & Coke Company contractor of US Steel Corporation Gary Works (Gary, Lake County; IDEM permitted sources)
+- Northern Indiana Public Service Company LLC Gary Aetna IN Operating Center (Gary, Lake County; IDEM permitted sources)
+- Northern Indiana Public Service Company LLC Michigan City Generating Station (Michigan City, La Porte County; IDEM permitted sources)
+- Northern Indiana Public Service Company LLC Rolling Prairie LaPorte LNG Plant (Rolling Prairie, La Porte County; IDEM permitted sources)
+- Northern Indiana Public Service Company LLC Royal Center (Royal Center, Cass County; IDEM permitted sources)
+- Notre Dame Power and Propulsion (South Bend, St Joseph County; IDEM permitted sources)
+- Oil Technology Inc contractor of Cleveland-Cliffs Burns Harbor LLC (Burns Harbor, Porter County; IDEM permitted sources)
+- Oil Technology Incorporated contractor of Cleveland-Cliffs Steel LLC (East Chicago, Lake County; IDEM permitted sources)
+- Ozinga Cement Incorporated contractor of Cleveland-Cliffs Burns Harbor LLC (Burns Harbor, Porter County; IDEM permitted sources)
+- Ozinga Cement, Inc., contractor of Cleveland-Cliffs Burns Harbor LLC (?, Tipton County; IDEM public notices)
+- Phoenix Global Burns Harbor LLC contractor of Cleveland Cliffs Burns Harbor LLC (Burns Harbor, Porter County; IDEM permitted sources)
+- Phoenix Global contractor of Cleveland-Cliffs Steel LLC (East Chicago, Lake County; IDEM permitted sources)
+- Phoenix Global contractor of Cleveland-Cliffs Steel LLC (East Chicago, Lake County; IDEM permitted sources)
+- RadiusDC (?, Hendricks County; IDEM public notices)
+- Raybestos Powertrain LLC (Sullivan, Sullivan County; IDEM permitted sources)
+- SMS Mill Services, LLC a contractor of Cleveland-Cliffs Burns Harbor, LLC (Burns Harbor, Porter County; IDEM permitted sources)
+- South Shore Slag LLC - contractor of US Steel Corporation Gary Works (Gary, Lake County; IDEM permitted sources)
+- South Shore Slag LLC contractor of US Steel Corporation Gary Works (Gary, Lake County; IDEM permitted sources)
+- TERREPOWER (Huntington, Huntington County; IDEM permitted sources)
+- TMS International LLC contractor of Cleveland-Cliffs Steel LLC (East Chicago, Lake County; IDEM permitted sources)
+- TMS International LLC contractor of US Steel Corporation Gary Works (Gary, Lake County; IDEM permitted sources)
+- TMS International LLC contractor of US Steel Corporation Gary Works (Gary, Lake County; IDEM permitted sources)
+- TRS Group on behalf of General Electric (Tell City, Perry County; IDEM permitted sources)
+- U S Steel Midwest Plant (Portage, Porter County; IDEM permitted sources)
+- US Steel Corporation East Chicago Tin Operations (East Chicago, Lake County; IDEM permitted sources)
+- Wabash Valley Correctional Facility (Carlisle, Sullivan County; IDEM permitted sources)
+- WEG Electric Corporation (Bluffton, Wells County; IDEM permitted sources)

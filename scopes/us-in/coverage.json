@@ -1,0 +1,408 @@
+[
+ {
+  "id": "pjm-queue",
+  "name": "PJM interconnection queue, the planning queues XML (serial, transition cycle and new rules rows, every status)",
+  "url": "https://www.pjm.com/planning/service-requests/interconnection-queues",
+  "what": "Use batches/us-in/harvest/queues.json from pull_queues.py --state IN (settings in scopes/us-in/queues.json). It lists every gas, oil or fuel-not-shown request in Indiana that is live, at 50 MW or of unknown size, and not an in-service request already matched to a GEM plant. Answer every one under queues: a new plant at announced, a new unit at a plant GEM has, a duplicate question, or a watch item with its case. PJM serves Indiana Michigan Power (AEP) in the northeast, so its Indiana rows are mostly Rockport and Fort Wayne area projects; the planning queues XML is anonymous.",
+  "proof": {
+   "sample": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+   "kind": "html",
+   "expect": "ProjectNumber"
+  }
+ },
+ {
+  "id": "pjm-cycle",
+  "name": "PJM transition cycle and cycle projects list (the C01 and AH rows, the current new-rules queue)",
+  "url": "https://www.pjm.com/planning/service-requests/interconnection-queues",
+  "what": "Use batches/us-in/harvest/queues.json from pull_queues.py --state IN (settings in scopes/us-in/queues.json). It lists every gas, oil or fuel-not-shown request in Indiana that is live, at 50 MW or of unknown size, and not an in-service request already matched to a GEM plant. Answer every one under queues: a new plant at announced, a new unit at a plant GEM has, a duplicate question, or a watch item with its case. The cycle list (a POST with no body to the GenerateXMLTransitionProjectsAll address) carries the new-rules rows the serial file lacks; check the Indiana rows against the Indiana Michigan Power certificate case (IURC cause 46443, the 1,520 MW Rockport energy center).",
+  "proof": {
+   "sample": "https://www.pjm.com/m/ProjectTransition/GenerateXMLTransitionProjectsAll",
+   "method": "POST",
+   "kind": "html",
+   "expect": "ProjectNumber"
+  }
+ },
+ {
+  "id": "miso-queue",
+  "name": "MISO generator interconnection queue (the JSON behind the public queue page)",
+  "url": "https://www.misoenergy.org/planning/resource-utilization/interconnection-queue/",
+  "what": "Use batches/us-in/harvest/queues.json from pull_queues.py --state IN (settings in scopes/us-in/queues.json). It lists every gas, oil or fuel-not-shown request in Indiana that is live, at 50 MW or of unknown size, and not an in-service request already matched to a GEM plant. Answer every one under queues: a new plant at announced, a new unit at a plant GEM has, a duplicate question, or a watch item with its case. MISO serves Duke Energy Indiana, NIPSCO, AES Indiana, CenterPoint Energy Indiana South, Hoosier Energy, Wabash Valley and the municipal agency; its JSON had 443 rows with state IN on 2026-12-10 (11 gas, 2 combined cycle). Rows with the state blank and an Indiana transmission owner are leads with the fuel unknown.",
+  "proof": {
+   "sample": "https://www.misoenergy.org/api/giqueue/getprojects",
+   "kind": "json",
+   "expect": "projectNumber"
+  }
+ },
+ {
+  "id": "idem-vfc",
+  "role": "permit_record",
+  "name": "IDEM Virtual File Cabinet, the complete Office of Air Quality record (every air permit application, draft, proposed and final permit, with compliance, correspondence, inspection and enforcement documents, by source id)",
+  "url": "https://vfc.idem.in.gov/",
+  "what": "Use scopes/us-in/work/permits/<plant_id>.md from scopes/us-in/harvest_permits.py, which searches the content server behind the page (vfc.idem.in.gov redirects to ecm.idem.in.gov/cs/idcplg, Oracle WebCenter Content). GET /cs/idcplg?IdcService=GET_SEARCH_RESULTS&IsJson=1&SearchQueryFormat=UNIVERSAL with QueryText (xProgram <matches> `OAQ`) <AND> (xIDEMDocumentType <matches> `Permit`) <AND> (xSourceID <matches> `165-00001`) returns every document of a source as JSON (permit number, permit type Application, Draft, Proposed or Final, county, agency interest id, file name, date); 1,000 rows a page; 18,006 permit documents since 2025-01-01 on 2026-12-10. The record has no facility name, so the harvester takes names from the permitted sources list and, for a source the list lacks (a new data center), from the permit text. Search by name for every GEM plant and every lead, read every permit for a plant in development, and read the newest application or draft of every source the sweep keeps. A document address (GET_FILE&dID=...&dDocName=...&Rendition=web) is citable.",
+  "proof": {
+   "sample": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_SEARCH_RESULTS&IsJson=1&SearchQueryFormat=UNIVERSAL&ResultCount=5&SortField=xDocumentDate&SortOrder=Desc&QueryText=%28xProgram+%3Cmatches%3E+%60OAQ%60%29+%3CAND%3E+%28xIDEMDocumentType+%3Cmatches%3E+%60Permit%60%29",
+   "kind": "json",
+   "expect": "ResultSets",
+   "warm": "https://vfc.idem.in.gov/"
+  }
+ },
+ {
+  "id": "idem-vfc-document",
+  "name": "An IDEM Virtual File Cabinet permit PDF (a draft permit for a data center generator fleet)",
+  "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014329&dDocName=84022473&Rendition=web&allowInterrupt=1&noSaveAs=1",
+  "what": "A permit document opens with a plain GET once its dID and dDocName are known; the harvester downloads it, reads the text (OCR through fetch.py for a scan) and keeps the permit numbers, project, equipment, maker, sizes and location lines. This one is the draft significant source modification for the Lavender Fields data center in Michigan City (66 diesel generators of 3,490 kW).",
+  "proof": {
+   "kind": "pdf",
+   "expect": "Lavender Fields"
+  }
+ },
+ {
+  "id": "idem-permitted-sources",
+  "name": "IDEM list of currently permitted air sources (source id, company, county, address, permit level and dates; XLSX, 4,404 sources)",
+  "url": "https://www.in.gov/idem/airpermit/files/permitted_sources.xlsx",
+  "what": "The harvester downloads this workbook and uses it to name every VFC source id. A person can filter it by company or county to find a lead's source id. The list is current permits only: a source with only a pending application is not on it.",
+  "proof": {
+   "sample": "https://www.in.gov/idem/airpermit/information-about/pending-and-issued-permits",
+   "kind": "html",
+   "expect": "Pending and Issued"
+  }
+ },
+ {
+  "id": "idem-public-notices",
+  "role": "permit_notices",
+  "name": "IDEM public notices, all regions (one table row per notice under each county, with the air permit number and the notice PDF)",
+  "url": "https://www.in.gov/idem/public-notices/public-notices-all-regions/",
+  "what": "The harvester keeps the air rows (\"Notice of 30-Day Public Comment Period for Draft Air Permit\"), 33 on 2026-12-10, and adds each as a lead with its permit number; the notice PDF is read for the project. The notice feed lists only permits that went to public comment; the Virtual File Cabinet is the record.",
+  "proof": {
+   "kind": "html",
+   "expect": "Public Notices"
+  }
+ },
+ {
+  "id": "idem-caats",
+  "name": "IDEM Air Quality Permit Status Search (CAATS), the pending permit status tool",
+  "url": "https://caats.idem.in.gov/home.xhtml",
+  "what": "A JavaServer Faces application for permit status by source name, county, permit type or milestone. Its home page opens, but its Start New Search page returned an empty document on 2026-12-10 even in a real Chrome load. The Virtual File Cabinet holds the same permits and applications, so a pending permit is found there by county and date.",
+  "proof": {
+   "kind": "html",
+   "expect": "Permit Status Search"
+  },
+  "human_wall": "The CAATS search page does not render for a script or for Chrome through fetch.py (empty document). A person can open https://caats.idem.in.gov/ in a browser and search by source name or county; the Virtual File Cabinet gives the same permits, so this is a convenience, not a gap."
+ },
+ {
+  "id": "idem-permit-pages",
+  "name": "IDEM air permitting pages: pending and issued permits, permit programs, Title V and construction permit guidance",
+  "url": "https://www.in.gov/idem/airpermit/information-about/pending-and-issued-permits",
+  "what": "Read to understand the permit numbering (county code, five-digit permit number, five-digit sequence; T prefix for a Title V permit, SSM significant source modification, SPM significant permit modification, MSOP and FESOP minor and synthetic minor operating permits) and the record systems above.",
+  "proof": {
+   "kind": "html",
+   "expect": "Pending"
+  }
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA Enforcement and Compliance History Online (ECHO) facility search and detailed facility reports",
+  "url": "https://echo.epa.gov/facilities/facility-search",
+  "what": "Search Indiana facilities by name and read each one's air program id (18-<county>-<source>, the same as the IDEM source id), permits, inspections and violations; the detailed facility report is the Indiana crosswalk from a plant name to a source id.",
+  "proof": {
+   "sample": "https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=110000378733",
+   "kind": "json",
+   "expect": "Success"
+  }
+ },
+ {
+  "id": "iurc-case-search",
+  "name": "IURC Online Services Portal, case search (companion web service behind the Advanced Search page)",
+  "url": "https://iurc.portal.in.gov/advanced-search/",
+  "what": "Use batches/us-in/harvest/psc_dockets.json and psc_dockets.md from scopes/us-in/harvest_psc.py, which reads every case since 2021 through POST https://zus1iurcprodd365companionappmaster-appservice.azurewebsites.net/api/search/advanced (the page's reCAPTCHA is checked only in the browser; the JSON call needs none), keeps the electric cases whose captions name generation, a resource plan, a retirement, a large load or economic development, and reads each key case's parties, hearings, orders and filings. Certificates of public convenience and necessity are the petition type Certificate of Need; also read Clean Energy Project, EGR, LLC Project, Rate Base Preapproval, Economic Development, Environmental Compliance and Integrated Resource Plan cases. A search answers at most 5,000 cases, so the year is the window.",
+  "proof": {
+   "sample": "https://zus1iurcprodd365companionappmaster-appservice.azurewebsites.net/api/search/advanced",
+   "method": "POST",
+   "json": {
+    "txtCause": "46443",
+    "txtSubDocket": "",
+    "ddlPetitionType": "",
+    "ddlCaseStatus": "",
+    "ddlIndustry": "",
+    "txtParties": "",
+    "ddlUtilities": "",
+    "txtDateBegin": "",
+    "txtDateEnd": "",
+    "txtFilingDateBegin": "",
+    "txtFilingDateEnd": "",
+    "txtOrderDateBegin": "",
+    "txtOrderDateEnd": "",
+    "txtPageNumber": "1"
+   },
+   "headers": {
+    "Content-Type": "application/json"
+   },
+   "kind": "json",
+   "expect": "46443"
+  }
+ },
+ {
+  "id": "iurc-case-page",
+  "name": "IURC docketed case page (caption, parties, hearings, orders, filings)",
+  "url": "https://iurc.portal.in.gov/docketed-case-details/?id=a0029252-4a84-f111-ab0f-001dd80a623a",
+  "what": "The caption is the full title of the petition (for cause 46443, I&M's request for a certificate for the 1,520 MW Rockport energy center). The case's filing, order and exhibit lists come from the companion API (POST /api/document/filings, /orders, /exhibits with {\"txtPageNumber\":1,\"Id\":<legalcaseid>}).",
+  "proof": {
+   "kind": "html",
+   "expect": "ROCKPORT"
+  }
+ },
+ {
+  "id": "iurc-filing-pdf",
+  "name": "An IURC filing PDF (the portal's sharepointdocumentlocation link)",
+  "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/4075f422-ebb8-e711-811d-1458d04ef938/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=45000%20201710241412.pdf",
+  "what": "Every filing and order in the portal downloads with a plain GET and no sign-in. The link is what a note cites.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "iurc-irp-page",
+  "name": "IURC integrated resource plan page (each utility's submitted plan and appendices, the public comments, the director's draft and final reports)",
+  "url": "https://www.in.gov/iurc/energy-division/electricity-industry/integrated-resource-plans",
+  "what": "The list in scopes/us-in/irp_plans.json came from this page and the portal's Integrated Resource Plan cases (90 cases since 2020). Every plan is read in full, with every portfolio, and each director's report is read for what it says about the preferred portfolio. Plans are due every three years.",
+  "proof": {
+   "kind": "html",
+   "expect": "Integrated Resource"
+  }
+ },
+ {
+  "id": "iurc-weekly-filings",
+  "name": "IURC weekly filings and new-case lists (the commission's list of what was filed each week)",
+  "url": "https://www.in.gov/iurc/docketed-cases/find-a-docketed-case/weekly-agendas",
+  "what": "Read the newest weeks for new certificate, clean energy project, large load and contract petitions the case search may not list yet; also the commission's generation retirement staff reports (https://www.in.gov/iurc/research-policy-and-planning-division/generation-retirements-iurc-staff-reports).",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "iurc-retirement-reports",
+  "name": "IURC staff reports on generation retirements (IC 8-1-8.5-13)",
+  "url": "https://www.in.gov/iurc/research-policy-and-planning-division/generation-retirements-iurc-staff-reports",
+  "what": "Each report names the unit, owner, retirement date and replacement; read every one for a plant GEM carries as operating that is scheduled to retire or convert.",
+  "proof": {
+   "kind": "html",
+   "expect": "Retirement"
+  }
+ },
+ {
+  "id": "oucc",
+  "name": "Office of Utility Consumer Counselor (the consumer advocate's testimony and comments on plans and certificates)",
+  "url": "https://www.in.gov/oucc/",
+  "what": "The OUCC files testimony in every certificate and resource plan case; its summaries are a quick independent read of what each project is.",
+  "proof": {
+   "kind": "html",
+   "expect": "Utility Consumer Counselor"
+  }
+ },
+ {
+  "id": "duke-energy-indiana",
+  "name": "Duke Energy Indiana news and plans (Cayuga, Gibson, Edwardsport, Cayuga 2 new gas units, Noblesville, Wheatland)",
+  "url": "https://www.duke-energy.com/our-company/about-us/power-plants",
+  "what": "Read the news and plant pages for new units, retirements, conversions and data center loads at Duke Energy; anything found is checked against the commission cases and the air permits, and the page is cited as a lead.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "nipsco",
+  "name": "NIPSCO generation plans (Schahfer, Michigan City, Sugar Creek, the Malden project, new gas and storage)",
+  "url": "https://www.nipsco.com/our-company/about-us",
+  "what": "Read the news and plant pages for new units, retirements, conversions and data center loads at NIPSCO; anything found is checked against the commission cases and the air permits, and the page is cited as a lead.",
+  "proof": {
+   "kind": "html",
+   "expect": "NIPSCO"
+  }
+ },
+ {
+  "id": "aes-indiana",
+  "name": "AES Indiana integrated resource plan and generation (Petersburg gas conversion, Eagle Valley, Harding Street)",
+  "url": "https://www.aesindiana.com/integrated-resource-plan",
+  "what": "Read the news and plant pages for new units, retirements, conversions and data center loads at AES Indiana; anything found is checked against the commission cases and the air permits, and the page is cited as a lead.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "centerpoint-indiana",
+  "name": "CenterPoint Energy Indiana South generation (A. B. Brown, Culley, the new gas units)",
+  "url": "https://www.centerpointenergy.com/en-us/corporate/about-us",
+  "what": "Read the news and plant pages for new units, retirements, conversions and data center loads at CenterPoint; anything found is checked against the commission cases and the air permits, and the page is cited as a lead.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "indiana-michigan-power",
+  "name": "Indiana Michigan Power generation (Rockport, the 1,520 MW Rockport energy center, Fort Wayne data center load)",
+  "url": "https://www.indianamichiganpower.com/",
+  "what": "Read the news and plant pages for new units, retirements, conversions and data center loads at Indiana Michigan Power; anything found is checked against the commission cases and the air permits, and the page is cited as a lead.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "hoosier-energy",
+  "name": "Hoosier Energy generation and resource plan (Lawrence County, Worthington, the 2026 plan)",
+  "url": "https://www.hepn.com/",
+  "what": "Read the news and plant pages for new units, retirements, conversions and data center loads at Hoosier; anything found is checked against the commission cases and the air permits, and the page is cited as a lead.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "impa",
+  "name": "Indiana Municipal Power Agency generation (Anderson, Richmond, the certificate case 46395)",
+  "url": "https://www.impa.com/",
+  "what": "Read the news and plant pages for new units, retirements, conversions and data center loads at IMPA; anything found is checked against the commission cases and the air permits, and the page is cited as a lead.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "wvpa",
+  "name": "Wabash Valley Power Association generation (Vermillion, Wabash River, Hoosier-area additions, the certificate case 46505)",
+  "url": "https://www.wvpa.com/",
+  "what": "Read the news and plant pages for new units, retirements, conversions and data center loads at Wabash Valley; anything found is checked against the commission cases and the air permits, and the page is cited as a lead.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "epa-campd",
+  "name": "EPA Clean Air Markets Program Data (CAMPD) unit-level emissions and operating data",
+  "url": "https://campd.epa.gov/",
+  "what": "Read the apportioned annual emissions for Indiana through the streaming API (the DEMO_KEY route proves the service; a real key is a person's registration) for every unit at every GEM plant: operating hours and heat input by year show whether a mothballed or converted unit ran (Cayuga unit 4, A. B. Brown units 3 and 4, Montpelier, Petersburg), and the unit ids match the EIA generator ids. A unit with no operation for two years is a mothballed candidate, raised as a question, never staged from this alone.",
+  "proof": {
+   "sample": "https://api.epa.gov/easey/streaming-services/emissions/apportioned/annual?api_key=DEMO_KEY&year=2024&stateCode=IN",
+   "kind": "json",
+   "expect": "stateCode"
+  },
+  "human_wall": "The DEMO_KEY route is rate limited; a full pull needs a free API key from https://www.epa.gov/power-sector/cam-api-portal, which Baird registers by hand and stores outside the repo. No script registers or signs in for him."
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA-860M newest monthly generator file",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "Read the newest monthly file for Indiana plants and units: status, planned operating and retirement months, technology, capacity and plant code; EIA lists units GEM lacks and coal units with gas co-firing plans.",
+  "proof": {
+   "kind": "html",
+   "expect": "860M"
+  }
+ },
+ {
+  "id": "eia-860",
+  "name": "EIA-860 annual survey, ownership and plant tables",
+  "url": "https://www.eia.gov/electricity/data/eia860/",
+  "what": "Read the newest annual Ownership, Plant and Generator tables for Indiana to confirm owners, shares and street addresses (Trimble County's shares with IMEA and IMPA, Riverside's owner, Big Sandy Peaker's owner and state, J K Smith's nameplates against GEM's 149 and 108 MW rows) and the Proposed Generator table for anything the monthly file lacks.",
+  "proof": {
+   "kind": "html",
+   "expect": "860"
+  }
+ },
+ {
+  "id": "sec-edgar",
+  "name": "SEC EDGAR full-text search for NiSource, IPALCO (AES Indiana), Duke Energy, AEP (Indiana Michigan Power), Vistra, Talen and other filers naming Indiana plants",
+  "url": "https://efts.sec.gov/LATEST/search-index?q=%22Rockport%22%20%22combined%20cycle%22&forms=10-K,10-Q,8-K",
+  "what": "Search 10-K, 10-Q and 8-K filings (through fetch.py or url_verifier.py, which send SEC's declared identity) for Cayuga, Gibson, Edwardsport, Schahfer, Michigan City, Petersburg, Rockport, Culley, A. B. Brown, Merom and each data center developer, and read the generation project tables for capacity, cost, expected in-service year and approval status; the filing's EDGAR address is the citation.",
+  "proof": {
+   "kind": "json"
+  }
+ },
+ {
+  "id": "eip-oil-gas-watch",
+  "name": "Environmental Integrity Project Oil and Gas Watch, Indiana power plant projects",
+  "url": "https://oilandgaswatch.org/",
+  "what": "Use work/ids_us-indiana.md from match_ids.py (the EIP sheet join) and the public facility pages for every Indiana power plant project EIP lists that GEM lacks, and chase each to the permit it cites; settle the A. B. Brown, Cayuga and F. B. Culley status differences the join raises.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "industrial-cogeneration",
+  "name": "Industrial cogeneration and captive plants in Indiana (steel mills, refineries, corn and food processing, universities)",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "From the EIA-860M operating sheet and the IDEM permit record, list every industrial site with gas or oil generators at 50 MW summed nameplate (Gary Works, Burns Harbor, Whiting Refinery, Portside Energy, Primient in Lafayette, Purdue Wade Utility) and settle each: in GEM, an add with electrical nameplate only, or below threshold; mechanical-drive turbines and compressor engines are out of scope.",
+  "proof": {
+   "kind": "html",
+   "expect": "860M"
+  }
+ },
+ {
+  "id": "data-centers",
+  "name": "Data center news and trackers for Indiana (Amazon in New Carlisle and Portage, Lavender Fields in Michigan City, RadiusDC in Hendricks County, Microsoft and Amazon in Tipton County, Fort Wayne, Lebanon)",
+  "url": "https://www.datacenterdynamics.com/en/search/?q=Indiana%20gas%20generators",
+  "what": "Search for Indiana data center projects with on-site gas or diesel generation, and check each against the air permits (generator fleets), the commission cases (large load tariffs) and the local planning records. Leads only; cite the permit or the filing.",
+  "proof": {
+   "kind": "html",
+   "expect": "Indiana"
+  }
+ },
+ {
+  "id": "possible-updates-sheet",
+  "name": "Possible updates sheet, Indiana rows",
+  "url": "https://docs.google.com/spreadsheets/d/1GAXwGdI0UFeW9mFSxJhhR6MRBW7VDtlWBqsooVZyUzs",
+  "what": "Read the gas and oil plants tab through the work profile for every Indiana row and answer each one in a record or a coverage note."
+ },
+ {
+  "id": "captive-lng-sheet",
+  "name": "Captive LNG sheet, Indiana rows",
+  "url": "https://docs.google.com/spreadsheets/d/19YvVT918PYHq_DkdvKWtoXYJ2Xl7l7R3",
+  "what": "Use work/captive_us-in.json from captive_lng.py --state Indiana; the workbook is a lead list. Any verified captive LNG plant at the add threshold is an add."
+ },
+ {
+  "id": "inbiz",
+  "name": "Indiana Secretary of State business search (INBiz, who is behind a project company)",
+  "url": "https://bsd.sos.in.gov/PublicBusinessSearch",
+  "what": "Look up each project company and each developer behind a lead (Sycamore Riverside Energy LLC, Lavender Fields Holdings LLC, Hatchworks LLC, Life Cycle Power, Maple Creek Energy LLC, Rock Hill) for the formation date, registered agent and principal office.",
+  "proof": {
+   "kind": "html",
+   "expect": "Business"
+  },
+  "human_wall": "The Secretary of State business search (bsd.sos.in.gov) answers 403 to every script and to Chrome through fetch.py on 2026-12-10. A person looks up a project company in a browser; the formation date and registered agent are the only facts taken from it, and the permit and the commission case usually name the owner already."
+ },
+ {
+  "id": "state-news",
+  "name": "Indiana news: Indiana Capital Chronicle, Inside Indiana Business, Indiana Economic Digest, local papers (Michigan City News-Dispatch, South Bend Tribune, Evansville Courier & Press, Terre Haute Tribune-Star)",
+  "url": "https://indianacapitalchronicle.com/",
+  "what": "Search for each lead and each in-development plant by name; use news to find the filing or permit, never as the citation for a value.",
+  "proof": {
+   "kind": "html",
+   "expect": "Indiana"
+  }
+ },
+ {
+  "id": "public-notices",
+  "name": "Indiana public notices (Hoosier State Press Association, public notice Indiana)",
+  "url": "https://publicnoticeindiana.com/",
+  "what": "Search for zoning, tax abatement and air permit notices naming a power plant or data center, by county.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "iedc",
+  "name": "Indiana Economic Development Corporation (incentive awards and large project announcements, including data center campuses)",
+  "url": "https://www.iedc.in.gov/",
+  "what": "Large data center and manufacturing announcements name a campus, a county and a power plan; each is checked against the permits and the cases.",
+  "proof": {
+   "kind": "html",
+   "expect": "Indiana"
+  }
+ },
+ {
+  "id": "local-planning-records",
+  "role": "local_records",
+  "name": "County and city commissioners, councils, plan commissions, boards of zoning appeals and tax abatement (economic revitalization area) resolutions around the GEM plants and the leads",
+  "url": "https://www.portercountyin.gov/",
+  "what": "Use batches/us-in/harvest/local_records.json and local_records.md from scopes/us-in/harvest_local.py, which lists every agenda, packet and minutes file since 2024-01-01 for the bodies in its list, reads each one (OCR for scans), and records by plant the sentences that name a GEM plant, a lead developer, a power or data center project, or a rezoning, abatement or development agreement. Open the city and county records for every lead and every in-development plant: La Porte County and Michigan City (Project Maize, Lavender Fields), St. Joseph County and New Carlisle (Project Rainier, St. Joseph Energy Center), Porter County and Portage, Boone County and Lebanon (Life Cycle Power), Hendricks County (RadiusDC), Tipton County (Amazon, Microsoft), Allen County and Fort Wayne (Hatchworks), Sullivan County (Sycamore Riverside, Maple Creek), Spencer County (Rockport, Rock Hill), Marshall County (Chesco), Jasper, Knox, Gibson, Pike, Vermillion and Madison counties. Bodies that post no minutes are listed in the harvest's not_posted list; each is a human wall for that body alone.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "The harvester reads 34 bodies (Porter, Hamilton, Lawrence, Henry, La Porte, Boone, St. Joseph, Allen, Noblesville, Anderson, Plainfield, Avon, Fort Wayne, Michigan City, New Carlisle, Portage, Burns Harbor, East Chicago, Whiting, Plymouth, Spencer, Gibson, Pike, Knox, Wells, Morgan, Terre Haute and others; see local_records.md). A person must open the records of the bodies it cannot page through and read them for a plant, a lead or a data center: Tipton County and Hendricks County commissioners (CivicPlus document centers), the Town of Plainfield petition files on iWorQ (RadiusDC), Marshall County commissioners, Lake County and the cities of Gary and Hammond, Jasper, Greene and Vigo counties, Sullivan County, Warrick, Posey and Vermillion counties, Marion County and Indianapolis (Municode Meetings refuses scripts), and Madison, Dearborn and the cities of Lawrenceburg and Rockport. Each is listed with its reason in not_posted in local_records.json. Ask the clerk or auditor for minutes that name a plant or a data center, and the sweep says in each plant's note which bodies were read."
+ }
+]

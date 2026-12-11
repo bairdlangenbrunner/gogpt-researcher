@@ -1,0 +1,3087 @@
+{
+  "meta": {
+    "lane": "newplants",
+    "scope": {
+      "country": "United States",
+      "state": "Indiana",
+      "postal": "in",
+      "kind": "state",
+      "slug": "indiana",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-10T23:49:00-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 22
+    }
+  },
+  "records": [
+    {
+      "plant_name": "Amazon Hobart Data Center power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Local area (taluk, county)": "Lake",
+        "City": "Hobart",
+        "Other Name(s)": "SBN520 and SBN750 sites",
+        "Latitude": "41.50698",
+        "Longitude": "-87.23199",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Amazon Data Services [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps/search/?api=1&query=41.50698,-87.23199"
+        ],
+        "Owners Data Source": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ],
+        "links": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=41.50698,-87.23199",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google Maps pin link built from the Census geocoder point 41.50698, -87.23199 for the permit address 4751 E 61st Ave, Hobart, Indiana 46342. The verifier does not load map pages; the point is approximate."
+        },
+        {
+          "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Draft permit F089-50590-00739 for Amazon Data Services, Inc., 4751 E 61st Ave, Hobart. Section A.1 gives the address and Lake County. Section A.2 lists the generators."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        39
+      ],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": "2026",
+          "period": "November",
+          "sources": [
+            "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "Searched the draft permit and the application for a start year; neither gives one. The draft permit is still open for comment, so the units are listed as pre-construction.",
+        "Equipment Manufacturer/Model": "The permit gives generator output and engine power but no maker or model for the whole fleet."
+      },
+      "researcher_notes": "Amazon Data Services, Inc. applied on July 24, 2026 for a new data center at 4751 E 61st Ave in Hobart, Ross Township, Lake County. IDEM issued a draft permit on November 13, 2026, open for public comment until December 13, 2026. The draft permit lists 766 critical diesel generators of 2,750 kWe in two sites called SBN520 and SBN750, plus 16 smaller generators. The summed generator nameplate is 462.0 plus 1,644.5 plus 12.35, which is 2,118.85 MW. The point is the Census geocoder point for the permit address, so accuracy is approximate. The owner is the existing entity Amazon Data Services. No GEM plant is within 20 km; the closest Amazon plants in GEM are in New Carlisle, about 75 km east.",
+      "action": "Create the plant with the three unit rows below. Backup Power is yes on all three.",
+      "units": [
+        {
+          "unit_name": "SBN520",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "168",
+            "Capacity Per Engine": "2.75",
+            "Capacity (MW)": "462.0",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Captive Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Backup Power Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Draft federally enforceable state operating permit F089-50590-00739, section A.2 under the heading SBN520 Site, item (a): 168 diesel critical emergency generators CEG1 to CEG168, each rated 2,750 kWe."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "November",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "researcher_notes": "Section A.2 item (a) of the draft permit lists 168 generators at 2,750 kWe each, which is 462.0 MW. I counted from the permit text, not from the harvest sum."
+        },
+        {
+          "unit_name": "SBN750",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "598",
+            "Capacity Per Engine": "2.75",
+            "Capacity (MW)": "1644.5",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Captive Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Backup Power Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Same draft permit, section A.2 under the heading SBN750 Site, item (b): 598 diesel critical emergency generators CEG169 to CEG766, each rated 2,750 kWe."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "November",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "researcher_notes": "Section A.2 item (b) lists 598 generators at 2,750 kWe each, which is 1,644.5 MW."
+        },
+        {
+          "unit_name": "House",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "16",
+            "Capacity (MW)": "12.35",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Captive Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Backup Power Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Same draft permit, section A.3 items (a) and (c) and (d): non-critical generators AWB1 1,600 kWe, ACB1 250 kWe, HEG1 to HEG11 750 kWe each, AWB2 1,600 kWe, CAB1 400 kWe, ACB2 250 kWe."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "November",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84032045&dDocName=84040193&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "researcher_notes": "Section A.3 lists 16 smaller house and ancillary generators. Sizes: 1.6 plus 0.25 plus 11 times 0.75 plus 1.6 plus 0.4 plus 0.25 gives 12.35 MW. Their sizes differ, so no single per-engine size is given."
+        }
+      ],
+      "record_id": "us-in:new:amazon-hobart-data-center-power-station"
+    },
+    {
+      "plant_name": "Amazon Wheatfield Data Center power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Local area (taluk, county)": "Jasper",
+        "City": "Wheatfield",
+        "Other Name(s)": "",
+        "Latitude": "41.20846",
+        "Longitude": "-86.98745",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Amazon Data Services [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps/search/?api=1&query=41.20846,-86.98745"
+        ],
+        "Owners Data Source": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=41.20846,-86.98745",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google Maps pin link built from the Census geocoder point 41.20846, -86.98745 for the permit address 2938 County Rd 1350 N, Wheatfield, Indiana 46392. The verifier does not load map pages; the point is approximate."
+        },
+        {
+          "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Draft permit T073-50413-00077 for Amazon Data Services, Inc., Wheatfield. Section A.2 lists the generators."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        39
+      ],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": "2026",
+          "period": "September",
+          "sources": [
+            "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "Searched the draft permit and the application for a start year; neither gives one. The permit has not been issued as final in the harvest.",
+        "Equipment Manufacturer/Model": "The permit gives generator output and engine power but no maker or model for the whole fleet."
+      },
+      "researcher_notes": "Amazon Data Services, Inc. applied for a new data center at 2938 to 2778 County Road 1350 N in Wheatfield, Jasper County. IDEM issued a draft Part 70 permit on September 24, 2026. It lists 384 critical diesel generators of 2,750 kWe, which is 1,056.0 MW, and seven smaller generators of 5.25 MW. The total is 1,061.25 MW. The site is near NIPSCO Schahfer, which is GEM plant L100000103896 about 5 km away, but it is a different source with its own permit number. The point is the Census geocoder point, so accuracy is approximate.",
+      "action": "Create the plant with the two unit rows below. Backup Power is yes on both.",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "384",
+            "Capacity Per Engine": "2.75",
+            "Capacity (MW)": "1056.0",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Captive Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Backup Power Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Draft Part 70 permit T073-50413-00077, section A.2 item (a): 384 diesel critical emergency generators CEG1 to CEG384, each 2,750 kWe."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "September",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "researcher_notes": "Section A.2 item (a) lists 384 generators at 2,750 kWe each, which is 1,056.0 MW."
+        },
+        {
+          "unit_name": "House",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "7",
+            "Capacity (MW)": "5.25",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Captive Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Backup Power Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Same draft permit, section A.2 item (b) and section A.3 item (a): AWBGen1 1,600 kWe, HG1 to HG4 750 kWe each, CABGen1 400 kWe, ACBGen1 250 kWe."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "September",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84013934&dDocName=84022078&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "researcher_notes": "One water treatment generator of 1.6 MW, four house generators of 0.75 MW, one of 0.4 MW and one of 0.25 MW give 5.25 MW."
+        }
+      ],
+      "record_id": "us-in:new:amazon-wheatfield-data-center-power-station"
+    },
+    {
+      "plant_name": "RadiusDC Plainfield Data Center power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Local area (taluk, county)": "Hendricks",
+        "City": "Plainfield",
+        "Other Name(s)": "Indy 01 and Indy 02 buildings",
+        "Latitude": "39.7415",
+        "Longitude": "-86.35928",
+        "Location accuracy": "approximate",
+        "Owner(s)": "RadiusDC [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps/search/?api=1&query=39.7415,-86.35928"
+        ],
+        "Owners Data Source": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ],
+        "links": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=39.7415,-86.35928",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google Maps pin link built from the Census geocoder point 39.7415, -86.35928 for the permit address 9323 AllPoints Parkway, Plainfield, Indiana 46168. The verifier does not load map pages; the point is approximate."
+        },
+        {
+          "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Draft permit F063-50614-00131 for RadiusDC, 9323 AllPoints Parkway, Plainfield. Section A.2 and A.3 list the generators."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        39
+      ],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": "2026",
+          "period": "November",
+          "sources": [
+            "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "Searched the draft permit and the application for a start year; neither gives one.",
+        "Equipment Manufacturer/Model": "The permit gives generator output and engine power but no maker or model for the whole fleet."
+      },
+      "researcher_notes": "RadiusDC applied in July 2026 for a new data center at 9323 AllPoints Parkway in Plainfield, Hendricks County. IDEM issued a draft permit on November 12, 2026, in public comment until December 12, 2026. It lists 23 diesel generators of 2,500 kWe in two buildings and two house generators of 500 kWe. The summed nameplate is 58.5 MW, above the 50 MW threshold. The owner name in the permit is RadiusDC; no GEM entity with that name exists, so a new entity is needed. The point is a street-level geocoder point for AllPoints Parkway, so accuracy is approximate.",
+      "action": "Create the plant with the three unit rows below. Backup Power is yes on all three.",
+      "units": [
+        {
+          "unit_name": "Indy1",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "11",
+            "Capacity Per Engine": "2.5",
+            "Capacity (MW)": "27.5",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Captive Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Backup Power Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Draft FESOP F063-50614-00131, section A.2 under Indy 01 Building, item (a): 11 diesel emergency generators E1 to E11, each 2,500 kWe."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "November",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "researcher_notes": "Eleven generators at 2.5 MW each give 27.5 MW."
+        },
+        {
+          "unit_name": "Indy2",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "12",
+            "Capacity Per Engine": "2.5",
+            "Capacity (MW)": "30.0",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Captive Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Backup Power Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Same draft permit, section A.2 under Indy 02 Building, item (b): 12 diesel emergency generators E12 to E23, each 2,500 kWe."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "November",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "researcher_notes": "Twelve generators at 2.5 MW each give 30.0 MW."
+        },
+        {
+          "unit_name": "House",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "2",
+            "Capacity Per Engine": "0.5",
+            "Capacity (MW)": "1.0",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Captive Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Backup Power Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Same draft permit, section A.3 items (a) and (c): house generators HG1 and HG2, each 500 kWe."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "November",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84031604&dDocName=84039752&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "researcher_notes": "Two house generators at 0.5 MW give 1.0 MW."
+        }
+      ],
+      "record_id": "us-in:new:radiusdc-plainfield-data-center-power-station"
+    },
+    {
+      "plant_name": "Microsoft La Porte Data Center power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Local area (taluk, county)": "La Porte",
+        "City": "La Porte",
+        "Other Name(s)": "Microsoft LPO Campus",
+        "Latitude": "41.58399",
+        "Longitude": "-86.69567",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Microsoft Corp [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps/search/?api=1&query=41.58399,-86.69567"
+        ],
+        "Owners Data Source": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ],
+        "links": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=41.58399,-86.69567",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google Maps pin link built from the Census geocoder point 41.58399, -86.69567 for the permit address 360 E Boyd Blvd, La Porte, Indiana 46350. The verifier does not load map pages; the point is approximate."
+        },
+        {
+          "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Draft permit F091-50526-00197 for Microsoft LPO Campus, 360 E Boyd Blvd, La Porte. Section A.2 lists the generators."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        39
+      ],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": "2026",
+          "period": "October",
+          "sources": [
+            "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "Searched the draft permit and the application for a start year; neither gives one.",
+        "Equipment Manufacturer/Model": "The permit gives generator output and engine power but no maker or model for the whole fleet."
+      },
+      "researcher_notes": "Microsoft Corporation applied in July 2026 for the LPO Campus data center at 360 E Boyd Blvd, La Porte. IDEM issued a draft permit on October 29, 2026, in public comment into late December 2026. It lists 42 diesel generators of 3,000 kWe and six of 500 kWe. The summed nameplate is 129.0 MW. The two fire pumps are not counted. The owner name is taken from the application, which names Microsoft Corporation; it is the existing GEM entity Microsoft Corp. Project Maize in Michigan City is about 15 km away and belongs to Lavender Fields Holdings, so this is not a duplicate. The point is the Census geocoder point, so accuracy is approximate.",
+      "action": "Create the plant with the two unit rows below. Backup Power is yes on both.",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "42",
+            "Capacity Per Engine": "3.0",
+            "Capacity (MW)": "126.0",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Captive Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Backup Power Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Draft FESOP F091-50526-00197, section A.2 item (a): 42 diesel emergency generators EG-1 to EG-42, each 3,000 kWe."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "October",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "researcher_notes": "Forty-two generators at 3.0 MW give 126.0 MW."
+        },
+        {
+          "unit_name": "2",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "6",
+            "Capacity Per Engine": "0.5",
+            "Capacity (MW)": "3.0",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Captive Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Backup Power Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Same draft permit, section A.2 item (b): 6 diesel emergency generators EG-43 to EG-48, each 500 kWe."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "October",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84026883&dDocName=84035030&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "researcher_notes": "Six generators at 0.5 MW give 3.0 MW."
+        }
+      ],
+      "record_id": "us-in:new:microsoft-la-porte-data-center-power-station"
+    },
+    {
+      "plant_name": "Microsoft Granger Data Center power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Local area (taluk, county)": "St. Joseph",
+        "City": "Granger",
+        "Other Name(s)": "Microsoft EKI Campus",
+        "Latitude": "41.7246",
+        "Longitude": "-86.11064",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Microsoft Corp [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps/search/?api=1&query=41.7246,-86.11064"
+        ],
+        "Owners Data Source": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ],
+        "links": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=41.7246,-86.11064",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google Maps pin link built from the Census geocoder point 41.7246, -86.11064 for the permit address 12501 Cleveland Road, Granger, Indiana 46530. The verifier does not load map pages; the point is approximate."
+        },
+        {
+          "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Draft permit F141-50527-00655 for Microsoft EKI Campus, 12501 Cleveland Road, Granger. Section A.2 lists the generators."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        39
+      ],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": "2026",
+          "period": "October",
+          "sources": [
+            "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "Searched the draft permit and the application for a start year; neither gives one.",
+        "Equipment Manufacturer/Model": "The permit gives generator output and engine power but no maker or model for the whole fleet."
+      },
+      "researcher_notes": "Microsoft Corporation applied in July 2026 for the EKI Campus data center at 12501 Cleveland Road, Granger, St. Joseph County. IDEM issued a draft permit on October 26, 2026. It lists 42 diesel generators of 3,000 kWe and six of 500 kWe. The summed nameplate is 129.0 MW. The fire pumps are not counted. The owner is the existing GEM entity Microsoft Corp. The nearest GEM plants are Project Rainier in New Carlisle, about 40 km away, and the St Joseph energy center in Indiana, which are other sources. The point is the Census geocoder point, so accuracy is approximate.",
+      "action": "Create the plant with the two unit rows below. Backup Power is yes on both.",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "42",
+            "Capacity Per Engine": "3.0",
+            "Capacity (MW)": "126.0",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Captive Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Backup Power Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Draft FESOP F141-50527-00655, section A.2 item (a): 42 diesel emergency generators EG-1 to EG-42, each 3,000 kWe."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "October",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "researcher_notes": "Forty-two generators at 3.0 MW give 126.0 MW."
+        },
+        {
+          "unit_name": "2",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "6",
+            "Capacity Per Engine": "0.5",
+            "Capacity (MW)": "3.0",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Captive Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Backup Power Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Same draft permit, section A.2 item (b): 6 diesel emergency generators EG-43 to EG-48, each 500 kWe."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "October",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84025541&dDocName=84033686&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "researcher_notes": "Six generators at 0.5 MW give 3.0 MW."
+        }
+      ],
+      "record_id": "us-in:new:microsoft-granger-data-center-power-station"
+    },
+    {
+      "plant_name": "Fluidstack Sullivan Data Center power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Local area (taluk, county)": "Sullivan",
+        "City": "Sullivan",
+        "Other Name(s)": "Fluidstack IND1 data center campus",
+        "Latitude": "39.05545",
+        "Longitude": "-87.47482",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Fluidstack Indiana OpCo LLC [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps/search/?api=1&query=39.05545,-87.47482"
+        ],
+        "Owners Data Source": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ],
+        "links": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=39.05545,-87.47482",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google Maps pin link built from the Census geocoder point 39.05545, -87.47482 for the permit address 3701 W Old State Road 54, Sullivan, Indiana 47882. The verifier does not load map pages; the point is approximate."
+        },
+        {
+          "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Application for a federally enforceable state operating permit from Fluidstack Indiana OpCo LLC, Sullivan. The executive summary names 38 diesel generators and the form GSD-01 equipment table gives each size."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        39
+      ],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": "2026",
+          "period": "October",
+          "sources": [
+            "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "Searched the draft permit and the application for a start year; neither gives one. No permit decision has been made yet.",
+        "Equipment Manufacturer/Model": "The permit gives generator output and engine power but no maker or model for the whole fleet."
+      },
+      "researcher_notes": "Fluidstack Indiana OpCo LLC applied on October 6, 2026 for a state operating permit for a seven-building data center campus at 3701 W Old State Road 54 in Sullivan. The application lists 38 diesel emergency generators: four of 1,000 kW, four of 500 kW and thirty of 1,659 kW. The summed nameplate is 55.77 MW, just above the 50 MW threshold. No permit has been issued yet. No GEM entity named Fluidstack exists, so a new entity is needed. The point is the Census geocoder point, so accuracy is approximate.",
+      "action": "Create the plant with the three unit rows below. Backup Power is yes on all three.",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "4",
+            "Capacity Per Engine": "1.0",
+            "Capacity (MW)": "4.0",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Captive Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Backup Power Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "FESOP application, Indiana form GSD-01 equipment table: four C1000D6ED emergency generators, 1,000 kW each, install Q1 2027, buildings IND-1 and IND-2."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "October",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "researcher_notes": "Four generators at 1.0 MW give 4.0 MW."
+        },
+        {
+          "unit_name": "2",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "4",
+            "Capacity Per Engine": "0.5",
+            "Capacity (MW)": "2.0",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Captive Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Backup Power Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Same application, equipment table: four 500DFEK emergency generators, 500 kW each, install Q1 2027."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "October",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "researcher_notes": "Four generators at 0.5 MW give 2.0 MW."
+        },
+        {
+          "unit_name": "3",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "30",
+            "Capacity Per Engine": "1.659",
+            "Capacity (MW)": "49.77",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Captive Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Backup Power Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Same application, equipment table: thirty C1500D6E emergency generators, 1,659 kW each, install Q1 2028, buildings IND-3 to IND-7."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "October",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84019598&dDocName=84027744&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "researcher_notes": "Thirty generators at 1.659 MW give 49.77 MW."
+        }
+      ],
+      "record_id": "us-in:new:fluidstack-sullivan-data-center-power-station"
+    },
+    {
+      "plant_name": "Blue Power Brazil Data Center power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Local area (taluk, county)": "Clay",
+        "City": "Brazil",
+        "Other Name(s)": "Blue Power LLC; Claybridge Energy",
+        "Latitude": "39.58313",
+        "Longitude": "-87.09782",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Blue Power LLC [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps/search/?api=1&query=39.58313,-87.09782"
+        ],
+        "Owners Data Source": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83869604&dDocName=83873647&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ],
+        "links": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83869604&dDocName=83873647&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83858585&dDocName=83862628&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=39.58313,-87.09782",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google Maps pin link built from the Census geocoder point 39.58313, -87.09782 for the permit address 499 E County Road 1350 N, Brazil, Indiana 47834. The verifier does not load map pages; the point is approximate."
+        },
+        {
+          "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83869604&dDocName=83873647&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Part 70 permit T021-48829-00020 issued September 24, 2025 to Blue Power LLC, Brazil. Section A.1 describes the plant, section A.2 lists the turbines."
+        },
+        {
+          "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83858585&dDocName=83862628&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Technical support document for significant source modification 021-48643-00020, final September 3, 2025, gives the Blue Power LLC source description and says the plant is a new combined cycle plant. The applicant's letter in the same permit file says the power is exclusively for a nearby data center."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        39
+      ],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": "2025",
+          "period": "September",
+          "sources": [
+            "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83869604&dDocName=83873647&Rendition=web&allowInterrupt=1&noSaveAs=1"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "Searched the permit, the permit technical support document and the application; none gives a start year.",
+        "Equipment Manufacturer/Model": "The permit names a Siemens simple cycle spec sheet only in the applicant's own heat rate table, not as the equipment for the combined cycle turbines."
+      },
+      "researcher_notes": "Blue Power LLC, formerly Claybridge Energy LLC, holds a natural gas storage site at 499 E County Road 1350 N in Brazil, Clay County. IDEM issued a Part 70 operating permit on September 24, 2025 that approves a new gas power plant there: seven 57 MW combined cycle turbines with a shared steam turbine, three 5.1 MW pilot turbines and an auxiliary boiler. A letter from the applicant in the permit file says the power is made only for a nearby data center and will not be sold to the grid. GEM has no plant at this site. The 399.0 MW is seven turbines at 57 MW; the steam turbine adds about 150 MW per the applicant's own estimate, which is not in the permit as a rating. No construction start was found. The point is the Census geocoder point, so accuracy is approximate. The existing entity Blue Power Partners is a different company, so Blue Power LLC is needed as a new entity.",
+      "action": "Create the plant with the two unit rows below. Backup Power is not set because this is routine supply for the data center.",
+      "units": [
+        {
+          "unit_name": "NGT",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "combined cycle",
+            "Number Of Engines": "7",
+            "Capacity Per Engine": "57.0",
+            "Capacity (MW)": "399.0",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83869604&dDocName=83873647&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83869604&dDocName=83873647&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83869604&dDocName=83873647&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83869604&dDocName=83873647&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Captive Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83869604&dDocName=83873647&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83869604&dDocName=83873647&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Part 70 permit T021-48829-00020 issued September 24, 2025, section A.2 item (a): seven 57 MW natural gas combined cycle combustion turbines NGT-1 to NGT-7, approved in 2025 for construction. Section A.1 says the plant is a stationary electric power generation facility that will not provide power to the grid."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2025",
+              "period": "September",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83869604&dDocName=83873647&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "researcher_notes": "Seven turbines at 57 MW give 399.0 MW. A maximum of six run at one time. Each turbine has a heat recovery steam generator feeding one common steam turbine, which the application estimates at 150 MW and the permit does not rate."
+        },
+        {
+          "unit_name": "Pilot",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "gas turbine",
+            "Number Of Engines": "3",
+            "Capacity Per Engine": "5.1",
+            "Capacity (MW)": "15.3",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83869604&dDocName=83873647&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83869604&dDocName=83873647&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83869604&dDocName=83873647&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83869604&dDocName=83873647&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Captive Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83869604&dDocName=83873647&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83869604&dDocName=83873647&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Same permit, section A.2 item (c): three 5.1 MW dual fuel natural gas and hydrogen simple cycle pilot plant turbines NGPPT-1 to NGPPT-3, a maximum of two running at one time."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2025",
+              "period": "September",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83869604&dDocName=83873647&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "researcher_notes": "Three turbines at 5.1 MW give 15.3 MW."
+        }
+      ],
+      "record_id": "us-in:new:blue-power-brazil-data-center-power-station"
+    },
+    {
+      "plant_name": "Kingsbury power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Local area (taluk, county)": "La Porte",
+        "City": "Kingsbury",
+        "Other Name(s)": "NiSource Generation Company Kingsbury Generating Station",
+        "Latitude": "41.52754",
+        "Longitude": "-86.70002",
+        "Location accuracy": "approximate",
+        "Owner(s)": "NiSource Generation Company LLC [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps/search/?api=1&query=41.52754,-86.70002"
+        ],
+        "Owners Data Source": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84034143&dDocName=84042291&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ],
+        "links": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84034143&dDocName=84042291&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=41.52754,-86.70002",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google Maps pin link at the Nominatim point for Kingsbury, La Porte County, since the application names only E Hupp Road, Kingsbury. Not loaded by the verifier. The point is approximate."
+        },
+        {
+          "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84034143&dDocName=84042291&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Air permit application dated November 4, 2026 from NiSource Generation Company LLC. The cover letter says the Kingsbury Generating Station at E Hupp Road, Kingsbury, La Porte County is four natural gas combustion turbines, two in combined cycle and two in simple cycle, to generate approximately 1,800 megawatts. Table 3-1 gives heat input of 3,230 MMBtu an hour per combined cycle turbine and 2,469 per simple cycle turbine."
+        }
+      ],
+      "tier": "medium",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": "2026",
+          "period": "November",
+          "sources": [
+            "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84034143&dDocName=84042291&Rendition=web&allowInterrupt=1&noSaveAs=1"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "Searched the application and the cover letter for a start year; neither gives one.",
+        "Capacity (MW)": "The application gives only the plant total of approximately 1,800 MW and heat input per turbine, not the size of the combined cycle block or each simple cycle turbine, so the unit rows are left blank.",
+        "Equipment Manufacturer/Model": "The application says the vendor gave the emissions data but does not name the turbine maker or model in the pages read."
+      },
+      "researcher_notes": "NiSource Generation Company LLC, the generation subsidiary of NiSource, applied on November 4, 2026 to IDEM for a prevention of significant deterioration and Part 70 permit for a new Kingsbury Generating Station at E Hupp Road in Kingsbury, La Porte County. The cover letter says four gas turbines, two in combined cycle and two in simple cycle, will generate approximately 1,800 MW. No active permits or source id exist at the site. GEM has no Kingsbury plant. Nearby GEM plants are NIPSCO Michigan City, Project Maize and the Malden and NIPSCO resource plan stations, none at Kingsbury. The point is an approximate point for the town of Kingsbury because the application gives only a road name. The owner is the generation company, whose parent NiSource exists as a GEM entity. On November 25, 2026 NiSource Generation Company and NIPSCO asked the commission in cause 46504 to approve a contract to supply Microsoft's La Porte data center from generation the company owns or buys. The public petition names no plant. Kingsbury is in the same county, but no document read says it is the supply for that contract.",
+      "action": "Create the plant with the two unit rows below, capacity blank, and split the 1,800 MW total once a document gives it.",
+      "units": [
+        {
+          "unit_name": "CC",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "combined cycle",
+            "Number Of Engines": "2"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84034143&dDocName=84042291&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84034143&dDocName=84042291&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84034143&dDocName=84042291&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84034143&dDocName=84042291&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84034143&dDocName=84042291&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Application cover letter and Table 3-1: two combined cycle and two simple cycle natural gas combustion turbines."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "November",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84034143&dDocName=84042291&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "not_found": {
+            "Capacity (MW)": "The application gives approximately 1,800 MW for the whole plant only."
+          },
+          "researcher_notes": "The two combined cycle turbines with a steam turbine and duct burners."
+        },
+        {
+          "unit_name": "SC",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "gas turbine",
+            "Number Of Engines": "2"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84034143&dDocName=84042291&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Status Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84034143&dDocName=84042291&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Capacity Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84034143&dDocName=84042291&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84034143&dDocName=84042291&Rendition=web&allowInterrupt=1&noSaveAs=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84034143&dDocName=84042291&Rendition=web&allowInterrupt=1&noSaveAs=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Application cover letter and Table 3-1: two combined cycle and two simple cycle natural gas combustion turbines."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "November",
+              "sources": [
+                "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84034143&dDocName=84042291&Rendition=web&allowInterrupt=1&noSaveAs=1"
+              ]
+            }
+          ],
+          "not_found": {
+            "Capacity (MW)": "The application gives approximately 1,800 MW for the whole plant only."
+          },
+          "researcher_notes": "The two simple cycle turbines, assumed to run 45 percent of the year per Table 3-1."
+        }
+      ],
+      "record_id": "us-in:new:kingsbury-power-station"
+    },
+    {
+      "plant_name": "Hoosier Energy 2026 IRP power station 5",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Latitude": "39.9187690",
+        "Longitude": "-84.9564070",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Hoosier Energy Rural Electric Cooperative Inc [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf"
+        ],
+        "Owners Data Source": [
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The Hoosier Energy 2026 plan, Table 22, names no site for this resource. The point is the state-level point already used on the other Hoosier Energy placeholder plants."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        34,
+        37
+      ],
+      "irp": true,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "October",
+          "sources": [
+            "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf"
+          ]
+        }
+      ],
+      "not_found": {
+        "Local area (taluk, county)": "Read the whole plan and searched it for a site, a county or a city for this resource. The plan names none, so the resource is a planning placeholder with no site.",
+        "City": "Read the whole plan and searched it for a site, a county or a city for this resource. The plan names none."
+      },
+      "researcher_notes": "Unit 1 is the 2039 gas combustion turbine block of 50 MW in Table 22 of the 2026 plan. The plan models new gas as generic 50 MW blocks and names no site. This resource is not in the 2023 plan that the four existing placeholders came from, so it needs a new plant. If the reviewer renames the four existing placeholders to the 2026 plan, this plant and station 6 complete the six rows of Table 22.",
+      "action": "Create the plant with the one unit row below. Use the same state-level point and the same IRP naming as the other placeholders for this utility, and tick the IRP box on the unit.",
+      "units": [
+        {
+          "unit_name": "1 IRP",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "50.0",
+            "Start year": "2039"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf"
+            ],
+            "Status Data Source": [
+              "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf"
+            ],
+            "Start Year Data Source": [
+              "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Table 22 on page 96 of the 2026 plan, Preferred Plan, lists the resource additions by year. The 2039 row reads New Gas CT (50 MW). The same table is repeated on page 97. The plan is Part 2 of the Hoosier Energy filing in cause 46489 of October 30, 2026."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2026",
+              "period": "October",
+              "sources": [
+                "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf"
+              ]
+            }
+          ],
+          "researcher_notes": "Table 22 on page 96 of the 2026 plan, Preferred Plan, lists the resource additions by year. The 2039 row reads New Gas CT (50 MW). The same table is repeated on page 97. The plan is Part 2 of the Hoosier Energy filing in cause 46489 of October 30, 2026."
+        }
+      ],
+      "record_id": "us-in:new:hoosier-energy-2026-irp-power-station-5"
+    },
+    {
+      "plant_name": "Hoosier Energy 2026 IRP power station 6",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Latitude": "39.9187690",
+        "Longitude": "-84.9564070",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Hoosier Energy Rural Electric Cooperative Inc [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf"
+        ],
+        "Owners Data Source": [
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The Hoosier Energy 2026 plan, Table 22, names no site for this resource. The point is the state-level point already used on the other Hoosier Energy placeholder plants."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        34,
+        37
+      ],
+      "irp": true,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "October",
+          "sources": [
+            "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf"
+          ]
+        }
+      ],
+      "not_found": {
+        "Local area (taluk, county)": "Read the whole plan and searched it for a site, a county or a city for this resource. The plan names none, so the resource is a planning placeholder with no site.",
+        "City": "Read the whole plan and searched it for a site, a county or a city for this resource. The plan names none."
+      },
+      "researcher_notes": "Unit 1 is the 2044 gas combustion turbine block of 400 MW in Table 22 of the 2026 plan. The plan names no site. The plan says the Holland combined cycle in Illinois may retire under the Illinois Climate and Equitable Jobs Act and these turbines prepare for that retirement. This resource is not in the 2023 plan.",
+      "action": "Create the plant with the one unit row below. Use the same state-level point and the same IRP naming as the other placeholders for this utility, and tick the IRP box on the unit.",
+      "units": [
+        {
+          "unit_name": "1 IRP",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "400.0",
+            "Start year": "2044"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf"
+            ],
+            "Status Data Source": [
+              "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf"
+            ],
+            "Start Year Data Source": [
+              "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Table 22 on page 96 of the 2026 plan, Preferred Plan, lists the resource additions by year. The 2044 row reads New Gas CT (400 MW). The same table is repeated on page 97."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2026",
+              "period": "October",
+              "sources": [
+                "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf"
+              ]
+            }
+          ],
+          "researcher_notes": "Table 22 on page 96 of the 2026 plan, Preferred Plan, lists the resource additions by year. The 2044 row reads New Gas CT (400 MW). The same table is repeated on page 97."
+        }
+      ],
+      "record_id": "us-in:new:hoosier-energy-2026-irp-power-station-6"
+    },
+    {
+      "plant_name": "AES Indiana 2025 IRP power station 7",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Latitude": "39.9187690",
+        "Longitude": "-84.9564070",
+        "Location accuracy": "approximate",
+        "Owner(s)": "AES Indiana Co [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.in.gov/dA/db47838a54/IPL-2025-IRP-Vol-II.pdf?language_id=1"
+        ],
+        "Owners Data Source": [
+          "https://www.in.gov/dA/db47838a54/IPL-2025-IRP-Vol-II.pdf?language_id=1"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.in.gov/dA/db47838a54/IPL-2025-IRP-Vol-II.pdf?language_id=1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The AES Indiana 2025 plan names no site for this second combined cycle. The point is the state-level point already used on the six AES Indiana placeholder plants."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        34,
+        37
+      ],
+      "irp": true,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2025",
+          "period": "October",
+          "sources": [
+            "https://www.in.gov/dA/db47838a54/IPL-2025-IRP-Vol-II.pdf?language_id=1"
+          ]
+        }
+      ],
+      "not_found": {
+        "Local area (taluk, county)": "Read the whole plan and searched it for a site, a county or a city for this resource. The plan names none, so the resource is a planning placeholder with no site.",
+        "City": "Read the whole plan and searched it for a site, a county or a city for this resource. The plan names none."
+      },
+      "researcher_notes": "Unit 1 is the second 700 MW combined cycle in the Reference Case. AES Indiana picked two preferred portfolios, the No Data Center Load case and the Mid Data Center Load case. Both carry a combined cycle of 700 MW between 2041 and 2045 as the Harding Street steam units retire. The Mid case also carries the 700 MW combined cycle in 2032, which is placeholder 1. The later resource is not one of the six existing placeholders. Start year 2045 is the year by which the plan tables show it in service. The plan text ties it to the 2041 Harding Street retirement, so the year may be earlier.",
+      "action": "Create the plant with the one unit row below. Use the same state-level point and the same IRP naming as the other placeholders for this utility, and tick the IRP box on the unit.",
+      "units": [
+        {
+          "unit_name": "1 IRP",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Turbine/Engine Technology": "combined cycle",
+            "Capacity (MW)": "700.0",
+            "Start year": "2045"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.in.gov/dA/db47838a54/IPL-2025-IRP-Vol-II.pdf?language_id=1"
+            ],
+            "Status Data Source": [
+              "https://www.in.gov/dA/db47838a54/IPL-2025-IRP-Vol-II.pdf?language_id=1"
+            ],
+            "Capacity Data Source": [
+              "https://www.in.gov/dA/db47838a54/IPL-2025-IRP-Vol-II.pdf?language_id=1"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.in.gov/dA/db47838a54/IPL-2025-IRP-Vol-II.pdf?language_id=1"
+            ],
+            "Start Year Data Source": [
+              "https://www.in.gov/dA/db47838a54/IPL-2025-IRP-Vol-II.pdf?language_id=1"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.in.gov/dA/db47838a54/IPL-2025-IRP-Vol-II.pdf?language_id=1",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Volume II of the 2025 plan, attachment pages 261 and 262 of 440, reference case resource additions, lists Gas CCGT for the Mid Data Center load case at 700 MW in 2040 and 1,400 MW by 2045, with the note that one 700 MW resource is added to replace Harding Street steam units 5 to 7 in 2041. Volume I section 9.3 on page 174 says that by 2045 a new combined cycle comes online in all load profiles."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2025",
+              "period": "October",
+              "sources": [
+                "https://www.in.gov/dA/db47838a54/IPL-2025-IRP-Vol-II.pdf?language_id=1"
+              ]
+            }
+          ],
+          "researcher_notes": "Volume II of the 2025 plan, attachment pages 261 and 262 of 440, reference case resource additions, lists Gas CCGT for the Mid Data Center load case at 700 MW in 2040 and 1,400 MW by 2045, with the note that one 700 MW resource is added to replace Harding Street steam units 5 to 7 in 2041. Volume I section 9.3 on page 174 says that by 2045 a new combined cycle comes online in all load profiles."
+        }
+      ],
+      "record_id": "us-in:new:aes-indiana-2025-irp-power-station-7"
+    },
+    {
+      "plant_name": "CenterPoint Energy Indiana South 2025 IRP power station 1",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Latitude": "39.9187690",
+        "Longitude": "-84.9564070",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Southern Indiana Gas and Electric Co [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf"
+        ],
+        "Owners Data Source": [
+          "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The CenterPoint Energy Indiana South 2025 plan names no site for the 2032 combined cycle. The point is the state-level point used on other plan placeholders."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        34,
+        37
+      ],
+      "irp": true,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2025",
+          "period": "December",
+          "sources": [
+            "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf"
+          ]
+        }
+      ],
+      "not_found": {
+        "Local area (taluk, county)": "Read the whole plan and searched it for a site, a county or a city for this resource. The plan names none, so the resource is a planning placeholder with no site.",
+        "City": "Read the whole plan and searched it for a site, a county or a city for this resource. The plan names none."
+      },
+      "researcher_notes": "Unit 1 is the 2032 large combined cycle of the Alternate Preferred Portfolio. The plan builds it only if a large load customer signs, and says no contract has been signed. It is one of two preferred portfolios the plan names, so it is added the way the AES Indiana Mid Data Center resources were. The other preferred portfolio, the Delayed Reference Case, adds no new combined cycle beyond the A. B. Brown conversion.",
+      "action": "Create the plant with the one unit row below. Use the same state-level point and the same IRP naming as the other placeholders for this utility, and tick the IRP box on the unit.",
+      "units": [
+        {
+          "unit_name": "1 IRP",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Turbine/Engine Technology": "combined cycle",
+            "Capacity (MW)": "1361.0",
+            "Start year": "2032"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf"
+            ],
+            "Status Data Source": [
+              "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf"
+            ],
+            "Start Year Data Source": [
+              "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Section 6.3 on pages 185 and 186 of the 2025 plan, volume 1, describes the Alternate Preferred Portfolio with a large natural gas combined cycle in 2032. Figure 6-1 on page 180, portfolio 1 Optimization Run, row 2032, reads +1 2x1 J Class Fired CCGT (1361 MW)."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2025",
+              "period": "December",
+              "sources": [
+                "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf"
+              ]
+            }
+          ],
+          "researcher_notes": "Section 6.3 on pages 185 and 186 of the 2025 plan, volume 1, describes the Alternate Preferred Portfolio with a large natural gas combined cycle in 2032. Figure 6-1 on page 180, portfolio 1 Optimization Run, row 2032, reads +1 2x1 J Class Fired CCGT (1361 MW)."
+        }
+      ],
+      "record_id": "us-in:new:centerpoint-energy-indiana-south-2025-irp-power-station-1"
+    },
+    {
+      "plant_name": "CenterPoint Energy Indiana South 2025 IRP power station 2",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Latitude": "39.9187690",
+        "Longitude": "-84.9564070",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Southern Indiana Gas and Electric Co [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf"
+        ],
+        "Owners Data Source": [
+          "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The CenterPoint Energy Indiana South 2025 plan names no site for the 2035 simple cycle unit. The point is the state-level point used on other plan placeholders."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        34,
+        37
+      ],
+      "irp": true,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2025",
+          "period": "December",
+          "sources": [
+            "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf"
+          ]
+        }
+      ],
+      "not_found": {
+        "Local area (taluk, county)": "Read the whole plan and searched it for a site, a county or a city for this resource. The plan names none, so the resource is a planning placeholder with no site.",
+        "City": "Read the whole plan and searched it for a site, a county or a city for this resource. The plan names none."
+      },
+      "researcher_notes": "Unit 1 is the 2035 simple cycle gas turbine of the Alternate Preferred Portfolio, 385 MW. The plan builds it only if a large load customer signs. No contract has been signed.",
+      "action": "Create the plant with the one unit row below. Use the same state-level point and the same IRP naming as the other placeholders for this utility, and tick the IRP box on the unit.",
+      "units": [
+        {
+          "unit_name": "1 IRP",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "385.0",
+            "Start year": "2035"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf"
+            ],
+            "Status Data Source": [
+              "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf"
+            ],
+            "Start Year Data Source": [
+              "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Section 6.3 on page 185 of the 2025 plan, volume 1, says a smaller simple cycle gas unit is added in 2035. Figure 6-1 on page 180, portfolio 1 Optimization Run, row 2035, reads +1 J Class SCGT (385 MW)."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2025",
+              "period": "December",
+              "sources": [
+                "https://www.in.gov/iurc/files/CEIS_2025_IRP_Volume_1_of_2.pdf"
+              ]
+            }
+          ],
+          "researcher_notes": "Section 6.3 on page 185 of the 2025 plan, volume 1, says a smaller simple cycle gas unit is added in 2035. Figure 6-1 on page 180, portfolio 1 Optimization Run, row 2035, reads +1 J Class SCGT (385 MW)."
+        }
+      ],
+      "record_id": "us-in:new:centerpoint-energy-indiana-south-2025-irp-power-station-2"
+    },
+    {
+      "plant_name": "Raeden Pittsboro Data Center power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Local area (taluk, county)": "Hendricks",
+        "City": "Pittsboro",
+        "Other Name(s)": "Raeden Acquisitions Pittsboro power plant",
+        "Latitude": "39.880",
+        "Longitude": "-86.440",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Raeden Acquisitions LLC [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.townofpittsboro.org/DocumentCenter/View/1217/2026-BZA-02_Power-Plant_Packet---Revised"
+        ],
+        "Owners Data Source": [
+          "https://www.townofpittsboro.org/DocumentCenter/View/1217/2026-BZA-02_Power-Plant_Packet---Revised"
+        ],
+        "links": [
+          "https://www.townofpittsboro.org/DocumentCenter/View/1217/2026-BZA-02_Power-Plant_Packet---Revised"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.townofpittsboro.org/DocumentCenter/View/1217/2026-BZA-02_Power-Plant_Packet---Revised",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Town of Pittsboro Board of Zoning Appeals staff report 2026-BZA-02, revised. Page 1 summary: applicant Raeden Acquisitions, LLC asks for a special exception for an on-site natural gas-fired power plant on about 264 acres. Page 2: the site will have 36 natural gas-fired reciprocating internal combustion engines in three halls, power delivered behind the meter to the data center."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        39
+      ],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": "2026",
+          "period": "November",
+          "sources": [
+            "https://www.townofpittsboro.org/DocumentCenter/View/1217/2026-BZA-02_Power-Plant_Packet---Revised"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "Searched the Pittsboro staff report, the Fox59 report and the trade press account of the November 12, 2026 hearing; none gives a start year.",
+        "Capacity Per Engine": "The staff report gives a plant range of 200 to 300 MW and 36 engines but no rating per engine, and says make and model are not chosen.",
+        "Turbine/Engine Equipment Make": "The staff report says final engineering and equipment availability will decide the brand."
+      },
+      "researcher_notes": "The Pittsboro Board of Zoning Appeals staff report (revised, amended November 9, 2026) describes an on-site natural gas power plant of 200 to 300 MW for a data center campus north of Interstate 74. Page 2 says the site will have 36 gas-fired reciprocating engines in three halls of 12, with more engines than the output needs so some can be serviced. Power goes behind the meter to the data center. The staff conditions cap the plant at 300 MW, so the high end is entered. A trade press report says the board voted 3 to 2 to approve the special exception on November 12, 2026. The air permit from the Indiana Department of Environmental Management and the site plan review are still to come, so the status is pre-construction because the land is under contract and the zoning is approved. The point is approximate: the report places the site between County Road 425 East and 500 East and between roughly County Road 850 North and 951 North. The Raeden campus was first zoned for Vantage in March 2025. It is not the RadiusDC Plainfield data center, which is a diesel backup fleet at 9323 AllPoints Parkway in Plainfield, about 17 km away.",
+      "action": "Create the plant with the unit row below.",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "36",
+            "Capacity (MW)": "300.0",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "no"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.townofpittsboro.org/DocumentCenter/View/1217/2026-BZA-02_Power-Plant_Packet---Revised"
+            ],
+            "Status Data Source": [
+              "https://www.townofpittsboro.org/DocumentCenter/View/1217/2026-BZA-02_Power-Plant_Packet---Revised"
+            ],
+            "Capacity Data Source": [
+              "https://www.townofpittsboro.org/DocumentCenter/View/1217/2026-BZA-02_Power-Plant_Packet---Revised"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.townofpittsboro.org/DocumentCenter/View/1217/2026-BZA-02_Power-Plant_Packet---Revised"
+            ],
+            "Captive Data Source": [
+              "https://www.townofpittsboro.org/DocumentCenter/View/1217/2026-BZA-02_Power-Plant_Packet---Revised"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.townofpittsboro.org/DocumentCenter/View/1217/2026-BZA-02_Power-Plant_Packet---Revised",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Town of Pittsboro Board of Zoning Appeals staff report 2026-BZA-02, revised. Page 1 summary: applicant Raeden Acquisitions, LLC asks for a special exception for an on-site natural gas-fired power plant on about 264 acres. Page 2: the site will have 36 natural gas-fired reciprocating internal combustion engines in three halls, power delivered behind the meter to the data center."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "November",
+              "sources": [
+                "https://www.townofpittsboro.org/DocumentCenter/View/1217/2026-BZA-02_Power-Plant_Packet---Revised"
+              ]
+            }
+          ],
+          "researcher_notes": "Staff report page 1 and page 2: a plant of 200 to 300 MW with 36 natural gas-fired reciprocating engines, power delivered behind the meter to the data center. The staff condition caps output at 300 MW. The 36 engines include spares."
+        }
+      ],
+      "record_id": "us-in:new:raeden-pittsboro-data-center-power-station"
+    },
+    {
+      "plant_name": "RWE St. Joseph County power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Local area (taluk, county)": "St. Joseph",
+        "Other Name(s)": "PJM C01-1707",
+        "Latitude": "41.62",
+        "Longitude": "-86.29",
+        "Location accuracy": "approximate",
+        "Owner(s)": "RWE Clean Energy Land LLC [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1707"
+        ],
+        "Owners Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1707"
+        ],
+        "links": [
+          "https://www.interconnection.fyi/project/pjm-c01-1707"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-1707",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi page for PJM queue request C01-1707: gas project, 250 MW, developer RWE Clean Energy Land, LLC, St. Joseph County, Indiana, status active."
+        }
+      ],
+      "tier": "low",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "April",
+          "sources": [
+            "https://www.interconnection.fyi/project/pjm-c01-1707"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "The queue lists a requested in-service date of December 1, 2030 only; searched RWE news, the commission cases and county records and found nothing on this request.",
+        "Turbine/Engine Technology": "Searched the PJM queue entry, RWE's U.S. news, the commission cases and the air permit record; none names a design, turbine or engine.",
+        "City": "No document names a town; the request names only the point of interconnection."
+      },
+      "researcher_notes": "PJM cycle request C01-1707, submitted April 24, 2026 by RWE Clean Energy Land, LLC: natural gas, 250 MW of output and 187.5 MW of capacity, at the AEP Sorenson to Dumont 345 kV line in St. Joseph County, requested in service December 1, 2030. It is not the existing St. Joseph Energy Center (780 MW, a different owner) and not Project Rainier, which is a data center engine fleet. The fuel field says natural gas in the PJM file, but RWE's other published Indiana work is solar, so the fuel may be a filing error. No RWE statement was found. The point is the county center and is approximate. Low confidence: a single third-party copy of the PJM cycle list. The request is kept as an add on PJM's own fuel field, because one queue entry is enough to add a project. It is marked low because the only readable copy is a third-party page and RWE has published nothing on a gas plant in Indiana.",
+      "action": "Create the plant with the unit row below, status announced. The reviewer should drop it if RWE says the request is not for gas.",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Capacity (MW)": "250.0",
+            "Turbine/Engine Technology": "unknown"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-1707"
+            ],
+            "Status Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-1707"
+            ],
+            "Capacity Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-1707"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-1707"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.interconnection.fyi/project/pjm-c01-1707",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "interconnection.fyi page for PJM queue request C01-1707: gas project, 250 MW, developer RWE Clean Energy Land, LLC, St. Joseph County, Indiana, status active."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2026",
+              "period": "April",
+              "sources": [
+                "https://www.interconnection.fyi/project/pjm-c01-1707"
+              ]
+            }
+          ],
+          "researcher_notes": "interconnection.fyi page for C01-1707: gas project, 250 MW. PJM lists 187.5 MW as capacity and 250 MW as maximum output; the output is entered.",
+          "not_found": {
+            "Turbine/Engine Technology": "Searched the PJM queue entry, RWE's U.S. news, the commission cases and the air permit record; none names a design, turbine or engine."
+          }
+        }
+      ],
+      "record_id": "us-in:new:rwe-st-joseph-county-power-station"
+    },
+    {
+      "plant_name": "Solar Prairie Energy Campus power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Local area (taluk, county)": "Sullivan",
+        "City": "Carlisle",
+        "Other Name(s)": "Solar Prairie",
+        "Latitude": "38.954231",
+        "Longitude": "-87.475349",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Copia Power Devco [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://sullivanenergydata.com/solar-farms/solar-prairie/"
+        ],
+        "Owners Data Source": [
+          "https://www.copiapower.com/solar-next-gen-projects"
+        ],
+        "links": [
+          "https://sullivanenergydata.com/solar-farms/solar-prairie/",
+          "https://www.copiapower.com/solar-next-gen-projects"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://sullivanenergydata.com/solar-farms/solar-prairie/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Sullivan County Indiana Energy and Data Center project page for Solar Prairie, last verified 2026-12-03. Quick Facts: the company boards of December 2, 2026 show about 500 MW of natural gas generation; Copia's map sheets print the location 38.954231, -87.475349."
+        },
+        {
+          "url": "https://www.copiapower.com/solar-next-gen-projects",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Copia Power project page. The Solar Prairie entry reads: Location Sullivan, IN; Thermal Capacity 500MW; Commercial Operations 2030."
+        }
+      ],
+      "tier": "medium",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "December",
+          "sources": [
+            "https://sullivanenergydata.com/solar-farms/solar-prairie/"
+          ]
+        }
+      ],
+      "not_found": {
+        "Turbine/Engine Technology": "Searched the Copia Power page, the December 2, 2026 public meeting summary and the commission and air permit records; only a gas turbine plant fed by pipeline is mentioned, with no model or cycle type."
+      },
+      "researcher_notes": "Copia Power proposes the Solar Prairie Energy Campus near Carlisle in Sullivan County. The Sullivan County project tracker records the public meeting boards of December 2, 2026, which show about 500 MW of natural gas generation as one part of the campus. Copia's own project page lists Solar Prairie at Sullivan, IN with 500 MW of thermal capacity and commercial operations in 2030. Only the gas plant is entered. The point is the pin printed on Copia's map sheets and is approximate. No Indiana Utility Regulatory Commission filing or air permit application exists yet. The tracker also says Copia is being acquired by EQT Infrastructure. MISO request J4005, a 500 MW gas combined cycle on the Petersburg to Sullivan 345 kV line in Sullivan County, is the same size, but no document ties the two, so both are added and the duplicate answer says so.",
+      "action": "Create the plant with the unit row below, status announced.",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Capacity (MW)": "500.0",
+            "Turbine/Engine Technology": "gas turbine",
+            "Start year": "2030"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://sullivanenergydata.com/solar-farms/solar-prairie/"
+            ],
+            "Status Data Source": [
+              "https://sullivanenergydata.com/solar-farms/solar-prairie/"
+            ],
+            "Capacity Data Source": [
+              "https://sullivanenergydata.com/solar-farms/solar-prairie/",
+              "https://www.copiapower.com/solar-next-gen-projects"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://sullivanenergydata.com/solar-farms/solar-prairie/"
+            ],
+            "Start Year Data Source": [
+              "https://www.copiapower.com/solar-next-gen-projects"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://sullivanenergydata.com/solar-farms/solar-prairie/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Sullivan County Indiana Energy and Data Center project page for Solar Prairie, last verified 2026-12-03. Quick Facts: the company boards of December 2, 2026 show about 500 MW of natural gas generation; Copia's map sheets print the location 38.954231, -87.475349."
+            },
+            {
+              "url": "https://www.copiapower.com/solar-next-gen-projects",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Copia Power project page. The Solar Prairie entry reads: Location Sullivan, IN; Thermal Capacity 500MW; Commercial Operations 2030."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2026",
+              "period": "December",
+              "sources": [
+                "https://sullivanenergydata.com/solar-farms/solar-prairie/"
+              ]
+            }
+          ],
+          "researcher_notes": "Tracker page Quick Facts: about 500 MW natural gas generation, a gas turbine plant supplied by pipeline. Copia's page: Solar Prairie, Sullivan IN, Thermal Capacity 500MW, Commercial Operations 2030."
+        }
+      ],
+      "record_id": "us-in:new:solar-prairie-energy-campus-power-station"
+    },
+    {
+      "plant_name": "Portside Energy power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Local area (taluk, county)": "Porter",
+        "City": "Portage",
+        "Latitude": "41.6317",
+        "Longitude": "-87.1728",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Primary Energy Recycling Holdings [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps?q=41.6317,-87.1728"
+        ],
+        "Owners Data Source": [
+          "https://www.gridinfo.com/plant/portside-energy/55096"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.gridinfo.com/plant/portside-energy/55096",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "GridInfo page for Portside Energy, EIA plant 55096, 61 MW."
+        },
+        {
+          "url": "https://www.google.com/maps?q=41.6317,-87.1728",
+          "ok": true,
+          "contains_value": true,
+          "name_found": false,
+          "note": "Google Maps pin at 41.6317, -87.1728, the EIA-860M plant point for Portside Energy, on the U.S. Steel Midwest mill grounds in Portage. Not loaded by the verifier; the point is cited as the approximate location."
+        }
+      ],
+      "tier": "medium",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "operating",
+          "year": "1997",
+          "period": "September",
+          "sources": [
+            "https://cleanview.co/power-projects/operating/natural-gas-power-plants/indiana/55096/portside-energy"
+          ]
+        }
+      ],
+      "not_found": {
+        "Equipment Manufacturer/Model": "Searched the Canary Media report, the Cleanview and GridInfo pages and the Primary Energy site; none names the turbine maker."
+      },
+      "researcher_notes": "Portside Energy is a gas-fired combined heat and power plant run by Primary Energy for U.S. Steel's Midwest mill in Portage. The EIA-860M workbook for October 2026, sheet Operating, rows 11335 and 11336, lists a 42 MW natural gas combustion turbine and a 19 MW steam turbine, both in service September 1997, 61 MW in all. A Canary Media report says the combustion turbine can make up to 44 MW and the steam generator up to 19 MW. The EIA figures are entered. The turbine and the steam turbine are one combined cycle block, so they are one unit. The EIA owner is Primary Energy Recycling Holdings, LLC. The mill is the only customer, so the plant is captive and serves the iron and steel industry.",
+      "action": "Create the plant with the unit row below, status operating.",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Capacity (MW)": "61.0",
+            "Turbine/Engine Technology": "combined cycle",
+            "Start year": "1997",
+            "CHP": "yes",
+            "Captive industry use": "both",
+            "Captive industry type": "iron & steel",
+            "Captive non-industry use": "none"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.gridinfo.com/plant/portside-energy/55096"
+            ],
+            "Status Data Source": [
+              "https://cleanview.co/power-projects/operating/natural-gas-power-plants/indiana/55096/portside-energy"
+            ],
+            "Capacity Data Source": [
+              "https://www.gridinfo.com/plant/portside-energy/55096"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.canarymedia.com/articles/enn/combined-heat-and-power-is-a-boon-for-midwest-steel-mills"
+            ],
+            "Start Year Data Source": [
+              "https://cleanview.co/power-projects/operating/natural-gas-power-plants/indiana/55096/portside-energy"
+            ],
+            "CHP Data Source": [
+              "https://www.canarymedia.com/articles/enn/combined-heat-and-power-is-a-boon-for-midwest-steel-mills"
+            ],
+            "Captive Data Source": [
+              "https://www.canarymedia.com/articles/enn/combined-heat-and-power-is-a-boon-for-midwest-steel-mills"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.gridinfo.com/plant/portside-energy/55096",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "GridInfo page for Portside Energy, EIA plant 55096, 61 MW."
+            },
+            {
+              "url": "https://cleanview.co/power-projects/operating/natural-gas-power-plants/indiana/55096/portside-energy",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Cleanview page for Portside Energy: date of commercial operation September 1997."
+            },
+            {
+              "url": "https://www.canarymedia.com/articles/enn/combined-heat-and-power-is-a-boon-for-midwest-steel-mills",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Canary Media article on combined heat and power at Midwest steel mills. It describes Portside Energy's plant at the U.S. Steel Midwest mill in Portage, with gas-fired boilers, a combustion turbine of up to 44 MW and a steam generator of up to 19 MW, run on contract for U.S. Steel."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "1997",
+              "period": "September",
+              "sources": [
+                "https://cleanview.co/power-projects/operating/natural-gas-power-plants/indiana/55096/portside-energy"
+              ]
+            }
+          ],
+          "researcher_notes": "GridInfo page: 61 MW. Cleanview page: commercial operation September 1997. Canary Media: gas boilers, a combustion turbine and a steam generator supplying electricity, steam and hot water to U.S. Steel. EIA-860M October 2026, sheet Operating, rows 11335 and 11336, gives 42 MW plus 19 MW."
+        }
+      ],
+      "record_id": "us-in:new:portside-energy-power-station"
+    },
+    {
+      "plant_name": "Cortex Sycamore DeKalb County power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Local area (taluk, county)": "DeKalb",
+        "Other Name(s)": "PJM C01-1952",
+        "Latitude": "41.43",
+        "Longitude": "-84.87",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Cortex Sycamore LLC [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1952"
+        ],
+        "Owners Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-1952"
+        ],
+        "links": [
+          "https://www.interconnection.fyi/project/pjm-c01-1952"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-1952",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi page for PJM queue request C01-1952: gas project, 976.1 MW, developer Cortex Sycamore, LLC, DeKalb County, Indiana, status active. A third-party copy of the PJM cycle list, so the value is yellow."
+        }
+      ],
+      "tier": "low",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "April",
+          "sources": [
+            "https://www.interconnection.fyi/project/pjm-c01-1952"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "The queue lists a requested in-service date of May 31, 2031 only; searched the Indiana Utility Regulatory Commission and Indiana Department of Environmental Management records and news for Cortex Sycamore and found no filing.",
+        "Turbine/Engine Technology": "Searched the PJM queue entry, news for Cortex Sycamore, the Indiana Utility Regulatory Commission cases, the air permit record and the Sullivan County project tracker; none names a design, turbine or engine.",
+        "City": "No document names a town; the request names only the point of interconnection."
+      },
+      "researcher_notes": "Cortex Sycamore, LLC filed PJM cycle request C01-1952 on April 24, 2026 for a natural gas plant in DeKalb County at the South Butler point, 976.1 MW of output and 931.1 MW of capacity, requested in service May 31, 2031. The same company filed a request of the same size in Marshall County, C01-2020, which is its own plant here, and two more in Allen and St. Joseph counties that were withdrawn on September 28, 2026. The same company filed matching requests in Ohio and Pennsylvania, where each county is one plant, and this batch follows that. The point is placed near the South Butler substation and is approximate. PJM's cycle list was read from the file PJM posts; the cited interconnection.fyi page is a third-party copy, so the record is marked low. No news, permit or commission filing was found. The Sullivan County project tracker says the company is a Delaware company with a Chicago principal office.",
+      "action": "Create the plant with the unit row below, status announced.",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Capacity (MW)": "976.1",
+            "Turbine/Engine Technology": "unknown"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-1952"
+            ],
+            "Status Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-1952"
+            ],
+            "Capacity Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-1952"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-1952"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.interconnection.fyi/project/pjm-c01-1952",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "interconnection.fyi page for PJM queue request C01-1952: gas project, 976.1 MW, developer Cortex Sycamore, LLC, DeKalb County, Indiana, status active. A third-party copy of the PJM cycle list, so the value is yellow."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2026",
+              "period": "April",
+              "sources": [
+                "https://www.interconnection.fyi/project/pjm-c01-1952"
+              ]
+            }
+          ],
+          "researcher_notes": "The interconnection.fyi page for C01-1952 gives a gas project of 976.1 MW. PJM lists 931.1 MW as the capacity resource and 976.1 MW as the maximum output; the output is entered.",
+          "not_found": {
+            "Turbine/Engine Technology": "Searched the PJM queue entry, news for Cortex Sycamore, the Indiana Utility Regulatory Commission cases, the air permit record and the Sullivan County project tracker; none names a design, turbine or engine."
+          }
+        }
+      ],
+      "record_id": "us-in:new:cortex-sycamore-dekalb-county-power-station"
+    },
+    {
+      "plant_name": "Cortex Sycamore Marshall County power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Local area (taluk, county)": "Marshall",
+        "Other Name(s)": "PJM C01-2020",
+        "Latitude": "41.33",
+        "Longitude": "-86.17",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Cortex Sycamore LLC [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-2020"
+        ],
+        "Owners Data Source": [
+          "https://www.interconnection.fyi/project/pjm-c01-2020"
+        ],
+        "links": [
+          "https://www.interconnection.fyi/project/pjm-c01-2020"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-2020",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi page for PJM queue request C01-2020: gas project, 976.1 MW, developer Cortex Sycamore, LLC, Marshall County, Indiana, status active."
+        }
+      ],
+      "tier": "low",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "April",
+          "sources": [
+            "https://www.interconnection.fyi/project/pjm-c01-2020"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "The queue lists a requested in-service date of May 31, 2031 only; searched the Indiana Utility Regulatory Commission and Indiana Department of Environmental Management records and news for Cortex Sycamore and found no filing.",
+        "Turbine/Engine Technology": "Searched the PJM queue entry, news for Cortex Sycamore, the Indiana Utility Regulatory Commission cases, the air permit record and the Sullivan County project tracker; none names a design, turbine or engine.",
+        "City": "No document names a town; the request names only the point of interconnection."
+      },
+      "researcher_notes": "Cortex Sycamore, LLC filed PJM cycle request C01-2020 on April 26, 2026 for a natural gas plant in Marshall County on the Dumont to Greentown 765 kV line, 976.1 MW of output and 931.1 MW of capacity, requested in service May 31, 2031. Its sister request C01-1952 in DeKalb County is its own plant here, as in the Ohio and Pennsylvania batches, where each county is one plant. The point is placed where the 765 kV line crosses eastern Marshall County and is approximate; the request names no town. This is not the Chesco Marshall County Plant already in GEM, which is a 700 MW peaker of another developer. The cited interconnection.fyi page is a third-party copy of PJM's cycle list, so the record is marked low. No news, permit or commission filing was found.",
+      "action": "Create the plant with the unit row below, status announced.",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Capacity (MW)": "976.1",
+            "Turbine/Engine Technology": "unknown"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-2020"
+            ],
+            "Status Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-2020"
+            ],
+            "Capacity Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-2020"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.interconnection.fyi/project/pjm-c01-2020"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.interconnection.fyi/project/pjm-c01-2020",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "interconnection.fyi page for PJM queue request C01-2020: gas project, 976.1 MW, developer Cortex Sycamore, LLC, Marshall County, Indiana, status active."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2026",
+              "period": "April",
+              "sources": [
+                "https://www.interconnection.fyi/project/pjm-c01-2020"
+              ]
+            }
+          ],
+          "researcher_notes": "The interconnection.fyi page for C01-2020 gives a gas project of 976.1 MW. PJM lists 931.1 MW as the capacity resource and 976.1 MW as the maximum output; the output is entered.",
+          "not_found": {
+            "Turbine/Engine Technology": "Searched the PJM queue entry, news for Cortex Sycamore, the Indiana Utility Regulatory Commission cases, the air permit record and the Sullivan County project tracker; none names a design, turbine or engine."
+          }
+        }
+      ],
+      "record_id": "us-in:new:cortex-sycamore-marshall-county-power-station"
+    },
+    {
+      "plant_name": "Trotman Energy Center power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Local area (taluk, county)": "Sullivan",
+        "Other Name(s)": "Trotman Energy Center; MISO E0063",
+        "Latitude": "39.0970",
+        "Longitude": "-87.4056",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Trotman Energy Center LLC [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf"
+        ],
+        "Owners Data Source": [
+          "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf"
+        ],
+        "links": [
+          "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf",
+          "https://sullivanenergydata.com/coal-gas-thermal/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "MISO list of Expedited Resource Addition Study requests. Row E0063: Trotman Energy Center LLC, Active, queued 2026-05-08, requested service 10/1/2028, transmission owner IPL/AES, Sullivan County, IN, point of interconnection Sullivan-Petersburg 345kV, 510.00 MW summer and winter, fuel Gas, Gas Combustion Turbines. The description reads: Trotman Energy Center will consist of two natural gas combustion turbines with dual fuel capability located in Sullivan County, Indiana."
+        },
+        {
+          "url": "https://sullivanenergydata.com/coal-gas-thermal/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Sullivan County Indiana Energy and Data Center page, Coal, Gas and Thermal, section Filed or Pending Order: Trotman Energy Center, Trotman Energy Center LLC, MISO interconnection request E0063, two dual-fuel natural gas combustion turbines, 400 MW requested and 510 MW maximum, on the Sullivan to Petersburg 345 kV line."
+        }
+      ],
+      "tier": "medium",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "May",
+          "sources": [
+            "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "MISO's list gives a requested service date of October 1, 2028 only; searched the commission cases, the air permit record and the county tracker and found no filing with an operating year.",
+        "City": "No document names a town; the request names only the Sullivan to Petersburg 345 kV line.",
+        "Equipment Manufacturer/Model": "Neither MISO's list nor the county tracker names a turbine maker."
+      },
+      "researcher_notes": "Trotman Energy Center LLC asked MISO on May 8, 2026 for an expedited study of two dual-fuel natural gas combustion turbines in Sullivan County, request E0063, 510 MW at most and 400 MW requested, on the Sullivan to Petersburg 345 kV line with AES Indiana as transmission owner. MISO's list of these requests, row E0063, gives each value, and it says the plant would serve a large load also in Sullivan County. The 510 MW maximum is entered, split evenly over the two turbines because no source gives each turbine's size. MISO's regular queue file also holds two 470 MW gas simple cycle turbine requests on the same line with the same transmission owner and no developer shown, J3331 of April 17, 2024 and J4021 of May 27, 2025. The county tracker gives the company's Indiana business number as 202505091890314, a registration of May 2025, the same month J4021 was filed. These are treated as one project with E0063 and folded into this plant rather than added again. If a later document shows J3331 belongs to another developer, it should become its own plant. The point is the town of Sullivan, a guess within the county, so accuracy is approximate. The second fuel is not named, so only natural gas is entered.",
+      "action": "Create the plant with the two unit rows below, status announced.",
+      "units": [
+        {
+          "unit_name": "CT1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "255.0"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf"
+            ],
+            "Status Data Source": [
+              "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "MISO list of Expedited Resource Addition Study requests. Row E0063: Trotman Energy Center LLC, Active, queued 2026-05-08, requested service 10/1/2028, transmission owner IPL/AES, Sullivan County, IN, point of interconnection Sullivan-Petersburg 345kV, 510.00 MW summer and winter, fuel Gas, Gas Combustion Turbines. The description reads: Trotman Energy Center will consist of two natural gas combustion turbines with dual fuel capability located in Sullivan County, Indiana."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2026",
+              "period": "May",
+              "sources": [
+                "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf"
+              ]
+            }
+          ],
+          "researcher_notes": "MISO's list of expedited study requests, row E0063, gives two natural gas combustion turbines and 510.00 MW in all. Each turbine is entered at half, 255.0 MW, because no source gives each turbine's size."
+        },
+        {
+          "unit_name": "CT2",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "255.0"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf"
+            ],
+            "Status Data Source": [
+              "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "MISO list of Expedited Resource Addition Study requests. Row E0063: Trotman Energy Center LLC, Active, queued 2026-05-08, requested service 10/1/2028, transmission owner IPL/AES, Sullivan County, IN, point of interconnection Sullivan-Petersburg 345kV, 510.00 MW summer and winter, fuel Gas, Gas Combustion Turbines. The description reads: Trotman Energy Center will consist of two natural gas combustion turbines with dual fuel capability located in Sullivan County, Indiana."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2026",
+              "period": "May",
+              "sources": [
+                "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf"
+              ]
+            }
+          ],
+          "researcher_notes": "MISO's list of expedited study requests, row E0063, gives two natural gas combustion turbines and 510.00 MW in all. Each turbine is entered at half, 255.0 MW, because no source gives each turbine's size."
+        }
+      ],
+      "record_id": "us-in:new:trotman-energy-center-power-station"
+    },
+    {
+      "plant_name": "Sullivan County MISO J4005 power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Local area (taluk, county)": "Sullivan",
+        "Other Name(s)": "MISO J4005",
+        "Latitude": "39.0970",
+        "Longitude": "-87.4056",
+        "Location accuracy": "approximate"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.misoenergy.org/api/giqueue/getprojects"
+        ],
+        "links": [
+          "https://www.misoenergy.org/api/giqueue/getprojects"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "MISO queue file, the open JSON the queue page calls. The rows named in the notes give the county and the point of interconnection line that place the plant."
+        }
+      ],
+      "tier": "low",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2025",
+          "period": "May",
+          "sources": [
+            "https://www.misoenergy.org/api/giqueue/getprojects"
+          ]
+        }
+      ],
+      "not_found": {
+        "City": "The queue rows give a county and a line, not a town.",
+        "Start year": "Searched the queue rows, the commission's case list, the resource plans on file and news; the queue gives a requested in-service date that is a study date, not a plan, so no start year is entered.",
+        "Owner(s)": "Searched the MISO queue rows, the commission's case list and filings, the resource plans on file and news. MISO names only the transmission owner of the line, not the company that asked for the connection, so the owner is left blank."
+      },
+      "researcher_notes": "One request in the MISO queue file, J4005 (queued May 1, 2025), asks to connect a 500 MW gas combined cycle in Sullivan County at the Petersburg to Sullivan 345 kV line, requested in service February 29, 2028. Hoosier Energy is shown as the transmission owner, not the developer, so the owner is blank. The point is the Sullivan town center, only a guess within the county. The only source is MISO's own open queue file, with the owner blank and the point at the county seat, so the record is marked low. Copia Power's Solar Prairie Energy Campus near Carlisle, also in Sullivan County, has about 500 MW of gas, the same size; no document ties the two, so both are added.",
+      "action": "Create the plant Sullivan Petersburg-Sullivan 345 kV combined cycle power station in Sullivan County with one combined cycle unit of 500 MW, status announced, owner blank.",
+      "units": [
+        {
+          "unit_name": "J4005",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Turbine/Engine Technology": "combined cycle",
+            "Capacity (MW)": "500.0"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.misoenergy.org/api/giqueue/getprojects"
+            ],
+            "Status Data Source": [
+              "https://www.misoenergy.org/api/giqueue/getprojects"
+            ],
+            "Capacity Data Source": [
+              "https://www.misoenergy.org/api/giqueue/getprojects"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.misoenergy.org/api/giqueue/getprojects"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "MISO queue file, the open JSON the queue page calls. Row for project J4005: transmission owner HOOSIER ENERGY, county Sullivan, fuel Gas, Combined Cycle, 500.0 MW, point of interconnection Petersburg - Sullivan (AEP/PJM) 345.0kV, queued 2025-05-01, in service date 2028-02-29, stage DPP-2025 / Phase 1, status Active."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2025",
+              "period": "May",
+              "sources": [
+                "https://www.misoenergy.org/api/giqueue/getprojects"
+              ]
+            }
+          ],
+          "researcher_notes": "In the MISO queue file the row for J4005 gives summer net MW 500, fuel Gas, facility type Combined Cycle, queue date 2025-05-01. The row is the only source. The queue date is used as the announcement date."
+        }
+      ],
+      "record_id": "us-in:new:sullivan-county-miso-j4005-power-station"
+    },
+    {
+      "plant_name": "Morgan County MISO J3666 power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Indiana",
+        "Local area (taluk, county)": "Morgan",
+        "Other Name(s)": "MISO J3666",
+        "Latitude": "39.4279",
+        "Longitude": "-86.4284",
+        "Location accuracy": "approximate"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.misoenergy.org/api/giqueue/getprojects"
+        ],
+        "links": [
+          "https://www.misoenergy.org/api/giqueue/getprojects"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "MISO queue file, the open JSON the queue page calls. The rows named in the notes give the county and the point of interconnection line that place the plant."
+        }
+      ],
+      "tier": "low",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2024",
+          "period": "April",
+          "sources": [
+            "https://www.misoenergy.org/api/giqueue/getprojects"
+          ]
+        }
+      ],
+      "not_found": {
+        "City": "The queue rows give a county and a line, not a town.",
+        "Start year": "Searched the queue rows, the commission's case list, the resource plans on file and news; the queue gives a requested in-service date that is a study date, not a plan, so no start year is entered.",
+        "Owner(s)": "Searched the MISO queue rows, the commission's case list and filings, the resource plans on file and news. MISO names only the transmission owner of the line, not the company that asked for the connection, so the owner is left blank."
+      },
+      "researcher_notes": "One request in the MISO queue file, J3666 (queued April 17, 2024), asks to connect a 263.7 MW gas simple cycle combustion turbine in Morgan County at the Petersburg to Thompson 345 kV line, requested in service September 30, 2028. AES Indiana is shown as the transmission owner, not the developer, so the owner is blank. The point is the Martinsville town center, only a guess within the county. The only source is MISO's own open queue file, with the owner blank and the point at the county seat, so the record is marked low.",
+      "action": "Create the plant Morgan Petersburg-Thompson 345 kV power station in Morgan County with one gas turbine unit of 263.7 MW, status announced, owner blank.",
+      "units": [
+        {
+          "unit_name": "J3666",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "263.7"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.misoenergy.org/api/giqueue/getprojects"
+            ],
+            "Status Data Source": [
+              "https://www.misoenergy.org/api/giqueue/getprojects"
+            ],
+            "Capacity Data Source": [
+              "https://www.misoenergy.org/api/giqueue/getprojects"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.misoenergy.org/api/giqueue/getprojects"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "MISO queue file, the open JSON the queue page calls. Row for project J3666: transmission owner INDIANAPOLIS POWER & LIGHT COMPANY, county Morgan, fuel Gas, Combustion Turbine (Simple Cycle), 263.7 MW, point of interconnection Petersburg - Thompson 345.0kV, queued 2024-04-17, in service date 2028-09-30, stage DPP-2023 / Phase 2, status Active."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2024",
+              "period": "April",
+              "sources": [
+                "https://www.misoenergy.org/api/giqueue/getprojects"
+              ]
+            }
+          ],
+          "researcher_notes": "In the MISO queue file the row for J3666 gives summer net MW 263.7, fuel Gas, facility type Combustion Turbine (Simple Cycle), queue date 2024-04-17. The row is the only source. The queue date is used as the announcement date."
+        }
+      ],
+      "record_id": "us-in:new:morgan-county-miso-j3666-power-station"
+    }
+  ]
+}

@@ -1,0 +1,788 @@
+# Indiana local planning and county commissioners records (2026-12-10)
+
+Agendas, packets, staff reports and minutes posted since 2025-01-01 by the bodies around the GEM plants and the leads, searched for plant and developer names and for power and data center words. A record is a lead: open the document at its address and cite it there. Copies are in scopes/us-in/work/local/ and are not committed.
+
+## Bodies read
+
+- Porter County commissioners, council, plan commission and board of zoning appeals (Porter County, agendacenter): 249 documents listed since 2025-01-01, 40 read, newest 40 only
+- Hamilton County commissioners, council and plan commission (Hamilton County, agendacenter): 165 documents listed since 2025-01-01, 40 read, newest 40 only
+- Lawrence County commissioners and council (Lawrence County, agendacenter): 29 documents listed since 2025-01-01, 29 read
+- Henry County commissioners and council (Henry County, agendacenter): 139 documents listed since 2025-01-01, 37 read (6 by OCR), newest 40 only
+- La Porte County commissioners and plan commission (agendas posted as WordPress uploads) (La Porte County, wpmedia): 125 documents listed since 2025-01-01, 40 read (16 by OCR), newest 40 only
+- Boone County commissioners, council and area plan commission (agendas and minutes posted as WordPress uploads) (Boone County, wpmedia): 478 documents listed since 2025-01-01, 40 read (2 by OCR), newest 40 only
+- City of Michigan City (La Porte County, pages): 214 documents listed since 2025-01-01, 40 read (23 by OCR), newest 40 only
+- St. Joseph County (St Joseph County, agendacenter): 405 documents listed since 2025-01-01, 40 read (9 by OCR), newest 40 only
+- Town of New Carlisle (St Joseph County, pages): 148 documents listed since 2025-01-01, 40 read (30 by OCR), newest 40 only
+- City of Portage (Porter County, agendacenter): 100 documents listed since 2025-01-01, 40 read (11 by OCR), newest 40 only
+- Town of Burns Harbor (Porter County, pages): 109 documents listed since 2025-01-01, 37 read (1 by OCR), newest 40 only
+- Lake County (Lake County, pages): 0 documents listed since 2025-01-01, 0 read; no dated documents found on the index, check the address
+- City of Gary (Lake County, pages): 0 documents listed since 2025-01-01, 0 read; no dated documents found on the index, check the address
+- City of Hammond (Lake County, pages): 0 documents listed since 2025-01-01, 0 read; no dated documents found on the index, check the address
+- City of East Chicago (Lake County, agendacenter): 255 documents listed since 2025-01-01, 40 read (27 by OCR), newest 40 only
+- Town of Whiting (Lake County, pages): 50 documents listed since 2025-01-01, 39 read (37 by OCR), newest 40 only
+- Town of Plainfield (Hendricks County, agendacenter): 169 documents listed since 2025-01-01, 36 read, newest 40 only
+- Town of Avon (Hendricks County, agendacenter): 360 documents listed since 2025-01-01, 40 read, newest 40 only
+- Tipton County (Tipton County, pages): 0 documents listed since 2025-01-01, 0 read; no dated documents found on the index, check the address
+- Allen County (Allen County, agendacenter): 364 documents listed since 2025-01-01, 40 read (3 by OCR), newest 40 only
+- City of Fort Wayne (Allen County, agendacenter): 207 documents listed since 2025-01-01, 40 read (8 by OCR), newest 40 only
+- City of Plymouth (Marshall County, pages): 30 documents listed since 2025-01-01, 30 read (1 by OCR)
+- Spencer County (Spencer County, pages): 115 documents listed since 2025-01-01, 40 read (23 by OCR), newest 40 only
+- Jasper County (Jasper County, pages): 0 documents listed since 2025-01-01, 0 read; no dated documents found on the index, check the address
+- Knox County (Knox County, pages): 1 documents listed since 2025-01-01, 1 read (1 by OCR)
+- Gibson County (Gibson County, wpmedia): 105 documents listed since 2025-01-01, 40 read (36 by OCR), newest 40 only
+- Pike County (Pike County, pages): 140 documents listed since 2025-01-01, 40 read (21 by OCR), newest 40 only
+- City of Anderson (Madison County, agendacenter): 275 documents listed since 2025-01-01, 40 read (14 by OCR), newest 40 only
+- City of Noblesville (Hamilton County, agendacenter): 410 documents listed since 2025-01-01, 39 read (6 by OCR), newest 40 only
+- Greene County (Greene County, pages): 1 documents listed since 2025-01-01, 1 read (1 by OCR)
+- Vigo County (Vigo County, pages): 0 documents listed since 2025-01-01, 0 read; no dated documents found on the index, check the address
+- City of Terre Haute (Vigo County, pages): 225 documents listed since 2025-01-01, 40 read, newest 40 only
+- Wells County (Wells County, wpmedia): 269 documents listed since 2025-01-01, 40 read (5 by OCR), newest 40 only
+- Morgan County (Morgan County, agendacenter): 132 documents listed since 2025-01-01, 40 read (7 by OCR), newest 40 only
+
+## Records that name a GEM plant
+
+### Eagle Valley Station (L100000103883), Morgan County
+
+- Morgan County, 2026-11-02, minutes: minutes, https://www.morgancounty.in.gov/AgendaCenter/ViewFile/Minutes/_11022026-103
+  - "The fund is required by the previously approved road use and restoration agreement with Woodland Caribou LLC (Google) covering roads near the data center site."
+  - "The county has treated the Eagle Valley TIF fund as the RDC's general account."
+- Morgan County, 2026-09-09, minutes: minutes, https://www.morgancounty.in.gov/AgendaCenter/ViewFile/Minutes/_09092026-43
+  - "August 1, 2026 cash balance $ 3,425.33 August 31, 2026 Cash Balance $ 3,425.33 Eagle Valley Allocation TIF Fund # 4403:"
+  - "Eagle Valley Allocation Area TIF Fund #4403 Manns Consulting, LLC $ 3,835.28 Barnes & Thornburg, LLC $ 30,984.91 Kenny Hale $ 587.60 Forest Commodities $ 760.00 Bruce Hayden $ 1,011.16 Mastercard (Graber Post Buildings) $ 1,983.74 September Claims $ 39,162.69 Commissioner Merideth made the motion to"
+- Morgan County, 2026-08-25, minutes: minutes, https://www.morgancounty.in.gov/AgendaCenter/ViewFile/Minutes/_08252026-44
+  - "July 1, 2026 cash balance $ 3,425.33 July 31, 2026 Cash Balance $ 3,425.33 Eagle Valley Allocation TIF Fund # 4403:"
+  - "The Redevelopment Commission has specific directions for interest earned on TIF in the allocation fund for the Eagle Valley Allocation Area."
+  - "Eagle Valley Allocation Area TIF Fund #4403 Manns Consulting, LLC $ 3,033.33 Barnes & Thornburg, LLC $ 16,060.00 Banning Engineering $ 2,240.00 Gallagher Affinity Insurance Services, Inc. $ 7,500.00 Morgan County Correspondent $ 25.06 Bruce Hayden $ 4,000.00 William R Quackenbush $ 15,105.00 Russo O"
+- Morgan County, 2026-07-15, minutes: minutes, https://www.morgancounty.in.gov/AgendaCenter/ViewFile/Minutes/_07152026-45
+  - "The construction of the data center is going ahead with or without the TIF district."
+  - "Industry experts are already calling AI and data centers a generational financial bubble."
+  - "The companies investing in these data centers are racing to spend more money and currently do not have it."
+  - "What happens if this data center doesn’t become the cash cow everyone expects it to be?"
+  - "I’m upset about this data center and all of this stuff to begin with."
+- Morgan County, 2026-06-03, minutes: minutes, https://www.morgancounty.in.gov/AgendaCenter/ViewFile/Minutes/_06032026-46
+  - "Eagle Valley Allocation Area TIF Fund #4403 Manns Consulting, LLC $ 9,754.16 Barnes & Thornburg $ 28,662.46 Banning Engineering $ 4,410.00 Kenneth Schultz $ 1,000.00 Live Wire Consulting $ 2,600.82 May/June Claims $ 46,427.44 Commissioner Pipkin made the motion to approve the claims as presented."
+  - "In 2008, the Martinsville Power Plant was assessed at $3,982,000."
+  - "She also shared that the federal government has said that if someone is against data centers, they are an extremist and a threat to national security; because she has come up and shared her comments, she knows she is now a national threat."
+  - "What you’re doing is capturing the increment off of the data center site to pay for projects specifically in the economic development area."
+  - "May 31, 2026 Cash Balance $ 3,425.33 Eagle Valley Allocation TIF Fund # 4403:"
+
+### Hoosier Energy 2023 IRP power station 1 (L100001062351), county blank County
+
+- Porter County commissioners, council, plan commission and board of zoning appeals, 2026-10-06, minutes: minutes, https://www.portercountyin.gov/AgendaCenter/ViewFile/Minutes/_10062026-2236
+  - "A representative from Governor Braun’s office came to present the Distinguished Hoosier Awards to Commissioner Morales and EMA Director, Lance Bella for their dedication to Porter County during the August 11th storm."
+  - "The Union wants an investigation done on NIPSCO regarding the staffing levels which delayed restoration of power after the August 11th storm."
+- La Porte County commissioners and plan commission (agendas posted as WordPress uploads), 2026-10-07, minutes: Minutes 10-7-2026, https://laporteco.in.gov/wp-content/uploads/2026/10/Minutes-10-7-2026.pdf
+  - Also mentions: data center ordinance
+  - "Whereas, the qualities and such characteristics of such individuals reflect the best of the great State of Indiana, Whereas, these actions of individuals endear them in the hearts and minds of all Hoosiers, and Whereas, the below named individual is such a person who has earned the respect and admir"
+  - "The Data Center Ordinance that was passed is on the County website for viewing."
+- Boone County commissioners, council and area plan commission (agendas and minutes posted as WordPress uploads), 2026-10-29, document: 7(I) Bridge 158-Change Order #1, https://boonecounty.in.gov/wp-content/uploads/2026/10/7I-Bridge-158-Change-Order-1.pdf
+  - "Hoosier Pride Excavating Inc."
+- City of Michigan City, 2026-10-20, minutes: Minutes, https://michigancityin.gov/wp-content/uploads/2026/10/10-20-2026.pdf
+  - Leads named: Lavender Fields (Project Maize)
+  - Also mentions: moratorium
+  - "Notice of 30 - Day Public Comment -received in the Clerk's Office on October 12, 2026, from the Indiana Department of Environmental Management requesting Part 70 Operating Permit for Lavender Fields Holding, LLC."
+  - "ESTABLISHING A TEMPORARY MORATORIUM ON A NEW DATA CENTER DEVELOPMENT AND CREATING SEC. 22-3 IN THE MICHIGAN CITY MUNICIPAL CODE Introduced by:"
+  - "Kora that the data center on Royal Road is fully permitted and under construction, it is permissible under the city zoning code, and that the moratorium as drafted is intended to be proactive in a proposed application and not retroactive; that any action by the council to interfere with the lawful u"
+  - "Kora thanked Attorney Harris; stating that he just wanted to be transparent about the facts that these two (2) phases have begun and that if we were to pass this moratorium, it will affect any future data center developments; explaining if “Googe” wants to expand further they would have to come to t"
+  - "The following residents addressed the council regarding the proposed ordinance addressing a moratorium and data centers;"
+- St. Joseph County, 2026-11-04, agenda: agenda, https://www.sjcindiana.gov/AgendaCenter/ViewFile/Agenda/_11042026-2671
+  - "Hoosier Healthwise Medicaid Benefit Plans means Medicaid Benefit Plans issued in Indiana that include a reference to “UnitedHealthcare Community Plan” and “Hoosier Healthwise” on the face of the valid identification card of any Customer eligible for and enrolled in that Benefit Plan."
+  - "Hoosier Care Connect Medicaid Benefit Plans means Medicaid Benefit Plans issued in Indiana that include a reference to "UnitedHealthcare Community Plan" and "Hoosier Care Connect (HCC)" on the face of the valid identification card of any Customer eligible for and enrolled in that Benefit Plan."
+  - "Such Manuals applicable to this Agreement are set forth below: − UnitedHealthcare Community Plan of Indiana Care Provider Manual - Hoosier Care Connect United may add, delete or rename Community Plan Care Manuals applicable to this Agreement by providing the required notice set forth in the Agreemen"
+  - "MARRA Provider 02.2020 Page 5 Confidential and Proprietary Indiana Payment Appendix - Hoosier Care Connect Medicaid Benefit Contracts Applicability This Payment Appendix applies to covered services rendered by you to customers covered under the following types of benefit contracts as described in th"
+- Town of New Carlisle, 2026-05-19, minutes: May 19, 2026, General Meeting Minutes, https://townofnewcarlisle.in.gov/wp-content/uploads/2026/06/Minutes-5-19-2026-General-Meeting.pdf
+  - "General Meeting, May 19, 2026 Page 3 -Attorney Jeremy Fetty spoke in objection to the Ordinance on behalf of the SJEC Water Treatment Plant/Hoosier Energy. -President Kauffman closed the Public Hearing. -President Kauffman read the Ordinance by Title Only for the 3" reading. -A motion to adopt the O"
+- Town of Avon, 2026-12-09, packet: packet, https://avonindiana.gov/AgendaCenter/ViewFile/Agenda/_12092026-573?packet=true
+  - "Hoosier General Contracting Invoice 1004 F 3.3.10."
+  - "Hoosier General Contracting Invoice 1005 3.4."
+  - "Hoosier General Contracting Invoice 1007 A 3.5."
+- Town of Avon, 2026-11-12, agenda: agenda, https://avonindiana.gov/AgendaCenter/ViewFile/Agenda/_11122026-560?html=true
+  - "Hoosier General Contracting Invoice 1004 2367 River Birch Drive- Scope of work inlet repair and swap, raise to grade and curb replacement. 2346 River Birch Drive - Inlet swap and curb repair. 1150 Timber Climb Drive - Raise to grade Rip rap and proper drainage."
+  - "Hoosier General Contracting Invoice 1005 Class A Stone for invoice 1004 - Curb inlet repairs River Birch Dr."
+  - "Hoosier General Contracting Invoice 1007 100S and 450E storm repairs."
+- Town of Avon, 2026-11-12, minutes: minutes, https://avonindiana.gov/AgendaCenter/ViewFile/Minutes/_11122026-560
+  - "Hoosier General Contracting Invoice 1004 3.3.10."
+  - "Hoosier General Contracting Invoice 1005 3.4."
+  - "Hoosier General Contracting Invoice 1007 3.5."
+- Town of Avon, 2026-11-12, agenda: agenda, https://avonindiana.gov/AgendaCenter/ViewFile/Agenda/_11122026-560
+  - "Hoosier General Contracting Invoice 1004 2367 River Birch Drive- Scope of work inlet repair and swap, raise to grade and curb replacement. 2346 River Birch Drive - Inlet swap and curb repair. 1150 Timber Climb Drive - Raise to grade Rip rap and proper drainage."
+  - "Hoosier General Contracting Invoice 1005 Class A Stone for invoice 1004 - Curb inlet repairs River Birch Dr."
+  - "Hoosier General Contracting Invoice 1007 100S and 450E storm repairs."
+- Town of Avon, 2026-11-12, packet: packet, https://avonindiana.gov/AgendaCenter/ViewFile/Agenda/_11122026-560?packet=true
+  - "Hoosier General Contracting Invoice 1004 2367 River Birch Drive- Scope of work inlet repair and swap, raise to grade and curb replacement. 2346 River Birch Drive - Inlet swap and curb repair. 1150 Timber Climb Drive - Raise to grade Rip rap and proper drainage."
+  - "Hoosier General Contracting Invoice 1005 Class A Stone for invoice 1004 - Curb inlet repairs River Birch Dr."
+  - "Hoosier General Contracting Invoice 1007 100S and 450E storm repairs."
+  - "REMOVED PIPE THAT WAS CUT INTO PIPE AND REPAIRED Total $5,462.50 token= INVOICE Hoosier General Contracting [email removed] Services LLC m 509 W 10th St +1 (812) 583-2019 Oolitic, IN 47451-9754 Bill to Ship to B Porter B Porter City of Avon City of Avon Avon, Indiana Avon, Indiana Invoice details In"
+  - "View and pay INVOICE Hoosier General Contracting [email removed] Services LLC m 509 W 10th St +1 (812) 583-2019 Oolitic, IN 47451-9754 Bill to Ship to B Porter B Porter City of Avon City of Avon Avon Avon, Indiana Indiana Invoice details Invoice no.: 1005 Terms:"
+- City of Plymouth, 2026-11-10, minutes: Download Minutes File (251.83 KB, PDF), https://www.plymouthin.com/sites/default/files/uploads/minutes/2026-11-10-trc-meeting-notes.pdf
+  - "Surf-Internet would need to contact NIPSCO to determine natural gas availability."
+  - "General:  NIPSCO may require an address for the electrical meter that will be placed for the small cell facility."
+  - "Project Summary:  Hoosier Racing Tire Corp is interested in purchasing approximately 10 acres to the west of their current location from Witt Galvanizing."
+  - "Planning:  It was suggested that the proposed 10 acres be combined with Hoosier Tire’s existing eastern campus for simplicity of development.  Will the County regulated tile be relocated?"
+- City of Plymouth, 2026-10-12, minutes: Common Council 10/12/2026 minutes (PDF, 720.56 KB), https://www.plymouthin.com/sites/default/files/uploads/minutes/october-12-2026-common-council-minutes.pdf
+  - "Milner Clerk-Treasurer Gorski stated that the city had received 2 donations: 1 in the amount of $50.00 from Hoosier Old Wheels and 1 in the amount of $470.00 from Bowen Printing, both to be used for the Police Department K-9."
+- City of Noblesville, 2026-12-08, packet: packet, https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_12082026-378?packet=true
+  - "Hoosier Company, Morphey Construction, and TC Electric."
+- City of Noblesville, 2026-12-07, agenda: agenda, https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_12072026-359?html=true
+  - "Meg Strothkamp (authorized agent), Hoosier Futbol Academy LLC (property owner) Description:"
+- City of Noblesville, 2026-12-07, agenda: agenda, https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_12072026-359
+  - "Meg Strothkamp (authorized agent), Hoosier Futbol Academy LLC (property owner) Description:"
+- City of Noblesville, 2026-12-07, packet: packet, https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_12072026-359?packet=true
+  - Also mentions: variance
+  - "There will be a backup generator on its own pad adjacent to the pad that contains the wireless communications equipment, but it is only emergency backup in the event of an electrical outage."
+  - "I would rather it be up by Duke Energy Power Plant."
+  - "Applicant’s Findings of Fact 1 ANALYSIS The subject site is a 10.30-acre improved parcel located on 161st Street and is known as the Hoosier Futbol Club."
+  - "Staff will then record this document against the property, and a file-stamped copy of such recorded document shall be available in the Department of Planning and Development. 4 EXHIBIT #1 Hoosier FC is a nonprofit organization dedicated to providing soccer programming and development opportunities f"
+  - "To ensure local youth have continued opportunities to participate in soccer and remain active year-round, Hoosier FC is requesting a variance to install additional sports lighting at our soccer complex."
+- Wells County, 2026-11-16, minutes: Commissioners Minutes 11162026, https://wellscounty.org/wp-content/uploads/2026/12/Commissioners-Minutes-11162026.pdf
+  - "An LPA consulting contract with Butler, Fairman & Seufert for CE services for new bridge construction on CR 200S from Hoosier Highway to CR 200E was presented to the Commissioners for review."
+
+### Hoosier Energy 2023 IRP power station 2 (L100001062352), county blank County
+
+- Porter County commissioners, council, plan commission and board of zoning appeals, 2026-10-06, minutes: minutes, https://www.portercountyin.gov/AgendaCenter/ViewFile/Minutes/_10062026-2236
+  - "A representative from Governor Braun’s office came to present the Distinguished Hoosier Awards to Commissioner Morales and EMA Director, Lance Bella for their dedication to Porter County during the August 11th storm."
+  - "The Union wants an investigation done on NIPSCO regarding the staffing levels which delayed restoration of power after the August 11th storm."
+- La Porte County commissioners and plan commission (agendas posted as WordPress uploads), 2026-10-07, minutes: Minutes 10-7-2026, https://laporteco.in.gov/wp-content/uploads/2026/10/Minutes-10-7-2026.pdf
+  - Also mentions: data center ordinance
+  - "Whereas, the qualities and such characteristics of such individuals reflect the best of the great State of Indiana, Whereas, these actions of individuals endear them in the hearts and minds of all Hoosiers, and Whereas, the below named individual is such a person who has earned the respect and admir"
+  - "The Data Center Ordinance that was passed is on the County website for viewing."
+- Boone County commissioners, council and area plan commission (agendas and minutes posted as WordPress uploads), 2026-10-29, document: 7(I) Bridge 158-Change Order #1, https://boonecounty.in.gov/wp-content/uploads/2026/10/7I-Bridge-158-Change-Order-1.pdf
+  - "Hoosier Pride Excavating Inc."
+- City of Michigan City, 2026-10-20, minutes: Minutes, https://michigancityin.gov/wp-content/uploads/2026/10/10-20-2026.pdf
+  - Leads named: Lavender Fields (Project Maize)
+  - Also mentions: moratorium
+  - "Notice of 30 - Day Public Comment -received in the Clerk's Office on October 12, 2026, from the Indiana Department of Environmental Management requesting Part 70 Operating Permit for Lavender Fields Holding, LLC."
+  - "ESTABLISHING A TEMPORARY MORATORIUM ON A NEW DATA CENTER DEVELOPMENT AND CREATING SEC. 22-3 IN THE MICHIGAN CITY MUNICIPAL CODE Introduced by:"
+  - "Kora that the data center on Royal Road is fully permitted and under construction, it is permissible under the city zoning code, and that the moratorium as drafted is intended to be proactive in a proposed application and not retroactive; that any action by the council to interfere with the lawful u"
+  - "Kora thanked Attorney Harris; stating that he just wanted to be transparent about the facts that these two (2) phases have begun and that if we were to pass this moratorium, it will affect any future data center developments; explaining if “Googe” wants to expand further they would have to come to t"
+  - "The following residents addressed the council regarding the proposed ordinance addressing a moratorium and data centers;"
+- St. Joseph County, 2026-11-04, agenda: agenda, https://www.sjcindiana.gov/AgendaCenter/ViewFile/Agenda/_11042026-2671
+  - "Hoosier Healthwise Medicaid Benefit Plans means Medicaid Benefit Plans issued in Indiana that include a reference to “UnitedHealthcare Community Plan” and “Hoosier Healthwise” on the face of the valid identification card of any Customer eligible for and enrolled in that Benefit Plan."
+  - "Hoosier Care Connect Medicaid Benefit Plans means Medicaid Benefit Plans issued in Indiana that include a reference to "UnitedHealthcare Community Plan" and "Hoosier Care Connect (HCC)" on the face of the valid identification card of any Customer eligible for and enrolled in that Benefit Plan."
+  - "Such Manuals applicable to this Agreement are set forth below: − UnitedHealthcare Community Plan of Indiana Care Provider Manual - Hoosier Care Connect United may add, delete or rename Community Plan Care Manuals applicable to this Agreement by providing the required notice set forth in the Agreemen"
+  - "MARRA Provider 02.2020 Page 5 Confidential and Proprietary Indiana Payment Appendix - Hoosier Care Connect Medicaid Benefit Contracts Applicability This Payment Appendix applies to covered services rendered by you to customers covered under the following types of benefit contracts as described in th"
+- Town of New Carlisle, 2026-05-19, minutes: May 19, 2026, General Meeting Minutes, https://townofnewcarlisle.in.gov/wp-content/uploads/2026/06/Minutes-5-19-2026-General-Meeting.pdf
+  - "General Meeting, May 19, 2026 Page 3 -Attorney Jeremy Fetty spoke in objection to the Ordinance on behalf of the SJEC Water Treatment Plant/Hoosier Energy. -President Kauffman closed the Public Hearing. -President Kauffman read the Ordinance by Title Only for the 3" reading. -A motion to adopt the O"
+- Town of Avon, 2026-12-09, packet: packet, https://avonindiana.gov/AgendaCenter/ViewFile/Agenda/_12092026-573?packet=true
+  - "Hoosier General Contracting Invoice 1004 F 3.3.10."
+  - "Hoosier General Contracting Invoice 1005 3.4."
+  - "Hoosier General Contracting Invoice 1007 A 3.5."
+- Town of Avon, 2026-11-12, agenda: agenda, https://avonindiana.gov/AgendaCenter/ViewFile/Agenda/_11122026-560?html=true
+  - "Hoosier General Contracting Invoice 1004 2367 River Birch Drive- Scope of work inlet repair and swap, raise to grade and curb replacement. 2346 River Birch Drive - Inlet swap and curb repair. 1150 Timber Climb Drive - Raise to grade Rip rap and proper drainage."
+  - "Hoosier General Contracting Invoice 1005 Class A Stone for invoice 1004 - Curb inlet repairs River Birch Dr."
+  - "Hoosier General Contracting Invoice 1007 100S and 450E storm repairs."
+- Town of Avon, 2026-11-12, minutes: minutes, https://avonindiana.gov/AgendaCenter/ViewFile/Minutes/_11122026-560
+  - "Hoosier General Contracting Invoice 1004 3.3.10."
+  - "Hoosier General Contracting Invoice 1005 3.4."
+  - "Hoosier General Contracting Invoice 1007 3.5."
+- Town of Avon, 2026-11-12, agenda: agenda, https://avonindiana.gov/AgendaCenter/ViewFile/Agenda/_11122026-560
+  - "Hoosier General Contracting Invoice 1004 2367 River Birch Drive- Scope of work inlet repair and swap, raise to grade and curb replacement. 2346 River Birch Drive - Inlet swap and curb repair. 1150 Timber Climb Drive - Raise to grade Rip rap and proper drainage."
+  - "Hoosier General Contracting Invoice 1005 Class A Stone for invoice 1004 - Curb inlet repairs River Birch Dr."
+  - "Hoosier General Contracting Invoice 1007 100S and 450E storm repairs."
+- Town of Avon, 2026-11-12, packet: packet, https://avonindiana.gov/AgendaCenter/ViewFile/Agenda/_11122026-560?packet=true
+  - "Hoosier General Contracting Invoice 1004 2367 River Birch Drive- Scope of work inlet repair and swap, raise to grade and curb replacement. 2346 River Birch Drive - Inlet swap and curb repair. 1150 Timber Climb Drive - Raise to grade Rip rap and proper drainage."
+  - "Hoosier General Contracting Invoice 1005 Class A Stone for invoice 1004 - Curb inlet repairs River Birch Dr."
+  - "Hoosier General Contracting Invoice 1007 100S and 450E storm repairs."
+  - "REMOVED PIPE THAT WAS CUT INTO PIPE AND REPAIRED Total $5,462.50 token= INVOICE Hoosier General Contracting [email removed] Services LLC m 509 W 10th St +1 (812) 583-2019 Oolitic, IN 47451-9754 Bill to Ship to B Porter B Porter City of Avon City of Avon Avon, Indiana Avon, Indiana Invoice details In"
+  - "View and pay INVOICE Hoosier General Contracting [email removed] Services LLC m 509 W 10th St +1 (812) 583-2019 Oolitic, IN 47451-9754 Bill to Ship to B Porter B Porter City of Avon City of Avon Avon Avon, Indiana Indiana Invoice details Invoice no.: 1005 Terms:"
+- City of Plymouth, 2026-11-10, minutes: Download Minutes File (251.83 KB, PDF), https://www.plymouthin.com/sites/default/files/uploads/minutes/2026-11-10-trc-meeting-notes.pdf
+  - "Surf-Internet would need to contact NIPSCO to determine natural gas availability."
+  - "General:  NIPSCO may require an address for the electrical meter that will be placed for the small cell facility."
+  - "Project Summary:  Hoosier Racing Tire Corp is interested in purchasing approximately 10 acres to the west of their current location from Witt Galvanizing."
+  - "Planning:  It was suggested that the proposed 10 acres be combined with Hoosier Tire’s existing eastern campus for simplicity of development.  Will the County regulated tile be relocated?"
+- City of Plymouth, 2026-10-12, minutes: Common Council 10/12/2026 minutes (PDF, 720.56 KB), https://www.plymouthin.com/sites/default/files/uploads/minutes/october-12-2026-common-council-minutes.pdf
+  - "Milner Clerk-Treasurer Gorski stated that the city had received 2 donations: 1 in the amount of $50.00 from Hoosier Old Wheels and 1 in the amount of $470.00 from Bowen Printing, both to be used for the Police Department K-9."
+- City of Noblesville, 2026-12-08, packet: packet, https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_12082026-378?packet=true
+  - "Hoosier Company, Morphey Construction, and TC Electric."
+- City of Noblesville, 2026-12-07, agenda: agenda, https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_12072026-359?html=true
+  - "Meg Strothkamp (authorized agent), Hoosier Futbol Academy LLC (property owner) Description:"
+- City of Noblesville, 2026-12-07, agenda: agenda, https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_12072026-359
+  - "Meg Strothkamp (authorized agent), Hoosier Futbol Academy LLC (property owner) Description:"
+- City of Noblesville, 2026-12-07, packet: packet, https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_12072026-359?packet=true
+  - Also mentions: variance
+  - "There will be a backup generator on its own pad adjacent to the pad that contains the wireless communications equipment, but it is only emergency backup in the event of an electrical outage."
+  - "I would rather it be up by Duke Energy Power Plant."
+  - "Applicant’s Findings of Fact 1 ANALYSIS The subject site is a 10.30-acre improved parcel located on 161st Street and is known as the Hoosier Futbol Club."
+  - "Staff will then record this document against the property, and a file-stamped copy of such recorded document shall be available in the Department of Planning and Development. 4 EXHIBIT #1 Hoosier FC is a nonprofit organization dedicated to providing soccer programming and development opportunities f"
+  - "To ensure local youth have continued opportunities to participate in soccer and remain active year-round, Hoosier FC is requesting a variance to install additional sports lighting at our soccer complex."
+- Wells County, 2026-11-16, minutes: Commissioners Minutes 11162026, https://wellscounty.org/wp-content/uploads/2026/12/Commissioners-Minutes-11162026.pdf
+  - "An LPA consulting contract with Butler, Fairman & Seufert for CE services for new bridge construction on CR 200S from Hoosier Highway to CR 200E was presented to the Commissioners for review."
+
+### Hoosier Energy 2023 IRP power station 3 (L100001062353), county blank County
+
+- Porter County commissioners, council, plan commission and board of zoning appeals, 2026-10-06, minutes: minutes, https://www.portercountyin.gov/AgendaCenter/ViewFile/Minutes/_10062026-2236
+  - "A representative from Governor Braun’s office came to present the Distinguished Hoosier Awards to Commissioner Morales and EMA Director, Lance Bella for their dedication to Porter County during the August 11th storm."
+  - "The Union wants an investigation done on NIPSCO regarding the staffing levels which delayed restoration of power after the August 11th storm."
+- La Porte County commissioners and plan commission (agendas posted as WordPress uploads), 2026-10-07, minutes: Minutes 10-7-2026, https://laporteco.in.gov/wp-content/uploads/2026/10/Minutes-10-7-2026.pdf
+  - Also mentions: data center ordinance
+  - "Whereas, the qualities and such characteristics of such individuals reflect the best of the great State of Indiana, Whereas, these actions of individuals endear them in the hearts and minds of all Hoosiers, and Whereas, the below named individual is such a person who has earned the respect and admir"
+  - "The Data Center Ordinance that was passed is on the County website for viewing."
+- Boone County commissioners, council and area plan commission (agendas and minutes posted as WordPress uploads), 2026-10-29, document: 7(I) Bridge 158-Change Order #1, https://boonecounty.in.gov/wp-content/uploads/2026/10/7I-Bridge-158-Change-Order-1.pdf
+  - "Hoosier Pride Excavating Inc."
+- City of Michigan City, 2026-10-20, minutes: Minutes, https://michigancityin.gov/wp-content/uploads/2026/10/10-20-2026.pdf
+  - Leads named: Lavender Fields (Project Maize)
+  - Also mentions: moratorium
+  - "Notice of 30 - Day Public Comment -received in the Clerk's Office on October 12, 2026, from the Indiana Department of Environmental Management requesting Part 70 Operating Permit for Lavender Fields Holding, LLC."
+  - "ESTABLISHING A TEMPORARY MORATORIUM ON A NEW DATA CENTER DEVELOPMENT AND CREATING SEC. 22-3 IN THE MICHIGAN CITY MUNICIPAL CODE Introduced by:"
+  - "Kora that the data center on Royal Road is fully permitted and under construction, it is permissible under the city zoning code, and that the moratorium as drafted is intended to be proactive in a proposed application and not retroactive; that any action by the council to interfere with the lawful u"
+  - "Kora thanked Attorney Harris; stating that he just wanted to be transparent about the facts that these two (2) phases have begun and that if we were to pass this moratorium, it will affect any future data center developments; explaining if “Googe” wants to expand further they would have to come to t"
+  - "The following residents addressed the council regarding the proposed ordinance addressing a moratorium and data centers;"
+- St. Joseph County, 2026-11-04, agenda: agenda, https://www.sjcindiana.gov/AgendaCenter/ViewFile/Agenda/_11042026-2671
+  - "Hoosier Healthwise Medicaid Benefit Plans means Medicaid Benefit Plans issued in Indiana that include a reference to “UnitedHealthcare Community Plan” and “Hoosier Healthwise” on the face of the valid identification card of any Customer eligible for and enrolled in that Benefit Plan."
+  - "Hoosier Care Connect Medicaid Benefit Plans means Medicaid Benefit Plans issued in Indiana that include a reference to "UnitedHealthcare Community Plan" and "Hoosier Care Connect (HCC)" on the face of the valid identification card of any Customer eligible for and enrolled in that Benefit Plan."
+  - "Such Manuals applicable to this Agreement are set forth below: − UnitedHealthcare Community Plan of Indiana Care Provider Manual - Hoosier Care Connect United may add, delete or rename Community Plan Care Manuals applicable to this Agreement by providing the required notice set forth in the Agreemen"
+  - "MARRA Provider 02.2020 Page 5 Confidential and Proprietary Indiana Payment Appendix - Hoosier Care Connect Medicaid Benefit Contracts Applicability This Payment Appendix applies to covered services rendered by you to customers covered under the following types of benefit contracts as described in th"
+- Town of New Carlisle, 2026-05-19, minutes: May 19, 2026, General Meeting Minutes, https://townofnewcarlisle.in.gov/wp-content/uploads/2026/06/Minutes-5-19-2026-General-Meeting.pdf
+  - "General Meeting, May 19, 2026 Page 3 -Attorney Jeremy Fetty spoke in objection to the Ordinance on behalf of the SJEC Water Treatment Plant/Hoosier Energy. -President Kauffman closed the Public Hearing. -President Kauffman read the Ordinance by Title Only for the 3" reading. -A motion to adopt the O"
+- Town of Avon, 2026-12-09, packet: packet, https://avonindiana.gov/AgendaCenter/ViewFile/Agenda/_12092026-573?packet=true
+  - "Hoosier General Contracting Invoice 1004 F 3.3.10."
+  - "Hoosier General Contracting Invoice 1005 3.4."
+  - "Hoosier General Contracting Invoice 1007 A 3.5."
+- Town of Avon, 2026-11-12, agenda: agenda, https://avonindiana.gov/AgendaCenter/ViewFile/Agenda/_11122026-560?html=true
+  - "Hoosier General Contracting Invoice 1004 2367 River Birch Drive- Scope of work inlet repair and swap, raise to grade and curb replacement. 2346 River Birch Drive - Inlet swap and curb repair. 1150 Timber Climb Drive - Raise to grade Rip rap and proper drainage."
+  - "Hoosier General Contracting Invoice 1005 Class A Stone for invoice 1004 - Curb inlet repairs River Birch Dr."
+  - "Hoosier General Contracting Invoice 1007 100S and 450E storm repairs."
+- Town of Avon, 2026-11-12, minutes: minutes, https://avonindiana.gov/AgendaCenter/ViewFile/Minutes/_11122026-560
+  - "Hoosier General Contracting Invoice 1004 3.3.10."
+  - "Hoosier General Contracting Invoice 1005 3.4."
+  - "Hoosier General Contracting Invoice 1007 3.5."
+- Town of Avon, 2026-11-12, agenda: agenda, https://avonindiana.gov/AgendaCenter/ViewFile/Agenda/_11122026-560
+  - "Hoosier General Contracting Invoice 1004 2367 River Birch Drive- Scope of work inlet repair and swap, raise to grade and curb replacement. 2346 River Birch Drive - Inlet swap and curb repair. 1150 Timber Climb Drive - Raise to grade Rip rap and proper drainage."
+  - "Hoosier General Contracting Invoice 1005 Class A Stone for invoice 1004 - Curb inlet repairs River Birch Dr."
+  - "Hoosier General Contracting Invoice 1007 100S and 450E storm repairs."
+- Town of Avon, 2026-11-12, packet: packet, https://avonindiana.gov/AgendaCenter/ViewFile/Agenda/_11122026-560?packet=true
+  - "Hoosier General Contracting Invoice 1004 2367 River Birch Drive- Scope of work inlet repair and swap, raise to grade and curb replacement. 2346 River Birch Drive - Inlet swap and curb repair. 1150 Timber Climb Drive - Raise to grade Rip rap and proper drainage."
+  - "Hoosier General Contracting Invoice 1005 Class A Stone for invoice 1004 - Curb inlet repairs River Birch Dr."
+  - "Hoosier General Contracting Invoice 1007 100S and 450E storm repairs."
+  - "REMOVED PIPE THAT WAS CUT INTO PIPE AND REPAIRED Total $5,462.50 token= INVOICE Hoosier General Contracting [email removed] Services LLC m 509 W 10th St +1 (812) 583-2019 Oolitic, IN 47451-9754 Bill to Ship to B Porter B Porter City of Avon City of Avon Avon, Indiana Avon, Indiana Invoice details In"
+  - "View and pay INVOICE Hoosier General Contracting [email removed] Services LLC m 509 W 10th St +1 (812) 583-2019 Oolitic, IN 47451-9754 Bill to Ship to B Porter B Porter City of Avon City of Avon Avon Avon, Indiana Indiana Invoice details Invoice no.: 1005 Terms:"
+- City of Plymouth, 2026-11-10, minutes: Download Minutes File (251.83 KB, PDF), https://www.plymouthin.com/sites/default/files/uploads/minutes/2026-11-10-trc-meeting-notes.pdf
+  - "Surf-Internet would need to contact NIPSCO to determine natural gas availability."
+  - "General:  NIPSCO may require an address for the electrical meter that will be placed for the small cell facility."
+  - "Project Summary:  Hoosier Racing Tire Corp is interested in purchasing approximately 10 acres to the west of their current location from Witt Galvanizing."
+  - "Planning:  It was suggested that the proposed 10 acres be combined with Hoosier Tire’s existing eastern campus for simplicity of development.  Will the County regulated tile be relocated?"
+- City of Plymouth, 2026-10-12, minutes: Common Council 10/12/2026 minutes (PDF, 720.56 KB), https://www.plymouthin.com/sites/default/files/uploads/minutes/october-12-2026-common-council-minutes.pdf
+  - "Milner Clerk-Treasurer Gorski stated that the city had received 2 donations: 1 in the amount of $50.00 from Hoosier Old Wheels and 1 in the amount of $470.00 from Bowen Printing, both to be used for the Police Department K-9."
+- City of Noblesville, 2026-12-08, packet: packet, https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_12082026-378?packet=true
+  - "Hoosier Company, Morphey Construction, and TC Electric."
+- City of Noblesville, 2026-12-07, agenda: agenda, https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_12072026-359?html=true
+  - "Meg Strothkamp (authorized agent), Hoosier Futbol Academy LLC (property owner) Description:"
+- City of Noblesville, 2026-12-07, agenda: agenda, https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_12072026-359
+  - "Meg Strothkamp (authorized agent), Hoosier Futbol Academy LLC (property owner) Description:"
+- City of Noblesville, 2026-12-07, packet: packet, https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_12072026-359?packet=true
+  - Also mentions: variance
+  - "There will be a backup generator on its own pad adjacent to the pad that contains the wireless communications equipment, but it is only emergency backup in the event of an electrical outage."
+  - "I would rather it be up by Duke Energy Power Plant."
+  - "Applicant’s Findings of Fact 1 ANALYSIS The subject site is a 10.30-acre improved parcel located on 161st Street and is known as the Hoosier Futbol Club."
+  - "Staff will then record this document against the property, and a file-stamped copy of such recorded document shall be available in the Department of Planning and Development. 4 EXHIBIT #1 Hoosier FC is a nonprofit organization dedicated to providing soccer programming and development opportunities f"
+  - "To ensure local youth have continued opportunities to participate in soccer and remain active year-round, Hoosier FC is requesting a variance to install additional sports lighting at our soccer complex."
+- Wells County, 2026-11-16, minutes: Commissioners Minutes 11162026, https://wellscounty.org/wp-content/uploads/2026/12/Commissioners-Minutes-11162026.pdf
+  - "An LPA consulting contract with Butler, Fairman & Seufert for CE services for new bridge construction on CR 200S from Hoosier Highway to CR 200E was presented to the Commissioners for review."
+
+### Hoosier Energy 2023 IRP power station 4 (L100001062354), county blank County
+
+- Porter County commissioners, council, plan commission and board of zoning appeals, 2026-10-06, minutes: minutes, https://www.portercountyin.gov/AgendaCenter/ViewFile/Minutes/_10062026-2236
+  - "A representative from Governor Braun’s office came to present the Distinguished Hoosier Awards to Commissioner Morales and EMA Director, Lance Bella for their dedication to Porter County during the August 11th storm."
+  - "The Union wants an investigation done on NIPSCO regarding the staffing levels which delayed restoration of power after the August 11th storm."
+- La Porte County commissioners and plan commission (agendas posted as WordPress uploads), 2026-10-07, minutes: Minutes 10-7-2026, https://laporteco.in.gov/wp-content/uploads/2026/10/Minutes-10-7-2026.pdf
+  - Also mentions: data center ordinance
+  - "Whereas, the qualities and such characteristics of such individuals reflect the best of the great State of Indiana, Whereas, these actions of individuals endear them in the hearts and minds of all Hoosiers, and Whereas, the below named individual is such a person who has earned the respect and admir"
+  - "The Data Center Ordinance that was passed is on the County website for viewing."
+- Boone County commissioners, council and area plan commission (agendas and minutes posted as WordPress uploads), 2026-10-29, document: 7(I) Bridge 158-Change Order #1, https://boonecounty.in.gov/wp-content/uploads/2026/10/7I-Bridge-158-Change-Order-1.pdf
+  - "Hoosier Pride Excavating Inc."
+- City of Michigan City, 2026-10-20, minutes: Minutes, https://michigancityin.gov/wp-content/uploads/2026/10/10-20-2026.pdf
+  - Leads named: Lavender Fields (Project Maize)
+  - Also mentions: moratorium
+  - "Notice of 30 - Day Public Comment -received in the Clerk's Office on October 12, 2026, from the Indiana Department of Environmental Management requesting Part 70 Operating Permit for Lavender Fields Holding, LLC."
+  - "ESTABLISHING A TEMPORARY MORATORIUM ON A NEW DATA CENTER DEVELOPMENT AND CREATING SEC. 22-3 IN THE MICHIGAN CITY MUNICIPAL CODE Introduced by:"
+  - "Kora that the data center on Royal Road is fully permitted and under construction, it is permissible under the city zoning code, and that the moratorium as drafted is intended to be proactive in a proposed application and not retroactive; that any action by the council to interfere with the lawful u"
+  - "Kora thanked Attorney Harris; stating that he just wanted to be transparent about the facts that these two (2) phases have begun and that if we were to pass this moratorium, it will affect any future data center developments; explaining if “Googe” wants to expand further they would have to come to t"
+  - "The following residents addressed the council regarding the proposed ordinance addressing a moratorium and data centers;"
+- St. Joseph County, 2026-11-04, agenda: agenda, https://www.sjcindiana.gov/AgendaCenter/ViewFile/Agenda/_11042026-2671
+  - "Hoosier Healthwise Medicaid Benefit Plans means Medicaid Benefit Plans issued in Indiana that include a reference to “UnitedHealthcare Community Plan” and “Hoosier Healthwise” on the face of the valid identification card of any Customer eligible for and enrolled in that Benefit Plan."
+  - "Hoosier Care Connect Medicaid Benefit Plans means Medicaid Benefit Plans issued in Indiana that include a reference to "UnitedHealthcare Community Plan" and "Hoosier Care Connect (HCC)" on the face of the valid identification card of any Customer eligible for and enrolled in that Benefit Plan."
+  - "Such Manuals applicable to this Agreement are set forth below: − UnitedHealthcare Community Plan of Indiana Care Provider Manual - Hoosier Care Connect United may add, delete or rename Community Plan Care Manuals applicable to this Agreement by providing the required notice set forth in the Agreemen"
+  - "MARRA Provider 02.2020 Page 5 Confidential and Proprietary Indiana Payment Appendix - Hoosier Care Connect Medicaid Benefit Contracts Applicability This Payment Appendix applies to covered services rendered by you to customers covered under the following types of benefit contracts as described in th"
+- Town of New Carlisle, 2026-05-19, minutes: May 19, 2026, General Meeting Minutes, https://townofnewcarlisle.in.gov/wp-content/uploads/2026/06/Minutes-5-19-2026-General-Meeting.pdf
+  - "General Meeting, May 19, 2026 Page 3 -Attorney Jeremy Fetty spoke in objection to the Ordinance on behalf of the SJEC Water Treatment Plant/Hoosier Energy. -President Kauffman closed the Public Hearing. -President Kauffman read the Ordinance by Title Only for the 3" reading. -A motion to adopt the O"
+- Town of Avon, 2026-12-09, packet: packet, https://avonindiana.gov/AgendaCenter/ViewFile/Agenda/_12092026-573?packet=true
+  - "Hoosier General Contracting Invoice 1004 F 3.3.10."
+  - "Hoosier General Contracting Invoice 1005 3.4."
+  - "Hoosier General Contracting Invoice 1007 A 3.5."
+- Town of Avon, 2026-11-12, agenda: agenda, https://avonindiana.gov/AgendaCenter/ViewFile/Agenda/_11122026-560?html=true
+  - "Hoosier General Contracting Invoice 1004 2367 River Birch Drive- Scope of work inlet repair and swap, raise to grade and curb replacement. 2346 River Birch Drive - Inlet swap and curb repair. 1150 Timber Climb Drive - Raise to grade Rip rap and proper drainage."
+  - "Hoosier General Contracting Invoice 1005 Class A Stone for invoice 1004 - Curb inlet repairs River Birch Dr."
+  - "Hoosier General Contracting Invoice 1007 100S and 450E storm repairs."
+- Town of Avon, 2026-11-12, minutes: minutes, https://avonindiana.gov/AgendaCenter/ViewFile/Minutes/_11122026-560
+  - "Hoosier General Contracting Invoice 1004 3.3.10."
+  - "Hoosier General Contracting Invoice 1005 3.4."
+  - "Hoosier General Contracting Invoice 1007 3.5."
+- Town of Avon, 2026-11-12, agenda: agenda, https://avonindiana.gov/AgendaCenter/ViewFile/Agenda/_11122026-560
+  - "Hoosier General Contracting Invoice 1004 2367 River Birch Drive- Scope of work inlet repair and swap, raise to grade and curb replacement. 2346 River Birch Drive - Inlet swap and curb repair. 1150 Timber Climb Drive - Raise to grade Rip rap and proper drainage."
+  - "Hoosier General Contracting Invoice 1005 Class A Stone for invoice 1004 - Curb inlet repairs River Birch Dr."
+  - "Hoosier General Contracting Invoice 1007 100S and 450E storm repairs."
+- Town of Avon, 2026-11-12, packet: packet, https://avonindiana.gov/AgendaCenter/ViewFile/Agenda/_11122026-560?packet=true
+  - "Hoosier General Contracting Invoice 1004 2367 River Birch Drive- Scope of work inlet repair and swap, raise to grade and curb replacement. 2346 River Birch Drive - Inlet swap and curb repair. 1150 Timber Climb Drive - Raise to grade Rip rap and proper drainage."
+  - "Hoosier General Contracting Invoice 1005 Class A Stone for invoice 1004 - Curb inlet repairs River Birch Dr."
+  - "Hoosier General Contracting Invoice 1007 100S and 450E storm repairs."
+  - "REMOVED PIPE THAT WAS CUT INTO PIPE AND REPAIRED Total $5,462.50 token= INVOICE Hoosier General Contracting [email removed] Services LLC m 509 W 10th St +1 (812) 583-2019 Oolitic, IN 47451-9754 Bill to Ship to B Porter B Porter City of Avon City of Avon Avon, Indiana Avon, Indiana Invoice details In"
+  - "View and pay INVOICE Hoosier General Contracting [email removed] Services LLC m 509 W 10th St +1 (812) 583-2019 Oolitic, IN 47451-9754 Bill to Ship to B Porter B Porter City of Avon City of Avon Avon Avon, Indiana Indiana Invoice details Invoice no.: 1005 Terms:"
+- City of Plymouth, 2026-11-10, minutes: Download Minutes File (251.83 KB, PDF), https://www.plymouthin.com/sites/default/files/uploads/minutes/2026-11-10-trc-meeting-notes.pdf
+  - "Surf-Internet would need to contact NIPSCO to determine natural gas availability."
+  - "General:  NIPSCO may require an address for the electrical meter that will be placed for the small cell facility."
+  - "Project Summary:  Hoosier Racing Tire Corp is interested in purchasing approximately 10 acres to the west of their current location from Witt Galvanizing."
+  - "Planning:  It was suggested that the proposed 10 acres be combined with Hoosier Tire’s existing eastern campus for simplicity of development.  Will the County regulated tile be relocated?"
+- City of Plymouth, 2026-10-12, minutes: Common Council 10/12/2026 minutes (PDF, 720.56 KB), https://www.plymouthin.com/sites/default/files/uploads/minutes/october-12-2026-common-council-minutes.pdf
+  - "Milner Clerk-Treasurer Gorski stated that the city had received 2 donations: 1 in the amount of $50.00 from Hoosier Old Wheels and 1 in the amount of $470.00 from Bowen Printing, both to be used for the Police Department K-9."
+- City of Noblesville, 2026-12-08, packet: packet, https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_12082026-378?packet=true
+  - "Hoosier Company, Morphey Construction, and TC Electric."
+- City of Noblesville, 2026-12-07, agenda: agenda, https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_12072026-359?html=true
+  - "Meg Strothkamp (authorized agent), Hoosier Futbol Academy LLC (property owner) Description:"
+- City of Noblesville, 2026-12-07, agenda: agenda, https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_12072026-359
+  - "Meg Strothkamp (authorized agent), Hoosier Futbol Academy LLC (property owner) Description:"
+- City of Noblesville, 2026-12-07, packet: packet, https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_12072026-359?packet=true
+  - Also mentions: variance
+  - "There will be a backup generator on its own pad adjacent to the pad that contains the wireless communications equipment, but it is only emergency backup in the event of an electrical outage."
+  - "I would rather it be up by Duke Energy Power Plant."
+  - "Applicant’s Findings of Fact 1 ANALYSIS The subject site is a 10.30-acre improved parcel located on 161st Street and is known as the Hoosier Futbol Club."
+  - "Staff will then record this document against the property, and a file-stamped copy of such recorded document shall be available in the Department of Planning and Development. 4 EXHIBIT #1 Hoosier FC is a nonprofit organization dedicated to providing soccer programming and development opportunities f"
+  - "To ensure local youth have continued opportunities to participate in soccer and remain active year-round, Hoosier FC is requesting a variance to install additional sports lighting at our soccer complex."
+- Wells County, 2026-11-16, minutes: Commissioners Minutes 11162026, https://wellscounty.org/wp-content/uploads/2026/12/Commissioners-Minutes-11162026.pdf
+  - "An LPA consulting contract with Butler, Fairman & Seufert for CE services for new bridge construction on CR 200S from Hoosier Highway to CR 200E was presented to the Commissioners for review."
+
+### NIPSCO 2024 IRP power station 1 (L100001082563), county blank County
+
+- Porter County commissioners, council, plan commission and board of zoning appeals, 2026-11-24, agenda: agenda, https://www.portercountyin.gov/AgendaCenter/ViewFile/Agenda/_11242026-2261
+  - "Porter County Board of Commissioners  Call to Order/Pledge  NIPSCO Hobart Station Super load Permit – Washington, Center and Union Townships – Road Agreement and Bond with NIPSCO/G&L Corporation for super load haul route over county-maintained roadways, from Montdale Park Dr:"
+- Porter County commissioners, council, plan commission and board of zoning appeals, 2026-11-24, minutes: minutes, https://www.portercountyin.gov/AgendaCenter/ViewFile/Minutes/_11242026-2261
+  - "NIPSCO Hobart Station Super load Permit – Washington, Center and Union Townships – Road Agreement and Bond with NIPSCO/G&L Corporation for super load haul route over county-maintained roadways, from Montdale Park Dr:"
+  - "Representatives were present from NIPSCO and G&L Corporation to answer questions from the Commissioners and the public regarding the Hobart Station Superload Permit."
+- Porter County commissioners, council, plan commission and board of zoning appeals, 2026-11-17, agenda: agenda, https://www.portercountyin.gov/AgendaCenter/ViewFile/Agenda/_11172026-2260
+  - "NIPSCO Hobart Station Superload Permit - Washington, Center and Union Townships – Revised Road Agreement and Bond with NIPSCO/G&L Corporation changing route on Porter County roads for superload haul route over county-maintained roadways, from Montdale Park Dr:"
+- Porter County commissioners, council, plan commission and board of zoning appeals, 2026-11-17, minutes: minutes, https://www.portercountyin.gov/AgendaCenter/ViewFile/Minutes/_11172026-2260
+  - "NIPSCO Hobart Station Superload Permit - Washington, Center and Union Townships – Revised Road Agreement and Bond with NIPSCO/G&L Corporation changing route on Porter County roads for superload haul route over county-maintained roadways, from Montdale Park Dr:"
+  - "Biggs moved to deny the NIPSCO Hobart Station Superload Permit revised road agreement with bond."
+  - "Motion to deny the NIPSCO Hobart Station Superload Permit revised road agreement with bond carried."
+- Porter County commissioners, council, plan commission and board of zoning appeals, 2026-10-27, agenda: agenda, https://www.portercountyin.gov/AgendaCenter/ViewFile/Agenda/_10272026-2249
+  - "NIPSCO Hobart Station Super load Permit – Washington, Center and Union Townships – Road Agreement and Bond with NIPSCO/G&L Corporation for super load haul route over county-maintained roadways, from Montdale Park Dr:"
+- Porter County commissioners, council, plan commission and board of zoning appeals, 2026-10-27, minutes: minutes, https://www.portercountyin.gov/AgendaCenter/ViewFile/Minutes/_10272026-2249
+  - "NIPSCO Hobart Station Super load Permit – Washington, Center and Union Townships – Road Agreement and Bond with NIPSCO/G&L Corporation for super load haul route over county-maintained roadways, from Montdale Park Dr:"
+  - "Multiple residents spoke regarding the NIPSCO Hobart Station Super Load Permit."
+  - "Biggs moved to approve the NIPSCO Hobart Station Super Load Permit."
+- Porter County commissioners, council, plan commission and board of zoning appeals, 2026-10-06, minutes: minutes, https://www.portercountyin.gov/AgendaCenter/ViewFile/Minutes/_10062026-2236
+  - "A representative from Governor Braun’s office came to present the Distinguished Hoosier Awards to Commissioner Morales and EMA Director, Lance Bella for their dedication to Porter County during the August 11th storm."
+  - "The Union wants an investigation done on NIPSCO regarding the staffing levels which delayed restoration of power after the August 11th storm."
+- La Porte County commissioners and plan commission (agendas posted as WordPress uploads), 2026-11-10, minutes: DBminutesOctober2026, https://laporteco.in.gov/wp-content/uploads/2026/11/DBminutesOctober2026.pdf
+  - "Mark Scarborough mentioned that NIPSCO tried this about 10 years ago with a gas line and it didn’t work out very well."
+  - "And some communities have big projects going on, I’m talking data centers, buildouts, subdivisions."
+- La Porte County commissioners and plan commission (agendas posted as WordPress uploads), 2026-11-10, minutes: DBminutesOctober, https://laporteco.in.gov/wp-content/uploads/2026/11/DBminutesOctober.pdf
+  - "Mark Scarborough mentioned that NIPSCO tried this about 10 years ago with a gas line and it didn’t work out very well."
+  - "And some communities have big projects going on, I’m talking data centers, buildouts, subdivisions."
+- La Porte County commissioners and plan commission (agendas posted as WordPress uploads), 2026-10-26, minutes: Council Minutes 10-26-2026, https://laporteco.in.gov/wp-content/uploads/2026/11/Council-Minutes-10-26-2026.pdf
+  - "And just like you, our NIPSCO bills are ever growing."
+- La Porte County commissioners and plan commission (agendas posted as WordPress uploads), 2026-10-13, minutes: DBminutesSeptember2026, https://laporteco.in.gov/wp-content/uploads/2026/10/DBminutesSeptember2026.pdf
+  - "DRAIN CROSSING APPLICATIONS, MULTIPLE DITCHES, NIPSCO:"
+  - "John South described the two drain crossing applications from NIPSCO, reported no issues with the projects."
+  - "Connie Gramarossa motions to approve the applications from NIPSCO."
+- City of Michigan City, 2026-11-17, agenda: November 17, 2026: Agenda, https://michigancityin.gov/wp-content/uploads/2026/11/November-17-2026-Council-Agenda-with-attachments.pdf
+  - "Correspondence was received in the Clerk’s Office on October 30, 2026 from the Indiana Officce of Utility Consumer Counselor regarding the URC to investigate NIPSCO storm response- Cause number 46453."
+- City of Michigan City, 2026-11-17, minutes: Minutes, https://michigancityin.gov/wp-content/uploads/2026/11/11-17-2026.pdf
+  - Also mentions: moratorium, tax abatement
+  - "Correspondence was received in the Clerk's Office on October 30, 2026, from the Indiana Office of Utility Consumer Counselor regarding the IURC to investigate NIPSCO storm response- Cause number 46453."
+  - "Deputy Clerk Pickens read the following proposed Ordinance on third reading by title only. 9 November 17, 2026 ESTABLISHING A TEMPORARY MORATORIUM ON NEW DATA CENTER DEVELOPMENT AND RELATED APPROVALS WITHIN THE CITY OF MICHIGAN CITY, INDIANA Introduced by:"
+  - "It is with relief and excitement that we'll be taking final vote and hopefully pass the Temporary Moratorium on New Data Center Development."
+  - "In the end, nobody got everything that they desired-including you residents--yet hopefully, we will have protected our community from further data center development until regulations can be put into place because currently, we have none."
+  - "Since there is no land large enough for new data center development, there would potentially be no need for such an Ordinance."
+- City of Michigan City, 2026-10-06, agenda: October 6, 2026: Agenda, https://michigancityin.gov/wp-content/uploads/2026/10/October-6-2026-Final-Council-Agenda.pdf
+  - Also mentions: moratorium
+  - "Correspondence was received in the Clerk’s Office on September 15, 2026 from Brian Niksa regarding the Data Center Moratorium Ordiance."
+  - "ORDINANCE ORDINANCE ESTABLISHING A TEMPORARY MORATORIUM ON A NEW DATA CENTER DEVELOPMENT AND CREATING SEC. 22-3 IN THE MICHIGAN CITY MUNICIPAL CODE Introduced by:"
+  - "Bryant Dabney Tim Bietry Nancy Moldenhauer Don Przybylinski RESOLUTION A RESOLUTION OF THE COMMON COUNCIL OF THE CITY OF MICHIGAN CITY, INDIANA, SUPPORTING THE UNITED STEELWORKERS LOCAL UNION 12775, DISTRICT 7’s PETITION TO STRENGTHEN NIPSCO STAFFING, RELIABILITY, AND STORM RESPONSE FOR NORTHERN IND"
+- City of Michigan City, 2026-10-06, minutes: Minutes, https://michigancityin.gov/wp-content/uploads/2026/10/10-06-2026.pdf
+  - Also mentions: moratorium
+  - "ESTABLISHING A TEMPORARY MORATORIUM ON NEW DATA CENTER DEVELOPMENT AND CREATING SEC. 22.3 IN THE MICHIGAN CITY MUNICIPAL CODE, second by Councilman Dabney, the motion carried and was approved to add the proposed ordinance to the agenda by the following vote:"
+  - "Steel Workers Local Union 12775 District 7’s petition to strengthen NIPSCO staffing, reliability, and storm response for northern Indiana MCFD Chief Taylor presented his stats from the month of September."
+  - "Correspondence was received in the Clerk's Office on September 16, 2026, from Sergeant Anthony Lewis regarding the Data Center Moratorium Ordinance."
+  - "Correspondence was received in the Clerk’s Office on September 15, 2026, from Brian Niksa regarding the Data Center Moratorium Ordinance."
+  - "President Tillman advised that the agenda was amended this evening and now the council will hear the following proposed ordinance “ESTABLISHING A TEMPORARY MORATORIUM ON NEW DATA CENTER DEVELOPMENT AND CREATING SEC. 22-3 IN THE MICHIGAN CITY MUNICIPAL CODE” Councilman Dr."
+- City of Michigan City, 2026-09-01, minutes: Minutes, https://michigancityin.gov/wp-content/uploads/2026/08/09-01-2026.pdf
+  - Also mentions: moratorium
+  - "Correspondence was received in the Clerk’s Office On August 25, 2026, from Paul Przybylinski regarding the hearings scheduled for Indiana Utility Regulatory Commission (IURC) regarding NIPSCO Correspondence was received in the Clerk’s Office on August 21, 2026, from Derald Borton — Chair of the Huma"
+  - "Correspondence was received in the Clerk’s Office on August 20, 2026, from Stephen Coyle regarding flock cameras, the Sanitary Rate Increase, and the DATA center."
+  - "ESTABLISHING AN INDEFINITE TEMPORARY MORATORIUM ON NEW DATA CENTER DEVELOPMENT AND RELATED APPROVALS WITHIN THE CITY OF MICHIGAN CITY, INDIANA, AND DIRECTING A REVIEW OF THE MICHIGAN CITY COMPREHENSIVE ZONING ORDINANCE BY THE PLANNING COMMISSON OF MICHIGAN CITY, FOR PURPOSES OF DEFINING AND REGULATI"
+  - "The following people made several comments regarding the proposed ordinance moratorium/data centers within Michigan City:"
+  - "Councilman Dabney commented on what was being proposed this evening on first reading and several amendments that were being proposed to this original proposed ordinance; that he would like to see a moratorium that stretches out one year past the data center “Google” is in operation, we then will hav"
+- City of Michigan City, 2026-08-05, minutes: Minutes, https://michigancityin.gov/wp-content/uploads/2026/07/08-05-2026.pdf
+  - Also mentions: economic revitalization, moratorium, tax abatement
+  - "Correspondence was received in the Clerk's Office on July 28, 2026, from Steve Coyle regarding his concerns with the Google Data Center expansion located at 402 Royal Road."
+  - "Kora stated that he supports artificial intelligent (Al) as it is the leading way in future technologies and economic growth; but the demands for data centers will increase power consumption as currently in the United States we use forty (40) gigawatts and that by 2028 it will be eighty (80) gigawat"
+  - "NIPSCO has a subsidiary “Genco” that will pass the cost to the business such as data centers; advising the public is being charged for the maintenance of these projects; stating this proposed resolution is asking the state and federal elected officials to introduce and support not passing on the add"
+  - "Savannah Lyles, 7676 Meer Road, stated that she agrees with the proposed resolution as the citizens should not be responsible for paying for the infrastructure of the milliondollar projects; stating her questions and concerns regarding the Google Data Center agreement."
+  - "Councilman Przybylinski asked to be added as a sponsor; advised that during conversations with Phoenix Construction, Water and NIPSCO regarding the Google Data Center it was stated that there would be no issues or increase of the rates to the public."
+- City of Portage, 2026-08-11, minutes: minutes, https://www.portagein.gov/AgendaCenter/ViewFile/Minutes/_08112026-357
+  - "The subdivision plans include eight NIPSCO-owned streetlights."
+- Town of Burns Harbor, 2026-09-09, minutes: View, https://www.in.gov/towns/burns-harbor/files/town-council/SEP%209%202026%20Council%20Minutes.pdf
+  - "Town Council Regular Meeting SEPTEMBER 9, 2026  Town staff emphasized that they will not handle trees or debris involving utility wires until the utility company confirms that it is safe.  The Town is working with Porter County EMA, FEMA, and the Department of Homeland Security to explore addition"
+  - "Lawson will send a job posting to Biancardi and she will assist posting it to the website, social media, and Indeed.  280 Melton Road is applying for State review of the building  1219 Stanley is not remodeling to make the existing single family home a multi-family home.  NIPSCO Communications To"
+  - "Town Council Regular Meeting SEPTEMBER 9, 2026 McGraw moved to direct the town engineer to review the NIPSCO Communication Tower plans for the BZA meeting."
+  - "NIPSCO Lines in Downed Trees on W N Boo Road Councilwoman Draves said she contacted NIPSCO about the lines that are down in the trees on W N Boo Road."
+  - "NIPSCO said to reach out to 18004NIPSCO to report the lines to get them back on the list."
+- Town of Burns Harbor, 2026-08-17, minutes: View, https://www.in.gov/towns/burns-harbor/files/town-council/AUG%2017%202026%20Council%20Minutes.pdf
+  - "Biancardi recalled a conversation that she had with a NIPSCO employee."
+  - "He told her that no one except NIPSCO or their contractor should touch those lines."
+- Town of Burns Harbor, 2026-06-10, minutes: View, https://www.in.gov/towns/burns-harbor/files/town-council/June%2010,%202026,%20Town%20Council%20Meeting%20Minutes.pdf
+  - "Building Commissioner Lawson stated that I spoke with a NIPSCO Representative today regarding that, and they told me it had been scheduled on or before June 25th."
+- Allen County, 2026-12-04, packet: packet, https://www.allencounty.in.gov/AgendaCenter/ViewFile/Agenda/_12042026-1995?packet=true
+  - "Complete gas encroachment agreement through NIPSCO Real Estate Department e."
+  - "No utilities are impacted aside from NIPSCO gas pipeline."
+  - "This is contingent on Allen County, NIPSCO, and Clark Dietz meeting for potholing within 2 weeks of Clark Dietz requesting that, and NIPSCO approving a gas encroachment agreement within 2 weeks of Clark Dietz submitting the document for approval."
+- City of Plymouth, 2026-11-10, minutes: Download Minutes File (251.83 KB, PDF), https://www.plymouthin.com/sites/default/files/uploads/minutes/2026-11-10-trc-meeting-notes.pdf
+  - "Surf-Internet would need to contact NIPSCO to determine natural gas availability."
+  - "General:  NIPSCO may require an address for the electrical meter that will be placed for the small cell facility."
+  - "Project Summary:  Hoosier Racing Tire Corp is interested in purchasing approximately 10 acres to the west of their current location from Witt Galvanizing."
+  - "Planning:  It was suggested that the proposed 10 acres be combined with Hoosier Tire’s existing eastern campus for simplicity of development.  Will the County regulated tile be relocated?"
+
+### NIPSCO 2024 IRP power station 2 (L100001082564), county blank County
+
+- Porter County commissioners, council, plan commission and board of zoning appeals, 2026-11-24, agenda: agenda, https://www.portercountyin.gov/AgendaCenter/ViewFile/Agenda/_11242026-2261
+  - "Porter County Board of Commissioners  Call to Order/Pledge  NIPSCO Hobart Station Super load Permit – Washington, Center and Union Townships – Road Agreement and Bond with NIPSCO/G&L Corporation for super load haul route over county-maintained roadways, from Montdale Park Dr:"
+- Porter County commissioners, council, plan commission and board of zoning appeals, 2026-11-24, minutes: minutes, https://www.portercountyin.gov/AgendaCenter/ViewFile/Minutes/_11242026-2261
+  - "NIPSCO Hobart Station Super load Permit – Washington, Center and Union Townships – Road Agreement and Bond with NIPSCO/G&L Corporation for super load haul route over county-maintained roadways, from Montdale Park Dr:"
+  - "Representatives were present from NIPSCO and G&L Corporation to answer questions from the Commissioners and the public regarding the Hobart Station Superload Permit."
+- Porter County commissioners, council, plan commission and board of zoning appeals, 2026-11-17, agenda: agenda, https://www.portercountyin.gov/AgendaCenter/ViewFile/Agenda/_11172026-2260
+  - "NIPSCO Hobart Station Superload Permit - Washington, Center and Union Townships – Revised Road Agreement and Bond with NIPSCO/G&L Corporation changing route on Porter County roads for superload haul route over county-maintained roadways, from Montdale Park Dr:"
+- Porter County commissioners, council, plan commission and board of zoning appeals, 2026-11-17, minutes: minutes, https://www.portercountyin.gov/AgendaCenter/ViewFile/Minutes/_11172026-2260
+  - "NIPSCO Hobart Station Superload Permit - Washington, Center and Union Townships – Revised Road Agreement and Bond with NIPSCO/G&L Corporation changing route on Porter County roads for superload haul route over county-maintained roadways, from Montdale Park Dr:"
+  - "Biggs moved to deny the NIPSCO Hobart Station Superload Permit revised road agreement with bond."
+  - "Motion to deny the NIPSCO Hobart Station Superload Permit revised road agreement with bond carried."
+- Porter County commissioners, council, plan commission and board of zoning appeals, 2026-10-27, agenda: agenda, https://www.portercountyin.gov/AgendaCenter/ViewFile/Agenda/_10272026-2249
+  - "NIPSCO Hobart Station Super load Permit – Washington, Center and Union Townships – Road Agreement and Bond with NIPSCO/G&L Corporation for super load haul route over county-maintained roadways, from Montdale Park Dr:"
+- Porter County commissioners, council, plan commission and board of zoning appeals, 2026-10-27, minutes: minutes, https://www.portercountyin.gov/AgendaCenter/ViewFile/Minutes/_10272026-2249
+  - "NIPSCO Hobart Station Super load Permit – Washington, Center and Union Townships – Road Agreement and Bond with NIPSCO/G&L Corporation for super load haul route over county-maintained roadways, from Montdale Park Dr:"
+  - "Multiple residents spoke regarding the NIPSCO Hobart Station Super Load Permit."
+  - "Biggs moved to approve the NIPSCO Hobart Station Super Load Permit."
+- Porter County commissioners, council, plan commission and board of zoning appeals, 2026-10-06, minutes: minutes, https://www.portercountyin.gov/AgendaCenter/ViewFile/Minutes/_10062026-2236
+  - "A representative from Governor Braun’s office came to present the Distinguished Hoosier Awards to Commissioner Morales and EMA Director, Lance Bella for their dedication to Porter County during the August 11th storm."
+  - "The Union wants an investigation done on NIPSCO regarding the staffing levels which delayed restoration of power after the August 11th storm."
+- La Porte County commissioners and plan commission (agendas posted as WordPress uploads), 2026-11-10, minutes: DBminutesOctober2026, https://laporteco.in.gov/wp-content/uploads/2026/11/DBminutesOctober2026.pdf
+  - "Mark Scarborough mentioned that NIPSCO tried this about 10 years ago with a gas line and it didn’t work out very well."
+  - "And some communities have big projects going on, I’m talking data centers, buildouts, subdivisions."
+- La Porte County commissioners and plan commission (agendas posted as WordPress uploads), 2026-11-10, minutes: DBminutesOctober, https://laporteco.in.gov/wp-content/uploads/2026/11/DBminutesOctober.pdf
+  - "Mark Scarborough mentioned that NIPSCO tried this about 10 years ago with a gas line and it didn’t work out very well."
+  - "And some communities have big projects going on, I’m talking data centers, buildouts, subdivisions."
+- La Porte County commissioners and plan commission (agendas posted as WordPress uploads), 2026-10-26, minutes: Council Minutes 10-26-2026, https://laporteco.in.gov/wp-content/uploads/2026/11/Council-Minutes-10-26-2026.pdf
+  - "And just like you, our NIPSCO bills are ever growing."
+- La Porte County commissioners and plan commission (agendas posted as WordPress uploads), 2026-10-13, minutes: DBminutesSeptember2026, https://laporteco.in.gov/wp-content/uploads/2026/10/DBminutesSeptember2026.pdf
+  - "DRAIN CROSSING APPLICATIONS, MULTIPLE DITCHES, NIPSCO:"
+  - "John South described the two drain crossing applications from NIPSCO, reported no issues with the projects."
+  - "Connie Gramarossa motions to approve the applications from NIPSCO."
+- City of Michigan City, 2026-11-17, agenda: November 17, 2026: Agenda, https://michigancityin.gov/wp-content/uploads/2026/11/November-17-2026-Council-Agenda-with-attachments.pdf
+  - "Correspondence was received in the Clerk’s Office on October 30, 2026 from the Indiana Officce of Utility Consumer Counselor regarding the URC to investigate NIPSCO storm response- Cause number 46453."
+- City of Michigan City, 2026-11-17, minutes: Minutes, https://michigancityin.gov/wp-content/uploads/2026/11/11-17-2026.pdf
+  - Also mentions: moratorium, tax abatement
+  - "Correspondence was received in the Clerk's Office on October 30, 2026, from the Indiana Office of Utility Consumer Counselor regarding the IURC to investigate NIPSCO storm response- Cause number 46453."
+  - "Deputy Clerk Pickens read the following proposed Ordinance on third reading by title only. 9 November 17, 2026 ESTABLISHING A TEMPORARY MORATORIUM ON NEW DATA CENTER DEVELOPMENT AND RELATED APPROVALS WITHIN THE CITY OF MICHIGAN CITY, INDIANA Introduced by:"
+  - "It is with relief and excitement that we'll be taking final vote and hopefully pass the Temporary Moratorium on New Data Center Development."
+  - "In the end, nobody got everything that they desired-including you residents--yet hopefully, we will have protected our community from further data center development until regulations can be put into place because currently, we have none."
+  - "Since there is no land large enough for new data center development, there would potentially be no need for such an Ordinance."
+- City of Michigan City, 2026-10-06, agenda: October 6, 2026: Agenda, https://michigancityin.gov/wp-content/uploads/2026/10/October-6-2026-Final-Council-Agenda.pdf
+  - Also mentions: moratorium
+  - "Correspondence was received in the Clerk’s Office on September 15, 2026 from Brian Niksa regarding the Data Center Moratorium Ordiance."
+  - "ORDINANCE ORDINANCE ESTABLISHING A TEMPORARY MORATORIUM ON A NEW DATA CENTER DEVELOPMENT AND CREATING SEC. 22-3 IN THE MICHIGAN CITY MUNICIPAL CODE Introduced by:"
+  - "Bryant Dabney Tim Bietry Nancy Moldenhauer Don Przybylinski RESOLUTION A RESOLUTION OF THE COMMON COUNCIL OF THE CITY OF MICHIGAN CITY, INDIANA, SUPPORTING THE UNITED STEELWORKERS LOCAL UNION 12775, DISTRICT 7’s PETITION TO STRENGTHEN NIPSCO STAFFING, RELIABILITY, AND STORM RESPONSE FOR NORTHERN IND"
+- City of Michigan City, 2026-10-06, minutes: Minutes, https://michigancityin.gov/wp-content/uploads/2026/10/10-06-2026.pdf
+  - Also mentions: moratorium
+  - "ESTABLISHING A TEMPORARY MORATORIUM ON NEW DATA CENTER DEVELOPMENT AND CREATING SEC. 22.3 IN THE MICHIGAN CITY MUNICIPAL CODE, second by Councilman Dabney, the motion carried and was approved to add the proposed ordinance to the agenda by the following vote:"
+  - "Steel Workers Local Union 12775 District 7’s petition to strengthen NIPSCO staffing, reliability, and storm response for northern Indiana MCFD Chief Taylor presented his stats from the month of September."
+  - "Correspondence was received in the Clerk's Office on September 16, 2026, from Sergeant Anthony Lewis regarding the Data Center Moratorium Ordinance."
+  - "Correspondence was received in the Clerk’s Office on September 15, 2026, from Brian Niksa regarding the Data Center Moratorium Ordinance."
+  - "President Tillman advised that the agenda was amended this evening and now the council will hear the following proposed ordinance “ESTABLISHING A TEMPORARY MORATORIUM ON NEW DATA CENTER DEVELOPMENT AND CREATING SEC. 22-3 IN THE MICHIGAN CITY MUNICIPAL CODE” Councilman Dr."
+- City of Michigan City, 2026-09-01, minutes: Minutes, https://michigancityin.gov/wp-content/uploads/2026/08/09-01-2026.pdf
+  - Also mentions: moratorium
+  - "Correspondence was received in the Clerk’s Office On August 25, 2026, from Paul Przybylinski regarding the hearings scheduled for Indiana Utility Regulatory Commission (IURC) regarding NIPSCO Correspondence was received in the Clerk’s Office on August 21, 2026, from Derald Borton — Chair of the Huma"
+  - "Correspondence was received in the Clerk’s Office on August 20, 2026, from Stephen Coyle regarding flock cameras, the Sanitary Rate Increase, and the DATA center."
+  - "ESTABLISHING AN INDEFINITE TEMPORARY MORATORIUM ON NEW DATA CENTER DEVELOPMENT AND RELATED APPROVALS WITHIN THE CITY OF MICHIGAN CITY, INDIANA, AND DIRECTING A REVIEW OF THE MICHIGAN CITY COMPREHENSIVE ZONING ORDINANCE BY THE PLANNING COMMISSON OF MICHIGAN CITY, FOR PURPOSES OF DEFINING AND REGULATI"
+  - "The following people made several comments regarding the proposed ordinance moratorium/data centers within Michigan City:"
+  - "Councilman Dabney commented on what was being proposed this evening on first reading and several amendments that were being proposed to this original proposed ordinance; that he would like to see a moratorium that stretches out one year past the data center “Google” is in operation, we then will hav"
+- City of Michigan City, 2026-08-05, minutes: Minutes, https://michigancityin.gov/wp-content/uploads/2026/07/08-05-2026.pdf
+  - Also mentions: economic revitalization, moratorium, tax abatement
+  - "Correspondence was received in the Clerk's Office on July 28, 2026, from Steve Coyle regarding his concerns with the Google Data Center expansion located at 402 Royal Road."
+  - "Kora stated that he supports artificial intelligent (Al) as it is the leading way in future technologies and economic growth; but the demands for data centers will increase power consumption as currently in the United States we use forty (40) gigawatts and that by 2028 it will be eighty (80) gigawat"
+  - "NIPSCO has a subsidiary “Genco” that will pass the cost to the business such as data centers; advising the public is being charged for the maintenance of these projects; stating this proposed resolution is asking the state and federal elected officials to introduce and support not passing on the add"
+  - "Savannah Lyles, 7676 Meer Road, stated that she agrees with the proposed resolution as the citizens should not be responsible for paying for the infrastructure of the milliondollar projects; stating her questions and concerns regarding the Google Data Center agreement."
+  - "Councilman Przybylinski asked to be added as a sponsor; advised that during conversations with Phoenix Construction, Water and NIPSCO regarding the Google Data Center it was stated that there would be no issues or increase of the rates to the public."
+- City of Portage, 2026-08-11, minutes: minutes, https://www.portagein.gov/AgendaCenter/ViewFile/Minutes/_08112026-357
+  - "The subdivision plans include eight NIPSCO-owned streetlights."
+- Town of Burns Harbor, 2026-09-09, minutes: View, https://www.in.gov/towns/burns-harbor/files/town-council/SEP%209%202026%20Council%20Minutes.pdf
+  - "Town Council Regular Meeting SEPTEMBER 9, 2026  Town staff emphasized that they will not handle trees or debris involving utility wires until the utility company confirms that it is safe.  The Town is working with Porter County EMA, FEMA, and the Department of Homeland Security to explore addition"
+  - "Lawson will send a job posting to Biancardi and she will assist posting it to the website, social media, and Indeed.  280 Melton Road is applying for State review of the building  1219 Stanley is not remodeling to make the existing single family home a multi-family home.  NIPSCO Communications To"
+  - "Town Council Regular Meeting SEPTEMBER 9, 2026 McGraw moved to direct the town engineer to review the NIPSCO Communication Tower plans for the BZA meeting."
+  - "NIPSCO Lines in Downed Trees on W N Boo Road Councilwoman Draves said she contacted NIPSCO about the lines that are down in the trees on W N Boo Road."
+  - "NIPSCO said to reach out to 18004NIPSCO to report the lines to get them back on the list."
+- Town of Burns Harbor, 2026-08-17, minutes: View, https://www.in.gov/towns/burns-harbor/files/town-council/AUG%2017%202026%20Council%20Minutes.pdf
+  - "Biancardi recalled a conversation that she had with a NIPSCO employee."
+  - "He told her that no one except NIPSCO or their contractor should touch those lines."
+- Town of Burns Harbor, 2026-06-10, minutes: View, https://www.in.gov/towns/burns-harbor/files/town-council/June%2010,%202026,%20Town%20Council%20Meeting%20Minutes.pdf
+  - "Building Commissioner Lawson stated that I spoke with a NIPSCO Representative today regarding that, and they told me it had been scheduled on or before June 25th."
+- Allen County, 2026-12-04, packet: packet, https://www.allencounty.in.gov/AgendaCenter/ViewFile/Agenda/_12042026-1995?packet=true
+  - "Complete gas encroachment agreement through NIPSCO Real Estate Department e."
+  - "No utilities are impacted aside from NIPSCO gas pipeline."
+  - "This is contingent on Allen County, NIPSCO, and Clark Dietz meeting for potholing within 2 weeks of Clark Dietz requesting that, and NIPSCO approving a gas encroachment agreement within 2 weeks of Clark Dietz submitting the document for approval."
+- City of Plymouth, 2026-11-10, minutes: Download Minutes File (251.83 KB, PDF), https://www.plymouthin.com/sites/default/files/uploads/minutes/2026-11-10-trc-meeting-notes.pdf
+  - "Surf-Internet would need to contact NIPSCO to determine natural gas availability."
+  - "General:  NIPSCO may require an address for the electrical meter that will be placed for the small cell facility."
+  - "Project Summary:  Hoosier Racing Tire Corp is interested in purchasing approximately 10 acres to the west of their current location from Witt Galvanizing."
+  - "Planning:  It was suggested that the proposed 10 acres be combined with Hoosier Tire’s existing eastern campus for simplicity of development.  Will the County regulated tile be relocated?"
+
+### Noblesville power station (L100000401878), Hamilton County
+
+- City of Noblesville, 2026-11-09, agenda: agenda, https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_11092026-373
+  - "Noblesville United Soccer Club 2."
+
+### Petersburg Generating Station (L100000103893), Pike County
+
+- Pike County, 2026-09-21, minutes: Copy document link, https://www.pikecounty.in.gov/Documents/Government/County%20Commissioners/Agenda%20and%20Minutes/2026/Commissioner%20Meeting%20Minutes%209-21-26,%20signed%2010-5-26.PDF?t=202611191040480
+  - "Multiple parcels were reported in two TIFs, Petersburg Energy Center and Pike Crossings."
+- Pike County, 2026-01-01, document: Copy document link, https://www.pikecounty.in.gov/Documents/Government/County%20Commissioners/Agenda%20and%20Minutes/2026/Minutes/1772563160_33284.pdf?t=202608130805360
+  - "Tax impact statements were prepared and delivered to overlapping taxing units per required statutes, as well as notice of the public hearing being published in the Press Dispatch, OPEN PUBLIC HEARING A motion to open the public hearing on Declaratory Resolution and Creation of Petersburg Energy Econ"
+
+### Project Maize power station (L100001083815), La Porte County
+
+- City of Michigan City, 2026-11-04, minutes: Minutes, https://michigancityin.gov/wp-content/uploads/2026/10/11-04-26.pdf
+  - Leads named: Lavender Fields (Project Maize)
+  - Also mentions: moratorium
+  - "Notice of Extension of 30- Day Public Comment- received in the Clerk's Office on October 20, 2026, extending the deadline to November 23, 2026, from the Indiana Department of Environmental Management requesting Part 70 Operating Permit for Lavender Fields Holding, LLC."
+  - "ESTABLISHING A TEMPORARY MORATORIUM ON A NEW DATA CENTER DEVELOPMENT AND CREATING SEC. 22-3 IN THE MICHIGAN CITY MUNICIPAL CODE Introduced by:"
+  - "Kora stated this was brought forth to include a date of when the moratorium would conclude; and to make it clear this does not apply to the current data center development; advised that Councilwoman Moldenhauer worked hard on the previous version of the moratorium ordinance and she will be bringing "
+  - "ESTABLISHING AN INDEFINITE TEMPORARY MORATORIUM ON NEW DATA CENTER DEVELOPMENT AND RELATED APPROVALS WITHIN THE CITY OF MICHIGAN CITY, INDIANA, AND DIRECTING A REVIEW OF THE MICHIGAN CITY COMPREHENSIVE ZONING ORDINANCE BY THE PLANNING COMMISSON OF MICHIGAN CITY, FOR PURPOSES OF DEFINING AND REGULATI"
+  - "CENTER DEVELOPMENT AND RELATED APPROVALS WITHIN THE CITY OF MICHIGAN CITY, INDIANA, AND DIRECTING A REVIEW OF THE MICHIGAN CITY COMPREHENSIVE ZONING ORDINANCE BY THE PLANNING COMMISSON OF MICHIGAN CITY, FOR PURPOSES OF DEFINING AND REGULATING DATA CENTER DEVELOPMENT Introduced by:"
+- City of Michigan City, 2026-10-20, minutes: Minutes, https://michigancityin.gov/wp-content/uploads/2026/10/10-20-2026.pdf
+  - Leads named: Lavender Fields (Project Maize)
+  - Also mentions: moratorium
+  - "Notice of 30 - Day Public Comment -received in the Clerk's Office on October 12, 2026, from the Indiana Department of Environmental Management requesting Part 70 Operating Permit for Lavender Fields Holding, LLC."
+  - "ESTABLISHING A TEMPORARY MORATORIUM ON A NEW DATA CENTER DEVELOPMENT AND CREATING SEC. 22-3 IN THE MICHIGAN CITY MUNICIPAL CODE Introduced by:"
+  - "Kora that the data center on Royal Road is fully permitted and under construction, it is permissible under the city zoning code, and that the moratorium as drafted is intended to be proactive in a proposed application and not retroactive; that any action by the council to interfere with the lawful u"
+  - "Kora thanked Attorney Harris; stating that he just wanted to be transparent about the facts that these two (2) phases have begun and that if we were to pass this moratorium, it will affect any future data center developments; explaining if “Googe” wants to expand further they would have to come to t"
+  - "The following residents addressed the council regarding the proposed ordinance addressing a moratorium and data centers;"
+
+### Project Rainier power station (L100001083816), St Joseph County
+
+- St. Joseph County, 2026-12-08, agenda: agenda, https://www.sjcindiana.gov/AgendaCenter/ViewFile/Agenda/_12082026-2694
+  - Leads named: Amazon Data Services
+  - Also mentions: development agreement
+  - "So , I think there's some other uses that we're anticipating on the site, so we're working with St.loe EnergY Center on a power line corridor through the site, so some of this land, while it was... we made sure that that easement corridor would sit outside of the area where the trees were planted, s"
+  - "This has helped the County to leverage recent sizable investments by businesses in New Carlisle, including the $3 billion EV battery plant and SlL billion AWS data center campus. 2."
+  - "The funds that the Commission will use to fund the Agreement were provided by Amazon Data Services, lnc (Amazon) as part of the Road lmprovement Agreement signed by the Commission and the Board of Commissioners on September 8, 2026."
+  - "The funds that the Commission will use to fund the Agreement were provided by Amazon Data Services, lnc {Amazon) as part of the Road lmprovement Agreement signed by the Commission and the Board of Commissioners on September 8, 2026."
+  - "Joseph County has entered into a development agreement for a data center project, the Capital Avenue Corridor Util ty Enhancement Project, on the former St."
+
+### Rock Hill Generating Station (L100001084658), Spencer County
+
+- Spencer County, 2026-06-02, document: June 2, 2026 Commissioners Meeting, https://www.in.gov/dA/71b88d2ce9/06-02-2026-Commissioners-Meeting.pdf?language_id=1
+  - Leads named: Rock Hill Energy
+  - "Working on a more comprehensive approach to data centers."
+  - "Meaning, any legal advice provided here is specific to Rock Hill Generating Station."
+
+### WVPA 2023 IRP power station 1 (L100001062359), county blank County
+
+- Boone County commissioners, council and area plan commission (agendas and minutes posted as WordPress uploads), 2026-11-30, agenda: 11.30.2026 Commissioners Agenda-Linked, https://boonecounty.in.gov/wp-content/uploads/2026/11/11.30.2026-Commissioners-Agenda-Linked.pdf
+  - "BF&S Task Order #85 – WVPA Bridges & Small Structures Inspection Services Mike Goralski I."
+  - "BF&S Task Order #86 – WVPA ROW Inspection Services Mike Goralski J."
+
+### WVPA 2023 IRP power station 2 (L100001062360), county blank County
+
+- Boone County commissioners, council and area plan commission (agendas and minutes posted as WordPress uploads), 2026-11-30, agenda: 11.30.2026 Commissioners Agenda-Linked, https://boonecounty.in.gov/wp-content/uploads/2026/11/11.30.2026-Commissioners-Agenda-Linked.pdf
+  - "BF&S Task Order #85 – WVPA Bridges & Small Structures Inspection Services Mike Goralski I."
+  - "BF&S Task Order #86 – WVPA ROW Inspection Services Mike Goralski J."
+
+## Records that name a lead
+
+- Boone County commissioners, council and area plan commission (agendas and minutes posted as WordPress uploads), 2026-10-23, document: 2026.10.23_Boone County Thoroughfare Plan_Public Hearing Draft_reduced, https://boonecounty.in.gov/wp-content/uploads/2026/11/2026.10.23_Boone-County-Thoroughfare-Plan_Public-Hearing-Draft_reduced.pdf
+  - Leads named: Meta data center
+  - "As a result, facility as well as the 1,500-acre Meta the county’s roadway system is no data center, and causing increased longer serving purely local, rural travel traffic volumes in the area."
+- Boone County commissioners, council and area plan commission (agendas and minutes posted as WordPress uploads), 2026-10-23, document: 2026.10.23_Boone County Thoroughfare Plan_Public Hearing Draft_reduced, https://boonecounty.in.gov/wp-content/uploads/2026/10/2026.10.23_Boone-County-Thoroughfare-Plan_Public-Hearing-Draft_reduced.pdf
+  - Leads named: Meta data center
+  - "As a result, facility as well as the 1,500-acre Meta the county’s roadway system is no data center, and causing increased longer serving purely local, rural travel traffic volumes in the area."
+- St. Joseph County, 2026-11-17, agenda: agenda, https://www.sjcindiana.gov/AgendaCenter/ViewFile/Agenda/_11172026-2677
+  - Leads named: Microsoft data center
+  - "Joseph County Code to prohibit the establishment of new Town Council Representative Hyperscale Data Centers in unincorporated areas of St."
+  - "Industrial District for the future development of a Microsoft data center."
+  - "JOSEPH COUNTY CODE ADDING SECTION 154.013 IN PROVISIONS OF COMMON APPLICABLE TO BAN NON-LEGACY HYPERSCALE DATA CENTERS, AMENDING THE DATA CENTER USE PROVISIONS IN SECTION 154.211 AND SECTION 154.319, AND AMENDING SECTION 154.636 TO ADD NEW DATA CENTER DEFINITIONS PETITIONER:"
+  - "PROVISIONS OF COMMON APPLICABLITY … 154.013 NON-LEGACY HYPERSCALE DATA CENTERS PROHIBITION."
+  - "Data Centers, Non-Legacy Hyperscale are prohibited in all zoning districts."
+- St. Joseph County, 2026-11-10, agenda: agenda, https://www.sjcindiana.gov/AgendaCenter/ViewFile/Agenda/_11102026-2675
+  - Leads named: Amazon Data Services, Microsoft data center
+  - "I don't know if this hearing is gonna... we're gonna hear some public feedback, but you know, regarding TlF, and maybe I didn't understand it all the way through, but was TIF going to be established and essentially used to build out infrastructure regardless of Microsoft of the data center, or is th"
+  - "The public interest in knowing how much power is being used by a data center is unlike any development project we have ever experienced in Arnerican history."
+  - "The use of power by data centers is wild."
+  - "And they will continue to use way more as they continue to expand and intensify their efforts on the existing footprint of data centers, since they can't get anyone to agree to build them anymore."
+  - "Now, should everyone get to see the, you know, detailed engineering of a data center?"
+- St. Joseph County, 2026-10-27, minutes: minutes, https://www.sjcindiana.gov/AgendaCenter/ViewFile/Minutes/_10272026-2668
+  - Leads named: Amazon Data Services
+  - "The unconstrained potential to emit for project rainier as a single entity would blow past the 100-ton major yearly source threshold within days of continuous operation to stay under these limits."
+- Spencer County, 2026-05-04, document: May 4, 2026 Commissioners Meeting, https://www.in.gov/dA/21e1445d47/05-04-2026-Commissioners-Meeting.pdf?language_id=1
+  - Leads named: Rockport energy center
+  - "She also discussed AEP's Rockport Natural Gas Project and her support because it is being built on property already owned by AEP and already zoned for this project."
+
+## Other power or data center mentions (check whether they are a new project)
+
+- Lawrence County commissioners and council, 2026-06-16, agenda: agenda, https://www.lawrencecounty.in.gov/AgendaCenter/ViewFile/Agenda/_06162026-77
+  - "Open Paving Bids Mitchel Knapp – Trailor Mounted Generator/Interlocal Agreement Nedra Brock-Fleetwood - Contract 6."
+  - GEM plants in the same county: Lawrence County Station
+- Henry County commissioners and council, 2026-09-30, minutes: minutes, https://www.henrycounty.in.gov/AgendaCenter/ViewFile/Minutes/_09302026-772
+  - "Corey Murphy, EDC, also gave recommendations on having discussion to negotiate data centers with Ice Miller and Baker Tilly."
+  - GEM plants in the same county: Henry County power station
+- La Porte County commissioners and plan commission (agendas posted as WordPress uploads), 2026-10-05, document: Ordinance 2026-7, https://laporteco.in.gov/wp-content/uploads/2026/10/Ordinance-2026-7.pdf
+  - "Data Centers and server farms; ii."
+  - "Electrical substations and private gas power generation facilities required to support primary uses; ii."
+  - "The standards of this Section 10 apply to all High Technology Activity uses within the District, including, without limitation, Data Centers, Battery Energy Storage Systems (BESS), and all associated infrastructure."
+  - "Water Usage Effectiveness (WUE) metric; percentage of cooling water demand to be met through on-site stormwater Page 13 of 25 capture; and identification of all PFAS-containing or CoC-generating systems on-site, including fire suppression agent type, cooling fluid composition, and BESS chemistry. * "
+  - "Data Centers may only operate a closed loop cooling system. ¢ Stormwater Reuse Sizing:"
+  - GEM plants in the same county: Project Maize power station
+- Boone County commissioners, council and area plan commission (agendas and minutes posted as WordPress uploads), 2026-10-23, document: 2026.10.23_Boone County Comprehensive Plan_Public Hearing Draft_reduced, https://boonecounty.in.gov/wp-content/uploads/2026/11/2026.10.23_Boone-County-Comprehensive-Plan_Public-Hearing-Draft_reduced.pdf
+  - "Protecting the quality of surface water about the region’s long-term water supply, particularly if heavier water GROUNDWATER in streams, creeks, and rivers, as well users—such as data centers or certain RESOURCES as subsurface water in the County’s productive aquifer system, is essential advanced ma"
+  - GEM plants in the same county: Life Cycle Power Lebanon Power Plant
+- Boone County commissioners, council and area plan commission (agendas and minutes posted as WordPress uploads), 2026-10-23, document: 2026.10.23_Boone County Comprehensive Plan_Public Hearing Draft_reduced, https://boonecounty.in.gov/wp-content/uploads/2026/10/2026.10.23_Boone-County-Comprehensive-Plan_Public-Hearing-Draft_reduced.pdf
+  - "Protecting the quality of surface water about the region’s long-term water supply, particularly if heavier water GROUNDWATER in streams, creeks, and rivers, as well users—such as data centers or certain RESOURCES as subsurface water in the County’s productive aquifer system, is essential advanced ma"
+  - GEM plants in the same county: Life Cycle Power Lebanon Power Plant
+- City of Michigan City, 2026-12-01, agenda: December 1, 2026: Agenda, https://michigancityin.gov/wp-content/uploads/2026/11/December-1-2026-Council-agenda-with-attachements-.pdf
+  - Also mentions: moratorium
+  - "Correspondencence was received in the Clerk's Office on November 16, 2026, from Ashley Williams regarding her proposed amendments to the “Temoporay Data Center Moratorium’."
+  - GEM plants in the same county: Project Maize power station
+- City of Michigan City, 2026-11-04, agenda: November 4, 2026: Agenda, https://michigancityin.gov/wp-content/uploads/2026/10/November-4-2026-Council-Mtg.-w_attach.pdf
+  - Also mentions: moratorium
+  - "Greg Coulter Don Przybylinski ORDINANCE ESTABLISHING A TEMPORARY MORATORIUM ON NEW 2"¢ Reading DATA CENTER DEVELOPMENT AND CREATING SEC. 22-3 IN THE MICHIGAN CITY MUNICIPAL CODE Introduced by:"
+  - "Vidya Kora Bryant Dabney Daisy Lee Greg Coulter Don Przybylinski Tim Bietry Agenda November 4, 2026 Posted October 30, 2026 Page 4 ORDINANCE ESTABLISHING AN INDEFINITE TEMPORARY MORATORIUM ON NEW 2n"d Reading DATA CENTER DEVELOPMENT AND RELATED APPROVALS WITHIN THE CITY OF MICHIGAN CITY, INDIANA, AN"
+  - GEM plants in the same county: Project Maize power station
+- City of Michigan City, 2026-10-20, agenda: October 20, 2026: Agenda, https://michigancityin.gov/wp-content/uploads/2026/10/October-20-2026-Council-Agenda-w_Attach-1.pdf
+  - Also mentions: moratorium
+  - "Don Przybylinski ORDINANCES ORDINANCE ESTABLISHING A TEMPORARY MORATORIUM ON A NEW 1st Reading DATA CENTER DEVELOPMENT AND CREATING SEC. 22-3 IN THE MICHIGAN CITY MUNICIPAL CODE Introduced by:"
+  - GEM plants in the same county: Project Maize power station
+- City of Michigan City, 2026-09-15, agenda: September 15, 2026: Agenda, https://michigancityin.gov/wp-content/uploads/2026/09/September-15-2026-Council-meeting-agenda-w_attach.pdf
+  - Also mentions: moratorium, tax abatement
+  - "Correspondence was received from the following residents regarding their concerns about the Data Center Moratorium Ordinance on first reading at the September 1, 2026 Council meeting:"
+  - "Correspondence was received in the Clerk’s Office on September 8, 2026 from Ashley Williams regarding the Data Center Moratorium Ordinance referred to the Planning and Zoning Committee Notice of Public Hearing was received in the Clerk’s Office on September 9, 2026 from Danielle Reardon who filed a "
+  - "Bryant Dabney Agenda September 15, 2026 Posted September 11, 2026 Page 4 ORDINANCE ESTABLISHING AN INDEFINITE TEMPORARY MORATORIUM ON 200 Reading NEW DATA CENTER DEVELOPMENT AND RELATED APPROVALS WITHIN THE CITY OF MICHIGAN CITY, INDIANA, AND DIRECTING A REVIEW OF THE MICHIGAN CITY COMPREHENSIVE ZON"
+  - "The following Ordinance, to be known as the “Indefinite Temporary Data Center Moratorium Ordinance,” is hereby APPROVED and ADOPTED for codification within the City Code of Michigan City:"
+  - "Title This Ordinance shall be known and cited as the “Indefinite Temporary Data Center Moratorium Ordinance.” Section 2."
+  - GEM plants in the same county: Project Maize power station
+- City of Michigan City, 2026-09-15, minutes: Minutes, https://michigancityin.gov/wp-content/uploads/2026/09/09-15-2026.pdf
+  - Also mentions: moratorium
+  - "This planning committee meeting focused on refining the proposed data center development moratorium ordinance."
+  - "There is strong interest in extending the moratorium until at least one year after the current Google data center is operational."
+  - "Councilman Dabney stated that during the “Planning and Zoning” committee meeting there was a motion to remove the word indefinite out of the title and body for the proposed data center moratorium and that the council would need to take a vote for the removal from the proposed ordinance as it current"
+  - "Correspondence was received from the following residents regarding their concerns about the Data Center Moratorium Ordinance on first reading at the September 1, 2026, Council meeting: 5 September 15, 2026 Cavin McNulty, Ashley Williams, Karen Black, Pamela Holman, Brian Niksa, E."
+  - "Correspondence was received in the Clerk’s Office on September 8, 2026, from Ashley Williams regarding the Data Center Moratorium Ordinance referring to the Planning and Zoning Committee Notice of Public Hearing was received in the Clerk’s Office on September 9, 2026, from Danielle Reardon who filed"
+  - GEM plants in the same county: Project Maize power station
+- City of Michigan City, 2026-09-08, agenda: September 8, 2026: Agenda, https://michigancityin.gov/wp-content/uploads/2026/09/September-8-2026-Council-Planning-and-Zoning-Committee-Meeting-Scheduled.pdf
+  - Also mentions: moratorium
+  - "The purpose of the meeting is to discuss and review the following proposed ordinance: e ESTABLISHING AN INDEFINITE TEMPORARY MORATORIUM ON NEW DATA CENTER DEVELOPMENT AND RELATED APPROVALS WITHIN THE CITY OF MICHIGAN CITY, INDIANA, AND DIRECTING A REVIEW OF THE MICHIGAN CITY COMPREHENSIVE ZONING ORD"
+  - GEM plants in the same county: Project Maize power station
+- City of Michigan City, 2026-09-01, agenda: September 1, 2026: Agenda, https://michigancityin.gov/wp-content/uploads/2026/08/September-1-2026-Council-Agenda-.pdf
+  - Also mentions: moratorium
+  - "Correspondence was received in the Clerk’s Office on August 20, 2026 from Stephen Coyle regarding flock cameras,the Sanitary Rate Increase, and the DATA center."
+  - "This proposed Resolution was TABLED at the August 5, 2026 Council meeting until the September 1, 2026 Council meeting ORDINANCES ORDINANCE ESTABLISHING AN INDEFINITE TEMPORARY MORATORIUM ON 1st Reading NEW DATA CENTER DEVELOPMENT AND RELATED APPROVALS WITHIN THE CITY OF MICHIGAN CITY, INDIANA, AND D"
+  - GEM plants in the same county: Project Maize power station
+- City of Michigan City, 2026-08-05, agenda: August 5, 2026: Agenda, https://michigancityin.gov/wp-content/uploads/2026/07/August-5-2026-Council-Agenda-with-attachments-.pdf
+  - "Correspondence was received in the Clerk's Office on July 28, 2026, from Steve Coyle regarding his concerns with the Google Data Center expansion located at 402 Royal Road."
+  - GEM plants in the same county: Project Maize power station
+- St. Joseph County, 2026-12-09, agenda: agenda, https://www.sjcindiana.gov/AgendaCenter/ViewFile/Agenda/_12092026-2690
+  - "Strict application of the terms of this Chapter, which would prohibit the sound wall from being located within one of the 50’ minimum front yards of the site, would prevent the developer from voluntarily taking an additional measure to ensure that sound and vibration generated by data center operati"
+  - GEM plants in the same county: St Joseph energy center, Project Rainier power station
+- St. Joseph County, 2026-12-08, agenda: agenda, https://www.sjcindiana.gov/AgendaCenter/ViewFile/Agenda/_12082026-2698
+  - "Data Centers & definitions Petitioner:"
+  - GEM plants in the same county: St Joseph energy center, Project Rainier power station
+- St. Joseph County, 2026-11-17, agenda: agenda, https://www.sjcindiana.gov/AgendaCenter/ViewFile/Agenda/_11172026-2685
+  - "JOSEPH COUNTY CODE ADDING SECTION 154.013 IN PROVISIONS OF COMMON APPLICABLE TO BAN NON-LEGACY HYPERSCALE DATA CENTERS, AMENDING THE DATA CENTER USE PROVISIONS IN SECTION 154.211 AND SECTION 154.319, AND AMENDING SECTION 154.636 TO ADD NEW DATA CENTER DEFINITIONS PETITIONER:"
+  - GEM plants in the same county: St Joseph energy center, Project Rainier power station
+- St. Joseph County, 2026-11-12, agenda: agenda, https://www.sjcindiana.gov/AgendaCenter/ViewFile/Agenda/_11122026-2672
+  - "The petitioner is proposing the sound wall based on expressed public demand stemming from concerns related to noise generated by the approved data center use on this site and its potential impact on the use and value of residential properties north of the toll road."
+  - "Strict application of the terms of this Chapter, which would prohibit the sound wall from being located within one of the 50’ minimum front yards of the site, would prevent the developer from voluntarily taking an additional measure to ensure that sound and vibration generated by data center operati"
+  - "Adverse impacts from potential noise and vibration are a particularly common public concern currently for data center uses."
+  - GEM plants in the same county: St Joseph energy center, Project Rainier power station
+- Town of New Carlisle, 2026-11-17, minutes: November 17, 2026, General Meeting, https://townofnewcarlisle.in.gov/wp-content/uploads/2026/12/Minutes-11-17-2026-General-Meeting.pdf
+  - "Visitor Comments e Dan Caruso spoke regarding the Area Plan Commission recommendation of Data Centers. e Bobbi from 406 W Front St asked about a Dog Park."
+  - GEM plants in the same county: St Joseph energy center, Project Rainier power station
+- Town of New Carlisle, 2026-11-03, minutes: November 3, 2026, General Meeting, https://townofnewcarlisle.in.gov/wp-content/uploads/2026/11/Minutes-11-3-2026-General-Meeting.pdf
+  - "She also said the Police Department was on the call also and feels that they did very well dealing with the family as well. -She complimented the Junior High kids that came out and raked. ° General Meeting, November 3, 2026 Page 3 ¢ Council Member Short -Absent e Council Member Colanese -Fire Territ"
+  - GEM plants in the same county: St Joseph energy center, Project Rainier power station
+- City of Portage, 2026-08-04, minutes: minutes, https://www.portagein.gov/AgendaCenter/ViewFile/Minutes/_08042026-355
+  - Also mentions: tax abatement
+  - "Jessica Szabo, a Portage resident, asked City officials for the total tax revenue forgone due to tax abatements ganted to the AmeriPlex data center, requesting information on the cumulative financial impact of the incentive program."
+  - "Mayor Bonta said the City would review the AmeriPlex data center tax abatements and provide accurate information, noting that the property's TIF status and Indiana's tax system make the calculations complex."
+  - "Clerk-Treasurer Modesto clarified that the AmeriPlex data center's tax abatement temporarily reduces taxes on new improvements but does not reduce existing City tax revenue."
+  - "Mayor Bonta stated that the AmeriPlex data center's tax abatement is a complex issue due to its location within a TIF district and lndiana's property tax system."
+  - GEM plants in the same county: Cleveland Cliffs Burns Harbor, Malden Project power station
+- Town of Burns Harbor, 2026-08-03, minutes: View, https://www.in.gov/towns/burns-harbor/files/plan-commission/Meetings-and-Agendas/Plan%20Minutes%20August%203,%202026%20New.pdf
+  - "We had a big issue with the data center a while back, and we were talking with people who said there were certain stipulations that we could put in our bylaws or town code that would protect us if another data center tried coming in."
+  - GEM plants in the same county: Cleveland Cliffs Burns Harbor, Malden Project power station
+- Allen County, 2026-10-22, agenda: agenda, https://www.allencounty.in.gov/AgendaCenter/ViewFile/Agenda/_10222026-1982
+  - "PROPOSAL: 2026 Allen County Data Center Zoning Ordinance Amendment APPLICANT:"
+  - "Request Plan Commission Initiation of the Data Center Amendment Department of Planning Services 200 East Berry, Suite 150 Citizens Square, Fort Wayne, Indiana 46802 260-449-7607 Allen County Plan Commission Business Meeting October 22, 2026 1:30 p.m."
+- City of Plymouth, 2026-12-14, agenda: Common Council 12/14/2026 agenda (PDF, 374.78 KB), https://www.plymouthin.com/sites/default/files/uploads/agendas/6-12.14.26-common-council-agenda.pdf
+  - "Acceptance of Communications  Minutes of the Board of Public Works and Safety of November 23, 2026  Minutes of the Board of Public Works and Safety Executive Session of November 23, 2026  November 23, 2026 Check Register  May 12, 2026 Historic Preservation Commission Minutes  November 4, 2026 P"
+  - GEM plants in the same county: Chesco Marshall County Plant
+- City of Plymouth, 2026-11-23, agenda: Common Council 11/23/2026 agenda (PDF, 373.2 KB), https://www.plymouthin.com/sites/default/files/uploads/agendas/5-11.23.26-common-council-agenda.pdf
+  - "Acceptance of Communications  Minutes of the Board of Public Works and Safety of November 9, 2026  November 23, 2026 Check Register  October 2026 Clerk-Treasurer Financial Reports  November 10, 2026 Technical Review Committee Minutes  September 8, 2026 Board of Aviation Commissioners Minutes  "
+  - GEM plants in the same county: Chesco Marshall County Plant
+- City of Plymouth, 2026-11-09, minutes: Download Minutes File (4.39 MB, PDF), https://www.plymouthin.com/sites/default/files/uploads/minutes/november-9-2026-common-council-minutes.pdf
+  - Also mentions: moratorium
+  - "He stated he had heard speculation about a data center and, as Plan Director Ty Adley explained at the Plan Commission meeting, data centers are not a listed use in the Plymouth Zoning Ordinance."
+  - "He explained earlier that year, Marshall County took action regarding data centers and the county’s ordinance used to allow data centers as a special use, and the county removed them from its list of permitted uses."
+  - "He stated that the City of Plymouth never listed data centers to begin with, so there’s nothing for us to remove from our zoning ordinance."
+  - "He stated that, in practice, the city and the county are in the same position regarding data center development."
+  - "Culp asked about the city and county being the same regarding data centers."
+  - GEM plants in the same county: Chesco Marshall County Plant
+- City of Plymouth, 2026-11-04, minutes: Download Minutes File (3.36 MB, PDF), https://www.plymouthin.com/sites/default/files/uploads/minutes/plan-commission-minutes-11.04.26.pdf
+  - Also mentions: rezon, variance
+  - "Adley was asked to highlight the section above about data centers and how it would have to be a variance of use whether this property gets rezoned or not."
+  - "He stated his biggest concern was that it was going to increase our property taxes and utility rates would go up because this was nothing more than a data center."
+  - GEM plants in the same county: Chesco Marshall County Plant
+- Spencer County, 2026-12-07, agenda: December 07, 2026 Commissioners Agenda, https://www.in.gov/counties/spencer/files/minutes-agenda/county-commissioners/2026-12-07%20Drainage%20%20&%20Commissioner%20Meeting%20Agenda%20updated.pdf
+  - "Minutes Claims Jane Stout Highway Department Health Department Sheriff’s Department Auditor Legal Report Old Business New Business Consideration and possible adoption of an ordinance amending the Spencer County Zoning Ordinance to establish standards and special exception procedures for data center "
+  - GEM plants in the same county: Rockport Plant, Rock Hill Generating Station
+- Spencer County, 2026-10-06, document: October 06, 2026 Commissioners Meeting, https://www.in.gov/counties/spencer/files/minutes-agenda/county-commissioners/10-06-2026%20Commissioner%20Meeting.pdf
+  - "Planning commission- data center delays and stops."
+  - GEM plants in the same county: Rockport Plant, Rock Hill Generating Station
+- Spencer County, 2026-08-04, document: August 4, 2026 Commissioners Meeting, https://www.in.gov/dA/2b13c1da83/08-04-2026-Commissioner-Meeting.pdf?language_id=1
+  - "Legal Report Josh-AEP-power plant, Tenaska and PUD ordinance were given updates."
+  - GEM plants in the same county: Rockport Plant, Rock Hill Generating Station
+- Spencer County, 2026-07-21, document: July 21, 2026 Commissioners Meeting, https://www.in.gov/dA/91dd722e80/07-21-2026-Commissioner-Meeting.pdf?language_id=1
+  - "It will be an approximately 1500-megawatt natural gas facility."
+  - GEM plants in the same county: Rockport Plant, Rock Hill Generating Station
+- Spencer County, 2026-06-16, document: June 16, 2026 Commissioners Meeting, https://www.in.gov/dA/d674284557/06-16-2026-Commissioner-Meeting.pdf?language_id=1
+  - "Legal Report Claybourn presented Ordinance 2026-07 “An Ordinance Amending The Spencer County Zoning Ordinance To Establish Standards And Special Exception Procedures For Data Center Facilities"."
+  - GEM plants in the same county: Rockport Plant, Rock Hill Generating Station
+- Spencer County, 2026-04-07, document: April 7, 2026 Commissioners Meeting, https://www.in.gov/dA/551d89a45f/04-07-2026-Commissioners-Meeting.pdf?language_id=1
+  - "David Wagner, Sr Director presented the Rock | Hill Generating Station."
+  - "The proposed project is a 700-megawatt combined-cycle power pliant fueled by natural gas."
+  - GEM plants in the same county: Rockport Plant, Rock Hill Generating Station
+- Gibson County, 2026-07-21, minutes: 7-21-2026 GC Commissioner Meeting Minutes, https://gibsoncounty-in.gov/wp-content/uploads/2026/08/7-21-2026-GC-Commissioner-Meeting-Minutes.pdf
+  - "The motion passed on a 3-0 vote, Data Centers ¢ Commissioner Burns stated that the Commissioners do not currently have information regarding Data Centers."
+  - "Commissioners plan to attend an August educational meeting in Indianapolis, to learn about data centers."
+  - GEM plants in the same county: Gibson Generating Station
+- Pike County, 2026-09-08, minutes: Copy document link, https://www.pikecounty.in.gov/Documents/Government/County%20Commissioners/Agenda%20and%20Minutes/2026/Commissioner%20meeting%20minutes%209-8-26,%20signed%209-21-26.PDF?t=202611191041000
+  - "BUSINESS BY PUBLIC | Rebekah Freeland asked for a report on President Flint’s attendance at the | | Data Center Conference."
+  - "They also build a 250K soccer field, Another project had paid fora | new sewer system for the entire town. it was stated that it seems that the | Government is very much about giving stuff away. | Commissioner Coleman stated one change that was now in/on most data center designs is between air coole"
+  - GEM plants in the same county: Petersburg Generating Station
+- City of Noblesville, 2026-11-10, packet: packet, https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_11102026-365?packet=true
+  - "Installation of an on-site backup generator f."
+  - GEM plants in the same county: Noblesville power station
+- Morgan County, 2026-06-08, agenda: agenda, https://www.morgancounty.in.gov/AgendaCenter/ViewFile/Agenda/_06082026-95
+  - "Chelsey Manns, on behalf of the Morgan County Redevelopment Commission (RDC), will present information related to the TIF of the data center campus and its proposed economic development area known as the “Western Morgan County Economic Development Area”."
+  - GEM plants in the same county: Eagle Valley Station
+- Morgan County, 2026-06-01, minutes: minutes, https://www.morgancounty.in.gov/AgendaCenter/ViewFile/Minutes/_06012026-13
+  - "Public Comment Three residents addressed the Council regarding the proposed AES high-voltage transmission line, a 10-mile corridor being planned to run from the northern end of the county southward, primarily to serve the Google data center."
+  - GEM plants in the same county: Eagle Valley Station
+
+## Bodies whose records are not posted or sit behind a portal a person opens
+
+- Tipton County commissioners and plan commission (Tipton County): agendas and minutes are PDFs in the CivicPlus document center at tiptongov.com/egov/apps/document/center.egov, which the harvester's index reader finds no dated links on; a person opens it (Amazon and Microsoft data centers).
+- Hendricks County commissioners (Hendricks County): the county document center (co.hendricks.in.us/egov) is a script-driven list; the Town of Plainfield petition files (RadiusDC) are on iWorQ at s3.amazonaws.com/iworq-upload/PLAINFIELD/; a person opens both.
+- Marshall County commissioners and Plymouth (Marshall County): co.marshall.in.us posts through a CivicPlus document center a script cannot page through (the city of Plymouth is read); a person opens it (Chesco Marshall County plant). GEM plants in the county: Chesco Marshall County Plant.
+- Lake County, City of Gary and City of Hammond (Lake County): council agendas are on pages with no dated links a script can read (lakecountyin.gov, garycommoncouncil.gov, gohammond.com); a person opens them (Gary Works, Whiting Clean Energy, Ironside, North Lake). GEM plants in the county: Gary Works power station, Ironside Energy CHP power station, North Lake Energy power station, Whiting Clean Energy power station.
+- Jasper, Greene and Vigo counties (Jasper County): the meeting document pages (jaspercountyin.gov, co.greene.in.us, vigocounty.in.gov) answer but list no dated documents a script can read; a person opens them (Schahfer, Worthington, Sugar Creek, Wabash River). GEM plants in the county: Schahfer Generating Station.
+- Sullivan County commissioners and the Town of Merom area (Sullivan County): events.sullivancounty.in.gov lists meetings with no minutes; a person asks the auditor for minutes naming Merom, Sycamore Riverside or Maple Creek. GEM plants in the county: Maple Creek Energy Project, Merom Generating Station, Sycamore Riverside Energy Center.
+- Warrick, Posey and Vermillion counties (Warrick County): warrickcountymeetings.vivabove.com is a video site, poseycountyin.gov posts a calendar of livestreams, and vermilliongov.us has no agenda list; a person asks the clerk (Culley, A. B. Brown, SABIC, Cayuga, Vermillion). GEM plants in the county: F. B. Culley power station.
+- Marion County and City of Indianapolis (City-County Council, Metropolitan Development Commission) (Marion County): agendas are PDFs in the indymarion Municode Meetings site, which refuses a plain request (403 from curl, 500 from fetch.py on 2026-12-10); a person opens it (Harding Street, Georgetown). GEM plants in the county: Georgetown power station, Harding Street power station.
+- Madison County commissioners, City of Lawrenceburg and Dearborn County, City of Rockport and Town of Fairbanks (Madison County): madison county's site has no agenda list, Lawrenceburg and Rockport post no minutes, and the Dearborn eGov document center is not paged by a script; a person asks the clerk (Anderson, Lawrenceburg, Rockport, Rock Hill, Sycamore Riverside). GEM plants in the county: Anderson power station.

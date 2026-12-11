@@ -1,0 +1,2302 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "Indiana",
+      "postal": "in",
+      "kind": "state",
+      "slug": "indiana",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-10T23:49:00-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 89
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100001094354",
+      "concern_type": "existence",
+      "question": "Is the Sierra Club row for an 850 MW A.B. Brown combined cycle unit a withdrawn project to leave out?",
+      "finding": "A grid operator queue entry named J708 lists an 847 MW combined cycle project at the A.B. Brown 138 kV substation, queued 2016-09-09, status Withdrawn. That is most likely the same project, and it was never built.",
+      "recommendation": "Do not add a unit for it. Leave GEM as it is, because a withdrawn queue entry with no permit is not a project GEM holds.",
+      "refs": {},
+      "proposed_value": {},
+      "gem_plant_id": "L100000103878",
+      "plant_name": "A. B. Brown power station",
+      "country": "United States",
+      "unit_name": "Unit 5R",
+      "fields": {},
+      "researcher_notes": "The queue entry is in the Midcontinent grid operator's generator interconnection queue at https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/, row J708. I could not match the Sierra Club row to a second document. The Sierra Club list was used only as a lead and is not cited.",
+      "record_id": "L100000103878:G100001094354:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100000403515",
+      "concern_type": "Status",
+      "question": "Should the Energy Industrial Project watch list entry calling the plant under construction be ignored?",
+      "finding": "The watch list shows the plant as under construction. The EIA workbook for October 2026 shows generators 4, 5, 6 and 7 as operating, with units 5 and 6 starting in 2025. The utility's 2025 resource plan also lists A.B. Brown 5 and 6 as in service in 2025.",
+      "recommendation": "Keep all four units as operating. The watch list is probably picking up the planned conversion of units 5 and 6 to combined cycle, which GEM holds as units 5R and 6R.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000103878",
+      "plant_name": "A. B. Brown power station",
+      "country": "United States",
+      "unit_name": "Unit 3",
+      "fields": {},
+      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 6137. The watch list page at https://oilandgaswatch.org/facility/rec_d4f1u50q7easr8ra1e7g is drawn by scripts and gave no text to read, so I could not see its source documents.",
+      "record_id": "L100000103878:G100000403515:qa-status-2",
+      "checks": [
+        37,
+        38,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094354",
+      "concern_type": "Capacity (MW)",
+      "question": "Is 474 MW the right capacity for each converted combined cycle unit 5R and 6R?",
+      "finding": "Volume 1 of the plan at https://assets.centerpointenergy.com/api/public/content/public-ceis-2025-irp-volume-1-of-2.pdf, page 106, Figure 3-25, gives 735 MW net for the unfired conversion of units 5 and 6 together and 893 MW with duct firing. Page 184 says the conversion adds nearly 400 MW of firm capacity. GEM holds 474 MW on each of two replacement units.",
+      "recommendation": "Ask the person who entered 474 MW which figure it came from. Leave it as is until the owner states a nameplate for the combined cycle.",
+      "refs": {
+        "links": [
+          "https://assets.centerpointenergy.com/api/public/content/public-ceis-2025-irp-volume-1-of-2.pdf"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000103878",
+      "plant_name": "A. B. Brown power station",
+      "country": "United States",
+      "unit_name": "Unit 5R",
+      "fields": {},
+      "researcher_notes": "Both figures are net outputs from the plan's study, not nameplate. I did not change the value.",
+      "record_id": "L100000103878:G100001094354:qa-capacity-mw-3",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001071415",
+      "concern_type": "location",
+      "question": "Should this placeholder keep its approximate point with no city?",
+      "finding": "The 2025 plan at https://www.in.gov/dA/49575773ca/IPL-2025-IRP-Vol-I.pdf?language_id=1 models generic units and names no site. The request for proposals named Petersburg, Eagle Valley and Harding Street as possible sites, but the plan chose none.",
+      "recommendation": "Leave the point and the blank city as they are until AES Indiana names a site.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/dA/49575773ca/IPL-2025-IRP-Vol-I.pdf?language_id=1"
+        ]
+      },
+      "gem_plant_id": "L100001062193",
+      "plant_name": "AES Indiana 2025 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I searched the plan text for a site for this unit and did not find one. I did not search air permits because none exists for an unsited plan.",
+      "record_id": "L100001062193:G100001071415:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001071415",
+      "concern_type": "identity",
+      "question": "Is the Indiana Michigan Power 2024 IRP facility in the Oil and Gas Watch data this plant?",
+      "finding": "That facility belongs to Indiana Michigan Power, a different utility, at 690 MW. This plant is AES Indiana's 700 MW unit from its own 2025 plan.",
+      "recommendation": "No. Do not record the Oil and Gas Watch id 21b1529f-f11a-4b8f-b69f-e792e7835e6a for this plant. The plant's own id 0aeb931c-9289-42ed-b55f-e6b6c4e7c335 stays.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/dA/49575773ca/IPL-2025-IRP-Vol-I.pdf?language_id=1"
+        ]
+      },
+      "gem_plant_id": "L100001062193",
+      "plant_name": "AES Indiana 2025 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The facility page is https://oilandgaswatch.org/facility/21b1529f-f11a-4b8f-b69f-e792e7835e6a. Different utility, size and plan year.",
+      "record_id": "L100001062193:G100001071415:qa-identity-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001071415",
+      "concern_type": "Status",
+      "question": "Did the 2025 request for proposals produce any selected gas plant?",
+      "finding": "I found no news of a selected or contracted combined cycle plant. The plan itself says the second set of gas additions waits for a large data center customer.",
+      "recommendation": "Leave the status as announced and recheck after the commission reviews the plan.",
+      "refs": {},
+      "gem_plant_id": "L100001062193",
+      "plant_name": "AES Indiana 2025 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "A web search in December 2026 found only 2025 articles, such as https://www.ibj.com/articles/aes-indiana-seeks-bids-for-new-gas-power-units, and no 2026 contract news.",
+      "record_id": "L100001062193:G100001071415:qa-status-3",
+      "checks": [
+        10,
+        37,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001092960",
+      "concern_type": "location",
+      "question": "Should this placeholder keep its approximate point with no city?",
+      "finding": "The 2025 plan at https://www.in.gov/dA/49575773ca/IPL-2025-IRP-Vol-I.pdf?language_id=1 models generic units and names no site. The request for proposals named Petersburg, Eagle Valley and Harding Street as possible sites, but the plan chose none.",
+      "recommendation": "Leave the point and the blank city as they are until AES Indiana names a site.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/dA/49575773ca/IPL-2025-IRP-Vol-I.pdf?language_id=1"
+        ]
+      },
+      "gem_plant_id": "L100001082571",
+      "plant_name": "AES Indiana 2025 IRP power station 2",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I searched the plan text for a site for this unit and did not find one. I did not search air permits because none exists for an unsited plan.",
+      "record_id": "L100001082571:G100001092960:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001092962",
+      "concern_type": "location",
+      "question": "Should this placeholder keep its approximate point with no city?",
+      "finding": "The 2025 plan at https://www.in.gov/dA/49575773ca/IPL-2025-IRP-Vol-I.pdf?language_id=1 models generic units and names no site. The request for proposals named Petersburg, Eagle Valley and Harding Street as possible sites, but the plan chose none.",
+      "recommendation": "Leave the point and the blank city as they are until AES Indiana names a site.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/dA/49575773ca/IPL-2025-IRP-Vol-I.pdf?language_id=1"
+        ]
+      },
+      "gem_plant_id": "L100001082573",
+      "plant_name": "AES Indiana 2025 IRP power station 3",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I searched the plan text for a site for this unit and did not find one. I did not search air permits because none exists for an unsited plan.",
+      "record_id": "L100001082573:G100001092962:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094464",
+      "concern_type": "location",
+      "question": "Should this placeholder keep its approximate point with no city?",
+      "finding": "The 2025 plan at https://www.in.gov/dA/49575773ca/IPL-2025-IRP-Vol-I.pdf?language_id=1 models generic units and names no site. The request for proposals named Petersburg, Eagle Valley and Harding Street as possible sites, but the plan chose none.",
+      "recommendation": "Leave the point and the blank city as they are until AES Indiana names a site.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/dA/49575773ca/IPL-2025-IRP-Vol-I.pdf?language_id=1"
+        ]
+      },
+      "gem_plant_id": "L100001083498",
+      "plant_name": "AES Indiana 2025 IRP power station 4",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I searched the plan text for a site for this unit and did not find one. I did not search air permits because none exists for an unsited plan.",
+      "record_id": "L100001083498:G100001094464:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094465",
+      "concern_type": "location",
+      "question": "Should this placeholder keep its approximate point with no city?",
+      "finding": "The 2025 plan at https://www.in.gov/dA/49575773ca/IPL-2025-IRP-Vol-I.pdf?language_id=1 models generic units and names no site. The request for proposals named Petersburg, Eagle Valley and Harding Street as possible sites, but the plan chose none.",
+      "recommendation": "Leave the point and the blank city as they are until AES Indiana names a site.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/dA/49575773ca/IPL-2025-IRP-Vol-I.pdf?language_id=1"
+        ]
+      },
+      "gem_plant_id": "L100001083499",
+      "plant_name": "AES Indiana 2025 IRP power station 5",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I searched the plan text for a site for this unit and did not find one. I did not search air permits because none exists for an unsited plan.",
+      "record_id": "L100001083499:G100001094465:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094466",
+      "concern_type": "location",
+      "question": "Can this plan placeholder stay without a city or coordinates?",
+      "finding": "The AES Indiana plan names no site for its reciprocating engine bank. No air permit or commission case matched it.",
+      "recommendation": "Leave the point and the blank city as they are until AES Indiana files a certificate case naming a site.",
+      "refs": {
+        "links": [
+          "https://vault.aes.com/sites/aesvault.com/files/2025-10/AES%20Indiana%202025%20IRP%20-%20Vol%202%20103025.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001083500",
+      "plant_name": "AES Indiana 2025 IRP power station 6",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I read the plan at https://vault.aes.com/sites/aesvault.com/files/2025-10/AES%20IN%20IRP%20Vol%201%20-%20Report%20103025%20923.pdf and https://vault.aes.com/sites/aesvault.com/files/2025-10/AES%20Indiana%202025%20IRP%20-%20Vol%202%20103025.pdf and the permit harvest for this plant, which found no match. No location ladder rung could place a plan-only resource. The Vol 2 table at PDF page 276 shows 108 MW of engines in the Mid data center case, while GEM holds 54 MW. The Low case shows 54 MW, so leave GEM as is.",
+      "record_id": "L100001083500:G100001094466:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100001094473",
+      "concern_type": "Equipment Manufacturer/Model",
+      "question": "Is there a document that names GE Vernova as the maker of the new Anderson turbine?",
+      "finding": "The 2026 IMPA plan at https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf describes a roughly 250 MW dual fuel simple cycle turbine but names no maker. A web search found no other source.",
+      "recommendation": "Keep GE Vernova and ask the project manager whether the source for it can be found in the MISO queue record E0046.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000402012",
+      "plant_name": "Anderson power station",
+      "country": "United States",
+      "unit_name": "GT",
+      "fields": {},
+      "researcher_notes": "The source box for the maker still holds only the dead 2023 plan link.",
+      "record_id": "L100000402012:G100001094473:qa-equipment-manufacturer-model-1",
+      "checks": [
+        10
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000402752",
+      "concern_type": "Status",
+      "question": "Should the EIP proposed listing for Cayuga change unit 4?",
+      "finding": "Unit 4 is a 112.5 MW gas turbine operating since June 1993 in the EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx.",
+      "recommendation": "Leave unit 4 as operating. The EIP listing reflects the new combined cycle units.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000103880",
+      "plant_name": "Cayuga Generating Station",
+      "country": "United States",
+      "unit_name": "4",
+      "fields": {},
+      "researcher_notes": "The EIP page https://oilandgaswatch.org/facility/rec_d4f1u58q7easr8ra1el0 loads only a script shell, so its text could not be read.",
+      "record_id": "L100000103880:G100000402752:qa-status-1",
+      "checks": [
+        37,
+        38,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001096415",
+      "concern_type": "Capacity (MW)",
+      "question": "Is the 700 MW capacity for the Chesco Marshall County plant sourced?",
+      "finding": "The April 2026 news reports from GIANT fm and MAX 98.3 name no capacity. They call it a peaker with a turbine on 67 acres.",
+      "recommendation": "Keep 700 MW only if an earlier source is on file. Otherwise blank it and add a note that no source gives a size.",
+      "refs": {
+        "links": [
+          "https://www.giant.fm/marshall-county/news/local-news/chesco-energy-proposes-natural-gas-peaker-power-plant-in-marshall-county/",
+          "https://max983.net/2026/04/commissioners-will-continue-negotiations-about-a-new-power-plant/"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": ""
+      },
+      "gem_plant_id": "L100001084863",
+      "plant_name": "Chesco Marshall County Plant",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Searched GIANT fm (https://www.giant.fm/marshall-county/news/local-news/chesco-energy-proposes-natural-gas-peaker-power-plant-in-marshall-county/) and MAX 98.3 (https://max983.net/2026/04/commissioners-will-continue-negotiations-about-a-new-power-plant/). Not found: a size, a permit, or a queue entry for this site.",
+      "record_id": "L100001084863:G100001096415:qa-capacity-mw-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001071458",
+      "concern_type": "Planned retire",
+      "question": "Can the open comment thread on the Edwardsport coal units be closed?",
+      "finding": "The newest plan is Duke Energy Indiana's 2024 resource plan, filed November 1, 2024, which shows Edwardsport converted to natural gas by January 1, 2030, so 2029 is the last year on coal gas and 2030 the first gas year. A January 2025 order in cause 46038 and an October 2025 order in cause 46193 repeat that preferred portfolio. I found no 2025 or 2026 update that changes it.",
+      "recommendation": "Close the thread and keep 2030 as the start year of the three conversion units and 2029 as the retirement year of the original units. Look again when Duke files its next plan, due in 2027, because the plan says a gas or carbon capture decision comes in 2026 and 2027.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/dA/ebd4c7b201/2024-Duke-Energy-Indiana-Integrated-Resource-Plan-Volume-I.pdf?language_id=1",
+          "https://www.in.gov/iurc/files/ord_46038_012925.pdf",
+          "https://www.in.gov/iurc/files/ord_46193_102925.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000103885",
+      "plant_name": "Edwardsport power station",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Where to check:\n- Plan: https://www.in.gov/dA/ebd4c7b201/2024-Duke-Energy-Indiana-Integrated-Resource-Plan-Volume-I.pdf?language_id=1 page 10, Figure 7, and page 256.\n- Commission order of January 29, 2025: https://www.in.gov/iurc/files/ord_46038_012925.pdf section B, Edwardsport Integrated Gasification Combined Cycle Plant, from page 13. The commission declined to force an earlier conversion.\n- Commission order of October 29, 2025: https://www.in.gov/iurc/files/ord_46193_102925.pdf page 7, which says Edwardsport is converted to natural gas in the Blend 2 portfolio.\n- I could not see a 2026 plan update or certificate case.",
+      "record_id": "L100000103885:G100001071458:qa-planned-retire-1",
+      "checks": [
+        37
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001071458",
+      "concern_type": "Status",
+      "question": "Should the EIA operating rows for Edwardsport change the status of the conversion units?",
+      "finding": "The EIA-860M table for October 2026 lists plant 1004 generators CT1 and CT2 at 240.6 MW and ST at 331.5 MW as operating since 2013. Those are the existing units that burn coal gas, not the future conversion.",
+      "recommendation": "Leave all three conversion units as announced. The operating EIA rows belong to the original units.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.in.gov/dA/ebd4c7b201/2024-Duke-Energy-Indiana-Integrated-Resource-Plan-Volume-I.pdf?language_id=1"
+        ]
+      },
+      "gem_plant_id": "L100000103885",
+      "plant_name": "Edwardsport power station",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Where to check: open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the Operating sheet, plant 1004. The resource plan at https://www.in.gov/dA/ebd4c7b201/2024-Duke-Energy-Indiana-Integrated-Resource-Plan-Volume-I.pdf?language_id=1 page 10 still shows the conversion in the future.",
+      "record_id": "L100000103885:G100001071458:qa-status-2",
+      "checks": [
+        10,
+        37,
+        38
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001071458",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the Edwardsport capacities follow the commission testimony instead of EIA?",
+      "finding": "GEM shows 240.0, 240.0 and 331.5 MW. EIA shows 240.6, 240.6 and 331.5 MW. An earlier note says the commission testimony gives 174.9 and 245.2 MW.",
+      "recommendation": "Leave the capacities as they are. EIA nameplate is the standard for GEM.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000103885",
+      "plant_name": "Edwardsport power station",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "I did not reopen the testimony. The EIA file is at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx.",
+      "record_id": "L100000103885:G100001071458:qa-capacity-mw-3",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001095006",
+      "concern_type": "Number Of Engines",
+      "question": "Should the Fort Wayne engine count be 174 instead of 179?",
+      "finding": "Final permit 48739 lists 174 main diesel emergency generators of 3,019.3 kW, which is 525.4 MW. It also lists a few small ancillary generators of 415 to 444 kW and fire pumps. GEM shows 179 engines and 528.1 MW, which matches the news count that adds the small ones.",
+      "recommendation": "Leave 179 engines and 528.1 MW. If the team counts only main generators, change to 174 engines and 525.4 MW.",
+      "refs": {
+        "links": [
+          "https://permits.air.idem.in.gov/48739f.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001083798",
+      "plant_name": "Fort Wayne Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where to check: https://permits.air.idem.in.gov/48739f.pdf emission unit summary, items a through c. Permits 50788 and 51022 from September 2026 could not be opened and may add more generators. The Hatchworks site draft at https://www.epa.gov/system/files/documents/2026-08/hatchworks-petition_7-24-26.pdf is a petition, not a permit.",
+      "record_id": "L100001083798:G100001095006:qa-number-of-engines-1",
+      "checks": [
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001095006",
+      "concern_type": "other",
+      "question": "Do permits 50788 and 51022 add more generators at the Hatchworks site?",
+      "finding": "The permit list shows two applications from September 21, 2026 for source 18-003-00530. The documents are online but I could not read them. A web search found no notice.",
+      "recommendation": "Open both in the Indiana Virtual File Cabinet by permit number and add any new generators to this plant.",
+      "refs": {},
+      "gem_plant_id": "L100001083798",
+      "plant_name": "Fort Wayne Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Source id 18-003-00530, address 7510 Zodiac Way. Not reachable this run.",
+      "record_id": "L100001083798:G100001095006:qa-other-2"
+    },
+    {
+      "gem_unit_id": "G100001052575",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that names the turbine maker for the Gibson unit 6 combined cycle?",
+      "finding": "I searched the 2024 resource plan volumes, the commission order in cause 46193 and the Indiana air permit list for source 18-051-00013. None names a maker or model. The newest Gibson permit, number 48410 issued January 27, 2025, covers existing units.",
+      "recommendation": "Leave the model as not found and look again after Duke files its certificate request or an air permit for the new unit.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/dA/ebd4c7b201/2024-Duke-Energy-Indiana-Integrated-Resource-Plan-Volume-I.pdf?language_id=1",
+          "https://www.in.gov/iurc/files/ord_46193_102925.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000103889",
+      "plant_name": "Gibson Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 6",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- Plan volume I at https://www.in.gov/dA/ebd4c7b201/2024-Duke-Energy-Indiana-Integrated-Resource-Plan-Volume-I.pdf?language_id=1, searched for turbine makers and frame names near the combined cycle entries.\n- Order at https://www.in.gov/iurc/files/ord_46193_102925.pdf.\n- Gibson air permits harvested for the plant, none for a new combined cycle.",
+      "record_id": "L100000103889:G100001052575:qa-validation-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001052575",
+      "concern_type": "Start year",
+      "question": "Should Gibson unit 6 stay announced while the 2025 to 2026 certificate filing has not happened?",
+      "finding": "The plan says the certificate request would be filed in 2025 and 2026. No filing exists as of December 2026. The October 2025 order approved Cayuga but did not approve Gibson.",
+      "recommendation": "Leave the status as announced and the start year as 2032. Check again after the next Duke filing.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/dA/ebd4c7b201/2024-Duke-Energy-Indiana-Integrated-Resource-Plan-Volume-I.pdf?language_id=1",
+          "https://www.in.gov/iurc/files/ord_46193_102925.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000103889",
+      "plant_name": "Gibson Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 6",
+      "fields": {},
+      "researcher_notes": "Where to check: the plan at https://www.in.gov/dA/ebd4c7b201/2024-Duke-Energy-Indiana-Integrated-Resource-Plan-Volume-I.pdf?language_id=1 page 20 and the order at https://www.in.gov/iurc/files/ord_46193_102925.pdf.",
+      "record_id": "L100000103889:G100001052575:qa-start-year-2",
+      "checks": [
+        10,
+        37
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001071610",
+      "concern_type": "Status",
+      "question": "Does this plan placeholder still match the newest Hoosier Energy resource plan?",
+      "finding": "The 2026 plan, Table 22 on printed page 96, has no 2029 gas addition. Its gas additions are 250 MW of combined cycle in 2031, 50 MW in 2032, 350 MW in 2033, 50 MW of combustion turbine in 2036 and 2039 and 400 MW in 2044. The 2029 combustion turbine from the 2023 plan is gone.",
+      "recommendation": "Ask the project manager whether to keep this placeholder at 200 MW and 2029, or replace it with the 2026 plan's entries. Until then leave it as it is.",
+      "refs": {
+        "links": [
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf",
+          "https://www.in.gov/iurc/files/HoosierEnergy_IntegratedResourcePlan-Volume1-040124.pdf"
+        ]
+      },
+      "irp": true,
+      "gem_plant_id": "L100001062351",
+      "plant_name": "Hoosier Energy 2023 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Read the 2026 plan filed October 30, 2026 in cause 46489. Open https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf and go to Section 5.3, Table 22, Hoosier Energy Preferred Plan, printed pages 96 and 97. The current values in GEM (200 MW, start year 2029, gas turbine) match the 2023 plan, Table 20 at https://www.in.gov/iurc/files/HoosierEnergy_IntegratedResourcePlan-Volume1-040124.pdf. The 2026 plan does not say where any gas unit would be built, so no site is known. Plan text is partly scanned, so the quantity '50 MW' reads as 'SO MW' in the text layer. A second check of the plan found: The placeholder carries the 200 MW gas turbine in 2029 from the 2023 plan. The 2026 plan filed on October 30, 2026 in cause 46489 replaces that plan. Its Preferred Plan in Table 22 adds no 2029 gas unit, no 2040 gas unit and no reciprocating engines. It adds the New Gas CC of 250 MW in 2031, and names no site. Rename the plant Hoosier Energy 2026 IRP power station 1. Set the unit to combined cycle, 250.0 MW, start year 2031, status announced. Cite Table 22 of the 2026 plan as the source for each value. Keep the IRP box ticked.",
+      "record_id": "L100001062351:G100001071610:qa-status-1",
+      "checks": [
+        10,
+        37
+      ],
+      "verifications": [
+        {
+          "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Table 22, Hoosier Energy Preferred Plan, page 96 of the 2026 plan, Part 2 of the filing in cause 46489. Rows: 2031 New Gas CC 250 MW, 2032 New Gas CC 50 MW, 2033 New Gas CC 350 MW, 2036 New Gas CT 50 MW, 2039 New Gas CT 50 MW, 2044 New Gas CT 400 MW."
+        }
+      ],
+      "merged_from": "us-in:plant:qa-status-1"
+    },
+    {
+      "gem_unit_id": "G100001071611",
+      "concern_type": "Status",
+      "question": "Does this plan placeholder still match the newest Hoosier Energy resource plan?",
+      "finding": "The 2026 plan, Table 22 on printed page 96, brings combined cycle gas capacity earlier and in pieces: 250 MW in 2031, 50 MW in 2032 and 350 MW in 2033. No single 325 MW unit in 2036 remains.",
+      "recommendation": "Ask the project manager whether to replace this placeholder with the 2026 plan's combined cycle entries or leave it as it is. Until then leave it as it is.",
+      "refs": {
+        "links": [
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf",
+          "https://www.in.gov/iurc/files/HoosierEnergy_IntegratedResourcePlan-Volume1-040124.pdf"
+        ]
+      },
+      "irp": true,
+      "gem_plant_id": "L100001062352",
+      "plant_name": "Hoosier Energy 2023 IRP power station 2",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Read the 2026 plan filed October 30, 2026 in cause 46489. Open https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf and go to Section 5.3, Table 22, Hoosier Energy Preferred Plan, printed pages 96 and 97. The current values in GEM (325 MW, start year 2036) match the 2023 plan, Table 20 at https://www.in.gov/iurc/files/HoosierEnergy_IntegratedResourcePlan-Volume1-040124.pdf. The 2026 plan does not say where any gas unit would be built, so no site is known. Plan text is partly scanned, so the quantity '50 MW' reads as 'SO MW' in the text layer. A second check of the plan found: The placeholder carries the 325 MW combined cycle in 2036 from the 2023 plan. The 2026 plan filed on October 30, 2026 in cause 46489 replaces that plan. Its Preferred Plan in Table 22 adds no 2029 gas unit, no 2040 gas unit and no reciprocating engines. It adds the New Gas CC of 50 MW in 2032, and names no site. Rename the plant Hoosier Energy 2026 IRP power station 2. Set the unit to combined cycle, 50.0 MW, start year 2032, status announced. Cite Table 22 of the 2026 plan as the source for each value. Keep the IRP box ticked.",
+      "record_id": "L100001062352:G100001071611:qa-status-1",
+      "checks": [
+        10,
+        37
+      ],
+      "verifications": [
+        {
+          "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Table 22, Hoosier Energy Preferred Plan, page 96 of the 2026 plan, Part 2 of the filing in cause 46489. Rows: 2031 New Gas CC 250 MW, 2032 New Gas CC 50 MW, 2033 New Gas CC 350 MW, 2036 New Gas CT 50 MW, 2039 New Gas CT 50 MW, 2044 New Gas CT 400 MW."
+        }
+      ],
+      "merged_from": "us-in:plant:qa-status-2"
+    },
+    {
+      "gem_unit_id": "G100001071612",
+      "concern_type": "Status",
+      "question": "Does this plan placeholder still match the newest Hoosier Energy resource plan?",
+      "finding": "The 2026 plan, Table 22 on printed page 96, lists a 400 MW new gas combustion turbine in 2044, not 2040. It also lists 50 MW gas combustion turbines in 2036 and 2039.",
+      "recommendation": "Ask the project manager whether to change the start year to 2044 to follow the 2026 plan, or leave the placeholder as it is.",
+      "refs": {
+        "links": [
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf",
+          "https://www.in.gov/iurc/files/HoosierEnergy_IntegratedResourcePlan-Volume1-040124.pdf"
+        ]
+      },
+      "irp": true,
+      "gem_plant_id": "L100001062353",
+      "plant_name": "Hoosier Energy 2023 IRP power station 3",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Read the 2026 plan filed October 30, 2026 in cause 46489. Open https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf and go to Section 5.3, Table 22, Hoosier Energy Preferred Plan, printed pages 96 and 97. The current values in GEM (400 MW, start year 2040) match the 2023 plan, Table 20 at https://www.in.gov/iurc/files/HoosierEnergy_IntegratedResourcePlan-Volume1-040124.pdf. The 2026 plan does not say where any gas unit would be built, so no site is known. Plan text is partly scanned, so the quantity '50 MW' reads as 'SO MW' in the text layer. A second check of the plan found: The placeholder carries the 400 MW gas turbine in 2040 from the 2023 plan. The 2026 plan filed on October 30, 2026 in cause 46489 replaces that plan. Its Preferred Plan in Table 22 adds no 2029 gas unit, no 2040 gas unit and no reciprocating engines. It adds the New Gas CC of 350 MW in 2033, and names no site. Rename the plant Hoosier Energy 2026 IRP power station 3. Set the unit to combined cycle, 350.0 MW, start year 2033, status announced. Cite Table 22 of the 2026 plan as the source for each value. Keep the IRP box ticked.",
+      "record_id": "L100001062353:G100001071612:qa-status-1",
+      "checks": [
+        10,
+        37
+      ],
+      "verifications": [
+        {
+          "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Table 22, Hoosier Energy Preferred Plan, page 96 of the 2026 plan, Part 2 of the filing in cause 46489. Rows: 2031 New Gas CC 250 MW, 2032 New Gas CC 50 MW, 2033 New Gas CC 350 MW, 2036 New Gas CT 50 MW, 2039 New Gas CT 50 MW, 2044 New Gas CT 400 MW."
+        }
+      ],
+      "merged_from": "us-in:plant:qa-status-3"
+    },
+    {
+      "gem_unit_id": "G100001071613",
+      "concern_type": "Status",
+      "question": "Does this plan placeholder still match the newest Hoosier Energy resource plan?",
+      "finding": "The 2026 plan, Table 22 on printed page 96, has no reciprocating engine gas addition at all.",
+      "recommendation": "Ask the project manager whether this placeholder should now be treated as dropped from the plan. Until then leave it as it is.",
+      "refs": {
+        "links": [
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf",
+          "https://www.in.gov/iurc/files/HoosierEnergy_IntegratedResourcePlan-Volume1-040124.pdf"
+        ]
+      },
+      "irp": true,
+      "gem_plant_id": "L100001062354",
+      "plant_name": "Hoosier Energy 2023 IRP power station 4",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Read the 2026 plan filed October 30, 2026 in cause 46489. Open https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf and go to Section 5.3, Table 22, Hoosier Energy Preferred Plan, printed pages 96 and 97. The current values in GEM (216 MW, start year 2040) match the 2023 plan, Table 20 at https://www.in.gov/iurc/files/HoosierEnergy_IntegratedResourcePlan-Volume1-040124.pdf. The 2026 plan does not say where any gas unit would be built, so no site is known. Plan text is partly scanned, so the quantity '50 MW' reads as 'SO MW' in the text layer. A second check of the plan found: The placeholder carries the 216 MW reciprocating engine set in 2040 from the 2023 plan. The 2026 plan filed on October 30, 2026 in cause 46489 replaces that plan. Its Preferred Plan in Table 22 adds no 2029 gas unit, no 2040 gas unit and no reciprocating engines. It adds the New Gas CT of 50 MW in 2036, and names no site. Rename the plant Hoosier Energy 2026 IRP power station 4. Set the unit to gas turbine, 50.0 MW, start year 2036, status announced. Cite Table 22 of the 2026 plan as the source for each value. Keep the IRP box ticked.",
+      "record_id": "L100001062354:G100001071613:qa-status-1",
+      "checks": [
+        10,
+        37
+      ],
+      "verifications": [
+        {
+          "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/d9270197-d9d6-f111-a05c-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=HEIRPV-%20Part%202.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Table 22, Hoosier Energy Preferred Plan, page 96 of the 2026 plan, Part 2 of the filing in cause 46489. Rows: 2031 New Gas CC 250 MW, 2032 New Gas CC 50 MW, 2033 New Gas CC 350 MW, 2036 New Gas CT 50 MW, 2039 New Gas CT 50 MW, 2044 New Gas CT 400 MW."
+        }
+      ],
+      "merged_from": "us-in:plant:qa-status-4"
+    },
+    {
+      "gem_unit_id": "G100001071669",
+      "concern_type": "Status",
+      "question": "Does this plan placeholder still match the newest IMPA resource plan?",
+      "finding": "The 2026 plan, Table 16 on printed page 12-95, has no 100 MW combined cycle in 2034. Its only new gas resources are the Anderson ACT4 turbine of 253 MW in 2030 and a planned 380 MW combined cycle in 2046.",
+      "recommendation": "Ask the project manager whether to change this placeholder to the 380 MW combined cycle in 2046, or leave it as it is. Until then leave it as it is.",
+      "refs": {
+        "links": [
+          "https://www.impa.com/wp-content/uploads/2026-IMPA-IRP.pdf",
+          "https://web.archive.org/web/20240802075026/https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf",
+          "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf",
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/6a79685e-5bcd-f111-a05a-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46395_102126.pdf",
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/3a0be53b-5c80-f111-ab0f-001dd802f839/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46398_071526.pdf"
+        ]
+      },
+      "irp": true,
+      "gem_plant_id": "L100001062401",
+      "plant_name": "IMPA 2023 IRP power station 2",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open https://www.impa.com/wp-content/uploads/2026-IMPA-IRP.pdf, Section 12, Table 16, Resource Expansion by Market and Year. The row '2046 MISO Planned CC 380.0' is the last line. The 2026 plan also shows a 200 MW AEP cost based contract renewal in PJM in 2034, which is a purchase and not a plant. The placeholder in GEM (100 MW, 2034) matches the 2023 plan at https://web.archive.org/web/20240802075026/https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf. The 2026 plan places the new combined cycle in the MISO market, not PJM. No site is named in either plan. A second check of the plan found: The placeholder carries a 100 MW combined cycle in 2034 from the 2023 plan. The 2026 plan, dated November 6, 2026, builds one 380 MW combined cycle in 2046 in the Base Case to replace Prairie State and Gibson 5. It builds nothing in 2034. No site is named. Rename the plant IMPA 2026 IRP power station 1. Set the unit to combined cycle, 380 MW, start year 2046, status announced. Cite page 12-95 of the 2026 plan.",
+      "record_id": "L100001062401:G100001071669:qa-status-1",
+      "checks": [
+        10,
+        37
+      ],
+      "verifications": [
+        {
+          "url": "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Section 12 Base Case expansion table of the IMPA 2026 plan, page 12-95: 2046 MISO Planned CC 380.0 ICAP and 361.0 UCAP. Section 19 on page 19-182 says IMPA continues to develop the previously announced Anderson number 4 CT."
+        },
+        {
+          "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/6a79685e-5bcd-f111-a05a-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46395_102126.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Cause 46395 order of October 21, 2026: a gas lateral pipeline and interconnect for IMPA's existing Anderson combustion turbine plant, from CenterPoint Energy Indiana North, rate schedule 270. It is not a certificate for a new plant."
+        },
+        {
+          "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/3a0be53b-5c80-f111-ab0f-001dd802f839/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46398_071526.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Cause 46398 order of July 15, 2026: transfer of a transmission capacitor bank in Clinton County from Duke Energy Indiana to IMPA. It has nothing to do with generation."
+        }
+      ],
+      "merged_from": "us-in:plant:qa-status-5"
+    },
+    {
+      "gem_unit_id": "G100001094474",
+      "concern_type": "existence",
+      "question": "Should IMPA 2023 IRP power station 3 stay announced when IMPA's 2026 plan drops it?",
+      "finding": "IMPA's 2023 plan, filed February 1, 2024, adds three 110 MW combined cycle blocks. IMPA's plan dated November 6, 2026 adds only one combined cycle of 380 MW, in 2046, and no 2037 or 2038 blocks.",
+      "recommendation": "Leave the status as announced for now and add a Notes line that the November 2026 plan no longer lists this block. Ask the project manager whether the three placeholders should be replaced by one 2046 combined cycle record once IMPA files the 2026 plan with the commission.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf",
+          "https://web.archive.org/web/20240802075026/https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf"
+        ]
+      },
+      "checks": [],
+      "gem_plant_id": "L100001083504",
+      "plant_name": "IMPA 2023 IRP power station 3",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where to check. - Open https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf and go to PDF page 95, the table with the row 'Planned CC' of 380.0 MW in 2046. Its neighbors are 'Anderson ACT4' 253.0 MW in 2030 and the Gibson 5 retirement in 2046. - Open https://web.archive.org/web/20240802075026/https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf and go to PDF page 159 for Table 34 of the 2023 plan. - The 2026 plan lists the new Anderson combustion turbine project, which GEM already tracks as Anderson power station GT. The commission approved that turbine in April 2025. A second check of the plan found: The placeholder carries a 110 MW gas turbine in 2037 from the 2023 plan. The 2026 plan, dated November 6, 2026, builds no simple cycle gas turbine in any of its four main cases. Section 18 says simple cycle gas turbines appear only in the extreme capacity price runs and can likely be ruled out. Mark the unit cancelled and add a Status Detail line on top saying the 2026 plan dropped the 110 MW gas turbine in 2037. Cite page 18-181 of the 2026 plan. Treat it as a single source status change.",
+      "record_id": "L100001083504:G100001094474:qa-existence-1",
+      "verifications": [
+        {
+          "url": "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Section 18, Portfolio Summaries, page 18-181 of the 2026 plan: incremental simple cycle gas turbine resources show up only in the infinite capacity price runs and can likely be ruled out. Section 12 page 12-95 lists the Anderson ACT4 253 MW in 2030."
+        }
+      ],
+      "merged_from": "us-in:plant:qa-existence-6",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094474",
+      "concern_type": "location",
+      "question": "Can the point for IMPA 2023 IRP power station 3 be moved off the placeholder spot?",
+      "finding": "The 2023 plan names no site for this combined cycle block. The 2026 plan treats the 2046 combined cycle as a hypothetical self-build of 380 MW with no site either.",
+      "recommendation": "Leave the coordinates and the approximate accuracy alone until IMPA names a site.",
+      "refs": {
+        "links": [
+          "https://web.archive.org/web/20240802075026/https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf",
+          "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001083504",
+      "plant_name": "IMPA 2023 IRP power station 3",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I looked for a site, address or parcel in the 2023 plan at https://web.archive.org/web/20240802075026/https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf and the 2026 plan at https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf and found none. The plan says on PDF page 73 that the self-build combined cycle was 'modeled as a full 380 MW resource'. City, Location Data Source and the other place fields stay blank for the same reason.",
+      "record_id": "L100001083504:G100001094474:qa-location-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094475",
+      "concern_type": "existence",
+      "question": "Should IMPA 2023 IRP power station 4 stay announced when IMPA's 2026 plan drops it?",
+      "finding": "IMPA's 2023 plan, filed February 1, 2024, adds three 110 MW combined cycle blocks. IMPA's plan dated November 6, 2026 adds only one combined cycle of 380 MW, in 2046, and no 2037 or 2038 blocks.",
+      "recommendation": "Leave the status as announced for now and add a Notes line that the November 2026 plan no longer lists this block. Ask the project manager whether the three placeholders should be replaced by one 2046 combined cycle record once IMPA files the 2026 plan with the commission.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf",
+          "https://web.archive.org/web/20240802075026/https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf"
+        ]
+      },
+      "checks": [],
+      "gem_plant_id": "L100001083505",
+      "plant_name": "IMPA 2023 IRP power station 4",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where to check. - Open https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf and go to PDF page 95, the table with the row 'Planned CC' of 380.0 MW in 2046. Its neighbors are 'Anderson ACT4' 253.0 MW in 2030 and the Gibson 5 retirement in 2046. - Open https://web.archive.org/web/20240802075026/https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf and go to PDF page 159 for Table 34 of the 2023 plan. - The 2026 plan lists the new Anderson combustion turbine project, which GEM already tracks as Anderson power station GT. The commission approved that turbine in April 2025. A second check of the plan found: The placeholder carries a 110 MW gas turbine in 2038 from the 2023 plan. The 2026 plan, dated November 6, 2026, builds no simple cycle gas turbine in any of its four main cases. Section 18 says simple cycle gas turbines appear only in the extreme capacity price runs and can likely be ruled out. Mark the unit cancelled and add a Status Detail line on top saying the 2026 plan dropped the 110 MW gas turbine in 2038. Cite page 18-181 of the 2026 plan. Treat it as a single source status change.",
+      "record_id": "L100001083505:G100001094475:qa-existence-1",
+      "verifications": [
+        {
+          "url": "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Section 18, Portfolio Summaries, page 18-181 of the 2026 plan: incremental simple cycle gas turbine resources show up only in the infinite capacity price runs and can likely be ruled out. Section 12 page 12-95 lists the Anderson ACT4 253 MW in 2030."
+        }
+      ],
+      "merged_from": "us-in:plant:qa-existence-7",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094475",
+      "concern_type": "location",
+      "question": "Can the point for IMPA 2023 IRP power station 4 be moved off the placeholder spot?",
+      "finding": "The 2023 plan names no site for this combined cycle block. The 2026 plan treats the 2046 combined cycle as a hypothetical self-build of 380 MW with no site either.",
+      "recommendation": "Leave the coordinates and the approximate accuracy alone until IMPA names a site.",
+      "refs": {
+        "links": [
+          "https://web.archive.org/web/20240802075026/https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf",
+          "https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001083505",
+      "plant_name": "IMPA 2023 IRP power station 4",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I looked for a site, address or parcel in the 2023 plan at https://web.archive.org/web/20240802075026/https://www.impa.com/MediaLibraries/IMPA2017/IMPA/Indiana-Municipal-Power-Agency-2023-Integrated-Resource-Plan.pdf and the 2026 plan at https://www.in.gov/iurc/files/2026%20IMPA%20IRP.pdf and found none. The plan says on PDF page 73 that the self-build combined cycle was 'modeled as a full 380 MW resource'. City, Location Data Source and the other place fields stay blank for the same reason.",
+      "record_id": "L100001083505:G100001094475:qa-location-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094435",
+      "concern_type": "scope",
+      "question": "How does the 1,650 MW EGR placeholder relate to Rockport and Sycamore?",
+      "finding": "The January 2026 order caps new gas combustion turbines under the plan at 1,650 MW and drops new combined cycle units. The 1,520 MW Rockport plant is a combined cycle and is a separate commission case. The 918 MW Sycamore project is a separate case and was approved December 9, 2026.",
+      "recommendation": "Keep this placeholder as the unspent settlement cap, do not merge Rockport or Sycamore into it, and add a Notes line that Sycamore was approved in cause 46389 on December 9, 2026 and Rockport is cause 46443. Ask the project manager whether to reduce the 1,650 MW by the Sycamore capacity.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/iurc/files/ord_46301_012826.pdf",
+          "https://www.in.gov/iurc/files/ord_46389_120926.pdf",
+          "https://www.in.gov/iurc/files/ord_46443_112526.pdf",
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/dcfed33b-65fc-f011-8406-001dd802f839/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46301_012826.pdf",
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/0f70660d-08a6-f111-b8de-001dd80a623a/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46301GRS1_090226.pdf",
+          "https://www.in.gov/dA/312a6f3fe5/IndMich_2024-IN-IRP-Report-Revised_10.07.25.pdf?language_id=1",
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/c165d815-eae8-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46443_112526.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001083480",
+      "plant_name": "Indiana Michigan Power Company IRP EGR Settlement power station",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where to check. - Settlement order, https://www.in.gov/iurc/files/ord_46301_012826.pdf, PDF page 12, the sentence 'limiting new natural gas combustion turbines to up to 1,650 MW in the Plan', and 'withdrawing proposals for new natural gas combined cycle units under the Plan'. - Sycamore order, https://www.in.gov/iurc/files/ord_46389_120926.pdf, PDF page 3, Description of the Project. It says Sycamore is 'a 918 MW natural gas and ultra-low sulfur distillate' facility of four General Electric 7F.05 combustion turbines in Sullivan County with commercial operation for Indiana Michigan Power on March 31, 2029. The order does not say whether Sycamore counts against the 1,650 MW cap. - Rockport order, https://www.in.gov/iurc/files/ord_46443_112526.pdf, the case title 'CONSTRUCTION OF THE 1,520 MW ROCKPORT ENERGY CENTER (ROCKPORT NGCC)'. The filings in that case say first power by December 15, 2029 for up to 900 MW and the remaining combined cycle by September 30, 2030, with turbines and generators from GE Vernova. GEM already has Rockport Plant Unit 3 at 690 MW and Rock Hill at 700 MW in Spencer County. Those records may need a check against the 1,520 MW figure. - GEM lists Sycamore Riverside Energy Center as four units of 232.5 MW, which is 930 MW. The order says 918 MW. That is for the owner of that record. A second check of the plan found: The settlement in cause 46301 limits Indiana Michigan Power to 1,650 MW of newly built, owned gas combustion turbines under its fast-track plan. The first three filings under the plan bought the 318 MW Big Sandy gas peaker in Kenova, West Virginia, a 200 MW Honey Creek solar contract and the 245 MW Lake Trout solar project. None names an Indiana gas plant. The 1,520 MW Rockport energy center was filed separately under the regular certificate law, because the settlement removed new combined cycle plants from the fast-track plan. Keep the placeholder as a cap marker, add a Notes line above the existing text saying that by December 10, 2026 the first three submittals under cause 46301 named only Big Sandy in West Virginia and solar projects, and that the Rockport energy center is in cause 46443. Do not move the Rockport plant into this entry.",
+      "record_id": "L100001083480:G100001094435:qa-scope-1",
+      "verifications": [
+        {
+          "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/dcfed33b-65fc-f011-8406-001dd802f839/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46301_012826.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Settlement text: the company agrees to limit newly constructed, owned gas combustion turbine resources to 1,650 MW."
+        },
+        {
+          "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/0f70660d-08a6-f111-b8de-001dd80a623a/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46301GRS1_090226.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Order says I&M requests approval to acquire the Big Sandy Peaker Plant; the petition places it in Kenova, West Virginia."
+        },
+        {
+          "url": "https://www.in.gov/dA/312a6f3fe5/IndMich_2024-IN-IRP-Report-Revised_10.07.25.pdf?language_id=1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Page 10 of the revised plan: New NGCTs were included in the Preferred Portfolio in 2030, reflecting 690 MW of nameplate capacity. Table 3 on page 11 lists existing NGCC 4,500 MW and existing NGCT 1,500 MW by 2031."
+        },
+        {
+          "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/c165d815-eae8-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46443_112526.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Order of November 25, 2026 in cause 46443, caption: certificate for the 1,520 MW Rockport energy center, Rockport NGCC."
+        }
+      ],
+      "merged_from": "us-in:plant:qa-scope-8",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094435",
+      "concern_type": "location",
+      "question": "Can the point for this EGR settlement placeholder be placed anywhere better?",
+      "finding": "The settlement covers resources bought over 2026 to 2030 for several sites, so no single site exists. GEM's point near 40.73744, -84.93790 is only a placeholder.",
+      "recommendation": "Leave the coordinates and approximate accuracy alone. City stays blank.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/iurc/files/ord_46301_012826.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001083480",
+      "plant_name": "Indiana Michigan Power Company IRP EGR Settlement power station",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The settlement order at https://www.in.gov/iurc/files/ord_46301_012826.pdf names no site. The permit harvest for this plant found no air permit. The Backup Power box and the equipment maker also stay blank because no document names them for the placeholder. The Sycamore and Rockport documents name GE turbines, but those are other plants.",
+      "record_id": "L100001083480:G100001094435:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001096425",
+      "concern_type": "Start year",
+      "question": "Is the start year 2026 or 2027 for the Lebanon engines?",
+      "finding": "The application says 32 engines would be installed in July 2026 and the other 33 in May 2027. The Oil and Gas Watch page expects operation in 2026 and GEM says 2027. No document I found shows the engines running.",
+      "recommendation": "Leave the start year at 2027 until a document shows the first engines running. Then change it to the year they began.",
+      "refs": {
+        "links": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83928020&dDocName=83936131&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014571&dDocName=84022715&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2026"
+      },
+      "gem_plant_id": "L100001084868",
+      "plant_name": "Life Cycle Power Lebanon Power Plant",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where to check.\n- Application, https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83928020&dDocName=83936131&Rendition=web&allowInterrupt=1&noSaveAs=1, PDF page 5, Section 2: 'the Lebanon Facility will include a total of 65 natural gas-fired Caterpillar G3516H engines ... 32 engines are planned to be installed in July 2026, and the remaining 33 engines are planned to be installed in May 2027'.\n- IDEM issued the final permit on September 25, 2026. The permitted sources list marks it Under Construction, but that is a permit label and not proof that work began, so the status stays pre-construction.\n- The Oil and Gas Watch page, https://oilandgaswatch.org/facility/e7247fff-3b9f-4e34-82d6-1395f2b2d751, did not load the expected text in the checker, so I did not use it.",
+      "record_id": "L100001084868:G100001096425:qa-start-year-1",
+      "checks": [
+        10,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001096425",
+      "concern_type": "Capacity (MW)",
+      "question": "Will the Lebanon site have 65 engines or only 32?",
+      "finding": "The permit allows 65 Caterpillar G3516H engines, which is 133.9 MW. The company told IndyStar there will likely be only 32 because the data center is closer to its grid connection.",
+      "recommendation": "Leave 65 engines and 133.9 MW because the final permit says 65. Add a Notes line about the company statement and check again in 2027.",
+      "refs": {
+        "links": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014571&dDocName=84022715&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "https://bluewaterhealthyliving.com/news/national-news/indiana/meta-data-center-in-lebanon-plans-temporary-off-grid-gas-facility/"
+        ]
+      },
+      "gem_plant_id": "L100001084868",
+      "plant_name": "Life Cycle Power Lebanon Power Plant",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where to check.\n- Final permit, https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014571&dDocName=84022715&Rendition=web&allowInterrupt=1&noSaveAs=1, section on the facility description: 'Sixty-five (65) natural gas-fired Caterpillar G3516H generators'.\n- News story, https://bluewaterhealthyliving.com/news/national-news/indiana/meta-data-center-in-lebanon-plans-temporary-off-grid-gas-facility/: 'LCP's permit application requests placing 65 generators on site, but Bland told IndyStar there will likely only be 32 generators'. Thirty-two engines would be about 65.9 MW, still above the 50 MW threshold.\n- The permit lists 2,060 kW electrical output per engine in the application tables, which matches 2.1 MW per engine in GEM.",
+      "record_id": "L100001084868:G100001096425:qa-capacity-mw-2",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094503",
+      "concern_type": "Status",
+      "question": "Is the Malden 859 MW combined cycle still alive after its MISO queue request was withdrawn?",
+      "finding": "MISO's expedited queue list shows request E0035 withdrawn on June 4, 2026. I found no NIPSCO, commission or air permit record for a Malden plant, and no news that explains the withdrawal.",
+      "recommendation": "Keep pre-construction for now and add a Notes line about the withdrawal. Ask the project manager to check MISO's regular queue and NIPSCO's next filing, and move the unit to shelved or cancelled if nothing appears.",
+      "refs": {
+        "links": [
+          "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf?v=20250925100448"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001083527",
+      "plant_name": "Malden Project power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where to check.\n- https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf?v=20250925100448, PDF page 2, row E0035, columns 'Request Status' and 'Date Withdrawn'. The same row gives 1089.80 MW maximum and 859 MW requested.\n- No IDEM air permit was found for Malden. The permit harvest listed no facility match.\n- Web searches found a third-party queue site that lists the project at 1,089.8 MW and an unresolved status conflict. I did not cite it.\n- NIPSCO's 2024 resource plan at https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf is the existing source. I did not re-read it end to end in this pass.",
+      "record_id": "L100001083527:G100001094503:qa-status-1",
+      "checks": [
+        10,
+        37,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094503",
+      "concern_type": "location",
+      "question": "Is the Malden point good enough to leave as approximate?",
+      "finding": "The queue names a new Malden 345 kV substation in Porter County. A place search puts the Malden hamlet 0.2 km from GEM's point.",
+      "recommendation": "Leave the coordinates and the approximate accuracy alone. No parcel or address has been published.",
+      "refs": {
+        "links": [
+          "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf?v=20250925100448"
+        ]
+      },
+      "gem_plant_id": "L100001083527",
+      "plant_name": "Malden Project power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The queue row at https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718481.pdf?v=20250925100448 gives only the substation name. The place search returned Malden at 41.37615, -87.02697, which fits GEM's 41.37500, -87.02860. The move would be under 500 m. Backup Power and the equipment maker have no source because no permit or filing exists yet.",
+      "record_id": "L100001083527:G100001094503:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001030562",
+      "concern_type": "identity",
+      "question": "Is EIA plant 70359 Sycamore Riverside Energy a different project from Maple Creek?",
+      "finding": "The EIA-860M file for October 2026 lists plant 70359, owned by Invenergy Services LLC, in Sullivan County, in the PJM grid area, 964 MW, planned. Maple Creek connects to MISO and is 640 MW plus about 600 MW.",
+      "recommendation": "Do not link plant 70359 to Maple Creek. Treat it as a separate Invenergy project and check it for a possible new plant.",
+      "refs": {},
+      "proposed_value": {},
+      "gem_plant_id": "L100001025708",
+      "plant_name": "Maple Creek Energy Project",
+      "country": "United States",
+      "unit_name": "Phase 1",
+      "fields": {},
+      "researcher_notes": "The file is at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Planned, plant 70359, generator SYRVS. The capacity and the grid area differ from Maple Creek, so I do not think they are the same.",
+      "record_id": "L100001025708:G100001030562:qa-identity-1"
+    },
+    {
+      "gem_unit_id": "G100001030563",
+      "concern_type": "Capacity (MW)",
+      "question": "Should phase 2 capacity be 600 MW instead of 660 MW?",
+      "finding": "The Maple Creek Energy II petition of December 19, 2025 describes an approximately 600 MW combined cycle plant. GEM shows 660 MW.",
+      "recommendation": "Change phase 2 to 600 MW if the team wants the petition figure, or leave 660 MW if it comes from a source with a nameplate figure.",
+      "refs": {
+        "links": [
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/36a090e9-f1dc-f011-8544-001dd80846ac/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=New%20Cause_Maple%20Creek%20Energy%20II%20LLC_Petition_121925%20(1).pdf"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "600"
+      },
+      "gem_plant_id": "L100001025708",
+      "plant_name": "Maple Creek Energy Project",
+      "country": "United States",
+      "unit_name": "Phase 2",
+      "fields": {},
+      "researcher_notes": "Open https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/36a090e9-f1dc-f011-8544-001dd80846ac/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=New%20Cause_Maple%20Creek%20Energy%20II%20LLC_Petition_121925%20(1).pdf and read the first paragraph, which says 'approximately 600 megawatt'. Nameplate is not stated there. The plant-wide figure of more than 1.2 GW in the POWER article at https://www.powermag.com/ge-vernova-turbine-will-power-new-indiana-gas-fired-plant/ fits 640 plus 600 to 660.",
+      "record_id": "L100001025708:G100001030563:qa-capacity-mw-2",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001030562",
+      "concern_type": "Owner(s)",
+      "question": "Is the 33 percent split among three owners for Maple Creek supported?",
+      "finding": "The POWER article of October 27, 2025 says ArcLight Capital Partners is the owner of Maple Creek and is funding the equipment, and Advanced Power and BDC Power Holdings are developing it. No shares are given.",
+      "recommendation": "Keep the current owners until a document gives the shares, or ask the project manager whether ArcLight should be 100 percent.",
+      "refs": {
+        "links": [
+          "https://www.powermag.com/ge-vernova-turbine-will-power-new-indiana-gas-fired-plant/"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001025708",
+      "plant_name": "Maple Creek Energy Project",
+      "country": "United States",
+      "unit_name": "Phase 1",
+      "fields": {},
+      "researcher_notes": "Source: https://www.powermag.com/ge-vernova-turbine-will-power-new-indiana-gas-fired-plant/, paragraph 1 and 2. The dead Maple Creek news link in the database may have held the shares. I could not find them elsewhere.",
+      "record_id": "L100001025708:G100001030562:qa-owner-s-3",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001091028",
+      "concern_type": "identity",
+      "question": "Which EIA generator IDs belong to Merom unit 3?",
+      "finding": "The EIA-860M file for October 2026 lists plant 6213 Merom with only generators 1 and 2, both 540 MW conventional steam coal, operating. The new gas turbines are not in the file.",
+      "recommendation": "Do not assign generator 1 or 2 to unit 3. Leave the unit without an EIA generator ID until EIA lists the new gas unit.",
+      "refs": {},
+      "proposed_value": {},
+      "gem_plant_id": "L100000103891",
+      "plant_name": "Merom Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 3",
+      "fields": {},
+      "researcher_notes": "Source: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheets Operating and Planned, plant 6213.",
+      "record_id": "L100000103891:G100001091028:qa-identity-1"
+    },
+    {
+      "gem_unit_id": "G100001092948",
+      "concern_type": "Start year",
+      "question": "Is the start year 2034 or 2035 for this NIPSCO plan unit?",
+      "finding": "The plan's mid-term action table covers 2030 to 2034, and the table after it (pages 17 and 18) says 'by 2035' for Gas CCGT (1,950 MW). The Oil and Gas Watch site shows 2035. GEM shows 2034.",
+      "recommendation": "Change the start year to 2035 if the team follows the 'by 2035' table, otherwise leave 2034.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2035"
+      },
+      "gem_plant_id": "L100001082563",
+      "plant_name": "NIPSCO 2024 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf and go to pages 17 and 18. The table titled with the mid-term actions lists the gas resources. These are planned only if new data center load is contracted.",
+      "record_id": "L100001082563:G100001092948:qa-start-year-1",
+      "checks": [
+        10,
+        37,
+        38
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001092948",
+      "concern_type": "location",
+      "question": "Where is this NIPSCO plan unit sited?",
+      "finding": "The plan names no site for it. GEM's point is a placeholder. NIPSCO's later filing for an 859 MW plant at its Malden site shows a different project.",
+      "recommendation": "Leave the point and leave City blank until NIPSCO names a site.",
+      "refs": {},
+      "proposed_value": {},
+      "gem_plant_id": "L100001082563",
+      "plant_name": "NIPSCO 2024 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I read the plan at https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf and found no site for this resource, so City, Local area and Major area stay blank.",
+      "record_id": "L100001082563:G100001092948:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001092948",
+      "concern_type": "Capacity (MW)",
+      "question": "Does the 1,091 MW unit now overlap the 859 MW Malden project?",
+      "finding": "The Status Detail says NIPSCO submitted an 859 MW plant at its Malden site to the grid operator, and GEM reduced this unit from 1,950 to 1,091 MW. A web search found an infrasure.ai entry for the Malden project in the MISO queue and a GEM wiki page for it, which I may not cite.",
+      "recommendation": "Check that a separate Malden record exists and keep this unit at 1,091 MW.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001082563",
+      "plant_name": "NIPSCO 2024 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I did not open the MISO queue entry. The plan table is at https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf page 17 to 18 with 1,950 MW.",
+      "record_id": "L100001082563:G100001092948:qa-capacity-mw-3",
+      "checks": [
+        10,
+        37,
+        39
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001092949",
+      "concern_type": "Start year",
+      "question": "Is the start year 2034 or 2035 for this NIPSCO plan unit?",
+      "finding": "The plan's mid-term action table covers 2030 to 2034, and the table after it (pages 17 and 18) says 'by 2035' for Gas Peaking (200 MW). The Oil and Gas Watch site shows 2035. GEM shows 2034.",
+      "recommendation": "Change the start year to 2035 if the team follows the 'by 2035' table, otherwise leave 2034.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2035"
+      },
+      "gem_plant_id": "L100001082564",
+      "plant_name": "NIPSCO 2024 IRP power station 2",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf and go to pages 17 and 18. The table titled with the mid-term actions lists the gas resources. These are planned only if new data center load is contracted.",
+      "record_id": "L100001082564:G100001092949:qa-start-year-1",
+      "checks": [
+        10,
+        37,
+        38
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001092949",
+      "concern_type": "location",
+      "question": "Where is this NIPSCO plan unit sited?",
+      "finding": "The plan names no site for it. GEM's point is a placeholder. NIPSCO's later filing for an 859 MW plant at its Malden site shows a different project.",
+      "recommendation": "Leave the point and leave City blank until NIPSCO names a site.",
+      "refs": {},
+      "proposed_value": {},
+      "gem_plant_id": "L100001082564",
+      "plant_name": "NIPSCO 2024 IRP power station 2",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I read the plan at https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf and found no site for this resource, so City, Local area and Major area stay blank.",
+      "record_id": "L100001082564:G100001092949:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001027801",
+      "concern_type": "existence",
+      "question": "Do the MISO queue gas entries near Petersburg belong to this plant?",
+      "finding": "MISO queue entries J3331 and J4021 (470 MW each), J4005 (500 MW) and J3666 (263.7 MW) are gas projects whose interconnection point is the Petersburg to Sullivan or Petersburg to Thompson 345 kV line. The AES Indiana 2025 resource plan does not name any new unit at the Petersburg site.",
+      "recommendation": "Leave the plant as it is and check the entries in the scope-wide queue review as separate possible new plants.",
+      "refs": {},
+      "gem_plant_id": "L100000103893",
+      "plant_name": "Petersburg Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "The queue page is https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/. A point of interconnection on a line near the station does not place a plant at the station. I did not open the individual queue studies for this plant.",
+      "record_id": "L100000103893:G100001027801:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001027801",
+      "concern_type": "Capacity (MW)",
+      "question": "Should unit capacity stay at the EIA nameplate of 670.9 MW?",
+      "finding": "The 2025 resource plan at https://vault.aes.com/sites/aesvault.com/files/2025-10/AES%20IN%20IRP%20Vol%201%20-%20Report%20103025%20923.pdf, page 77 of the file, lists each unit at 526 MW summer capacity after conversion. The EIA-860M table for October 2026 gives 670.9 MW nameplate for generators 4 and ST3.",
+      "recommendation": "Leave capacity at 670.9 MW, which is the nameplate figure GEM records.",
+      "refs": {
+        "links": [
+          "https://vault.aes.com/sites/aesvault.com/files/2025-10/AES%20IN%20IRP%20Vol%201%20-%20Report%20103025%20923.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000103893",
+      "plant_name": "Petersburg Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "The 526 MW figure is a summer capability and the 520 MW coal figure is an older rating. Neither replaces the nameplate.",
+      "record_id": "L100000103893:G100001027801:qa-capacity-mw-2",
+      "checks": [
+        10,
+        37,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001027801",
+      "concern_type": "Status",
+      "question": "Has Petersburg Unit 3 finished its gas conversion and returned to service?",
+      "finding": "AES Indiana's parent filed its quarterly report with the Securities and Exchange Commission on November 3, 2026 at https://www.sec.gov/Archives/edgar/data/728391/000072839126000050/cik0000728391-20260930.htm. In the Business section it says Petersburg Unit 3 was taken offline in February 2026, its conversion outage was completed in June 2026, and commissioning and final testing followed in July 2026. It also says Unit 4 went offline in June 2026 and is expected back in November 2026.",
+      "recommendation": "Ask AES Indiana or the commission for the date Unit 3 returned to service on gas, then move it to operating with that date. Leave Unit 4 at construction until the same source reports it back.",
+      "refs": {
+        "links": [
+          "https://www.sec.gov/Archives/edgar/data/728391/000072839126000050/cik0000728391-20260930.htm"
+        ]
+      },
+      "gem_plant_id": "L100000103893",
+      "plant_name": "Petersburg Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "The status stays at construction in this batch because this one filing does not give a return to service date and the October 2026 federal generator table still lists the unit as coal. A move to operating needs the date and a second independent publisher for a green cell.",
+      "record_id": "L100000103893:G100001027801:qa-status-3",
+      "checks": [
+        10,
+        37,
+        38,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001095037",
+      "concern_type": "Capacity (MW)",
+      "question": "Does the first fleet use 3.0 MW or 2.75 MW engines?",
+      "finding": "The final permit at https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83939933&dDocName=83948048&Rendition=web&allowInterrupt=1&noSaveAs=1 gives 4,043 hp (3,014.9 kW) for each of GEN1 to GEN66. The September 2026 draft at https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014329&dDocName=84022473&Rendition=web&allowInterrupt=1&noSaveAs=1, page 6, describes the same GEN1 to GEN66 as '2,750 kWe' and 4,060 bhp.",
+      "recommendation": "Leave 66 engines at 3.0 MW for now and recheck when the draft modification becomes final.",
+      "refs": {
+        "links": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83939933&dDocName=83948048&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014329&dDocName=84022473&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "gem_plant_id": "L100001083815",
+      "plant_name": "Project Maize power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The difference changes the first fleet from about 199 MW to 181.5 MW. The final permit is the issued document, so it wins until the modification is issued. A second check of the plan found: The final permit 49561 of March 19, 2026 rates GEN1 to GEN66 at 4,043 hp and 3,014.9 kW each, which is 199.0 MW. The draft permit 50515 of September 25, 2026 re-describes the same 66 generators as 2,750 kWe each, which is 181.5 MW, and adds 66 more at 3,490 kWe. Leave unit 1 at 198.0 MW until IDEM issues the final permit 50515 and the final text still says 2,750 kWe, then change the per-engine size to 2.75 and the capacity to 181.5.",
+      "record_id": "L100001083815:G100001095037:qa-capacity-mw-1",
+      "checks": [
+        10,
+        39,
+        49
+      ],
+      "verifications": [
+        {
+          "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84014329&dDocName=84022473&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Draft 50515, section A.2 item (a): GEN1 to GEN66, 2,750 kWe each."
+        },
+        {
+          "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83939933&dDocName=83948048&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Final 49561 of March 19, 2026, section A.2 item (a): GEN1 to GEN66, 4,043 hp, 3,014.9 kW each."
+        }
+      ],
+      "merged_from": "us-in:plant:qa-capacity-mw-15"
+    },
+    {
+      "gem_unit_id": "G100001095040",
+      "concern_type": "Capacity (MW)",
+      "question": "Is the harvested 3,745 MW fleet at Larrison Boulevard real, or double counted?",
+      "finding": "The permit sum for the Larrison Boulevard site reads 1,374 generators and 3,745 MW, but the 2025 final permit adds only 238 critical generators of 2.75 MW. GEM's Phase 1 shows 654.0 MW.",
+      "recommendation": "Leave Phase 1 at 654.0 MW. Check the permit sum before any capacity change, because the file repeats the same equipment list in several sections.",
+      "refs": {
+        "links": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83864230&dDocName=83868273&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84022934&dDocName=84031079&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "gem_plant_id": "L100001083816",
+      "plant_name": "Project Rainier power station",
+      "country": "United States",
+      "unit_name": "Phase 1 (SBN 100)",
+      "fields": {},
+      "researcher_notes": "Open the final permit at https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83864230&dDocName=83868273&Rendition=web&allowInterrupt=1&noSaveAs=1 . The description of emission units, item (a), lists 238 generators, CEG1 through CEG238. The same list appears again in later sections of the file, which is probably why the automatic sum is five times too high. The 2025 operating permit letter at https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83927712&dDocName=83935823&Rendition=web&allowInterrupt=1&noSaveAs=1 is an older approval for the same source. The second site at 31100 State Road 2 shows 854 generators and 2,266 MW in the harvest. In the draft permit at https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84022934&dDocName=84031079&Rendition=web&allowInterrupt=1&noSaveAs=1 it has 234 plus 406 critical generators of 2.75 MW, which is 1,760 MW, plus about 20 smaller engines. GEM's Phase 2 and Phase 3 together are 1,778.8 MW, which fits. Backup Power stays yes.",
+      "record_id": "L100001083816:G100001095040:qa-capacity-mw-1",
+      "checks": [
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001095040",
+      "concern_type": "Status Detail",
+      "question": "Does the Phase 1 Status Detail cite the wrong permit number?",
+      "finding": "The Status Detail says permit 091-49561-00195 with 234 generators. The Larrison Boulevard permits are numbered 141 and end in 00642, and the final permit counts 238 generators.",
+      "recommendation": "Ask a person to correct the permit number to 141-48888-00642 and the count to 238 when the Notes are next cleaned up.",
+      "refs": {
+        "links": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83864230&dDocName=83868273&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "proposed_value": {
+        "Number Of Engines": "238"
+      },
+      "gem_plant_id": "L100001083816",
+      "plant_name": "Project Rainier power station",
+      "country": "United States",
+      "unit_name": "Phase 1 (SBN 100)",
+      "fields": {},
+      "researcher_notes": "Open https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83864230&dDocName=83868273&Rendition=web&allowInterrupt=1&noSaveAs=1 . The permit number on its first page begins 141 and ends 00642. Number 091 is La Porte County and 00195 is a different data center source. This is a note for a person to fix, so I did not change the text.",
+      "record_id": "L100001083816:G100001095040:qa-status-detail-2",
+      "checks": [
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001095039",
+      "concern_type": "capacity-threshold",
+      "question": "Is Amazon's Portage data center large enough to add?",
+      "finding": "The Portage source (127-00169) shows 7 diesel generators of 1 MW each, 7 MW in total. That is far under the 50 MW bar.",
+      "recommendation": "Do not add the Portage site.",
+      "refs": {},
+      "gem_plant_id": "L100001083816",
+      "plant_name": "Project Rainier power station",
+      "country": "United States",
+      "unit_name": "Phase 2 (SBN210) Expansion",
+      "fields": {},
+      "researcher_notes": "The permit sum is in the harvest file for the Indiana data centers. The permits at the Portage source list 7 generators in the final permit 50804 of December 10, 2026. No permit adds more. I did not open a separate Portage filing beyond that list.",
+      "record_id": "L100001083816:G100001095039:qa-capacity-threshold-3"
+    },
+    {
+      "gem_unit_id": "G100001096151",
+      "concern_type": "Start year",
+      "question": "Is 2027 the construction start rather than the start of operation?",
+      "finding": "The developer says the earliest construction start would be in 2027, after a two to three year development period. The unit's start year is 2027.",
+      "recommendation": "Change the start year to blank, or to 2029 or later only when a document gives an operating date. Keep the status as announced.",
+      "refs": {
+        "links": [
+          "https://rockhillgenerating.com/",
+          "https://www.in.gov/dA/71b88d2ce9/06-02-2026-Commissioners-Meeting.pdf?language_id=1",
+          "https://www.in.gov/dA/21e1445d47/05-04-2026-Commissioners-Meeting.pdf?language_id=1"
+        ]
+      },
+      "proposed_value": {
+        "Start year": ""
+      },
+      "gem_plant_id": "L100001084658",
+      "plant_name": "Rock Hill Generating Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open https://rockhillgenerating.com/ . The home page says 'we anticipate a two- to three-year development period' and 'the earliest construction start date would be in 2027'. The PJM queue entries for this area (AH1-740 and AH1-745, 707 MW each) are both withdrawn, so they give no support. A second check of the plan found: Tenaska's own project page says the plant would produce about 700 MW and that the earliest construction start is 2027, so 2027 is a construction start and not an operating year. The Spencer County commissioners rezoned parcel 74-11-35-300-017.000-017 on first reading on June 2, 2026 in a note that names Rock Hill Generating Station. This project is separate from Indiana Michigan Power's Rockport plant. Leave Start year blank until a source gives an operating year. Move the status to pre-construction only after a second independent source confirms land or a permit step, because a status change needs two sources to be green. Add the rezoning as a Status Detail line above the old text.",
+      "record_id": "L100001084658:G100001096151:qa-start-year-1",
+      "checks": [
+        10
+      ],
+      "verifications": [
+        {
+          "url": "https://rockhillgenerating.com/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Home page text: Rock Hill Generating Station, approximately 700 megawatts, Spencer County, earliest construction start 2027."
+        },
+        {
+          "url": "https://www.in.gov/dA/71b88d2ce9/06-02-2026-Commissioners-Meeting.pdf?language_id=1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Page 1 new business: Ordinance 2026-06 rezoning parcel 74-11-35-300-017.000-017, note naming Rock Hill Generating Station."
+        },
+        {
+          "url": "https://www.in.gov/dA/21e1445d47/05-04-2026-Commissioners-Meeting.pdf?language_id=1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Public comment section: resident concerns about the Tenaska gas plant site."
+        }
+      ],
+      "merged_from": "us-in:plant:qa-start-year-10"
+    },
+    {
+      "gem_unit_id": "G100001096151",
+      "concern_type": "location",
+      "question": "Where is the Rock Hill site, since the point is only approximate?",
+      "finding": "The only site clue found is rezoning of Parcel No. 74-11-35-300-017.000-017 in Spencer County on June 2, 2026. No street address or coordinates were found.",
+      "recommendation": "Leave the point as it is. A person with the county parcel map should look up the parcel and place the point there.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/dA/71b88d2ce9/06-02-2026-Commissioners-Meeting.pdf?language_id=1"
+        ]
+      },
+      "gem_plant_id": "L100001084658",
+      "plant_name": "Rock Hill Generating Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The minutes are at https://www.in.gov/dA/71b88d2ce9/06-02-2026-Commissioners-Meeting.pdf?language_id=1 . I tried the geocoder with the parcel number and it found no match. The developer's pages at https://rockhillgenerating.com/ and https://rockhillgenerating.com/faqs/ give no address. The air permit and commission records have no filing for this project yet, so there is no site map. I did not move the point.",
+      "record_id": "L100001084658:G100001096151:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001094424",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Rockport Unit 3 become the 1,520 MW combined cycle plant?",
+      "finding": "The 2024 plan put 690 MW of gas combustion turbines at Rockport in 2030. In July 2026 the utility asked for a certificate for a 1,520 MW combined cycle plant, in two blocks of two turbines, at the same site.",
+      "recommendation": "Ask the project manager. If the 1,520 MW plant replaces the plan's turbines, change Unit 3 to two combined cycle units of about 760 MW each and set the technology to combined cycle.",
+      "refs": {
+        "links": [
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/c165d815-eae8-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46443_112526.pdf",
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/dbb219fa-56ef-f111-84e9-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46443%20Petitioners%20Exhibit%20No%208.pdf",
+          "https://www.indianamichiganpower.com/lib/docs/community/projects/IM-irp/2025/IndMich_2024_IN_IRP_Report_032825.pdf",
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/ef7c69a4-4c84-f111-ab0f-001dd80a623a/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=New%20Cause_IndMich_Petition_07202026.pdf",
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/1cb3a35f-8af2-f111-84e9-001dd80e7c25/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46443_IndMich_Submission%20of%20Proposed%20Order_120726.pdf",
+          "https://www.publicpower.org/periodical/article/approval-sought-construction-1520-mw-natural-gas-combined-cycle-plant-indiana",
+          "https://duboiscountyfreepress.com/im-proposes-rockport-energy-center-eyes-2030-startup-for-natural-gas-plant-at-retiring-coal-site/",
+          "https://www.interconnection.fyi/project/pjm-c01-1156"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "1520",
+        "Turbine/Engine Technology": "combined cycle"
+      },
+      "gem_plant_id": "L100000103895",
+      "plant_name": "Rockport Plant",
+      "country": "United States",
+      "unit_name": "Unit 3",
+      "fields": {},
+      "researcher_notes": "Open the commission order at https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/c165d815-eae8-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46443_112526.pdf . The caption names the 1,520 MW Rockport Energy Center in Cause 46443. The testimony at https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/dbb219fa-56ef-f111-84e9-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46443%20Petitioners%20Exhibit%20No%208.pdf describes four F-class turbines in two 2x1 blocks. The petition says it redevelops the Rockport site named in the preferred portfolio. The 2024 plan at https://www.indianamichiganpower.com/lib/docs/community/projects/IM-irp/2025/IndMich_2024_IN_IRP_Report_032825.pdf says 690 MW. The settlement placeholder plant for Cause 46301 (1,650 MW) is a separate and earlier request and was not changed here. The note on the US IRPs tab says the utility also asked in April 2026 to buy the Sycamore Riverside Energy Center, which it says will partly fill the 2,190 MW of turbines in the plan. I did not read that filing for this plant. A second check of the plan found: The 690 MW gas turbine entry came from Indiana Michigan Power's 2024 resource plan. On July 20, 2026 the company asked the commission in cause 46443 for a 1,520 MW combined cycle plant at Rockport, two blocks of two GE Vernova 7F.05 turbines in service in 2030, and PJM request C01-1156 is the same plant. No 690 MW figure appears in cause 46443. Accept new units CC1 and CC2 at 760 MW each, then set Unit 3 to cancelled with a Status Detail line above the old text saying the 2024 plan entry was replaced by the cause 46443 plant. If CC1 and CC2 are accepted, reject the separate change of Unit 3 to pre-construction.",
+      "record_id": "L100000103895:G100001094424:qa-capacity-mw-1",
+      "checks": [
+        10,
+        37
+      ],
+      "verifications": [
+        {
+          "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/ef7c69a4-4c84-f111-ab0f-001dd80a623a/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=New%20Cause_IndMich_Petition_07202026.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Paragraph 10: 1,520 MW, four 7F.05 turbines, May and July 2030 blocks at the Rockport site in Spencer County."
+        },
+        {
+          "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/1cb3a35f-8af2-f111-84e9-001dd80e7c25/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46443_IndMich_Submission%20of%20Proposed%20Order_120726.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Two 2x1 blocks; four 225 MW 7F.05 turbines."
+        },
+        {
+          "url": "https://www.publicpower.org/periodical/article/approval-sought-construction-1520-mw-natural-gas-combined-cycle-plant-indiana",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "American Public Power Association article of July 21, 2026: Indiana Michigan Power said on July 20 it asked the IURC to approve a 1,520 MW gas combined cycle plant at its Rockport, Indiana, site."
+        },
+        {
+          "url": "https://duboiscountyfreepress.com/im-proposes-rockport-energy-center-eyes-2030-startup-for-natural-gas-plant-at-retiring-coal-site/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Dubois County Free Press article: I&M asked the IURC for a 1,520-megawatt gas combined-cycle plant at Rockport, with a decision expected in early 2027, construction starting that year and service in summer 2030."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-1156",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi page for PJM queue request C01-1156: gas project, 1612 MW energy, developer Indiana Michigan Power Company, Spencer County, Indiana."
+        }
+      ],
+      "merged_from": "us-in:plant:qa-capacity-mw-9",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094383",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Units 19 A-C and 20 use the EIA nameplate instead of the permit heat input figures?",
+      "finding": "The EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Planned, plant 6085, lists generators 19A, 19B and 19C at 71.5 MW each (214.5 MW) and generator 20 at 233.8 MW. GEM shows 152.1 MW and 708.1 MW, converted from the heat input of 519 and 2,416 MMBtu per hour in the permit at https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83989246&dDocName=83997372&Rendition=web&allowInterrupt=1&noSaveAs=1.",
+      "recommendation": "Consider changing Unit 19 A-C to 214.5 MW and Unit 20 to 233.8 MW, because nameplate electrical capacity is the manual's measure. Ask the project manager first, since the earlier researcher chose the permit figures on purpose.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83989246&dDocName=83997372&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "233.8"
+      },
+      "gem_plant_id": "L100000103896",
+      "plant_name": "Schahfer Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 19 A-C",
+      "fields": {},
+      "researcher_notes": "The 2024 plan and the commission order at https://www.in.gov/iurc/files/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf describe about 400 MW for the whole peaker. Together EIA gives 448.3 MW.",
+      "record_id": "L100000103896:G100001094383:qa-capacity-mw-1",
+      "checks": [
+        10,
+        37,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001071532",
+      "concern_type": "Start year",
+      "question": "Are the 2027 and 2029 start years for Units 21 and 22 still right?",
+      "finding": "The IDEM technical support document in the permit at https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83989246&dDocName=83997372&Rendition=web&allowInterrupt=1&noSaveAs=1 lists a projected first turbine construction start of May 2026 and a projected first turbine start of operation of September 2030, in the PSD significance table. GEM shows 2027 for Unit 21A and 2029 for the other three.",
+      "recommendation": "Ask the project manager whether to move the start years to 2030. The September 2030 date is a permit modeling assumption, not an owner schedule, so leave as is until the owner gives dates.",
+      "refs": {
+        "links": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83989246&dDocName=83997372&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "gem_plant_id": "L100000103896",
+      "plant_name": "Schahfer Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 21A",
+      "fields": {},
+      "researcher_notes": "No source found that construction has started. The binding contract with GE Vernova of November 22, 2024 is not a construction start under the manual.",
+      "record_id": "L100000103896:G100001071532:qa-start-year-2",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403248",
+      "concern_type": "Status",
+      "question": "Why does Oil and Gas Watch list the Schahfer plant as proposed?",
+      "finding": "The Oil and Gas Watch page https://oilandgaswatch.org/facility/rec_d4f1u60q7easr8ra1g1g did not load the plant name for the checker. It most likely reflects the new proposed units. The EIA-860M workbook at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists Units 16A and 16B as operating.",
+      "recommendation": "Leave Units 16A and 16B as operating. No change is needed.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000103896",
+      "plant_name": "Schahfer Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 16A",
+      "fields": {},
+      "researcher_notes": "The new units 19 to 22 are proposed, which explains a plant-level label.",
+      "record_id": "L100000103896:G100000403248:qa-status-3",
+      "checks": [
+        21,
+        23,
+        37,
+        38,
+        39,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001028281",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the four Sycamore units stay at 232.5 MW each?",
+      "finding": "The commission order of December 9, 2026 gives 918 MW for the whole plant, or 229.5 MW a unit, as expected summer capacity. The air permit allows up to 240 MW a unit. No document found says 232.5 MW.",
+      "recommendation": "Leave 232.5 MW as is for now and recheck when Indiana Michigan Power or Invenergy publish the turbine nameplate. If you prefer a sourced figure, use 240 MW from the permit.",
+      "refs": {
+        "links": [
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/e5ef58a3-e7f3-f111-84e9-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46389_120926.pdf",
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84036660&dDocName=84044810&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "240"
+      },
+      "gem_plant_id": "L100001023645",
+      "plant_name": "Sycamore Riverside Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Order: https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/e5ef58a3-e7f3-f111-84e9-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46389_120926.pdf (page 1 description: 'planned to be a 918 MW natural gas and ultra-low sulfur distillate (dual-fueled)'). Permit: https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84036660&dDocName=84044810&Rendition=web&allowInterrupt=1&noSaveAs=1 (equipment list, 'a maximum output capacity of 240 MW'). The Invenergy fact sheet that GEM cites no longer opens.",
+      "record_id": "L100001023645:G100001028281:qa-capacity-mw-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001028281",
+      "concern_type": "Owner(s)",
+      "question": "Should Sycamore's owner change to Indiana Michigan Power after the sale closes?",
+      "finding": "The commission approved on December 9, 2026 the purchase of 100% of the project's equity by Indiana Michigan Power. The sale is not yet closed.",
+      "recommendation": "Leave Invenergy as owner now. Add a possible-updates entry and change the owner once a closing is reported by two publishers.",
+      "refs": {
+        "links": [
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/e5ef58a3-e7f3-f111-84e9-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46389_120926.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001023645",
+      "plant_name": "Sycamore Riverside Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open the order at https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/e5ef58a3-e7f3-f111-84e9-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46389_120926.pdf. The paragraph on the PSA says the agreement 'provides' for I&M to acquire '100% of the equity interests of Sycamore'. The planned commercial operation date for I&M is March 31, 2029.",
+      "record_id": "L100001023645:G100001028281:qa-owner-s-2",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001071617",
+      "concern_type": "existence",
+      "question": "Is the WVPA 2023 placeholder plant still a live project?",
+      "finding": "WVPA's note on the US IRPs tab says its 360 MW need was met by half of the St. Joseph Energy Center in March 2025. On November 25, 2026 WVPA asked the commission to buy the existing 234 MW Montpelier plant near Poneto (cause 46505). The 200 MW 2034 combined cycle in the 2023 plan has no filing.",
+      "recommendation": "Leave the placeholder as announced for now. Ask the project manager whether to keep it or mark it cancelled once WVPA files its 2026 plan.",
+      "refs": {
+        "links": [
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/c9b78b5a-0be9-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=Verified%20Petition_FINAL_11.25.26(7692904.1).pdf",
+          "https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001062359",
+      "plant_name": "WVPA 2023 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Petition: https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/c9b78b5a-0be9-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=Verified%20Petition_FINAL_11.25.26(7692904.1).pdf (first page, 'purchase and acquisition of a 234 megawatt ('MW') simple cycle combustion turbine natural gas-fired generating facility'). The 2026 plan was not found. Montpelier is an existing plant and not this placeholder.",
+      "record_id": "L100001062359:G100001071617:qa-existence-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001071617",
+      "concern_type": "location",
+      "question": "Can this placeholder be given a real site?",
+      "finding": "The plan names no site, address or county for the 200 MW plant. GEM's point at 40.42591, -87.26873 is a placeholder.",
+      "recommendation": "Leave the coordinates as they are and keep accuracy approximate until a site is named in a filing.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf",
+          "https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Technical-Appendix-Redacted.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001062359",
+      "plant_name": "WVPA 2023 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I searched the 2023 plan at https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf and its technical appendix at https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Technical-Appendix-Redacted.pdf for a site or address and found none. Cause 46505 is about Montpelier near Poneto, which is another project. No satellite check was made because there is no named parcel.",
+      "record_id": "L100001062359:G100001071617:qa-location-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001071618",
+      "concern_type": "existence",
+      "question": "Is this placeholder still needed after Wabash Valley bought other capacity?",
+      "finding": "The Wabash Valley 2023 plan added a 360 MW combined cycle plant in 2034 to 2037. The US IRPs tab says the 360 MW need was met by a 50% share of the 720 MW St. Joseph Energy Center in March 2025. Wabash Valley also petitioned in November 2026 to buy the existing 234 MW Montpelier simple cycle plant.",
+      "recommendation": "Ask the project manager whether to cancel this placeholder or leave it. No document says the combined cycle plant was dropped, so leave it as announced until someone confirms.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf",
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/c9b78b5a-0be9-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=Verified%20Petition_FINAL_11.25.26(7692904.1).pdf"
+        ]
+      },
+      "gem_plant_id": "L100001062360",
+      "plant_name": "WVPA 2023 IRP power station 2",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open the November 2026 petition at https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/c9b78b5a-0be9-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=Verified%20Petition_FINAL_11.25.26(7692904.1).pdf and see the first page, which reads 'purchase and acquisition of a 234 megawatt (“MW”) simple cycle combustion turbine natural gas-fired generating facility (the “Montpelier Plant”)'. That plant is already in the tracker as Montpelier Electric generating station. A pending purchase is not an ownership change. Add it to Notes for that plant and the possible-updates sheet. The plan itself is at https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf.",
+      "record_id": "L100001062360:G100001071618:qa-existence-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001071618",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Can the missing City, Backup Power source and equipment source be filled for this placeholder?",
+      "finding": "The plan names no site, city or turbine maker, and nothing says the unit is a backup unit.",
+      "recommendation": "Leave City, Equipment Manufacturer/Model and Backup Power blank. Nothing was found, so there is nothing to source until a site is chosen.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf",
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/c9b78b5a-0be9-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=Verified%20Petition_FINAL_11.25.26(7692904.1).pdf"
+        ]
+      },
+      "gem_plant_id": "L100001062360",
+      "plant_name": "WVPA 2023 IRP power station 2",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I read the plan at https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf, the Indiana commission case 46505 petition at https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/c9b78b5a-0be9-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=Verified%20Petition_FINAL_11.25.26(7692904.1).pdf, and the air permit harvest, which matched no facility. I did not find any of these three values.",
+      "record_id": "L100001062360:G100001071618:qa-validation-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001028193",
+      "concern_type": "Status",
+      "question": "Should the shelved Culley 3 gas conversion stay shelved?",
+      "finding": "The 2025 resource plan postpones the conversion to a future plan. EIA still lists the coal unit as operating. No document shows the project cancelled or revived.",
+      "recommendation": "Leave the status as shelved. Check again after CenterPoint files its next resource plan.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000103886",
+      "plant_name": "F. B. Culley power station",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Sources: the plan summary at https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf page 6, and the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 1012, generator 3, 265.2 MW, operating since June 1973. I could not read the Environmental Integrity Project page for this facility because it loads by script and showed no text. Its 'proposed' label probably reflects the conversion plan. The Sierra Club list was not used.",
+      "record_id": "L100000103886:G100001028193:qa-status-1",
+      "checks": [
+        24,
+        37,
+        38
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001028193",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for Culley 3?",
+      "finding": "No document found says anything about backup power for this unit. It is a grid power unit.",
+      "recommendation": "Leave Backup Power as no. No source was found, so the data source box stays empty.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf",
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/9888070b-98bd-f111-aaae-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46350_Fed%20Mandate_CEIS_Third%20Quarterly%20Status%20Report_093026.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000103886",
+      "plant_name": "F. B. Culley power station",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "I read the plan summary at https://www.in.gov/iurc/files/CEIS_2025_IRP-Non-Technical_Summary.pdf and the federal order status report in case 46350 at https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/9888070b-98bd-f111-aaae-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46350_Fed%20Mandate_CEIS_Third%20Quarterly%20Status%20Report_093026.pdf, which is about Culley Unit 2 staying open under a Department of Energy order. Neither mentions backup power for unit 3.",
+      "record_id": "L100000103886:G100001028193:qa-validation-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001028193",
+      "concern_type": "other",
+      "question": "Should the Culley 2 federal order be noted anywhere?",
+      "finding": "The Department of Energy ordered Culley Unit 2, a 103.7 MW coal unit, to stay available from September 2026. EIA lists its planned retirement as December 2026.",
+      "recommendation": "Pass this to the coal tracker team. It does not change the gas conversion record.",
+      "refs": {
+        "links": [
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/9888070b-98bd-f111-aaae-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46350_Fed%20Mandate_CEIS_Third%20Quarterly%20Status%20Report_093026.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000103886",
+      "plant_name": "F. B. Culley power station",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "See the status report in case 46350 at https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/9888070b-98bd-f111-aaae-001dd80bcf22/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=46350_Fed%20Mandate_CEIS_Third%20Quarterly%20Status%20Report_093026.pdf, where the text says 'DOE Order 4 is effective from September 20, 2026'.",
+      "record_id": "L100000103886:G100001028193:qa-other-3"
+    },
+    {
+      "gem_unit_id": "G100000401898",
+      "concern_type": "Planned retire",
+      "question": "Does the 2036 planned retirement for Sugar Creek still hold?",
+      "finding": "I found no document that gives a 2036 retirement. The NIPSCO 2024 plan lists Sugar Creek among resources that continue, and it discusses a hydrogen retrofit there.",
+      "recommendation": "Ask the project manager where the 2036 date came from. If there is no source, clear it.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/dA/df7ab11f8e/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf?language_id=1"
+        ]
+      },
+      "gem_plant_id": "L100000402134",
+      "plant_name": "Sugar Creek power station",
+      "country": "United States",
+      "unit_name": "CC1, timepoint 1",
+      "fields": {},
+      "researcher_notes": "I searched the plan at https://www.in.gov/dA/df7ab11f8e/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf?language_id=1 for Sugar Creek together with retire and 2036 and found no match. The plan's section 4.1.3 describes the plant as the newest thermal plant in the NIPSCO fleet.",
+      "record_id": "L100000402134:G100000401898:qa-planned-retire-1",
+      "checks": [
+        21,
+        43,
+        50
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000401898",
+      "concern_type": "conversion-link",
+      "question": "Was Sugar Creek CC1 a conversion or replacement of an earlier unit?",
+      "finding": "The plant was built new as a combined cycle plant. The plan says turbines ran from 2002 and 2003, and NIPSCO bought it in July 2008. No earlier unit was found.",
+      "recommendation": "Leave Conversion/replacement? blank and drop the 'timepoint 1' wording if the project manager agrees.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/dA/df7ab11f8e/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf?language_id=1"
+        ]
+      },
+      "gem_plant_id": "L100000402134",
+      "plant_name": "Sugar Creek power station",
+      "country": "United States",
+      "unit_name": "CC1, timepoint 1",
+      "fields": {},
+      "researcher_notes": "See section 4.1.3 of https://www.in.gov/dA/df7ab11f8e/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf?language_id=1. The air permit harvest also shows the first construction permit 167-12208-00123, issued May 9, 2001.",
+      "record_id": "L100000402134:G100000401898:qa-conversion-link-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000401898",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for Sugar Creek?",
+      "finding": "No document found mentions backup power for this plant. It is a grid combined cycle plant.",
+      "recommendation": "Leave Backup Power as no. Nothing was found, so the data source box stays empty.",
+      "refs": {
+        "links": [
+          "https://www.in.gov/dA/df7ab11f8e/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf?language_id=1",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402134",
+      "plant_name": "Sugar Creek power station",
+      "country": "United States",
+      "unit_name": "CC1, timepoint 1",
+      "fields": {},
+      "researcher_notes": "I read the plan at https://www.in.gov/dA/df7ab11f8e/NIPSCO-2024-Integrated-Resource-Plan-Document.pdf?language_id=1 and the EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the harvested air permit list. None describes a backup role.",
+      "record_id": "L100000402134:G100000401898:qa-validation-3",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000401898",
+      "concern_type": "Status",
+      "question": "Is the Environmental Integrity Project 'proposed' label for Sugar Creek wrong?",
+      "finding": "The plant is operating per EIA and NIPSCO. The 'proposed' label likely comes from the new Midcontinent grid queue requests at the Sugar Creek substation.",
+      "recommendation": "Leave the status as operating. Ignore the label.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402134",
+      "plant_name": "Sugar Creek power station",
+      "country": "United States",
+      "unit_name": "CC1, timepoint 1",
+      "fields": {},
+      "researcher_notes": "I could not read the Environmental Integrity Project page, which loads by script. The queue requests J3999 and J4495 name the Sugar Creek to Cayuga 345 kilovolt line as the connection point, so they are new projects on the grid, not this plant. See the harvest at batches/us-in/harvest/queues.md.",
+      "record_id": "L100000402134:G100000401898:qa-status-4",
+      "checks": [
+        38,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402268",
+      "concern_type": "Owner(s)",
+      "question": "Is Indiana Municipal Power Agency the right owner for Georgetown units GT2 and GT3?",
+      "finding": "GEM lists the Indiana Municipal Power Agency as 100% owner of GT2 and GT3. The EIA-860M table for October 2026 lists AES Indiana as the entity for all four units. The EIA table names the reporting utility and not always the owner.",
+      "recommendation": "Leave as is. The Indiana Municipal Power Agency is known to own part of this plant, and I found no closed transaction that changes it.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000401563",
+      "plant_name": "Georgetown power station",
+      "country": "United States",
+      "unit_name": "GT2",
+      "fields": {},
+      "researcher_notes": "I opened the EIA-860M file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and read the Operating sheet, plant 7759, column Entity Name, which shows AES Indiana for GT1 to GT4. I did not find an ownership document for the municipal agency stake in this pass, since the brief asked only whether ownership changed.",
+      "record_id": "L100000401563:G100000402268:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403007",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for the Harding Street units?",
+      "finding": "I searched the EIA-860M workbook for October 2026 and the harvested Indiana air permit index for this plant. Neither says whether the grid units are backup power. The permit index only names a small diesel engine kept for emergencies generator and black start engines, which are not the GEM units.",
+      "recommendation": "Leave Backup Power as no for units 5, 6, 7, GT4, GT5 and GT6. Nothing found says otherwise.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402014",
+      "plant_name": "Harding Street power station",
+      "country": "United States",
+      "unit_name": "5",
+      "fields": {},
+      "researcher_notes": "EIA workbook: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx sheet Operating, plant 990. Air permit index: scopes/us-in/work/permits/L100000402014.md.",
+      "record_id": "L100000402014:G100000403007:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000403010",
+      "concern_type": "existence",
+      "question": "Should units GT1, GT2 and IC1 at Harding Street be added to GEM?",
+      "finding": "The October 2026 EIA-860M workbook (sheet Operating, plant 990) lists operating distillate oil units GT1 and GT2 at 26.0 MW each and IC1 at 2.7 MW. GEM has none of them. Each is under the 50 MW threshold.",
+      "recommendation": "Leave them out because each unit is under 50 MW, unless the team counts oil peakers by plant total.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402014",
+      "plant_name": "Harding Street power station",
+      "country": "United States",
+      "unit_name": "GT4",
+      "fields": {},
+      "researcher_notes": "Source: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. The brief's other leads (cause 46394 and the AES Indiana resource plan) were not worked in this pass.",
+      "record_id": "L100000402014:G100000403010:qa-existence-2"
+    },
+    {
+      "gem_unit_id": "G100000402753",
+      "concern_type": "Capacity (MW)",
+      "question": "Should unit capacity at Henry County be 60.5 MW instead of 61.0 MW?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (sheet Operating, plant 7763, generators 1, 2 and 3) lists 60.5 MW nameplate for each unit. GEM shows 61.0 MW.",
+      "recommendation": "Leave as is unless the team wants to match EIA exactly; the 0.5 MW difference is within rounding.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401876",
+      "plant_name": "Henry County power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The EIA table was read for this plant and the two figures were compared; the difference is about half a megawatt.",
+      "record_id": "L100000401876:G100000402753:qa-capacity-mw-1"
+    },
+    {
+      "gem_unit_id": "G100000409609",
+      "concern_type": "Owner(s)",
+      "question": "Is Ironside Energy LLC still the right owner of GEN9 at Indiana Harbor West?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (sheet Operating, plant 10397, generator GEN9) names the entity as Cleveland Cliffs. GEM shows Ironside Energy LLC at 100%. A GridInfo page at https://www.gridinfo.com/plant/indiana-harbor-west/10397 lists Ironside Energy as owner of GEN9.",
+      "recommendation": "Leave the owner as is. The EIA entity name is the site's reporting entity, not necessarily the owner.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.gridinfo.com/plant/indiana-harbor-west/10397"
+        ]
+      },
+      "gem_plant_id": "L100000407494",
+      "plant_name": "Ironside Energy CHP power station",
+      "country": "United States",
+      "unit_name": "GEN9",
+      "fields": {},
+      "researcher_notes": "I did not find a closed transaction that would change the owner.",
+      "record_id": "L100000407494:G100000409609:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000401946",
+      "concern_type": "Owner(s)",
+      "question": "Should the owner of Lawrenceburg power station change from Lightstone Generation to Lawrenceburg Power?",
+      "finding": "The Indiana commission order of May 27, 2026 in cause 46361 says Lawrenceburg Power, LLC owns and operates the plant, and that Cornerstone Generation bought it in 2025 after the March 2025 order in cause 46133. Talen Energy reported closing the purchase of Cornerstone on June 15, 2026, so Talen Generation, LLC is now the indirect parent.",
+      "recommendation": "Change the owner on both units to Lawrenceburg Power, LLC [100%], and the operator to Lawrenceburg Power, LLC, once a second independent publisher confirms the closing. Leave the dead Kindle Energy link in place.",
+      "refs": {
+        "links": [
+          "https://finviz.com/news/361810/talen-energy-completes-acquisition-of-high-quality-western-pjm-generation-assets",
+          "https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000066/tln-20260630.htm"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Lawrenceburg Power, LLC [100%]"
+      },
+      "gem_plant_id": "L100000401568",
+      "plant_name": "Lawrenceburg power station",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "Talen's own press release at https://finviz.com/news/361810/talen-energy-completes-acquisition-of-high-quality-western-pjm-generation-assets says it completed the Cornerstone acquisition on June 15, 2026 and names the Lawrenceburg plant. Talen's quarterly report for June 2026 at https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000066/tln-20260630.htm says the same, so these two count as one source. The commission order is at https://iurc.portal.in.gov under cause 46361, document dated 2026-05-27, section 2 Background and section 4 Relief Requested. It is dated before the closing. I did not find a second independent report of the closing. The EIA-860M table lists the entity as 'Lawrenceburg Power, LLC'. The Kindle Energy page in the database no longer opens and no live page shows Lightstone Generation as current owner. The pending-sale text belongs in the possible updates sheet if not already there.",
+      "record_id": "L100000401568:G100000401946:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403052",
+      "concern_type": "Owner(s)",
+      "question": "Is Rockland Capital still the owner of the Montpelier plant?",
+      "finding": "GEM shows Rockland Capital LP at 100 percent. The EIA-860M table for October 2026 lists Kimura Power LLC as owner. Wabash Valley's November 25, 2026 filing says Gridflex Generation Holdco, LLC owns 100 percent of Montpelier Generating Station, LLC and that Wabash Valley wants to buy it.",
+      "recommendation": "Leave the owner as is until the sale closes, then change it to Wabash Valley Power Association once the Indiana commission approves cause 46505 and two publishers report the closing. Check which of Gridflex or Rockland holds the plant today.",
+      "refs": {
+        "links": [
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/f13723e4-0be9-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=Direct%20Testimony%20of%20Brian%20Fatch_FINAL_Public%20Version_11.25.26(7692922.1).pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000402036",
+      "plant_name": "Montpelier Electric generating station",
+      "country": "United States",
+      "unit_name": "GT1",
+      "fields": {},
+      "researcher_notes": "Source: the testimony of Brian Fatch at https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/f13723e4-0be9-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=Direct%20Testimony%20of%20Brian%20Fatch_FINAL_Public%20Version_11.25.26(7692922.1).pdf Question 7 and its answer say the seller is Gridflex Generation Holdco, LLC, the 100 percent owner of Montpelier Generating Station, LLC. The petition in cause 46505 at https://iurc.portal.in.gov/ asks for a certificate to buy 100 percent of the equity. This is a pending purchase, not a change. It belongs on the possible-updates sheet and in the plant's Notes. EIA table: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx Operating sheet, plant 55229, owner column reads Kimura Power LLC.",
+      "record_id": "L100000402036:G100000403052:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403052",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the Montpelier capacity stay at 59.0 MW per unit when the owner filing says 58.5?",
+      "finding": "EIA lists each of the four units at 59.0 MW. Wabash Valley's testimony says each Pratt and Whitney FT8 Twin-Pac unit is about 58.5 MW. The filing also totals the plant at 234 MW, against 236 MW in GEM.",
+      "recommendation": "Leave 59.0 MW as is. The difference is rounding and the filing says approximately.",
+      "refs": {
+        "links": [
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/f13723e4-0be9-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=Direct%20Testimony%20of%20Brian%20Fatch_FINAL_Public%20Version_11.25.26(7692922.1).pdf"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000402036",
+      "plant_name": "Montpelier Electric generating station",
+      "country": "United States",
+      "unit_name": "GT1",
+      "fields": {},
+      "researcher_notes": "Open the testimony of Brian Fatch at https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/f13723e4-0be9-f111-84e7-001dd80072e8/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=Direct%20Testimony%20of%20Brian%20Fatch_FINAL_Public%20Version_11.25.26(7692922.1).pdf in the description of the major equipment. It says four FT8 Twin-Pac aeroderivative units, each 'approximately 58.5 MW'. The petition says the plant is 234 MW. I also did not report the engine model, since each Twin-Pac unit may hold two engines and the brief did not ask for it.",
+      "record_id": "L100000402036:G100000403052:qa-capacity-mw-2"
+    },
+    {
+      "gem_unit_id": "G100000402049",
+      "concern_type": "Owner(s)",
+      "question": "Should the St Joseph energy center owner change to Wabash Valley and Hoosier Energy?",
+      "finding": "A Wabash Valley Power Alliance news item, published March 2025, says Wabash Valley and Hoosier Energy jointly purchased the 720-megawatt combined cycle plant in New Carlisle. GEM and the EIA table still show St. Joseph Energy Center LLC at 100%.",
+      "recommendation": "Ask the project manager for a second independent report and the share split, then change the owner to the two buyers. Leave the owner as it is until then.",
+      "refs": {
+        "links": [
+          "https://www.wvpa.com/?p=7655"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000402303",
+      "plant_name": "St Joseph energy center",
+      "country": "United States",
+      "unit_name": "CC01",
+      "fields": {},
+      "researcher_notes": "Open the item at https://www.wvpa.com/wabash-valley-power-alliance-hoosier-energy-finalize-purchase-of-st-joseph-energy-center/ . The opening summary says the two utilities jointly purchased the plant. It gives no share split in the text I read. The Notes box already says 'NF 11/12/25: Change of ownership.' An owner change needs two independent publishers, and I found only one.",
+      "record_id": "L100000402303:G100000402049:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402050",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that gives the year unit CC02 was cancelled?",
+      "finding": "I found no document that gives a cancellation year for the second phase. A Power Technology plant profile calls the 710 MW second phase deferred and on hold. EIA lists the generators under Canceled or Postponed.",
+      "recommendation": "Leave the cancellation year blank for now, and ask the project manager whether to keep cancelled or move the unit to shelved. No source I found supports a specific year.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.power-technology.com/marketdata/power-plant-profile-st-joseph-energy-center-us/"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000402303",
+      "plant_name": "St Joseph energy center",
+      "country": "United States",
+      "unit_name": "CC02",
+      "fields": {},
+      "researcher_notes": "I looked at the EIA-860M table for October 2026, sheet Canceled or Postponed, plant 57794, generators 1, CT3, CT4 and ST2 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx). The sheet has no year column for the cancellation. I read the Power Technology profile at https://www.power-technology.com/marketdata/power-plant-profile-st-joseph-energy-center-us/ , which says the second phase has been deferred. I read the air permit files for the plant. Final permits 48879 and 48883 from April and May 2025 still list CTG02A and CTG02B, and say St. Joseph Phase II, LLC is the responsible entity for them (https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=83797183&dDocName=83801226&Rendition=web&allowInterrupt=1&noSaveAs=1). So the second phase still held a live state permit in 2025, which argues against a cancellation before then. I did not find an Indiana Utility Regulatory Commission or owner statement.",
+      "record_id": "L100000402303:G100000402050:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100000402247",
+      "concern_type": "existence",
+      "question": "Is the 1,230 MW Vermillion County project from the Sierra Club list a real, cancelled project GEM lacks?",
+      "finding": "The Sierra Club list shows a terminated 1,230 MW unit matched to this plant. The brief's own sources do not name it. I found no document for it.",
+      "recommendation": "Leave GEM as is. Ask the project manager to search for a cancelled Duke Energy Indiana Vermillion expansion before any unit is added.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401550",
+      "plant_name": "Vermillion energy facility",
+      "country": "United States",
+      "unit_name": "CT1",
+      "fields": {},
+      "researcher_notes": "I did not find the project in the EIA-860M October 2026 file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. Its Planned and Canceled or Postponed sheets have no rows for plant 55111. The Sierra Club list was used only as a lead and is not cited. A cancellation before 2020 would not be tracked anyway.",
+      "record_id": "L100000401550:G100000402247:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001052619",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Unit 8 capacity be raised from 165 MW to the 192 MW nameplate?",
+      "finding": "The EIA-860M table for October 2026 gives 192.0 MW nameplate for generator 1A at plant 57842. The 2023 Wabash Valley resource plan says the unit now ranges from 153 MW in summer to 192 MW in winter after 2022 upgrades.",
+      "recommendation": "Review the capacity. If the 192 MW nameplate is accepted, change 165.0 to 192.0 and set Capacity Per Engine to match.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "192.0"
+      },
+      "gem_plant_id": "L100000103899",
+      "plant_name": "Wabash River Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 8",
+      "fields": {},
+      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 57842, generator 1A, nameplate 192.0 MW. Open https://www.in.gov/iurc/files/WVPA-2023-Integrated-Resource-Plan-Redacted.pdf, page 31, section 'd. Wabash River Highland', sentence 'capacity ranging from 153 MW in the summer to 192 MW in the winter'. The figure comes from the plan page named above and no second document gives a different value, so it is raised as a question for a reviewer to settle.",
+      "record_id": "L100000103899:G100001052619:qa-capacity-mw-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000402764",
+      "concern_type": "other",
+      "question": "Is there a document that states Backup Power for Wheatland units CTG1 to CTG4?",
+      "finding": "The EIA-860M table for October 2026 lists the four units as grid-connected electric utility gas turbines owned by Duke Energy Indiana. No document states a Backup Power value.",
+      "recommendation": "Leave Backup Power as no. The units are utility peaking turbines, not backup engines at a data center or industrial site.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401879",
+      "plant_name": "Wheatland generating facility",
+      "country": "United States",
+      "unit_name": "CTG1",
+      "fields": {},
+      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 55224, sector 'Electric Utility'. I also looked at the Duke Energy Indiana 2024 resource plan executive summary at https://in.gov/iurc/files/2024-dei-irp-executive-summary.pdf. Wheatland appears only on a map in it, with no text about backup use. The Indiana air permit index for the plant was not read for this field.",
+      "record_id": "L100000401879:G100000402764:qa-backup-power-1",
+      "concern_type_raw": "Backup Power"
+    },
+    {
+      "gem_plant_id": "L100001084658",
+      "plant_name": "Rock Hill Generating Station",
+      "concern_type": "duplicate",
+      "question": "Is PJM request AG2-072 by Bluegrass Power LLC the Rock Hill Generating Station?",
+      "finding": "AG2-072 is a 700 MW request (gas, other and hybrid fuel) at the Rockport 765 kV point in Spencer County, in Transition Cycle 2 phase 3, requested in service September 1, 2029, from Bluegrass Power LLC. Tenaska's Rock Hill site describes about 700 MW of natural gas near Rockport.",
+      "recommendation": "Treat AG2-072 as Rock Hill and record the PJM request number in Other IDs or Notes, but only after Tenaska or the commission names Bluegrass Power LLC as the project company. Nothing found yet links the two names.",
+      "researcher_notes": "Searched Tenaska's Rock Hill site, news and the Cleanview page; none says Bluegrass Power. The match rests on the size, the county and the interconnection point.",
+      "refs": {
+        "links": [
+          "https://rockhillgenerating.com/",
+          "https://www.interconnection.fyi/project/pjm-ag2-072"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://rockhillgenerating.com/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Tenaska's Rock Hill Generating Station site: Tenaska Development is developing a gas plant of approximately 700 MW near Rockport in Spencer County, earliest construction start 2027."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-ag2-072",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi page for PJM queue request AG2-072: gas and other project, 700 MW, developer Bluegrass Power LLC, Spencer County, Indiana, status active."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-in:plant:qa-duplicate-11"
+    },
+    {
+      "gem_plant_id": "L100001023645",
+      "plant_name": "Sycamore Riverside Energy Center",
+      "concern_type": "Status",
+      "question": "Should the four Sycamore Riverside units move from pre-construction to construction?",
+      "finding": "Invenergy announced on November 30, 2026 that construction has started on the 918 MW plant, as reported by Construction Review on December 1, 2026, and the PJM queue lists AB1-087 and AB1-088 as Under Construction with in service by December 31, 2028. The Indiana Utility Regulatory Commission granted Indiana Michigan Power's certificate to acquire the plant on December 9, 2026 according to the Sullivan County project tracker.",
+      "recommendation": "Change units 1 to 4 to construction, citing the Construction Review report of Invenergy's November 30, 2026 announcement and the PJM queue, two independent publishers. Add a Status Detail line on top of the existing text.",
+      "researcher_notes": "PJM's two requests AB1-087 and AB1-088 are each 480 MW, 960 MW in all, filed in 2015 by Sycamore Riverside Energy LLC (the interconnection service agreements name it). GEM holds 4 units of 232.5 MW, 930 MW. Invenergy says four turbines of 240 MW, 918 MW at summer rating per Indiana Michigan Power. The owner changes to Indiana Michigan Power in March 2029 if the purchase closes. The plant check reverified pre-construction from the commission order of December 9, 2026 and the air permit; this card asks for the move to construction from the start of work Invenergy announced on November 30, 2026.",
+      "refs": {
+        "links": [
+          "https://constructionreviewonline.com/invenergy-begins-construction-on-918-mw-sycamore-riverside-gas-plant-in-indiana/",
+          "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+          "https://www.pjm.com/pjmfiles/pub/planning/project-queues/isa/ab1_087_isa.pdf",
+          "https://sullivanenergydata.com/coal-gas-thermal/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://constructionreviewonline.com/invenergy-begins-construction-on-918-mw-sycamore-riverside-gas-plant-in-indiana/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Construction Review article of December 1, 2026: Invenergy has started construction on the 918 MW Sycamore Riverside Energy Center in Sullivan County, Indiana, four simple-cycle turbines of 240 MW."
+        },
+        {
+          "url": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "PJM planning queues XML. Project AB1-087, commercial name Sullivan Generating Station 1, Sullivan County IN, Under Construction, 480 MW, natural gas, projected in service 12/31/2028. AB1-088 the same for unit 2."
+        },
+        {
+          "url": "https://www.pjm.com/pjmfiles/pub/planning/project-queues/isa/ab1_087_isa.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "PJM interconnection service agreement for AB1-087: the Interconnection Customer is Sycamore Riverside Energy LLC, with AEP Indiana Michigan Transmission Company."
+        },
+        {
+          "url": "https://sullivanenergydata.com/coal-gas-thermal/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Sullivan County Indiana Energy and Data Center page, Coal, Gas and Thermal. Under Construction (Gas, company-stated): Sycamore Riverside Energy Center, Invenergy announced on November 30, 2026 that construction has commenced; I&M CPCN Cause 46389 granted December 9, 2026."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-in:plant:qa-status-12"
+    },
+    {
+      "gem_plant_id": "L100000402012",
+      "plant_name": "Anderson power station",
+      "concern_type": "Start year",
+      "question": "Should the Anderson GT start year be 2029 instead of 2031?",
+      "finding": "The commission's order of April 9, 2025 in cause 46109 approved a new dual fuel gas turbine of no more than 250 MW at IMPA's Anderson station, planned for mid to late 2029. In 2026 CenterPoint North got approval to build the gas line for it (cause 46395, order of October 21, 2026). GEM shows 253.3 MW and a 2031 start from a MISO queue document.",
+      "recommendation": "Change the start year to 2029 if a recent IMPA release or the MISO queue still shows 2029 to 2030; otherwise add a Status Detail line saying the 2025 commission order planned mid to late 2029. Keep the status pre-construction.",
+      "researcher_notes": "Order of April 9, 2025: not to exceed 250 MW nameplate, operational mid to late 2029, on IMPA property adjacent to the Anderson station. The 2031 date was not found in any commission document.",
+      "refs": {
+        "links": [
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/dcbc660e-5015-f011-998a-001dd80846ac/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46109_040925.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/dcbc660e-5015-f011-998a-001dd80846ac/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46109_040925.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Findings on the proposed project: dual-fuel combustion turbine not to exceed 250 MW, mid to late 2029, Anderson station in Madison County."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-in:plant:qa-start-year-13"
+    },
+    {
+      "gem_plant_id": "L100000103896",
+      "plant_name": "Schahfer Generating Station",
+      "concern_type": "scope",
+      "question": "Do the four 996.4 MW combined cycle rows at Schahfer match the two 1,300 MW blocks GenCo described to the commission?",
+      "finding": "In the order of June 17, 2026 in cause 46362, GenCo said it will build two pairs of combustion turbines at Schahfer, later converted to combined cycle, for 2,600 MW in total, serving the Amazon load. GEM lists units 21A, 21B, 22A and 22B at 996.4 MW each, about 3,986 MW, sourced to the 2024 resource plan.",
+      "recommendation": "Re-check units 19 to 22 against the 46362 order and the air permit. Enter two combined cycle blocks of 1,300 MW if the permit and later filings agree, and add a Status Detail line above the old text.",
+      "researcher_notes": "Order text: two 1,300 megawatt combined cycle gas turbine facilities located at the Schahfer Generation Station, and GenCo anticipates starting construction of the CCGTs in the second quarter of 2026. Per-plant research owns the final call on the unit list. The plant check's start year and capacity questions cover units 19 to 22 separately.",
+      "refs": {
+        "links": [
+          "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/07c653d3-676a-f111-a824-001dd804183b/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46362_061726.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://iurc.portal.in.gov/_entity/sharepointdocumentlocation/07c653d3-676a-f111-a824-001dd804183b/bb9c6bba-fd52-45ad-8e64-a444aef13c39?file=ord_46362_061726.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Relief requested paragraph: two 1,300 MW combined cycle gas turbine facilities at Schahfer."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-in:plant:qa-scope-14"
+    },
+    {
+      "gem_plant_id": "L100001083816",
+      "plant_name": "Project Rainier power station",
+      "concern_type": "notes_cleanup",
+      "question": "Should the Status Detail on the Phase 2 row of Project Rainier be corrected for a typed year of 36 that should read 26?",
+      "finding": "The Phase 2 row reads NF 6/30/36, which looks like a typing slip for 2026. The plant check asks separately about the wrong permit number on the Phase 1 row.",
+      "recommendation": "Ask a person to add a corrected line above the old text of the Phase 2 row giving the date as 6/30/26; the researcher does not change old Notes text.",
+      "researcher_notes": "The newest permits agree with the capacities in GEM: permit 50670 of September 2, 2026 lists 238 generators of 2,750 kWe, which is 654.5 MW for Phase 1. Permit 50312 of October 15, 2026 lists 234 generators of 2,750 kWe for Phase 2. Draft 50362 lists 406 more generators of 2,750 kWe plus small ones, 1,124.85 MW, which matches the pre-construction expansion row at 1,124.5 MW.",
+      "refs": {
+        "links": [
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84006187&dDocName=84014328&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84022310&dDocName=84030455&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84022934&dDocName=84031079&Rendition=web&allowInterrupt=1&noSaveAs=1"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84006187&dDocName=84014328&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Final administrative amendment 141-50670-00642, section A.2 item (a): 238 generators of 2,750 kWe, source 141-00642."
+        },
+        {
+          "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84022310&dDocName=84030455&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Final 141-50312-00650, section A.2 item (a): 234 generators of 2,750 kWe."
+        },
+        {
+          "url": "https://ecm.idem.in.gov/cs/idcplg?IdcService=GET_FILE&dID=84022934&dDocName=84031079&Rendition=web&allowInterrupt=1&noSaveAs=1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Draft 141-50362-00650: 406 more generators CEG235 to CEG640 of 2,750 kWe."
+        }
+      ],
+      "gem_unit_id": "G100001095038",
+      "country": "United States",
+      "unit_name": "Phase 2 (SBN201)",
+      "fields": {},
+      "record_id": "us-in:G100001095038:qa-notes-cleanup-16"
+    }
+  ]
+}
