@@ -1,0 +1,281 @@
+{
+ "meta": {
+  "plant_id": "L100000402224",
+  "plant_name": "Fort Lupton power station",
+  "state": "Colorado",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:55:00-05:00",
+  "done": true,
+  "urls_attempted": 7,
+  "urls_verified": 7
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403416",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status of the unit.\n\nThe EIA-860M table for October 2026, sheet Operating, row for plant 8067 Fort Lupton, generator 1, shows status OP, nameplate 50.4 MW, operating year 1972, planned retirement December 2028.\n\n- Nothing found since the last update points to a retirement, mothballing or change of owner before 2028."
+    },
+    "Planned retire": {
+     "value": "2028",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074715&p_session_id="
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074715&p_session_id=",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Does the 2028 retirement still hold?\n\nYes, it still holds.\n\n- The EIA-860M table for October 2026, sheet Operating, plant 8067, generator 1, shows planned retirement month 12 and year 2028.\n- Xcel's direct testimony of Michael Pascucci in the Fort Lupton 3 certificate case 26A-0243E, at https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074715&p_session_id=, says near line 194 of the text that the existing Units 1 and 2 'are currently scheduled to retire at the end of 2028'.\n- The Colorado Sun article of February 5, 2026 at https://coloradosun.com/2026/02/05/xcel-projects-solar-wind-battery-colorado-public-utilities-commission says the commission approved extending the life of Fort Lupton 1 and 2 to 2028. They were scheduled to close in 2026.\n- This matches the 2028 value Amalia Llano already set. The human may add a new scheduled retirement event only if the date list needs it. Do not change an existing event."
+    },
+    "Status Detail": {
+     "value": "The Colorado Public Utilities Commission approved extending the life of Fort Lupton 1 and 2 to 2028, and an Xcel filing from 2026 says both units are scheduled to retire at the end of 2028.",
+     "refs": [
+      "https://coloradosun.com/2026/02/05/xcel-projects-solar-wind-battery-colorado-public-utilities-commission",
+      "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074715&p_session_id="
+     ],
+     "verifications": [
+      {
+       "url": "https://coloradosun.com/2026/02/05/xcel-projects-solar-wind-battery-colorado-public-utilities-commission",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074715&p_session_id=",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "New line for the top of the Status Detail box.\n\n- The Colorado Sun article of February 5, 2026 says the commission approved extending Fort Lupton 1 and 2 to 2028.\n- The Xcel testimony in case 26A-0243E says units 1 and 2 are scheduled to retire at the end of 2028.\n- The existing text 'ALQ42026: EIA moved retirement year to 2028' stays word for word below it."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AZMmaS3rSi59WpMlHbJL3Y%C3%89CXnLirRcNOomnA3tT%C3%89nkQrYwniDHqtXjhomDBVbxHOcD8oo8Sjp9TvJJBgchEcHI%3D/\n",
+      "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074715&p_session_id="
+     ],
+     "verifications": [
+      {
+       "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AZMmaS3rSi59WpMlHbJL3Y%C3%89CXnLirRcNOomnA3tT%C3%89nkQrYwniDHqtXjhomDBVbxHOcD8oo8Sjp9TvJJBgchEcHI%3D/\n",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074715&p_session_id=",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power data source for the value no.\n\n- The Colorado air permit technical review at https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AZMmaS3rSi59WpMlHbJL3Y%C3%89CXnLirRcNOomnA3tT%C3%89nkQrYwniDHqtXjhomDBVbxHOcD8oo8Sjp9TvJJBgchEcHI%3D/\n says the site is an 'unmanned electric power generating station' of two simple cycle combustion turbines rated at 100 megawatts in total, and the operating permit at https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/ARSDXSt0VqigF9ZRODrOLz4pa0q2NtveuDRmXE3FeI2si95vxLDmM3x4JDbqebLZ9DfE%C3%89Zeq1x5OHZIx8qH2q08%3D/\n lists them as General Electric turbines from April 1972. Nothing in either document describes backup or standby duty.\n- Xcel's testimony at https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074715&p_session_id= calls the plant part of its dispatchable fleet for the Denver metro area and says the units are in the utility's own retirement plan, which is how a grid resource is treated, not a standby set.\n- No document says in so many words that the units are peaking. So this is read from the duty the documents describe, which is why the confidence is medium."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "Operating unit with a 2028 planned retirement that still holds. Not reported on purpose: Latest Activity, because it is only filled for units in development, shelved units or inferred statuses. The permit names General Electric turbines from April 1972 but no model, so Equipment Manufacturer/Model was left alone as the brief did not ask for it."
+  },
+  {
+   "gem_unit_id": "G100000403417",
+   "unit_name": "2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status of the unit.\n\nThe EIA-860M table for October 2026, sheet Operating, row for plant 8067 Fort Lupton, generator 2, shows status OP, nameplate 50.4 MW, operating year 1972, planned retirement December 2028.\n\n- Nothing found since the last update points to a retirement, mothballing or change of owner before 2028."
+    },
+    "Planned retire": {
+     "value": "2028",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074715&p_session_id="
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074715&p_session_id=",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Does the 2028 retirement still hold?\n\nYes, it still holds.\n\n- The EIA-860M table for October 2026, sheet Operating, plant 8067, generator 2, shows planned retirement month 12 and year 2028.\n- Xcel's direct testimony of Michael Pascucci in the Fort Lupton 3 certificate case 26A-0243E, at https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074715&p_session_id=, says near line 194 of the text that the existing Units 1 and 2 'are currently scheduled to retire at the end of 2028'.\n- The Colorado Sun article of February 5, 2026 at https://coloradosun.com/2026/02/05/xcel-projects-solar-wind-battery-colorado-public-utilities-commission says the commission approved extending the life of Fort Lupton 1 and 2 to 2028. They were scheduled to close in 2026.\n- This matches the 2028 value Amalia Llano already set. The human may add a new scheduled retirement event only if the date list needs it. Do not change an existing event."
+    },
+    "Status Detail": {
+     "value": "The Colorado Public Utilities Commission approved extending the life of Fort Lupton 1 and 2 to 2028, and an Xcel filing from 2026 says both units are scheduled to retire at the end of 2028.",
+     "refs": [
+      "https://coloradosun.com/2026/02/05/xcel-projects-solar-wind-battery-colorado-public-utilities-commission",
+      "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074715&p_session_id="
+     ],
+     "verifications": [
+      {
+       "url": "https://coloradosun.com/2026/02/05/xcel-projects-solar-wind-battery-colorado-public-utilities-commission",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074715&p_session_id=",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "New line for the top of the Status Detail box.\n\n- The Colorado Sun article of February 5, 2026 says the commission approved extending Fort Lupton 1 and 2 to 2028.\n- The Xcel testimony in case 26A-0243E says units 1 and 2 are scheduled to retire at the end of 2028.\n- The existing text 'ALQ42026: EIA moved retirement year to 2028' stays word for word below it."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AZMmaS3rSi59WpMlHbJL3Y%C3%89CXnLirRcNOomnA3tT%C3%89nkQrYwniDHqtXjhomDBVbxHOcD8oo8Sjp9TvJJBgchEcHI%3D/\n",
+      "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074715&p_session_id="
+     ],
+     "verifications": [
+      {
+       "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AZMmaS3rSi59WpMlHbJL3Y%C3%89CXnLirRcNOomnA3tT%C3%89nkQrYwniDHqtXjhomDBVbxHOcD8oo8Sjp9TvJJBgchEcHI%3D/\n",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074715&p_session_id=",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power data source for the value no.\n\n- The Colorado air permit technical review at https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AZMmaS3rSi59WpMlHbJL3Y%C3%89CXnLirRcNOomnA3tT%C3%89nkQrYwniDHqtXjhomDBVbxHOcD8oo8Sjp9TvJJBgchEcHI%3D/\n says the site is an 'unmanned electric power generating station' of two simple cycle combustion turbines rated at 100 megawatts in total, and the operating permit at https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/ARSDXSt0VqigF9ZRODrOLz4pa0q2NtveuDRmXE3FeI2si95vxLDmM3x4JDbqebLZ9DfE%C3%89Zeq1x5OHZIx8qH2q08%3D/\n lists them as General Electric turbines from April 1972. Nothing in either document describes backup or standby duty.\n- Xcel's testimony at https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074715&p_session_id= calls the plant part of its dispatchable fleet for the Denver metro area and says the units are in the utility's own retirement plan, which is how a grid resource is treated, not a standby set.\n- No document says in so many words that the units are peaking. So this is read from the duty the documents describe, which is why the confidence is medium."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "Operating unit with a 2028 planned retirement that still holds. Not reported on purpose: Latest Activity, because it is only filled for units in development, shelved units or inferred statuses. The permit names General Electric turbines from April 1972 but no model, so Equipment Manufacturer/Model was left alone as the brief did not ask for it."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, Operating sheet, plant 8067, generators 1 and 2, both OP, 50.4 MW, planned retirement 12/2028."
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/ARSDXSt0VqigF9ZRODrOLz4pa0q2NtveuDRmXE3FeI2si95vxLDmM3x4JDbqebLZ9DfE%C3%89Zeq1x5OHZIx8qH2q08%3D/\n",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Operating permit 96OPWE154, two General Electric simple cycle turbines from April 1972."
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AZMmaS3rSi59WpMlHbJL3Y%C3%89CXnLirRcNOomnA3tT%C3%89nkQrYwniDHqtXjhomDBVbxHOcD8oo8Sjp9TvJJBgchEcHI%3D/\n",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Technical review for 96OPWE154, unmanned generating station, 100 MW gross for both turbines."
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/Ae8OFkRr9Jw3I01WpV%C3%8945zN3fvKEcFMy2kRa4iqdgZ0TbbkFGjJxHafmGbT2uUhOhRNNs%C3%89W81iDoMWdvhC3Pqg4%3D/\n",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Construction permit 25WE0084 for one new GE 7F.05 turbine."
+  },
+  {
+   "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074715&p_session_id=",
+   "used_for": [
+    "Planned retire",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Xcel testimony, units 1 and 2 scheduled to retire at end of 2028."
+  },
+  {
+   "url": "https://coloradosun.com/2026/02/05/xcel-projects-solar-wind-battery-colorado-public-utilities-commission",
+   "used_for": [
+    "Planned retire",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Colorado Sun, commission approved extending Fort Lupton 1 and 2 to 2028."
+  },
+  {
+   "url": "https://www.power-eng.com/gas/xcel-energy-proposes-15-million-plan-to-add-renewables-gas-and-storage-in-colorado/",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Power Engineering, Xcel proposes a new combustion turbine in Fort Lupton for peaking power. About the new unit, not the old ones."
+  }
+ ]
+}

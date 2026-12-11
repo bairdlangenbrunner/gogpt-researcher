@@ -1,0 +1,171 @@
+{
+ "meta": {
+  "plant_id": "L100001047680",
+  "plant_name": "Moffat power station",
+  "state": "Colorado",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:57:26-05:00",
+  "done": true,
+  "urls_attempted": 9,
+  "urls_verified": 8
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054316",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "cancelled",
+     "refs": [
+      "https://bigpivots.com/natural-gas-plant-planned-by-tri-state-a-no-go/"
+     ],
+     "verifications": [
+      {
+       "url": "https://bigpivots.com/natural-gas-plant-planned-by-tri-state-a-no-go/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The cancelled status is right. The Environmental Integrity Project listing of proposed is out of date.\n\nWhere to look:\n- Open the Big Pivots article at https://bigpivots.com/natural-gas-plant-planned-by-tri-state-a-no-go/. The second paragraph says Tri-State 'reported in March that it no longer expects to execute a contract for the 307-megawatt plant it had planned in Moffat County near Craig'. The article is from spring 2026.\n- The article says the plan 'has stalled'. It names no replacement project.\n- Tri-State's own March 2026 filing with the Colorado commission was not found. The commission's e-filing site lists no readable copy through its search, so this rests on one news report and stays as it is. The status is not changing, so no second source is needed.\n- The Environmental Integrity Project Oil and Gas Watch page https://oilandgaswatch.org/facility/rec_d4f1u5oq7easr8ra1fk0 loads only as a script shell, so its source documents could not be read. It most likely predates the March 2026 report.",
+     "milestones": [
+      {
+       "status": "cancelled",
+       "year": 2026,
+       "period": "March",
+       "sources": [
+        "https://bigpivots.com/natural-gas-plant-planned-by-tri-state-a-no-go/"
+       ],
+       "note": "Tri-State told the commission in March 2026 it no longer expected to sign a contract for the 307 MW plant, per Big Pivots"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://bigpivots.com/after-coal-how-much-new-natural-gas-for-colorado/",
+      "https://dora.state.co.us/pls/efi/efi_p2_v2_demo.show_document?p_dms_document_id=1048128&p_session_id="
+     ],
+     "verifications": [
+      {
+       "url": "https://bigpivots.com/after-coal-how-much-new-natural-gas-for-colorado/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://dora.state.co.us/pls/efi/efi_p2_v2_demo.show_document?p_dms_document_id=1048128&p_session_id=",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The plant was planned as a grid peaking plant, not a backup unit.\n\nWhere to look:\n- Open the Big Pivots article at https://bigpivots.com/after-coal-how-much-new-natural-gas-for-colorado/. The paragraph that starts 'The new gas plant at Craig is the fulcrum' says Tri-State needs the eight new turbines 'specially for peak demands or when renewables come short'.\n- Open commission decision C25-0612 at https://dora.state.co.us/pls/efi/efi_p2_v2_demo.show_document?p_dms_document_id=1048128&p_session_id=. It describes the 307 MW gas combustion turbine in the preferred portfolio as a dispatchable resource for the members' system.\n- No document describes the plant as backup power for a single site."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "Equipment Manufacturer/Model: no turbine maker or model was found. The commission decision at https://dora.state.co.us/pls/efi/efi_p2_v2_demo.show_document?p_dms_document_id=1048128&p_session_id=, the Tri-State plan summary at https://tristate.coop/tri-state-files-ERP-implementation-plan and the two Big Pivots articles name only a 307 MW combustion turbine plant with hydrogen blend capability and eight turbines. The bid documents are not public and the developer is not named. The cancelled project will not get a maker now."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001054316",
+   "concern_type": "other",
+   "question": "Is the CCS attachment value yes correct for this cancelled plant?",
+   "finding": "The plan summary at https://tristate.coop/tri-state-files-ERP-implementation-plan describes a 307 MW natural gas combustion turbine facility with hydrogen blend capability. It does not mention carbon capture.",
+   "recommendation": "Check the original source for the yes. If none shows carbon capture at this plant, change CCS attachment to blank or no.",
+   "note": "The old link in the CCS Data Source box, https://moffatcounty.colorado.gov/sites/moffatcounty/files/Tri-State23ERPDefSttlmnt%20Agreement.pdf, now returns not found. A saved copy at https://web.archive.org/web/20250315144152/https://moffatcounty.colorado.gov/sites/moffatcounty/files/Tri-State23ERPDefSttlmnt%20Agreement.pdf loads. Its definitions on page 3 define 'NGCCS' as a combined cycle unit with carbon capture, and section 4.2.6.4 sets rules for such bids. That is a rule for bidders, not a statement that this plant has carbon capture. The old link is kept. Also, Location: GEM's point is 40.46270, -107.59120. The EIA-860M table for October 2026 gives the same coordinates for Craig Station, so the point sits on the coal station. The Colorado Sun article at https://coloradosun.com/2025/12/31/craig-station-emergency-order-coal-power-colorado-trump/ says Tri-State planned the 307 MW plant 'on the site of the Craig Station'. No street address or parcel was found. The point does not move and stays approximate. The imagery check was not run because the project is cancelled and nothing was built.",
+   "refs": [
+    "https://tristate.coop/tri-state-files-ERP-implementation-plan",
+    "https://coloradosun.com/2025/12/31/craig-station-emergency-order-coal-power-colorado-trump/"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://bigpivots.com/natural-gas-plant-planned-by-tri-state-a-no-go/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Reports the March 2026 loss of the contract."
+  },
+  {
+   "url": "https://bigpivots.com/after-coal-how-much-new-natural-gas-for-colorado/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Describes the turbines as for peak demands."
+  },
+  {
+   "url": "https://dora.state.co.us/pls/efi/efi_p2_v2_demo.show_document?p_dms_document_id=1048128&p_session_id=",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Commission decision C25-0612."
+  },
+  {
+   "url": "https://tristate.coop/tri-state-files-ERP-implementation-plan",
+   "used_for": [
+    "Equipment Manufacturer/Model",
+    "CCS attachment?"
+   ],
+   "outcome": "verified",
+   "note": "Names no turbine maker."
+  },
+  {
+   "url": "https://coloradosun.com/2025/12/31/craig-station-emergency-order-coal-power-colorado-trump/",
+   "used_for": [
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Says the plant would sit on the Craig Station site."
+  },
+  {
+   "url": "https://tristate.coop/colorado-public-utilities-commission-approves-tri-states-2023-electric-resource-plan",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "August 2025 approval of the plan, now superseded by the March 2026 report."
+  },
+  {
+   "url": "https://moffatcounty.colorado.gov/sites/moffatcounty/files/Tri-State23ERPDefSttlmnt%20Agreement.pdf",
+   "used_for": [
+    "CCS attachment?"
+   ],
+   "outcome": "dead",
+   "note": "HTTP 404 live. Tried fetch.py and the verifier, which found the Wayback snapshot 20250315144152. The snapshot loads but does not say this plant has carbon capture."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d4f1u5oq7easr8ra1fk0",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "Page is a script shell. fetch.py returned only the empty app page."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Craig plant 6021 coordinates equal GEM's point."
+  }
+ ]
+}

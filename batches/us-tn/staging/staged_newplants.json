@@ -1,0 +1,1252 @@
+{
+  "meta": {
+    "lane": "newplants",
+    "scope": {
+      "country": "United States",
+      "state": "Tennessee",
+      "postal": "tn",
+      "kind": "state",
+      "slug": "tennessee",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-10T13:16:29-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 6
+    }
+  },
+  "records": [
+    {
+      "plant_name": "Primient Loudon power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Tennessee",
+        "Local area (taluk, county)": "Loudon",
+        "City": "Loudon",
+        "Other Name(s)": "Primient Loudon Plant; Tate & Lyle Loudon cogeneration plant",
+        "Latitude": "35.735092",
+        "Longitude": "-84.319301",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Primary Products Ingredients Americas [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps/search/?api=1&query=35.735092,-84.319301"
+        ],
+        "Owners Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.bicmagazine.com/industry/powergen/siemens-celebrates-commissioning-of-industrial-power-plant-i/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=35.735092,-84.319301",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google Maps pin at 35.735092, -84.319301. These are the latitude and longitude that the 2024 EIA-860 Plant sheet gives for Primient Loudon Plant, 198 Blair Bend Drive, Loudon. The point was not checked in imagery."
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The October 2026 EIA-860M file. Operating sheet, Plant ID 63632, Primient Loudon Plant, Loudon County, two generators Y9111 and Y9121, each 30.7 MW nameplate, Natural Gas Fired Combustion Turbine, energy source NG, operating year 2016, sector Industrial CHP, owner PRIMIENT, LLC."
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The 2024 EIA-860 annual zip. Plant sheet row 63632 gives the address 198 Blair Bend Drive and the coordinates. Generator sheet rows Y9111 and Y9121 give energy source NG only and the combined heat and power flag Y."
+        },
+        {
+          "url": "https://www.bicmagazine.com/industry/powergen/siemens-celebrates-commissioning-of-industrial-power-plant-i/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A BIC Magazine report of February 23, 2017. It says Siemens delivered two SGT-700 gas turbines and two SGen-100A generators for the natural gas-fired combined heat and power system at Tate & Lyle's Loudon plant, which makes corn-based ingredients."
+        }
+      ],
+      "tier": "medium",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "operating",
+          "year": "2016",
+          "period_note": "EIA gives the operating year only.",
+          "sources": [
+            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+          ]
+        }
+      ],
+      "not_found": {},
+      "researcher_notes": "This is a corn processing plant with a gas-fired cogeneration plant of two turbines, 61.4 MW together. GEM has no record of it. The October 2026 EIA-860M file lists it on the Operating sheet and the brief for this scope listed it as an EIA plant with no GEM match. The owner in EIA is PRIMIENT, LLC. Primient is the new name of Primary Products Ingredients Americas LLC, which Tate & Lyle spun off in 2021 and sold to KPS Capital Partners. GEM has an entity under the legal name Primary Products Ingredients Americas but none called Primient alone, and it has a different one called Primient Covation, so the legal name is used. The point is the EIA point and is kept approximate. The Tennessee air permit viewer was behind its firewall on December 10, 2026; the values rest on the federal file and the Siemens report.",
+      "action": "Create the plant Primient Loudon power station with the two unit rows below.",
+      "units": [
+        {
+          "unit_name": "Y9111",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "30.7",
+            "Start year": "2016",
+            "Captive industry use": "both",
+            "Captive industry type": "agriculture",
+            "Captive non-industry use": "none"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.bicmagazine.com/industry/powergen/siemens-celebrates-commissioning-of-industrial-power-plant-i/"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Captive Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.bicmagazine.com/industry/powergen/siemens-celebrates-commissioning-of-industrial-power-plant-i/"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The October 2026 EIA-860M file. Operating sheet, Plant ID 63632, Primient Loudon Plant, Loudon County, two generators Y9111 and Y9121, each 30.7 MW nameplate, Natural Gas Fired Combustion Turbine, energy source NG, operating year 2016, sector Industrial CHP, owner PRIMIENT, LLC."
+            },
+            {
+              "url": "https://www.bicmagazine.com/industry/powergen/siemens-celebrates-commissioning-of-industrial-power-plant-i/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "A BIC Magazine report of February 23, 2017. It says Siemens delivered two SGT-700 gas turbines and two SGen-100A generators for the natural gas-fired combined heat and power system at Tate & Lyle's Loudon plant, which makes corn-based ingredients."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2016",
+              "period_note": "The EIA file gives the operating year only. The Siemens report of February 2017 describes the commissioning but gives no month.",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Generator Y9111 is on the Operating sheet of the October 2026 EIA-860M file under Plant ID 63632, with 30.7 MW nameplate, fuel code NG and operating year 2016. The BIC Magazine report names the two Siemens SGT-700 gas turbines. The EIA sector is Industrial CHP, so heat and power are both used on site. Whether any power is sold is not stated in either source."
+        },
+        {
+          "unit_name": "Y9121",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "30.7",
+            "Start year": "2016",
+            "Captive industry use": "both",
+            "Captive industry type": "agriculture",
+            "Captive non-industry use": "none"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.bicmagazine.com/industry/powergen/siemens-celebrates-commissioning-of-industrial-power-plant-i/"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Captive Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.bicmagazine.com/industry/powergen/siemens-celebrates-commissioning-of-industrial-power-plant-i/"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The October 2026 EIA-860M file. Operating sheet, Plant ID 63632, Primient Loudon Plant, Loudon County, two generators Y9111 and Y9121, each 30.7 MW nameplate, Natural Gas Fired Combustion Turbine, energy source NG, operating year 2016, sector Industrial CHP, owner PRIMIENT, LLC."
+            },
+            {
+              "url": "https://www.bicmagazine.com/industry/powergen/siemens-celebrates-commissioning-of-industrial-power-plant-i/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "A BIC Magazine report of February 23, 2017. It says Siemens delivered two SGT-700 gas turbines and two SGen-100A generators for the natural gas-fired combined heat and power system at Tate & Lyle's Loudon plant, which makes corn-based ingredients."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2016",
+              "period_note": "The EIA file gives the operating year only. The Siemens report of February 2017 describes the commissioning but gives no month.",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Generator Y9121 is on the Operating sheet of the October 2026 EIA-860M file under Plant ID 63632, with 30.7 MW nameplate, fuel code NG and operating year 2016. The BIC Magazine report names the two Siemens SGT-700 gas turbines. The EIA sector is Industrial CHP, so heat and power are both used on site. Whether any power is sold is not stated in either source."
+        }
+      ],
+      "record_id": "us-tn:new:primient-loudon-power-station"
+    },
+    {
+      "plant_name": "Domtar Kingsport Mill power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Tennessee",
+        "Local area (taluk, county)": "Sullivan",
+        "City": "Kingsport",
+        "Other Name(s)": "Domtar Kingsport Mill",
+        "Latitude": "36.5489",
+        "Longitude": "-82.5667",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Domtar Paper Company [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps/search/?api=1&query=36.5489,-82.5667"
+        ],
+        "Owners Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.tn.gov/content/dam/tn/environment/boards/archive/apc/2022-meetings/apc-board_packet_Jan-12-2022.pdf"
+        ],
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=36.5489,-82.5667",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google Maps pin at 36.5489, -82.5667. These are the latitude and longitude that the 2024 EIA-860 Plant sheet gives for Domtar Kingsport Mill, 100 Clinchfield Street, Kingsport. The point was not checked in imagery."
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The October 2026 EIA-860M file. Operating sheet, Plant ID 10252, Domtar Kingsport Mill, Sullivan County, generator NO.1, 50 MW nameplate, Natural Gas Steam Turbine, energy source NG, operating year 2006, sector Industrial CHP, owner Domtar Paper Co LLC Kingsport Mill."
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The 2024 EIA-860 annual zip. Generator sheet row NO.1 at plant 10252 lists energy sources NG, WDS and DFO, which are natural gas, wood solids and distillate fuel oil, and the combined heat and power flag Y."
+        },
+        {
+          "url": "https://www.tn.gov/content/dam/tn/environment/boards/archive/apc/2022-meetings/apc-board_packet_Jan-12-2022.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Tennessee Air Pollution Control Board packet of January 12, 2022. It names Domtar Paper Company, LLC dba Kingsport Mill at 100 Clinchfield Street, Kingsport, Facility ID 82-0022, and its No. 2 Power Boiler, a repowered boiler burning only natural gas and ultra-low sulfur diesel with a design heat input of 872 MMBtu per hour."
+        }
+      ],
+      "tier": "medium",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "operating",
+          "year": "2006",
+          "period_note": "EIA gives the operating year only.",
+          "sources": [
+            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+          ]
+        }
+      ],
+      "not_found": {},
+      "researcher_notes": "This is a paper and containerboard mill with one 50 MW steam turbine generator that EIA records as a natural gas steam turbine. The brief for this scope listed it as an EIA plant with no GEM match. 50 MW is exactly the add threshold. The mill also burns wood solids in a biomass boiler, so a reviewer may decide the unit belongs to the bioenergy tracker instead. The air board packet of January 2022 shows that the mill's No. 2 Power Boiler was repowered to burn only natural gas and ultra-low sulfur diesel, which supports a gas-fired steam supply, but it does not mention the turbine. The owner is named in the packet as Domtar Paper Company, LLC dba Kingsport Mill and GEM has an entity of that name. The Tennessee air permit viewer was behind its firewall on December 10, 2026; the values rest on the federal files. The database holds a deleted bioenergy record for this mill, Kingsport Mill power station, L100000201361, with unit NO.1 at 50 MW at the same point. It was deleted on May 15, 2026 and is not in the export, so GEM holds no live record. If the database team can restore that record with natural gas as the first fuel, that is better than a new plant.",
+      "action": "Create the plant Domtar Kingsport Mill power station with the unit row below, or restore the deleted record L100000201361 with these values. Drop it if the reviewer decides the unit is a biomass unit.",
+      "units": [
+        {
+          "unit_name": "NO.1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas, fossil liquids: diesel, bioenergy: wood & other biomass (solids)",
+            "Status": "operating",
+            "Turbine/Engine Technology": "steam turbine",
+            "Capacity (MW)": "50.0",
+            "Start year": "2006",
+            "Captive industry use": "both",
+            "Captive industry type": "pulp & paper",
+            "Captive non-industry use": "none"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Captive Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The October 2026 EIA-860M file. Operating sheet, Plant ID 10252, Domtar Kingsport Mill, Sullivan County, generator NO.1, 50 MW nameplate, Natural Gas Steam Turbine, energy source NG, operating year 2006, sector Industrial CHP, owner Domtar Paper Co LLC Kingsport Mill."
+            },
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The 2024 EIA-860 annual zip. Generator sheet row NO.1 at plant 10252 lists energy sources NG, WDS and DFO, which are natural gas, wood solids and distillate fuel oil, and the combined heat and power flag Y."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2006",
+              "period_note": "The EIA file gives the operating year only.",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Generator NO.1 is on the Operating sheet of the October 2026 EIA-860M file under Plant ID 10252, nameplate 50 MW, Natural Gas Steam Turbine, fuel code NG, operating year 2006. The 2024 EIA-860 generator sheet lists natural gas first, then wood solids and distillate fuel oil. Distillate fuel oil is entered as diesel. No document describing the turbine itself was found, so the fuel mix, capacity and year rest on the EIA files only."
+        }
+      ],
+      "record_id": "us-tn:new:domtar-kingsport-mill-power-station"
+    },
+    {
+      "plant_name": "Tennessee Eastman Operations power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Tennessee",
+        "Local area (taluk, county)": "Sullivan",
+        "City": "Kingsport",
+        "Other Name(s)": "Eastman Chemical Kingsport site; Eastman Chemical Co-TN Ops",
+        "Latitude": "36.5219",
+        "Longitude": "-82.5431",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Eastman Chemical [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps/search/?api=1&query=36.5219,-82.5431"
+        ],
+        "Owners Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://info.ornl.gov/sites/publications/Files/Pub139613.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=36.5219,-82.5431",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google Maps pin at 36.5219, -82.5431. These are the latitude and longitude that the 2024 EIA-860 Plant sheet gives for Tennessee Eastman Operations, Eastman Road and Lincoln Street, Kingsport. The point was not checked in imagery."
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The October 2026 EIA-860M file. Operating sheet, Plant ID 50481, Tennessee Eastman Operations, Sullivan County, owner Eastman Chemical Co-TN Ops, sector Industrial CHP. Generators TG16, TG17, TG18, TG19, TG20, TG21 and TG24 are listed as Natural Gas Steam Turbine with fuel code NG."
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The 2024 EIA-860 annual zip. Generator sheet rows TG16 to TG21 and TG24 at plant 50481 list natural gas as the only energy source and the combined heat and power flag Y. The coal-fired turbine generators at the same plant also list natural gas as a second fuel and were left out."
+        },
+        {
+          "url": "https://info.ornl.gov/sites/publications/Files/Pub139613.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "An Oak Ridge National Laboratory report on the Eastman Kingsport facility. It says the site runs 17 boilers, 9 on coal and 8 on natural gas, and 19 turbogenerators, with natural gas supplying about half of the site's energy."
+        }
+      ],
+      "tier": "medium",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "operating",
+          "year": "1966",
+          "period_note": "The earliest of the seven gas steam turbines. EIA gives operating years only.",
+          "sources": [
+            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+          ]
+        }
+      ],
+      "not_found": {},
+      "researcher_notes": "This is the Eastman Chemical Kingsport site, which makes electricity and process steam for its chemical plant. EIA lists 19 steam turbine generators at the site. Seven of them, TG16 to TG21 and TG24, burn natural gas only and total 83.8 MW. The other twelve burn coal and often gas as a second fuel and were left out, because they belong to the coal tracker. The Oak Ridge report says the site runs 9 coal boilers and 8 gas boilers. The brief for this scope listed the plant with 83.8 MW and no GEM match. The turbine generators are steam turbines driven by gas-fired boilers, not gas turbines. A reviewer may decide that steam turbine sets in an industrial plant need a different treatment. The Tennessee air permit viewer was behind its firewall on December 10, 2026; the values rest on the federal files. The 2024 EIA-860 generator file lists natural gas as the only energy source of each of the seven units, so they are fed by the gas boilers, not the coal boilers.",
+      "action": "Create the plant Tennessee Eastman Operations power station with the seven unit rows below.",
+      "units": [
+        {
+          "unit_name": "TG16",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "steam turbine",
+            "Capacity (MW)": "10.4",
+            "Start year": "1966",
+            "Captive industry use": "both",
+            "Captive industry type": "chemicals",
+            "Captive non-industry use": "none"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Captive Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The October 2026 EIA-860M file. Operating sheet, Plant ID 50481, Tennessee Eastman Operations, Sullivan County, owner Eastman Chemical Co-TN Ops, sector Industrial CHP. Generators TG16, TG17, TG18, TG19, TG20, TG21 and TG24 are listed as Natural Gas Steam Turbine with fuel code NG."
+            },
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The 2024 EIA-860 annual zip. Generator sheet rows TG16 to TG21 and TG24 at plant 50481 list natural gas as the only energy source and the combined heat and power flag Y. The coal-fired turbine generators at the same plant also list natural gas as a second fuel and were left out."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "1966",
+              "period_note": "The EIA file gives the operating year only.",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Generator TG16 is on the Operating sheet of the October 2026 EIA-860M file under Plant ID 50481, nameplate 10.4 MW, Natural Gas Steam Turbine, fuel code NG, operating year 1966. The 2024 EIA-860 generator sheet lists natural gas as its only energy source."
+        },
+        {
+          "unit_name": "TG17",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "steam turbine",
+            "Capacity (MW)": "10.4",
+            "Start year": "1966",
+            "Captive industry use": "both",
+            "Captive industry type": "chemicals",
+            "Captive non-industry use": "none"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Captive Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The October 2026 EIA-860M file. Operating sheet, Plant ID 50481, Tennessee Eastman Operations, Sullivan County, owner Eastman Chemical Co-TN Ops, sector Industrial CHP. Generators TG16, TG17, TG18, TG19, TG20, TG21 and TG24 are listed as Natural Gas Steam Turbine with fuel code NG."
+            },
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The 2024 EIA-860 annual zip. Generator sheet rows TG16 to TG21 and TG24 at plant 50481 list natural gas as the only energy source and the combined heat and power flag Y. The coal-fired turbine generators at the same plant also list natural gas as a second fuel and were left out."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "1966",
+              "period_note": "The EIA file gives the operating year only.",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Generator TG17 is on the Operating sheet of the October 2026 EIA-860M file under Plant ID 50481, nameplate 10.4 MW, Natural Gas Steam Turbine, fuel code NG, operating year 1966. The 2024 EIA-860 generator sheet lists natural gas as its only energy source."
+        },
+        {
+          "unit_name": "TG18",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "steam turbine",
+            "Capacity (MW)": "10.4",
+            "Start year": "1967",
+            "Captive industry use": "both",
+            "Captive industry type": "chemicals",
+            "Captive non-industry use": "none"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Captive Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The October 2026 EIA-860M file. Operating sheet, Plant ID 50481, Tennessee Eastman Operations, Sullivan County, owner Eastman Chemical Co-TN Ops, sector Industrial CHP. Generators TG16, TG17, TG18, TG19, TG20, TG21 and TG24 are listed as Natural Gas Steam Turbine with fuel code NG."
+            },
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The 2024 EIA-860 annual zip. Generator sheet rows TG16 to TG21 and TG24 at plant 50481 list natural gas as the only energy source and the combined heat and power flag Y. The coal-fired turbine generators at the same plant also list natural gas as a second fuel and were left out."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "1967",
+              "period_note": "The EIA file gives the operating year only.",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Generator TG18 is on the Operating sheet of the October 2026 EIA-860M file under Plant ID 50481, nameplate 10.4 MW, Natural Gas Steam Turbine, fuel code NG, operating year 1967. The 2024 EIA-860 generator sheet lists natural gas as its only energy source."
+        },
+        {
+          "unit_name": "TG19",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "steam turbine",
+            "Capacity (MW)": "10.4",
+            "Start year": "1970",
+            "Captive industry use": "both",
+            "Captive industry type": "chemicals",
+            "Captive non-industry use": "none"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Captive Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The October 2026 EIA-860M file. Operating sheet, Plant ID 50481, Tennessee Eastman Operations, Sullivan County, owner Eastman Chemical Co-TN Ops, sector Industrial CHP. Generators TG16, TG17, TG18, TG19, TG20, TG21 and TG24 are listed as Natural Gas Steam Turbine with fuel code NG."
+            },
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The 2024 EIA-860 annual zip. Generator sheet rows TG16 to TG21 and TG24 at plant 50481 list natural gas as the only energy source and the combined heat and power flag Y. The coal-fired turbine generators at the same plant also list natural gas as a second fuel and were left out."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "1970",
+              "period_note": "The EIA file gives the operating year only.",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Generator TG19 is on the Operating sheet of the October 2026 EIA-860M file under Plant ID 50481, nameplate 10.4 MW, Natural Gas Steam Turbine, fuel code NG, operating year 1970. The 2024 EIA-860 generator sheet lists natural gas as its only energy source."
+        },
+        {
+          "unit_name": "TG20",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "steam turbine",
+            "Capacity (MW)": "10.4",
+            "Start year": "1972",
+            "Captive industry use": "both",
+            "Captive industry type": "chemicals",
+            "Captive non-industry use": "none"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Captive Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The October 2026 EIA-860M file. Operating sheet, Plant ID 50481, Tennessee Eastman Operations, Sullivan County, owner Eastman Chemical Co-TN Ops, sector Industrial CHP. Generators TG16, TG17, TG18, TG19, TG20, TG21 and TG24 are listed as Natural Gas Steam Turbine with fuel code NG."
+            },
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The 2024 EIA-860 annual zip. Generator sheet rows TG16 to TG21 and TG24 at plant 50481 list natural gas as the only energy source and the combined heat and power flag Y. The coal-fired turbine generators at the same plant also list natural gas as a second fuel and were left out."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "1972",
+              "period_note": "The EIA file gives the operating year only.",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Generator TG20 is on the Operating sheet of the October 2026 EIA-860M file under Plant ID 50481, nameplate 10.4 MW, Natural Gas Steam Turbine, fuel code NG, operating year 1972. The 2024 EIA-860 generator sheet lists natural gas as its only energy source."
+        },
+        {
+          "unit_name": "TG21",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "steam turbine",
+            "Capacity (MW)": "15.0",
+            "Start year": "1969",
+            "Captive industry use": "both",
+            "Captive industry type": "chemicals",
+            "Captive non-industry use": "none"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Captive Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The October 2026 EIA-860M file. Operating sheet, Plant ID 50481, Tennessee Eastman Operations, Sullivan County, owner Eastman Chemical Co-TN Ops, sector Industrial CHP. Generators TG16, TG17, TG18, TG19, TG20, TG21 and TG24 are listed as Natural Gas Steam Turbine with fuel code NG."
+            },
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The 2024 EIA-860 annual zip. Generator sheet rows TG16 to TG21 and TG24 at plant 50481 list natural gas as the only energy source and the combined heat and power flag Y. The coal-fired turbine generators at the same plant also list natural gas as a second fuel and were left out."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "1969",
+              "period_note": "The EIA file gives the operating year only.",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Generator TG21 is on the Operating sheet of the October 2026 EIA-860M file under Plant ID 50481, nameplate 15.0 MW, Natural Gas Steam Turbine, fuel code NG, operating year 1969. The 2024 EIA-860 generator sheet lists natural gas as its only energy source."
+        },
+        {
+          "unit_name": "TG24",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "steam turbine",
+            "Capacity (MW)": "16.8",
+            "Start year": "1983",
+            "Captive industry use": "both",
+            "Captive industry type": "chemicals",
+            "Captive non-industry use": "none"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Captive Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The October 2026 EIA-860M file. Operating sheet, Plant ID 50481, Tennessee Eastman Operations, Sullivan County, owner Eastman Chemical Co-TN Ops, sector Industrial CHP. Generators TG16, TG17, TG18, TG19, TG20, TG21 and TG24 are listed as Natural Gas Steam Turbine with fuel code NG."
+            },
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The 2024 EIA-860 annual zip. Generator sheet rows TG16 to TG21 and TG24 at plant 50481 list natural gas as the only energy source and the combined heat and power flag Y. The coal-fired turbine generators at the same plant also list natural gas as a second fuel and were left out."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "1983",
+              "period_note": "The EIA file gives the operating year only.",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Generator TG24 is on the Operating sheet of the October 2026 EIA-860M file under Plant ID 50481, nameplate 16.8 MW, Natural Gas Steam Turbine, fuel code NG, operating year 1983. The 2024 EIA-860 generator sheet lists natural gas as its only energy source."
+        }
+      ],
+      "record_id": "us-tn:new:tennessee-eastman-operations-power-station"
+    },
+    {
+      "plant_name": "West Tennessee Megasite power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Tennessee",
+        "Local area (taluk, county)": "Haywood",
+        "City": "Stanton",
+        "Other Name(s)": "Tennessee Power Distribution Company peaking plant; Memphis Regional Megasite peaking plant",
+        "Latitude": "35.46261",
+        "Longitude": "-89.40202",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Tennessee Power Distribution Company [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps/search/?api=1&query=35.46261,-89.40202",
+          "https://www.tn.gov/content/dam/tn/megasite/documents/minutes/2025/2025.10.22%20Approved%20Minutes_Board.pdf"
+        ],
+        "Owners Data Source": [
+          "https://www.tn.gov/content/dam/tn/megasite/documents/minutes/2025/2025.10.22%20Approved%20Minutes_Board.pdf"
+        ],
+        "links": [
+          "https://www.tn.gov/content/dam/tn/megasite/documents/minutes/2025/2025.10.22%20Approved%20Minutes_Board.pdf",
+          "https://tennesseelookout.com/2025/07/28/tennessee-electric-co-op-pitches-plan-to-build-power-plant-at-west-tenn-megasite/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=35.46261,-89.40202",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google Maps pin at 35.46261, -89.40202, the town of Stanton, Haywood County. The plant would sit on about 100 acres on the east side of Highway 222 inside the West Tennessee Megasite, a few miles south of Stanton. The exact parcel is not named in any document, so this is an area point only."
+        },
+        {
+          "url": "https://www.tn.gov/content/dam/tn/megasite/documents/minutes/2025/2025.10.22%20Approved%20Minutes_Board.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Minutes of the Megasite Authority of West Tennessee board for October 22, 2025. Under the heading Purchase Option Agreement for Tennessee Power Distribution Company the board approved by voice vote an option agreement for a natural gas peaking power plant on about 100 acres on the east side of Highway 222. The option runs to December 31, 2027. The company expects a 20-year power purchase agreement with TVA and says the plant will use the specific turbines it plans to buy."
+        },
+        {
+          "url": "https://tennesseelookout.com/2025/07/28/tennessee-electric-co-op-pitches-plan-to-build-power-plant-at-west-tenn-megasite/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Tennessee Lookout article of July 28, 2025. It says the Tennessee Power Distribution Company wants about 100 acres near the TVA substation at the megasite and that the site would generate power using simple cycle combustion turbines powered by natural gas."
+        },
+        {
+          "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Berkeley Lab Queued Up workbook. Tab 03, TVA request 25RSC-012: Haywood County, gas, 752 MW, active, queued 2025-08-14, forecast in service 2031-03-02, point of interconnection TVA's Stanton 500 kV substation."
+        }
+      ],
+      "tier": "medium",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": "2025",
+          "period": "October",
+          "sources": [
+            "https://www.tn.gov/content/dam/tn/megasite/documents/minutes/2025/2025.10.22%20Approved%20Minutes_Board.pdf"
+          ]
+        }
+      ],
+      "not_found": {
+        "Capacity (MW)": "Searched the Megasite Authority minutes of October 2025, the Tennessee Lookout coverage of July 2025 and February 2026, and TVA's solicitation page; none gives a megawatt size or a turbine count.",
+        "Start year": "Searched the same documents; the option runs to December 31, 2027 and no in-service year is given."
+      },
+      "researcher_notes": "A cooperative of Tennessee electric co-ops, the Tennessee Power Distribution Company, plans a natural gas peaking plant on about 100 acres of the state-owned West Tennessee Megasite. The megasite authority board approved an option agreement on October 22, 2025, which counts as land under the status ladder, so the status is pre-construction. The company told the board it expects to sign a 20-year power purchase agreement with TVA and to own and run the plant. The Tennessee Lookout article says the plant would use simple cycle combustion turbines. No source gives a size. TVA queue request 25RSC-012, a 752 MW gas request in Haywood County at TVA's Stanton 500 kV substation with a 2031 target date, matches by county, substation and fuel, but no document names the applicant, so the capacity is left blank and the match is for the reviewer to confirm. The company is not in the GEM entity list and would need a new entity. The Tennessee Power Distribution Company has no entity in GEM's entity list; searched the entity system on December 10, 2026. A web search the same day found no megawatt size in any report.",
+      "action": "Create the plant West Tennessee Megasite power station with the unit row below. Add the 752 MW capacity only if the reviewer confirms that queue request 25RSC-012 is this project.",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "gas turbine"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://tennesseelookout.com/2025/07/28/tennessee-electric-co-op-pitches-plan-to-build-power-plant-at-west-tenn-megasite/"
+            ],
+            "Status Data Source": [
+              "https://www.tn.gov/content/dam/tn/megasite/documents/minutes/2025/2025.10.22%20Approved%20Minutes_Board.pdf"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://tennesseelookout.com/2025/07/28/tennessee-electric-co-op-pitches-plan-to-build-power-plant-at-west-tenn-megasite/"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.tn.gov/content/dam/tn/megasite/documents/minutes/2025/2025.10.22%20Approved%20Minutes_Board.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Minutes of the Megasite Authority of West Tennessee board for October 22, 2025. Under the heading Purchase Option Agreement for Tennessee Power Distribution Company the board approved by voice vote an option agreement for a natural gas peaking power plant on about 100 acres on the east side of Highway 222. The option runs to December 31, 2027. The company expects a 20-year power purchase agreement with TVA and says the plant will use the specific turbines it plans to buy."
+            },
+            {
+              "url": "https://tennesseelookout.com/2025/07/28/tennessee-electric-co-op-pitches-plan-to-build-power-plant-at-west-tenn-megasite/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "A Tennessee Lookout article of July 28, 2025. It says the Tennessee Power Distribution Company wants about 100 acres near the TVA substation at the megasite and that the site would generate power using simple cycle combustion turbines powered by natural gas."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2025",
+              "period": "October",
+              "sources": [
+                "https://www.tn.gov/content/dam/tn/megasite/documents/minutes/2025/2025.10.22%20Approved%20Minutes_Board.pdf"
+              ]
+            }
+          ],
+          "researcher_notes": "The minutes of October 22, 2025 describe a natural gas peaking power plant and the board vote on the land option. The Tennessee Lookout article of July 28, 2025 says simple cycle combustion turbines powered by natural gas, which is entered as gas turbine."
+        }
+      ],
+      "record_id": "us-tn:new:west-tennessee-megasite-power-station"
+    },
+    {
+      "plant_name": "Fayette County 25RSC-001 power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Tennessee",
+        "Local area (taluk, county)": "Fayette",
+        "Other Name(s)": "TVA queue request 25RSC-001",
+        "Latitude": "35.2437",
+        "Longitude": "-89.3501",
+        "Location accuracy": "approximate",
+        "City": "Somerville"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps/search/?api=1&query=35.2437,-89.3501"
+        ],
+        "links": [
+          "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Berkeley Lab Queued Up workbook. Tab 03, TVA request 25RSC-001: Fayette County, gas, 691.6 MW, active, queued 2025-07-03, forecast in service 2031-05-19, point of interconnection TVA's Stanton 500kV Substation. The request number starts 25RSC, TVA's 2025 Resource Solicitation Cluster."
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=35.2437,-89.3501",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google Maps pin at 35.2437, -89.3501, the town of Somerville, the Fayette County seat. The queue gives the county only."
+        }
+      ],
+      "tier": "low",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2025",
+          "period": "July",
+          "sources": [
+            "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+          ]
+        }
+      ],
+      "not_found": {
+        "Owner(s)": "Searched the Berkeley Lab queue row, TVA's 2025 and 2026 solicitation notices and Tennessee news; none names the applicant for request 25RSC-001.",
+        "Turbine/Engine Technology": "Searched the queue row, TVA's 2025 and 2026 Resource Solicitation Cluster notices and Tennessee news; none names the plant design."
+      },
+      "researcher_notes": "The Berkeley Lab file lists TVA request 25RSC-001 as a 691.6 MW gas request in Fayette County that connects at TVA's Stanton 500 kV substation, active, with a target date of May 19, 2031. The 25RSC prefix marks a project that answered TVA's 2025 Resource Solicitation Cluster call for new generation. A queue entry with no named applicant is still an add at announced under the manual's threshold. The same substation serves request 25RSC-012 in Haywood County, which may belong to the Tennessee Power Distribution Company plant on the megasite. This one is in a different county and a different size, so it is kept as its own plant. The queue gives only the county, so the point is Somerville, the county seat, and is approximate. The request connects at the Stanton substation, which lies in Haywood County near the Fayette line, so the plant may sit in northern Fayette County.",
+      "action": "Create the plant Fayette County 25RSC-001 power station with the unit row below.",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Capacity (MW)": "691.6",
+            "Start year": "2031",
+            "Turbine/Engine Technology": "unknown"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+            ],
+            "Status Data Source": [
+              "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Berkeley Lab Queued Up workbook. Tab 03, TVA request 25RSC-001: Fayette County, gas, 691.6 MW, active, queued 2025-07-03, forecast in service 2031-05-19, point of interconnection TVA's Stanton 500kV Substation. The request number starts 25RSC, TVA's 2025 Resource Solicitation Cluster."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2025",
+              "period": "July",
+              "sources": [
+                "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Request 25RSC-001 on tab 03 of the Berkeley Lab workbook gives the fuel as Gas, 691.6 MW, queue date 2025-07-03 and a forecast in-service date of 2031-05-19. The start year is that forecast."
+        }
+      ],
+      "record_id": "us-tn:new:fayette-county-25rsc-001-power-station"
+    },
+    {
+      "plant_name": "TVA Central Region Gas power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Tennessee",
+        "Local area (taluk, county)": "Trousdale",
+        "City": "Hartsville",
+        "Other Name(s)": "New Central Region Gas Plant; TVA queue requests 620 and 622",
+        "Latitude": "36.39088",
+        "Longitude": "-86.16721",
+        "Location accuracy": "approximate"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps/search/?api=1&query=36.39088,-86.16721"
+        ],
+        "links": [
+          "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "https://web.archive.org/web/20240617030212/https://www.oasis.oati.com/woa/docs/TVA/TVAdocs/OASIS_CurrentQueue.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Berkeley Lab Queued Up workbook. Tab 03, TVA requests 620 and 622, both queued 2024-06-12, Trousdale County, gas. Request 620 is 1,600 MW, active, point of interconnection New Central Region Gas Plant, forecast in service 2031-06-01. Request 622 is 800 MW, active, point of interconnection New Swqitchyard near Hartsville Switchyard, forecast in service 2031-06-01."
+        },
+        {
+          "url": "https://web.archive.org/web/20240617030212/https://www.oasis.oati.com/woa/docs/TVA/TVAdocs/OASIS_CurrentQueue.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "TVA's own Current Generator Interconnection Queue dated May 20, 2024, saved by the Wayback Machine on June 17, 2024. It lists the earlier requests 564 and 565, both gas in Trousdale County at the Hartsville, TN 161-kV Station, queued 2023-06-16, in system impact study."
+        },
+        {
+          "url": "https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/about-tva/board-of-directors/august-20--2026/august-2026-board-presentation.pdf?sfvrsn=cdf75537_1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "TVA board presentation of August 20, 2026. The capital table lists a New Gas Facility 2032 at $3,517.5 million project total, and a footnote says its approval closes out the earlier Middle Tennessee Energy Solution, the Cheatham County Energy Solution. The slide gives no site."
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=36.39088,-86.16721",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google Maps pin at 36.39088, -86.16721 in Hartsville, Trousdale County. The queue names the county and the Hartsville switchyard only."
+        }
+      ],
+      "tier": "low",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2024",
+          "period": "June",
+          "sources": [
+            "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+          ]
+        }
+      ],
+      "not_found": {
+        "Owner(s)": "Searched the Berkeley Lab queue rows, TVA's queue of May 2024 and the TVA board slides of August 2026; no document names the applicant. The plant name and the TVA board slide point to TVA, but no source says it.",
+        "Turbine/Engine Technology": "Searched the queue rows, the August 2026 board slides and Tennessee news; none says combined cycle or simple cycle for this plant."
+      },
+      "researcher_notes": "The Berkeley Lab file lists two active gas requests in Trousdale County filed on June 12, 2024. Request 620 is 1,600 MW with the interconnection point named New Central Region Gas Plant. Request 622 is 800 MW at a new switchyard near the Hartsville switchyard. Both show a target date of June 1, 2031. Earlier requests 564 and 565 at the Hartsville 161 kV station were in TVA's own queue in May 2024 and are now withdrawn, as are 619, 621, 623 and 626, which look like alternate sizes of the same plant. TVA's August 20, 2026 board slides approve a New Gas Facility 2032 at about $3.5 billion with no site, and say it replaces the Cheatham County plant. That may be this project, but no document says so. GEM also holds four placeholder stations for TVA's 2026 resource plan, which may be the same capacity, and the question on TVA 2026 IRP power station 1 asks the reviewer to compare them. A web search on December 10, 2026 for a TVA gas plant in Trousdale County or Hartsville found no document naming a site for the 2032 facility. Owner is left blank because no source names one.",
+      "action": "Create the plant TVA Central Region Gas power station with the two unit rows below, unless the reviewer resolves one of the TVA 2026 IRP placeholders to it.",
+      "units": [
+        {
+          "unit_name": "TC25-021",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Capacity (MW)": "1600.0",
+            "Start year": "2031",
+            "Turbine/Engine Technology": "unknown"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+            ],
+            "Status Data Source": [
+              "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Berkeley Lab Queued Up workbook. Tab 03, TVA requests 620 and 622, both queued 2024-06-12, Trousdale County, gas. Request 620 is 1,600 MW, active, point of interconnection New Central Region Gas Plant, forecast in service 2031-06-01. Request 622 is 800 MW, active, point of interconnection New Swqitchyard near Hartsville Switchyard, forecast in service 2031-06-01."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2024",
+              "period": "June",
+              "sources": [
+                "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Request 620 on tab 03 of the Berkeley Lab workbook gives Gas, 1,600 MW, queue date 2024-06-12, forecast in service 2031-06-01 and the interconnection point New Central Region Gas Plant. The unit name is its study number."
+        },
+        {
+          "unit_name": "TC25-023",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Capacity (MW)": "800.0",
+            "Start year": "2031",
+            "Turbine/Engine Technology": "unknown"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+            ],
+            "Status Data Source": [
+              "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Berkeley Lab Queued Up workbook. Tab 03, TVA requests 620 and 622, both queued 2024-06-12, Trousdale County, gas. Request 620 is 1,600 MW, active, point of interconnection New Central Region Gas Plant, forecast in service 2031-06-01. Request 622 is 800 MW, active, point of interconnection New Swqitchyard near Hartsville Switchyard, forecast in service 2031-06-01."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2024",
+              "period": "June",
+              "sources": [
+                "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Request 622 on tab 03 of the Berkeley Lab workbook gives Gas, 800 MW, queue date 2024-06-12, forecast in service 2031-06-01 and a new switchyard near the Hartsville switchyard. It may be a second block or an alternate size of request 620."
+        }
+      ],
+      "record_id": "us-tn:new:tva-central-region-gas-power-station"
+    }
+  ]
+}

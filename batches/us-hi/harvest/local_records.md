@@ -1,0 +1,203 @@
+# Hawaii local records, 2026-12-10
+
+Records filed since 2024-01-01. Every file address below is citable as it stands. A record is a lead: open it and cite it there.
+
+## Bodies read
+
+- Maui County Council, Planning Commission and boards (Maalaea power station, Maui firm renewable sites, Maui data center leads): 747 file links listed since 2024-01-01, 24 files read
+- Hawaii County Council and planning (Keahole and Hamakua plants, Hawaii Island firm and renewable sites): 1608 file links listed since 2024-01-01, 30 files read
+- Kauai County Planning Commission and Council (Port Allen site, KIUC projects): 743 file links listed since 2024-01-01, 30 files read
+- Honolulu City Council, clerk and Department of Planning and Permitting (Kahe, Waiau, Campbell Industrial Park, Kalaeloa, JERA): 213 file links listed since 2024-01-01, 30 files read
+- State Land Use Commission meetings (district boundary and special use permit dockets): 913 file links listed since 2024-01-01, 30 files read
+- KIUC board of directors agendas and minutes (Port Allen, firm generation and renewable contracts): 342 file links listed since 2024-01-01, 30 files read
+
+## Records that name a GEM plant
+
+### Port Allen (HI) power station (L100001047665)
+
+- KIUC board of directors agendas and minutes (Port Allen, firm generation and renewable contracts), 2026-09-20, minutes: Minutes, https://kiuc.coop/sites/default/files/2026-09/2026-08-27-reg-bod-mtg-min-approved.pdf
+  - Leads named: Port Allen
+  - "The upgrade is essential for the control August 27, 2026, Board of Directors Meeting Minutes Page 3 APPROVED on 09/24/2026 (ta) system that manages nearly all generation at Port Allen and also covers two solar farms."
+  - "Description of Request (attach documentation if needed) Port Allen unit D9 catastrophically failed on 4/18/26."
+
+## Records that name a lead
+
+- Maui County Council, Planning Commission and boards (Maalaea power station, Maui firm renewable sites, Maui data center leads), 2026-12-16, agenda: Lanai Planning Commission recorded meeting and related documents for December 16, 2026., https://www.mauicounty.gov/AgendaCenter/ViewFile/Agenda/_12162026-994
+  - Leads named: kahe
+  - "E kahea ʻia ka poʻe haʻi manaʻo e Ka Luna Hoʻomalu e haʻi manaʻo."
+- Maui County Council, Planning Commission and boards (Maalaea power station, Maui firm renewable sites, Maui data center leads), 2026-12-15, agenda: CSW Monthly Meeting - December 15, 2026, https://www.mauicounty.gov/AgendaCenter/ViewFile/Agenda/_12152026-997
+  - Leads named: kahe
+  - "Noi ‘ia ka poe nana e ho‘oma iho i ka ‘auki6 me ka wiki6 i na manawa a pau, koe aku ke kahea ‘ia ‘oe e ka Luna Ho‘omalu a i ‘ole ke Kakau ‘Olelo 0 ke Komike no ka ha‘i mana’o ‘ana."
+  - "E kahea ‘ia ka po’e ha‘i mana‘o kelepona e ka Luna Ho‘omalu ma hope mai 0 ka poe 7797 mana’‘o wikio."
+- Maui County Council, Planning Commission and boards (Maalaea power station, Maui firm renewable sites, Maui data center leads), 2026-12-11, agenda: Salary Commission meeting and related materials December 11, 2026, https://www.mauicounty.gov/AgendaCenter/ViewFile/Agenda/_12112026-991
+  - Leads named: kahe
+  - "E kahea 'ia paha kekahi kau kapu i mea e kuka ai ke Komikina Uku Hana me kona po'e Joio e pili ana i na nTnau a me na mea e pili pa ana i ka mana, ke kuleana, a me ke kumu 'ai'e e like me ka Pauka 92-5(a)(2), 92-5(4), a i 'ole 92-5(a)(B), ke Klmawai 'Aha '()lefo Hawai'i, e pili ana i kekahi 'ikamu m"
+- Maui County Council, Planning Commission and boards (Maalaea power station, Maui firm renewable sites, Maui data center leads), 2026-12-10, agenda: Commission on Persons with Disabilities - December 10, 2026, https://www.mauicounty.gov/AgendaCenter/ViewFile/Agenda/_12102026-992
+  - Leads named: kahe
+  - "E kahea 'ia paha kekahi Kau may be called in order for the Commission to Kapu i mea e kDka ai ke Komikina me kona consult with its attorney on questions and issues loio e pili ana i na nTnau a me na mea e pili po pertaining to the Commission's powers, duties, ana i ka mana, ke ku/eana, a me ke kumu "
+- Maui County Council, Planning Commission and boards (Maalaea power station, Maui firm renewable sites, Maui data center leads), 2026-12-08, agenda: Council on Aging - December 8, 2026, https://www.mauicounty.gov/AgendaCenter/ViewFile/Agenda/_12082026-987
+  - Leads named: kahe
+  - "E ho'olohe 'ia ka 'olelo ho'ike lehulehu i ka wa i kahea 'ia ai na 'ikamu papa kumumana'o. 3."
+  - "E kahea 'ia paha kekahi Kau may be called in order for the Council to consult Kapu i mea e kOka ai ka 'Aha me kona loio e with its attorney on questions and issues pili ana i na nTnau a me na mea e pili po ana i pertainina to the Council's powers, duties, ka mana, ke kuleana, a me ke kumu 'ai'e o ka"
+- Maui County Council, Planning Commission and boards (Maalaea power station, Maui firm renewable sites, Maui data center leads), 2026-12-08, agenda: Agenda, https://www.mauicounty.gov/AgendaCenter/ViewFile/Agenda/_12082026-984
+  - Leads named: Aloha Petroleum, Hamakua, Kahe
+  - "Kahealani Silva Kahului, Maui, Hawaii 96732 Michael R."
+  - "NO. 14, Wailua Nui Kalo Farm dba Hamakualoa Snack Shack, the proposed premises is located at 815 Haiku Road, Haiku, Maui, Hawaii, and is applying for a Retail General, liquor license."
+  - "NO. 06, Aloha Petroleum, Ltd. dba Ka'ahumanu Shell, the proposed premises is located at 137 West Kaahumanu Avenue, Kahului, Maui, Hawaii, and is applying fora Retail General, liquor license. ii."
+- Kauai County Planning Commission and Council (Port Allen site, KIUC projects), 2026-12-08, agenda: December 8, 2026 Planning Commission Agenda - Public Testimony Received by the Planning Department as of 12-7-2026, 9:00, https://www.kauai.gov/files/assets/public/v/1/boards-and-commissions/planning-commission/planning-commission-meeting-agendas/public-testimony_2026-12-08.pdf
+  - Leads named: lng
+  - "HWHCA Testimony to Plng Cmsn re Hanalei lnitiative Project- 120426.pd1 From: carl.impa rato@)iuno.com <ca rl.imp a rato (a iu no.co m> Sent:"
+  - "S]flII@ KvJ X d9Uxa eykdlA&wufOtq SY Gn 6436-ef H j q E r J P D H s U cY n h I JYkgM,&typo=1 1 Doc.5, 2026 Kaua'l County Ptannlng Contnrlgslon Aloha e Esteemed Commlsslonerc, My name is Gary f ."
+- Kauai County Planning Commission and Council (Port Allen site, KIUC projects), 2026-12-08, packet: December 8, 2026 Planning Commission Agenda Packet (PDF, 362MB), https://www.kauai.gov/files/assets/public/v/1/boards-and-commissions/planning-commission/planning-commission-meeting-agendas/2026-12-08_pc-agenda-packet.pdf
+  - Leads named: Battery energy storage, Kapolei, Port Allen, kahe, lng
+  - "I have the biggest funded project in the history of the state, in Kapolei and we’re going to close this month, over 300 units."
+  - "I live in the neighborhood, I live on the school campus, and I love and appreciate our neighbors and our colleagues at Kaua`i High School, even though they’re giving us hard time at volleyball right now, and of course our colleagues over at Chiefess Kamakahelei, and Kawaikini."
+  - "The proposal amends Zoning Map ZM-H- 200 Special planning Area “N,” also known as the "'Ele'ele Port Allen Walkable Mixed Use District" involving a portion of a parcel further identified as Tax Map Key:"
+  - "CONCLUSIONS OF LAW Based on the foregoing Findlngs of Fact, the Commission hereby enters the following Conclusions of Law: 54, To the extent that any conclusion of law is more properly characterized as a finding of fact, the Commission adopts it as such. 55."
+  - "S99 Monday through Friday I 9:30am The chocolate tour and tastlng ls a three-hour gulded educatlonal adventure -iI rE t "i whcrc you l€am atl about the cacao tr.€ and scc how chocotetr ls made from the I cacao frult {cacao pods)."
+- Kauai County Planning Commission and Council (Port Allen site, KIUC projects), 2026-12-08, packet: December 8, 2026 Subdivision Committee Agenda Packet (PDF, 47MB), https://www.kauai.gov/files/assets/public/v/1/boards-and-commissions/planning-commission/pc-subdivision-committee-meeting-agendas/2026-12-08_subdivision-committee_agenda-packet_reduced.pdf
+  - Leads named: kahe, lng
+  - "It is mentioned in the legend of Kapakohano. 'Olelo 'o Kanaenae, he Lepo waiwai 'ole, ua ihola ka ua Maka 'upili o uka o Pe 'ape 'a, kahe maila ka ka 'omaka wai, ku maila ka 'ehu o ka lepo, 'a 'ohe kaua, moeia."
+  - "Tn a nineteenth century oral history project, Kanakahelela identified two "fishing grounds" in Makaweli."
+  - "At one time the people had gathered to make a kahe or fishtrap in the Makaweli River to catch the fish which the freshet would carry down."
+  - "An order was issued that no one was to touch the kahe until the kahuna had removed the kapu."
+  - "An interview with Kanakahelela by a Lahainaluna student was conducted in Waimea, Kaua' i on 22 August 1886."
+- Kauai County Planning Commission and Council (Port Allen site, KIUC projects), 2026-11-25, agenda: 11-25-2026 Council Meeting (PDF, 243KB), https://www.kauai.gov/files/assets/public/v/3/county-council/documents/council-meetings/2026-11-25-council-meeting-agenda-with-links-ss.pdf
+  - Leads named: kahe
+  - "Wilcox Elementary School, Kaua‘i High School, Chiefess Kamakahelei Middle School, King Kaumuali‘i Elementary School, Waimea High School, Kapa‘a Elementary School, and Kapa‘a High School, for recruitment testing/examination purposes in calendar years 2027 and 2028. 4."
+- Kauai County Planning Commission and Council (Port Allen site, KIUC projects), 2026-11-25, record: 11-27-2026 Council Meeting Recap (PDF, 416KB), https://www.kauai.gov/files/assets/public/v/1/county-council/documents/council-meetings/2026-11-25-council-meeting-recap.pdf
+  - Leads named: kahe
+  - "Wilcox Elementary School, Kaua'i High School, Chiefess Kamakahelei Middle School, King Kaumuali'i Elementary School, Waimea High School, Kapa'a Elementary School, and Kapa'a High School, for recruitment testing/examination purposes in calendar years 2027 and 2028."
+- Honolulu City Council, clerk and Department of Planning and Permitting (Kahe, Waiau, Campbell Industrial Park, Kalaeloa, JERA), date not shown, record: 2026 Council Calendar (PDF), https://www4.honolulu.gov/docushare/dsweb/Get/Document-354126/2026%20calendar.pdf
+  - Leads named: Kalaeloa
+  - "Makakilo, Kalaeloa, Honokai Hale, Ko ‘Olina, Phone:"
+- Honolulu City Council, clerk and Department of Planning and Permitting (Kahe, Waiau, Campbell Industrial Park, Kalaeloa, JERA), 2026-11-12, record: IV – 2026.11.12_Draft Ordy Pond NRHP-Form, https://www4.honolulu.gov/docushare/dsweb/Get/Document-362218/IV%20-%202026.11.12_Draft%20Ordy%20Pond%20NRHP-Form.pdf
+  - Leads named: Kalaeloa, Kapolei, kapolei
+  - "(2025), an important oral tradition relates to a large kāluawai (sinkhole that provided access to subterranean water) in the southwest corner of Honouliuli ahupua‘a, which includes the area of Kalaeloa where Ordy Pond is located."
+  - "McElroy 2025 Ka Pa‘akai Analysis fo the Kalaeloa Master Plan and Rules, Honouli Ahupua‘a, ‘Ewa District, Island of O‘ahu, TMK (1) 9-1-013 (var. parcels); 9-1-031:028, 047; 9-1-193:002, 009-012."
+  - "Such an association could give rise to additional reasons for Ordy Pond to be considered a site of national historic significance relative to its connections to these Hawaiian deities and to the epic journey of Hiʻiakaikapoliopele (The Epic Tale of Hiʻiakaikapoliopele, Hoʻoulumāhiehie and Nogelmeier"
+  - "Figure 1 below, (taken from the Kalaeloa Master Plan Draft [Hawaii Community Development Authority, 2025, p. 30]), provides an initial orientation of the pond relative to the landscape."
+  - "Figure 2 below (HCDA 2025, Figure 1-1) offers a wider view, placing Ordy Pond within the larger context of Kalaeloa."
+- Honolulu City Council, clerk and Department of Planning and Permitting (Kahe, Waiau, Campbell Industrial Park, Kalaeloa, JERA), date not shown, agenda: Meeting Materials, https://hnldoc.ehawaii.gov/hnldoc/agenda/761
+  - Leads named: Kalaeloa, Kapolei
+  - "Urging the Hawaiian Electric Company, Inc., in coordination with the Hawaiʻi Public Utilities Commission and the Department of Emergency Management, to develop a program to distribute portable generators and portable battery power stations to eligible residents before a storm when prolonged power ou"
+  - "Urging the City Administration to expedite the completion of the Kalaeloa interim racetrack."
+  - "M-0521(26) Consolidated Testimony Submission for Dec 2, 2026 @ 10:00 AM COUNCIL Meeting. 111826 Committee on Zoning & Planning Meeting Written Summary for Video Record Amending Resolution 16-11, CD1, as amended by Resolution 17-320, as further amended by Resolution 24-273, CD1, to extend the deadlin"
+- Honolulu City Council, clerk and Department of Planning and Permitting (Kahe, Waiau, Campbell Industrial Park, Kalaeloa, JERA), date not shown, agenda: Meeting Materials, https://hnldoc.ehawaii.gov/hnldoc/agenda/759
+  - Leads named: KAPOLEI, Kapolei
+  - "RESOLUTION 26-2 73 – EXTENDING DEADLINE TO COMMENCE CONSTRUCTION OF HALE MOENA AFFORDABLE RENTAL HOUSING PROJECT IN KAPOLEI."
+  - "Amending Resolution 16-11, CD1, as amended by Resolution 17-320, as further amended by Resolution 24-273, CD1, to extend the deadline to commence construction of the Hale Moena Affordable Rental Housing Project, to be developed on approximately 3.036 acres of land, zoned B‑2 Community Business Distr"
+- Honolulu City Council, clerk and Department of Planning and Permitting (Kahe, Waiau, Campbell Industrial Park, Kalaeloa, JERA), date not shown, minutes: Minutes, https://hnldoc.ehawaii.gov/hnldoc/document-download?id=29797
+  - Leads named: KAPOLEI
+  - "RESOLUTION 26-273 – COMMITTEE REPORT 334(26) EXTENDING DEADLINE TO COMMENCE CONSTRUCTION OF HALE MOENA AFFORDABLE RENTAL HOUSING PROJECT IN KAPOLEI."
+- Honolulu City Council, clerk and Department of Planning and Permitting (Kahe, Waiau, Campbell Industrial Park, Kalaeloa, JERA), date not shown, agenda: Meeting Materials, https://hnldoc.ehawaii.gov/hnldoc/agenda/757
+  - Leads named: KALAELOA, Kalaeloa
+  - "RESOLUTION 26-261 –PORTABLE GENERATORS AND BATTERY POWER STATIONS."
+  - "Urging the Hawaiian Electric Company, Inc., in coordination with the Hawaiʻi Public Utilities Commission and the Department of Emergency Management, to develop a program to distribute portable generators and portable battery power stations to eligible residents before a storm when prolonged power ou"
+  - "RESOLUTION 26-265 –KALAELOA INTERIM RACETRACK."
+  - "Urging the City Administration to expedite the completion of the Kalaeloa interim racetrack."
+- Honolulu City Council, clerk and Department of Planning and Permitting (Kahe, Waiau, Campbell Industrial Park, Kalaeloa, JERA), date not shown, agenda: Meeting Materials, https://hnldoc.ehawaii.gov/hnldoc/agenda/751
+  - Leads named: Kalaeloa, Kapolei
+  - "Kalaeloa Boulevard, Tax Map Key (1) 9-1-031-Road;"
+  - "Kapolei Parkway, Tax Map Key (1) 9-1-016-Road;"
+  - "Kalaeloa Boulevard, TMK 9-1-031-Road;"
+  - "Kapolei Parkway, TMK 9-1-016-Road;"
+  - "M-0459(26) Consolidated Testimony Submission for Nov 05, 2026 @ 10:00 AM COUNCIL Meeting. 102226 Committee on Zoning & Planning Meeting Written Summary for Video Record FOR ADOPTION, AS AMENDED CR-298(26) Resolution 26-230, CD1 Authorizing exemptions from certain requirements relating to the Kapolei"
+- State Land Use Commission meetings (district boundary and special use permit dockets), 2026-09-23, minutes: Minutes, https://files.hawaii.gov/luc/meetings/minutes/2026/2026-09-23.pdf
+  - Leads named: Kahe
+  - "Brian Lee Daniel Orodenker, Executive Officer Bruce Uʻu Scott Derrickson, Chief Planner Jason Bradshaw Martina Segura, Planner Kuike Kamakea-ʻŌhelo Ariana Kwan, Chief Clerk Mel Kahele Miranda Steed, Esq."
+- State Land Use Commission meetings (district boundary and special use permit dockets), 2026-09-23, record: Transcript, https://files.hawaii.gov/luc/meetings/transcripts/2026/2026-09-23.pdf
+  - Leads named: KAHE, Kahe
+  - "ORODENKER:· Commissioner Kahele? 10· · · · · · COMMISSIONER KAHELE:· Aye. 11· · · · · · MR."
+- State Land Use Commission meetings (district boundary and special use permit dockets), 2026-08-19, agenda: Agenda, https://files.hawaii.gov/luc/meetings/agendas/2026/2026-08-19.pdf
+  - Leads named: battery energy storage
+  - "Decision Making on SP26-417 Kūihelani Solar Phase 2, LLC Application for Special Use Permit (Maui) To consider Petitioners application for a Special Permit (“SP”) to construct and operate the Kūihelani Solar Phase 2 Project, an approximately 40-megawatt (“MW”) ground-mounted solar photovoltaic syste"
+- State Land Use Commission meetings (district boundary and special use permit dockets), 2026-08-19, minutes: Minutes, https://files.hawaii.gov/luc/meetings/minutes/2026/2026-08-19.pdf
+  - Leads named: Kahe, battery energy storage
+  - "Naegeli Deposition and Trial Mel Kahele (Via Zoom Recording) 1."
+  - "Decision Making on SP26-417 Kūihelani Solar Phase 2, LLC Application for Special Use Permit (Maui) (YouTube:00:03:25 – 01:55:00) To consider Petitioners application for a Special Permit (“SP”) to construct and operate the Kūihelani Solar Phase 2 Project, an approximately 40-megawatt (“MW”) ground-mo"
+  - "Commissioner Lee stated that page 3 of the petitioners redlined minutes misspelled Commissioner Kahele’s name."
+  - "Commissioner Bradshaw moved to adopt the redline minutes with amendment to correcting the misspelling of Kahele, and Commissioner Uʻu seconded the motion."
+- State Land Use Commission meetings (district boundary and special use permit dockets), 2026-08-19, record: Transcript, https://files.hawaii.gov/luc/meetings/transcripts/2026/2026-08-19.pdf
+  - Leads named: Kahe
+  - "YVer1f MEETING FINAL August 19, 2026 97 101129 ·1· · · · · · CHAIR LEE:· Okay.· Thank you.· I do want ·2· to note that on page 3 of the redline, there's a ·3· misspelling of Commissioner Kahele's name twice. ·4· One in the last redline section and one under three, ·5· approval minutes, it's spelled "
+- State Land Use Commission meetings (district boundary and special use permit dockets), 2026-08-05, minutes: Minutes, https://files.hawaii.gov/luc/meetings/minutes/2026/2026-08-05.pdf
+  - Leads named: Kahe
+  - "Deputy Attorney General (Zoom) Mel Kahele COURT REPORTER:"
+- State Land Use Commission meetings (district boundary and special use permit dockets), 2026-08-05, record: Transcript, https://files.hawaii.gov/luc/meetings/transcripts/2026/2026-08-05.pdf
+  - Leads named: KAHE
+  - "Loprinzi? ·3· · · · · · COMMISSIONER KAHELE:· I got a question. ·4· · · · · · CHAIR LEE:· Go ahead. ·5· · · · · · COMMISSIONER KAHELE:· We understand your ·6· concerns, Ms."
+- State Land Use Commission meetings (district boundary and special use permit dockets), 2026-07-29, minutes: Minutes, https://files.hawaii.gov/luc/meetings/minutes/2026/2026-07-29.pdf
+  - Leads named: Kahe
+  - "Brian Lee Daniel Orodenker, Executive Officer Bruce Uʻu Scott Derrickson, Chief Planner Jason Bradshaw Martina Segura, Planner Kuike Kamakea-ʻŌhelo Ariana Kwan, Chief Clerk Mel Kahele Miranda Steed, Esq."
+- State Land Use Commission meetings (district boundary and special use permit dockets), 2026-07-29, record: Transcript, https://files.hawaii.gov/luc/meetings/transcripts/2026/2026-07-29.pdf
+  - Leads named: KAHE, Kahe
+  - "Makuakani -- I ·3· mean, I'm sorry -- Makuanani. ·4· · · · · · Commissioners, do you have any questions ·5· for the testifier? ·6· · · · · · COMMISSIONER KAHELE:· I've got a question. ·7· · · · · · CHAIR LEE:· Commissioner Kahele. ·8· · · · · · COMMISSIONER KAHELE:· Am I still -- okay. ·9· · · · · ·"
+  - "KWAN:· We're still on here.· You can 10· keep talking. 11· · · · · · COMMISSIONER KAHELE:· Who am I talking to? 12· Is she on? 13· · · · · · MR."
+  - "MATSUMOTO:· We're actually giving 10· Peter plenty more than -- 11· · · · · · COMMISSIONER KAHELE:· Than what Paul had. 12· · · · · · MR."
+  - "MATSUMOTO:· So, for the -- for the ·2· expansion of the hotel, and any additional homes ·3· that are actually being planned, the wastewater ·4· treatment facility is adequate.· And I believe the ·5· county also has plans to make some improvements ·6· that'll help the capacity of that existing ·7· wa"
+  - "KATO:· No questions.· Thank you. ·3· · · · · · CHAIR LEE:· Thank you. ·4· · · · · · Commissioners, any questions for Dr. ·5· Watson? ·6· · · · · · COMMISSIONER KAHELE:· I got one question, ·7· Chair. ·8· · · · · · So you are a professional at this, right? ·9· · · · · · DR."
+- State Land Use Commission meetings (district boundary and special use permit dockets), 2026-07-15, minutes: Minutes, https://files.hawaii.gov/luc/meetings/minutes/2026/2026-07-15.pdf
+  - Leads named: Kahe
+  - "Mel Kahele Appearances PETITIONER STATE OFFICE OF PLANNING AND Lāna‘i Resorts dba Pūlama Lāna‘i SUSTAINABLE DEVELOPMENT Calvert Chipchase, Esq."
+  - "CONTINUANCE OF MEETING TO JULY 29, 2026 HRS § 92-7(d) (YouTube:03:40 - 07:15) Chair Lee noted that Commissioner Kahele was unable to attend the meeting and, pursuant to HRS § 92-7(d), proposed continuing the meeting to July 29, 2026, to allow for his participation in the matters on the agenda."
+- State Land Use Commission meetings (district boundary and special use permit dockets), 2026-07-15, record: Transcript, https://files.hawaii.gov/luc/meetings/transcripts/2026/2026-07-15.pdf
+  - Leads named: Kahe
+  - "ORONDENKER:· Commissioner Kahele is ·8· absent.· Commissioner Hayashida is recused. ·9· · · · · · Commissioner Bradshaw? 10· · · · · · COMMISSIONER BRADSHAW:· Aye. 11· · · · · · MR."
+- State Land Use Commission meetings (district boundary and special use permit dockets), 2026-07-10, minutes: Objection to Minutes, https://files.hawaii.gov/luc/dockets/dr21-73/2026-remand/2026-07-10-PET-Objections-Minutes.pdf
+  - Leads named: Kahe
+  - "Commissioners Kamakea-ʻŌhelo, Yamane, and Kahele expressed concerns that the official record did not sufficiently establish a mapping error, that changing the boundary could create an undesirable precedent, and that a district boundary amendment appeared to be the more appropriate process."
+  - "Commissioners Kamakea-ʻŌhelo, Yamane, and Kahele did not state that “the official record did not sufficiently establish a mapping error.” According to the YouTube video, Commissioner Yamane stated, “What I’m hearing is a line that I didn’t think was a mistake."
+- State Land Use Commission meetings (district boundary and special use permit dockets), 2026-06-24, minutes: Minutes, https://files.hawaii.gov/luc/meetings/minutes/2026/2026-06-24.pdf
+  - Leads named: Kahe
+  - "Brian Lee Daniel Orodenker, Executive Officer Bruce Uʻu Scott Derrickson, AICP Chief Planner Ken Hayashida Martina Segura, Staff Planner Kuike Kamakea-ʻŌhelo Ariana Kwan, Chief Clerk Mel Kahele Miranda Steed, Esq."
+  - "Commissioners Kamakea-ʻŌhelo, Yamane, and Kahele expressed concerns that the official record did not sufficiently establish a mapping error, that changing the boundary could create an undesirable precedent, and that a district boundary amendment appeared to be the more appropriate process."
+  - "Commissioner Kamakea-ʻŌhelo then moved to deny the petition, and the motion was seconded by Commissioner Kahele."
+  - "Commissioner Yamane nominated commissioner Kamakea-ʻŌhelo for Chair and seconded by Commissioner Kahele."
+  - "Second Vice Chair Commissioner Lee nominated Commissioner Kahele for Second Vice-Chair."
+- State Land Use Commission meetings (district boundary and special use permit dockets), 2026-06-24, record: Transcript, https://files.hawaii.gov/luc/meetings/transcripts/2026/2026-06-24.pdf
+  - Leads named: KAHE, Kahe
+  - "MEETING MEETING FINAL June 24, 2026 2 98989 ·1· · · · · · · · · · · PARTICIPANTS ·2· JUNE 24, 2026 ·3 ·4· LUC COMMISSIONERS ·5· Brian Lee ·6· Bruce U'u ·7· Ken Hayashida ·8· Ku'ike Kamakea-'Ohelo ·9· Mel Kahele 10· Michael Yamane 11· Myles Miyasato 12 13· LUC STAFF 14· Daniel Orodenker, Executive Of"
+  - "Chipchase, you -- you argue a great ·3· case. ·4· · · · · · COMMISSIONER KAHELE:· Excellent. ·5· · · · · · COMMISSIONER KAMAKEA-'OHELO:· Excellent. ·6· So, you know, I really want to commend you folks. ·7· Again, seven years is, for some folks, a lifetime. ·8· So, hopefully, we can find some resolut"
+  - "Chair. 22· · · · · · CHAIR LEE:· Thank you.· Any other 23· thoughts? 24· · · · · · COMMISSIONER KAHELE:· Chair, I just want 25· to make a statement."
+  - "YVer1f MEETING MEETING FINAL June 24, 2026 122 98989 ·1· · · · · · COMMISSIONER KAMAKEA-'OHELO:· Aye. ·2· · · · · · DANIEL ORODENKER:· Commissioner Kahele? ·3· · · · · · COMMISSIONER KAHELE:· Aye. ·4· · · · · · DANIEL ORODENKER:· Commissioner Hayashida? ·5· · · · · · COMMISSIONER HAYASHIDA:· Aye. ·6"
+  - "Chair. ·9· The motion passes unanimously. 10· · · · · · CHAIR LEE:· Okay.· And then for Second 11· Vice Chair, I make a motion for Commissioner Mel 12· Kahele. 13· · · · · · COMMISSIONER U'U:· I second. 14· · · · · · COMMISSIONER KAHELE:· I accept. 15· · · · · · CHAIR LEE:· Okay.· It's been moved an"
+- State Land Use Commission meetings (district boundary and special use permit dockets), 2026-06-24, minutes: Redline Minutes, https://files.hawaii.gov/luc/meetings/minutes/2026/2026-06-24-Redline.pdf
+  - Leads named: Kahe
+  - "Brian Lee Daniel Orodenker, Executive Officer Bruce Uʻu Scott Derrickson, AICP Chief Planner Ken Hayashida Martina Segura, Staff Planner Kuike Kamakea-ʻŌhelo Ariana Kwan, Chief Clerk Mel Kahele Miranda Steed, Esq."
+  - "Commissioners Kamakea-ʻŌhelo, Yamane, and Kahele expressed a concerns that the official record did not sufficiently establish a mapping error, that changing the boundary could create an undesirable precedent."
+  - "Commissioner Kamakea-ʻŌhelo then moved to deny the petition, and the motion was seconded by Commissioner Kahele."
+  - "Commissioner Yamane nominated commissioner Kamakea-ʻŌhelo for Chair and seconded by Commissioner Kahele."
+  - "Second Vice Chair Commissioner Lee nominated Commissioner Kahele for Second Vice-Chair."
+- State Land Use Commission meetings (district boundary and special use permit dockets), 2026-06-24, minutes: AMENDED June 24 Minutes Approved on August 19, 2026, https://files.hawaii.gov/luc/meetings/minutes/2026/2026-06-24-Amended.pdf
+  - Leads named: Kahe
+  - "Brian Lee Daniel Orodenker, Executive Officer Bruce Uʻu Scott Derrickson, AICP Chief Planner Ken Hayashida Martina Segura, Staff Planner Kuike Kamakea-ʻŌhelo Ariana Kwan, Chief Clerk Mel Kahele Miranda Steed, Esq."
+  - "Commissioner Kahele expressed a concern that a district boundary amendment appeared to be the more appropriate process."
+  - "Commissioner Kamakea-ʻŌhelo then moved to deny the petition, and the motion was seconded by Commissioner Kahele."
+  - "Commissioner Yamane nominated commissioner Kamakea-ʻŌhelo for Chair and seconded by Commissioner Kahele."
+  - "Second Vice Chair Commissioner Lee nominated Commissioner Kahele for Second Vice-Chair."
+- State Land Use Commission meetings (district boundary and special use permit dockets), 2026-05-14, minutes: Minutes, https://files.hawaii.gov/luc/meetings/minutes/2026/2026-05-14.pdf
+  - Leads named: Kahe
+  - "Brian Lee Daniel Orodenker, Executive Officer Bruce Uʻu Scott Derrickson, AICP Chief Planner Ken Hayashida Martina Segura, Staff Planner Mel Kahele Ariana Kwan, Chief Clerk Michael Yamane John Dubiel, Esq."
+- KIUC board of directors agendas and minutes (Port Allen, firm generation and renewable contracts), 2026-06-20, minutes: Minutes, https://kiuc.coop/sites/default/files/2026-06/2026-04-23-reg-bod-mtg-min-approved-signed1_0.pdf
+  - Leads named: data center
+  - "Sales and Revenue: o Megawatt-hour sales were slightly below last year (less than 1% decrease overall)."
+  - "Matheson also spoke about data center growth and what it means for rural areas and the electric cooperatives that serve them."
+- KIUC board of directors agendas and minutes (Port Allen, firm generation and renewable contracts), 2026-06-20, minutes: Minutes, https://kiuc.coop/sites/default/files/2026-06/2026-05-28-reg-bod-mtg-min-approved.pdf
+  - Leads named: data center
+  - "A brief recap of the attached presentation provided below: • Revenues and Sales: o Revenues for April were $17.4 million. o Year-to-date megawatt hour sales are 0.4% lower than last year and 1.2% below budget, but April itself saw a slight improvement over previous months. o Revenues are up 0.8% ove"
+  - "He highlighted that May 28, 2026, Board of Directors Meeting Minutes Page 2 APPROVED v1 on 06/25/2026 (ta) some mainland co-ops are facing challenges meeting demand due to increased loads from data centers and weather impacts. • Rural Electrification Act:"
+
+## Other power or data center mentions
+
+- KIUC board of directors agendas and minutes (Port Allen, firm generation and renewable contracts), 2026-11-20, minutes: Minutes, https://kiuc.coop/sites/default/files/2026-11/2026-10-29-reg-bod-mtg-min-approved1.pdf
+  - "Sales volume and customer rates Through August, megawatt-hour sales were essentially flat YOY, up 0.1%; through September, they shifted to a 1% year-to-date decline."
+  - "The update referenced a significant loan associated with a power plant being built in Georgia."
+
+## Not read by a script
+
+- Hawaii County Council and planning (Keahole and Hamakua plants, Hawaii Island firm and renewable sites): index page https://www.hawaiicounty.gov/our-county/council-records not read (status 403)
+- Honolulu City Council bills, resolutions and committee reports (hnldoc.ehawaii.gov search): the home page loads but the document search is a form that posts to a session page; not scripted in Stage A. A person searches it for Kahe, Waiau, Kalaeloa, Kapolei, JERA, data center and generator
+- Honolulu Planning Commission and Department of Planning and Permitting hearing agendas: honolulu.gov/dpp loads but its agenda archive link was not found in the time allowed; the sweep searches the Planning Commission by name for the leads in Kapolei and Kalaeloa
+- Hawaii County Planning Commission, Maui Planning Commission and Kauai Planning Commission packets: the pages load through the ladder but the commission packets are behind per-meeting pages; read by name for the leads on each island
+- Hawaii Office of Planning and Sustainable Development special management area and State Land Use Commission dockets: luc.hawaii.gov meetings page is read; docket files are not listed on it

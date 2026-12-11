@@ -1,0 +1,156 @@
+{
+ "meta": {
+  "plant_id": "L100001082476",
+  "plant_name": "Santee Cooper 2025 IRP power station 2",
+  "state": "South Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T13:43:26-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001092810",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Start year": {
+     "value": "2045",
+     "refs": [
+      "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf and go to PDF page 128, Table C-5, Adjusted Economic Portfolio, the preferred portfolio. The row for 2045 shows 898 MW of new gas turbine. PDF page 90 says two new industrial frame combustion turbines totaling 898 MW are added in 2045. That is two units of 449 MW. Amalia Llano and the 2025 update had 2039. The 2026 plan filed September 30, 2026 moves it to 2045. The human adds a scheduled event with Source Year 2026.",
+     "irp": true
+    },
+    "Capacity (MW)": {
+     "value": "449.0",
+     "refs": [
+      "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "PDF page 90 and Table C-5 on page 128 give 898 MW for two industrial frame turbines, so 449 MW each. Page 87 names a single 449 MW frame turbine in another portfolio. This matches GEM's 449 MW for this unit.",
+     "irp": true
+    },
+    "Turbine/Engine Technology": {
+     "value": "gas turbine",
+     "refs": [
+      "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "PDF page 90 calls them industrial frame combustion turbines.",
+     "irp": true
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The plan adds the frame turbines as dispatchable peaking capacity to meet load, not as backup for a site. Amalia Llano's note also says it is a peaking unit. Medium confidence.",
+     "irp": true
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "City: the plan gives no site for the 2045 turbines.",
+    "Operator(s)",
+    "Latest Activity"
+   ],
+   "notes": "Status stays announced. The plan treats this as a 2045 addition. Location and city could not be found because the plan names no site."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001092810",
+   "concern_type": "location",
+   "question": "Is the point for this 2045 turbine site still right?",
+   "finding": "The 2026 plan at https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf names no site for the 2045 frame turbines, so the point at 33.19360, -79.98616 cannot be confirmed or moved.",
+   "recommendation": "Leave the point and approximate accuracy as is.",
+   "note": "I searched the plan text and Santee Cooper pages for a site and found none.",
+   "refs": [
+    "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [
+  {
+   "unit_name": "2 IRP",
+   "status": "announced",
+   "capacity_mw": 449,
+   "fuel": "fossil gas: natural gas",
+   "technology": "gas turbine",
+   "start_year": 2045,
+   "owner": "South Carolina Public Service Authority [100%]",
+   "notes": "The 2026 plan at https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf PDF page 90 adds two industrial frame turbines totaling 898 MW in 2045 in the preferred portfolio. GEM has only one 449 MW unit here. Milestone: announced, 2026, the plan filed September 30, 2026.",
+   "milestones": [
+    {
+     "status": "announced",
+     "year": 2026,
+     "period": "September",
+     "sources": [
+      "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+     ],
+     "note": "The plan was filed in docket 2026-18-E in September 2026."
+    }
+   ],
+   "refs": [
+    "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+   ],
+   "checks": []
+  }
+ ],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
+   "used_for": [
+    "Start year",
+    "Capacity (MW)",
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Pages 87, 90, 128."
+  }
+ ]
+}

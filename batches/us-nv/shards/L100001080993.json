@@ -1,0 +1,189 @@
+{
+ "meta": {
+  "plant_id": "L100001080993",
+  "plant_name": "Monarch Data Center power station",
+  "state": "Nevada",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001091037",
+   "unit_name": "1",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "500.0",
+     "refs": [
+      "https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Lyon County Board of County Commissioners agenda packet for August 6, 2026 (https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081) names a '500-MW natural gas backup system' in the item title for the Monarch Data Center zone change. Section 3.9 of the staff report says the system 'will provide up to 500 MW of capacity'. This matches the 500.0 MW already in the database."
+    },
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081",
+      "https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_08062026-2081"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_08062026-2081",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The August 6, 2026 county agenda packet (https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081) calls the project a '500-MW natural gas backup system' and the staff report says the north campus has 'a 500-MW natural gas system for backup power'. The minutes (https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_08062026-2081) repeat the motion wording. Section 3.9 of the same staff report also calls it 'onsite natural gas energy generation' that supports the data center, so the documents are not fully consistent. The database says no. I report yes because the county's own approval wording says backup."
+    },
+    "Status Detail": {
+     "value": "August 6, 2026: the Lyon County Board of County Commissioners approved the zone change to a planned unit development for the Monarch Data Center, which includes a 500 MW natural gas system.",
+     "refs": [
+      "https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_08062026-2081"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_08062026-2081",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The minutes of the August 6, 2026 county commission meeting (https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_08062026-2081), item 6.b, say the motion to approve the zone change passed 3 to 1 with one abstention. This is a land use approval, not an air permit. No air permit application for this plant was found in the Nevada air permit search.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "July",
+       "sources": [
+        "https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_07082025-1855"
+       ],
+       "note": "the first public hearing on the Monarch master plan amendment request was held in July 2025",
+       "period_note": "The date the application was filed was not found. July 2025 is the earliest hearing in the county minutes (https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_07082025-1855). No air permit application has been filed that could date the step."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Start year",
+    "Latitude/Longitude exact point"
+   ],
+   "notes": "No turbine make or model is named. The staff report says the system could use combined-cycle, single-cycle combustion turbines or reciprocating engines, and the full build is expected to take three to four years. No start year was found. The newest report is from August 2026, so the project is moving and Latest Activity is left alone."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001091037",
+   "concern_type": "Turbine/Engine Technology",
+   "question": "Should the technology for Monarch unit 1 change from gas turbine to unknown?",
+   "finding": "The Lyon County staff report for August 6, 2026 says the 500 MW gas system will use combined-cycle turbines, single-cycle turbines or reciprocating engines. No design has been chosen.",
+   "recommendation": "Change Turbine/Engine Technology to unknown until a permit or filing names the design.",
+   "note": "Open the staff report at https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081 and read section 3.9 Natural Gas. The sentence that starts 'The proposed natural gas energy generation system will provide up to 500 MW' lists the three options.",
+   "refs": [
+    "https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081"
+   ],
+   "proposed_value": {
+    "Turbine/Engine Technology": "unknown"
+   }
+  },
+  {
+   "gem_unit_id": "G100001091037",
+   "concern_type": "Owner(s)",
+   "question": "Is the planned sale of Copia Power a change of owner for Monarch?",
+   "finding": "At the August 6, 2026 hearing a Copia representative said a parent company is buying Copia, and that Copia keeps its name and commitments.",
+   "recommendation": "Leave the owner as Copia Power Devco LLC and add the pending purchase to the possible-updates sheet.",
+   "note": "The statement is in the minutes at https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_08062026-2081, item 6.b, in the paragraph that starts 'Mr. Page clarified a parent company is buying Copia'. The buyer is not named and the sale is not closed.",
+   "refs": [
+    "https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_08062026-2081"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001091037",
+   "concern_type": "location",
+   "question": "Can the Monarch point be made exact from the county parcel numbers?",
+   "finding": "The county documents place the site on two parcels, APNs 014-201-07 and 014-201-30, about 505 acres east of US Highway 95A and reached by Penrose Lane in Mason Valley. Geocoding Penrose Lane returned nothing and no parcel map was read, so GEM's approximate point at 39.07175, -119.16004 is unchanged.",
+   "recommendation": "Leave the point as is. A person with the Lyon County parcel viewer can place the two parcels and make it exact.",
+   "note": "See the staff report at https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081 under Project Location. GEM's point is at https://www.google.com/maps/search/?api=1&query=39.07175,-119.16004.",
+   "refs": [
+    "https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Copia Power Devco LLC",
+   "role": "owner",
+   "lookup_result": "Already the owner in GEM; no new entity is proposed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_08062026-2081",
+   "used_for": [
+    "Capacity (MW)",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "County commission agenda packet, August 6, 2026."
+  },
+  {
+   "url": "https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_08062026-2081",
+   "used_for": [
+    "Status Detail",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "County commission minutes."
+  },
+  {
+   "url": "https://www.lyon-county.org/AgendaCenter/ViewFile/Minutes/_07082025-1855",
+   "used_for": [
+    "milestone"
+   ],
+   "outcome": "verified",
+   "note": "Planning commission minutes, July 2025."
+  },
+  {
+   "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+   "used_for": [
+    "lead"
+   ],
+   "outcome": "not relevant",
+   "note": "Not opened. The queue entry 25-00401 is a lead only and no second source ties it to this plant."
+  },
+  {
+   "url": "scopes/us-nv/work/permits/L100001080993.md",
+   "used_for": [
+    "permit check"
+   ],
+   "outcome": "verified",
+   "note": "The permit harvest of 2026-12-09 found no Nevada air permit record for Monarch."
+  }
+ ]
+}

@@ -1,0 +1,606 @@
+{
+ "meta": {
+  "plant_id": "L100000104041",
+  "plant_name": "North Omaha Station",
+  "state": "Nebraska",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 8,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001017877",
+   "unit_name": "Unit 1, timepoint 2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Workbook loads; row read by hand from the Operating sheet."
+      },
+      {
+       "url": "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Resolution says Units 1, 2 and 3 operate primarily on natural gas."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. On the Operating sheet, plant 2291 North Omaha, generator 1 reads status OP, natural gas steam turbine, nameplate 73.5 MW, operating year 1954, planned retirement December 2028.\n\nThe December 2025 OPPD board resolution 6744 at https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf says continued operation of North Omaha Station in its current configuration, Units 1, 2, and 3 operating primarily on natural gas. This also replaces the dead publicpower.org link."
+    },
+    "Planned retire": {
+     "value": "2028",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Workbook loads; row read by hand from the Operating sheet."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. Generator 1 shows planned retirement year 2028, month 12. OPPD's own documents give no year. Resolution 6744 only says its 2026 system plan assumes retirement of Units 1, 2 and 3, and the August 2026 update at https://oppd.com/media/321694/2026-8-aug-new-generation-and-transmission-update.pdf on page 11 repeats this. The human adds a new scheduled retirement event for 2028."
+    },
+    "Start year": {
+     "value": "2016",
+     "refs": [
+      "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/",
+      "https://www.oppd.com/media/318445/power-with-purpose-nos-reliability-update.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Page text read: In 2016, OPPD retired North Omaha units 1-3 from coal operations. Today these units are available to run on natural gas."
+      },
+      {
+       "url": "https://www.oppd.com/media/318445/power-with-purpose-nos-reliability-update.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Power Engineering article at https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/ says 'In 2016, OPPD retired North Omaha units 1-3 from coal operations. Today, these units are available to run on natural gas, serving as peaking units.' So 2016 is the gas conversion year. EIA shows 1954 because it records the original coal start. GEM's 2016 stays, as the conversion rule requires. This also replaces the dead publicpower.org link."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Power Engineering article at https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/ says 'In 2016, OPPD retired North Omaha units 1-3 from coal operations. Today, these units are available to run on natural gas.' That is a coal to gas conversion."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Says peaking units."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same Power Engineering article at https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/ calls the units 'peaking units' that run on natural gas. They are grid peaking units for the utility, not backup engines at a customer site. So Backup Power stays no."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Operator(s)",
+    "Latest Activity"
+   ],
+   "notes": "Unit remains operating. No retirement, mothballing or owner change found. The 2028 planned retirement is only in the EIA table. The brief says EIA shows 1954, 1957 and 1959 start years, which are the original coal start years."
+  },
+  {
+   "gem_unit_id": "G100001017995",
+   "unit_name": "Unit 2, timepoint 2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Workbook loads; row read by hand from the Operating sheet."
+      },
+      {
+       "url": "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Resolution says Units 1, 2 and 3 operate primarily on natural gas."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. On the Operating sheet, plant 2291 North Omaha, generator 2 reads status OP, natural gas steam turbine, nameplate 108.8 MW, operating year 1957, planned retirement December 2028.\n\nThe December 2025 OPPD board resolution 6744 at https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf says continued operation of North Omaha Station in its current configuration, Units 1, 2, and 3 operating primarily on natural gas. This also replaces the dead publicpower.org link."
+    },
+    "Planned retire": {
+     "value": "2028",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Workbook loads; row read by hand from the Operating sheet."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. Generator 2 shows planned retirement year 2028, month 12. OPPD's own documents give no year. Resolution 6744 only says its 2026 system plan assumes retirement of Units 1, 2 and 3, and the August 2026 update at https://oppd.com/media/321694/2026-8-aug-new-generation-and-transmission-update.pdf on page 11 repeats this. The human adds a new scheduled retirement event for 2028."
+    },
+    "Start year": {
+     "value": "2016",
+     "refs": [
+      "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/",
+      "https://www.oppd.com/media/318445/power-with-purpose-nos-reliability-update.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Page text read: In 2016, OPPD retired North Omaha units 1-3 from coal operations. Today these units are available to run on natural gas."
+      },
+      {
+       "url": "https://www.oppd.com/media/318445/power-with-purpose-nos-reliability-update.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Power Engineering article at https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/ says 'In 2016, OPPD retired North Omaha units 1-3 from coal operations. Today, these units are available to run on natural gas, serving as peaking units.' So 2016 is the gas conversion year. EIA shows 1957 because it records the original coal start. GEM's 2016 stays, as the conversion rule requires. This also replaces the dead publicpower.org link."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Power Engineering article at https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/ says 'In 2016, OPPD retired North Omaha units 1-3 from coal operations. Today, these units are available to run on natural gas.' That is a coal to gas conversion."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Says peaking units."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same Power Engineering article at https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/ calls the units 'peaking units' that run on natural gas. They are grid peaking units for the utility, not backup engines at a customer site. So Backup Power stays no."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Operator(s)",
+    "Latest Activity"
+   ],
+   "notes": "Unit remains operating. No retirement, mothballing or owner change found. The 2028 planned retirement is only in the EIA table. The brief says EIA shows 1954, 1957 and 1959 start years, which are the original coal start years."
+  },
+  {
+   "gem_unit_id": "G100001017910",
+   "unit_name": "Unit 3, timepoint 2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Workbook loads; row read by hand from the Operating sheet."
+      },
+      {
+       "url": "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Resolution says Units 1, 2 and 3 operate primarily on natural gas."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. On the Operating sheet, plant 2291 North Omaha, generator 3 reads status OP, natural gas steam turbine, nameplate 108.8 MW, operating year 1959, planned retirement December 2028.\n\nThe December 2025 OPPD board resolution 6744 at https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf says continued operation of North Omaha Station in its current configuration, Units 1, 2, and 3 operating primarily on natural gas. This also replaces the dead publicpower.org link."
+    },
+    "Planned retire": {
+     "value": "2028",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Workbook loads; row read by hand from the Operating sheet."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. Generator 3 shows planned retirement year 2028, month 12. OPPD's own documents give no year. Resolution 6744 only says its 2026 system plan assumes retirement of Units 1, 2 and 3, and the August 2026 update at https://oppd.com/media/321694/2026-8-aug-new-generation-and-transmission-update.pdf on page 11 repeats this. The human adds a new scheduled retirement event for 2028."
+    },
+    "Start year": {
+     "value": "2016",
+     "refs": [
+      "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/",
+      "https://www.oppd.com/media/318445/power-with-purpose-nos-reliability-update.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Page text read: In 2016, OPPD retired North Omaha units 1-3 from coal operations. Today these units are available to run on natural gas."
+      },
+      {
+       "url": "https://www.oppd.com/media/318445/power-with-purpose-nos-reliability-update.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Power Engineering article at https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/ says 'In 2016, OPPD retired North Omaha units 1-3 from coal operations. Today, these units are available to run on natural gas, serving as peaking units.' So 2016 is the gas conversion year. EIA shows 1959 because it records the original coal start. GEM's 2016 stays, as the conversion rule requires. This also replaces the dead publicpower.org link."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Power Engineering article at https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/ says 'In 2016, OPPD retired North Omaha units 1-3 from coal operations. Today, these units are available to run on natural gas.' That is a coal to gas conversion."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Says peaking units."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same Power Engineering article at https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/ calls the units 'peaking units' that run on natural gas. They are grid peaking units for the utility, not backup engines at a customer site. So Backup Power stays no."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Operator(s)",
+    "Latest Activity"
+   ],
+   "notes": "Unit remains operating. No retirement, mothballing or owner change found. The 2028 planned retirement is only in the EIA table. The brief says EIA shows 1954, 1957 and 1959 start years, which are the original coal start years."
+  },
+  {
+   "gem_unit_id": "G100001017878",
+   "unit_name": "Unit 4, timepoint 2",
+   "findings": {
+    "Status": {
+     "value": "shelved",
+     "refs": [
+      "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf",
+      "https://oppd.com/media/321694/2026-8-aug-new-generation-and-transmission-update.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://oppd.com/media/321694/2026-8-aug-new-generation-and-transmission-update.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status stays shelved, no change. Open the December 2025 OPPD board resolution 6744 at https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf. The resolve clause says the District will 'continue to assume the refuel of North Omaha Station units 4 and 5 from coal to natural gas'. OPPD's August 2026 update at https://oppd.com/media/321694/2026-8-aug-new-generation-and-transmission-update.pdf on page 11 says 'Both ISP and SPP studies to be complete by the end of 2026'.\n\nThe EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists generator 4 at plant 2291 as operating, conventional steam coal, 136.0 MW. The unit still burns coal and the gas conversion is deferred. The brief cites plant 2244 with different sizes, which does not match this plant."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the December 2025 OPPD board resolution 6744 at https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf. The resolve clause says the District will 'continue to assume the refuel of North Omaha Station units 4 and 5 from coal to natural gas'. OPPD's August 2026 update at https://oppd.com/media/321694/2026-8-aug-new-generation-and-transmission-update.pdf on page 11 says 'Both ISP and SPP studies to be complete by the end of 2026'."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Describes units as part of the main system supply."
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Resolution 6744 at https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf describes Units 4 and 5 as coal units that serve the grid and local voltage support. No document calls them backup units. This is a weak basis, so confidence is medium."
+    }
+   },
+   "not_found": [
+    "Latest Activity (newest report is under a year old, so left blank)",
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Operator(s)"
+   ],
+   "notes": "Still shelved. The newest reports are the December 2025 resolution and the August 2026 update, both under a year old, so Latest Activity stays blank and the status is not cancelled. EIP lists the plant as under construction, but no construction of the conversion is reported."
+  },
+  {
+   "gem_unit_id": "G100001017879",
+   "unit_name": "Unit 5, timepoint 2",
+   "findings": {
+    "Status": {
+     "value": "shelved",
+     "refs": [
+      "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf",
+      "https://oppd.com/media/321694/2026-8-aug-new-generation-and-transmission-update.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://oppd.com/media/321694/2026-8-aug-new-generation-and-transmission-update.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status stays shelved, no change. Open the December 2025 OPPD board resolution 6744 at https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf. The resolve clause says the District will 'continue to assume the refuel of North Omaha Station units 4 and 5 from coal to natural gas'. OPPD's August 2026 update at https://oppd.com/media/321694/2026-8-aug-new-generation-and-transmission-update.pdf on page 11 says 'Both ISP and SPP studies to be complete by the end of 2026'.\n\nThe EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists generator 5 at plant 2291 as operating, conventional steam coal, 217.6 MW. The unit still burns coal and the gas conversion is deferred. The brief cites plant 2244 with different sizes, which does not match this plant."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the December 2025 OPPD board resolution 6744 at https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf. The resolve clause says the District will 'continue to assume the refuel of North Omaha Station units 4 and 5 from coal to natural gas'. OPPD's August 2026 update at https://oppd.com/media/321694/2026-8-aug-new-generation-and-transmission-update.pdf on page 11 says 'Both ISP and SPP studies to be complete by the end of 2026'."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Describes units as part of the main system supply."
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Resolution 6744 at https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf describes Units 4 and 5 as coal units that serve the grid and local voltage support. No document calls them backup units. This is a weak basis, so confidence is medium."
+    }
+   },
+   "not_found": [
+    "Latest Activity (newest report is under a year old, so left blank)",
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Operator(s)"
+   ],
+   "notes": "Still shelved. The newest reports are the December 2025 resolution and the August 2026 update, both under a year old, so Latest Activity stays blank and the status is not cancelled. EIP lists the plant as under construction, but no construction of the conversion is reported."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001017878",
+   "concern_type": "Status",
+   "question": "Is the EIP listing of North Omaha Station as under construction right?",
+   "finding": "EIA-860M for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx shows units 4 and 5 operating on coal. OPPD's resolution at https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf says the gas conversion is deferred until the 2026 system plan is approved. The EIP page at https://oilandgaswatch.org/facility/rec_d4f1u60q7easr8ra1fng is drawn by script and gave no text.",
+   "recommendation": "Leave the status as shelved. The conversion has not started.",
+   "note": "The brief's EIA lines for units 4 and 5 name plant 2244 with 17 MW and 22 MW. Plant 2291 is North Omaha and shows 136.0 and 217.6 MW, so those lines look like another plant.",
+   "refs": [
+    "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001017877",
+   "concern_type": "Start year",
+   "question": "Should the start year stay at 2016 when EIA shows 1954 to 1959?",
+   "finding": "EIA gives the original coal start years of 1954, 1957 and 1959. OPPD says the units were taken off coal in 2016 and run on gas.",
+   "recommendation": "Leave the start year as 2016, the gas conversion year.",
+   "note": "Source: https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/",
+   "refs": [
+    "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Loads; rows read by hand."
+  },
+  {
+   "url": "https://www.oppd.com/media/321255/2025-12-dec-resolution-6744-modification-of-resolution-no-6518-regarding-north-omaha-station-operations.pdf",
+   "used_for": [
+    "Status",
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Passes with natural gas."
+  },
+  {
+   "url": "https://www.power-eng.com/coal/plant-decommissioning/facing-multiple-hurdles-oppd-delays-power-plant-retirement-and-fuel-switch-plans/",
+   "used_for": [
+    "Start year",
+    "Backup Power",
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Loaded through browser impersonation."
+  },
+  {
+   "url": "https://www.oppd.com/media/318445/power-with-purpose-nos-reliability-update.pdf",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Passes with 2016."
+  },
+  {
+   "url": "https://oppd.com/media/321694/2026-8-aug-new-generation-and-transmission-update.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Page 11 read."
+  },
+  {
+   "url": "https://oppd.com/about/energy-portfolio/north-omaha-station-faqs",
+   "used_for": [],
+   "outcome": "dead",
+   "note": "Live page 404; Wayback copy from 2024 exists. Not needed."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d4f1u60q7easr8ra1fng",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "fetch.py returns an empty script shell; not rendered."
+  },
+  {
+   "url": "https://www.publicpower.org/periodical/article/oppd-seeks-ok-solar-plant-large-600-mw",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "dead",
+   "note": "Existing dead link; replacement sources given."
+  }
+ ]
+}

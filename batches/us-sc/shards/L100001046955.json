@@ -1,0 +1,165 @@
+{
+ "meta": {
+  "plant_id": "L100001046955",
+  "plant_name": "Santee Cooper 2025 IRP power station 1",
+  "state": "South Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T13:43:26-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001053287",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "648.0",
+     "refs": [
+      "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the 2026 Triennial resource plan at https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf and go to PDF page 128, Table C-5, Adjusted Economic Portfolio. The row for 2035 shows 648 MW of new combined cycle. Page 90 says 'The aforementioned 1x1 NGCC of 648 MW is added in 2035'. The Executive Summary on PDF page 12 names this Adjusted Economic Portfolio as the preferred portfolio. This matches GEM.",
+     "irp": true
+    },
+    "Start year": {
+     "value": "2035",
+     "refs": [
+      "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Same plan, PDF page 128, Table C-5, row 2035, and page 90. The plan was filed on September 30, 2026 and is newer than the 2025 update. The human adds a scheduled event with Source Year 2026.",
+     "irp": true
+    },
+    "Turbine/Engine Technology": {
+     "value": "combined cycle",
+     "refs": [
+      "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "PDF page 90 calls it a 1x1 NGCC, which is a one-on-one natural gas combined cycle block. Page 14 says the utility engaged Sargent and Lundy for a front-end engineering design study for a 1x1 NGCC.",
+     "irp": true
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "PDF page 14 and page 90 describe the 2035 combined cycle as a resource needed to serve growing load and to replace Winyah Generating Station, not as a backup unit.",
+     "irp": true
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model: the plan only calls it a 1x1 combined cycle and names no turbine maker.",
+    "City: the plan names only a Santee Cooper owned site in Hampton County, no town.",
+    "Operator(s)",
+    "Latest Activity"
+   ],
+   "notes": "The 2026 plan keeps one 648 MW combined cycle in 2035. Santee Cooper has submitted it to its generator interconnection process and plans environmental work at a Hampton County site (PDF page 14). The status stays announced."
+  },
+  {
+   "gem_unit_id": "G100001053288",
+   "unit_name": "2 IRP",
+   "findings": {},
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "City",
+    "Latest Activity"
+   ],
+   "notes": "The 2026 plan names only one 648 MW combined cycle in 2035 in its preferred portfolio. A second 648 MW block appears only in the Future Coal Retirement Portfolio. See the question raised for this unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001053288",
+   "concern_type": "existence",
+   "question": "Should unit 2 IRP be cancelled, since the 2026 preferred plan builds one 648 MW block, not two?",
+   "finding": "Santee Cooper's 2026 plan adds one 1x1 combined cycle of 648 MW in 2035 in its preferred portfolio. Only the Future Coal Retirement portfolio builds 1,296 MW. The 2025 update that GEM used showed two blocks.",
+   "recommendation": "Set unit 2 IRP to cancelled with a September 2026 milestone citing the 2026 plan, and keep unit 1 IRP at 648 MW and 2035.",
+   "note": "Where the values sit:\n- https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf , PDF page 12, Table 1: NGCC 648 MW in the Adjusted Economic Portfolio, which the page names the Preferred Portfolio; 1,296 MW only in the Coal Retirement portfolio.\n- PDF page 90: 'The aforementioned 1x1 NGCC of 648 MW is added in 2035'.\n- PDF page 128, Table C-5, row 2035: 648 MW of combined cycle.\n- PDF page 14: Santee Cooper hired Sargent and Lundy for a design study of a 1x1 combined cycle and entered it in its interconnection queue.\n\nThe plan was filed on September 30, 2026 and is not yet approved by the Commission.",
+   "refs": [
+    "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+   ],
+   "proposed_value": {},
+   "verifications": [
+    {
+     "url": "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "PDF page 12 Table 1 and page 90."
+    }
+   ],
+   "merged_from": "sc-plans qa: Santee Cooper 2025 IRP power station 1"
+  },
+  {
+   "gem_unit_id": "G100001053287",
+   "concern_type": "location",
+   "question": "Should the point for power station 1 move to Hampton County?",
+   "finding": "The 2026 plan at https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf says on PDF page 14 and page 115 that Santee Cooper plans environmental assessments at a site it owns in Hampton County for the 2035 combined cycle. GEM's point at 33.86243, -80.95162 is far from Hampton County, which centers near 32.78618, -81.12373. The plan gives no street address or parcel.",
+   "recommendation": "Leave the point and keep accuracy approximate until a document names the Hampton County parcel. Then move the point and fill City.",
+   "note": "A county centroid is not a site, so no new point was staged. Search of Santee Cooper pages and news found no parcel.",
+   "refs": [
+    "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
+    "https://www.google.com/maps/search/?api=1&query=32.78618,-81.12373"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
+   "used_for": [
+    "Capacity (MW)",
+    "Start year",
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "2026 Triennial plan, 160 pages, read pages 12, 14, 90, 115, 128."
+  }
+ ]
+}

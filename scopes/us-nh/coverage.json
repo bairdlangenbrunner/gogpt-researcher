@@ -1,0 +1,243 @@
+[
+ {
+  "id": "des-onestop-air",
+  "role": "permit_record",
+  "name": "NHDES OneStop air permit search (Air-related interests: applications, draft and final permits, Title V permits)",
+  "url": "https://onestop.des.nh.gov/ords/r/apex_whs/nhdesbasicsearch/querypage",
+  "what": "The record of New Hampshire air permits (temporary and state permits under Env-A 600, Title V under Env-A 622). Each public notice names the DES Interest ID. Search 'Air-related interests' by facility name for every GEM plant and every lead (Essential Power Newington, Newington Station, Granite Ridge, Merrimack Station, Schiller, Seabrook, Burgess Biopower, and any data center). The old address www4.des.state.nh.us/DESOnestop/BasicSearch.aspx redirects here.",
+  "proof": {
+   "kind": "html",
+   "expect": "OneStop"
+  },
+  "human_wall": "The Search button posts a signed Oracle APEX form that a plain request cannot submit (tried 2026-12-10, see access_attempts.jsonl). A person, or the supervised Chrome step, searches Air-related interests by facility name and saves the application and draft permit for each plant and lead; each notice in work/permits/_notices.md gives the Interest ID. A written request to NHDES Air Resources Division (603-271-1370) is the fallback."
+ },
+ {
+  "id": "nhenviro-explorer",
+  "role": "permit_record",
+  "name": "NHEnviro nSITE explorer (site search and permit rows)",
+  "url": "https://nhenviro.des.nh.gov/ext/nsite/api/settings/getWslSettings",
+  "what": "The newer NHDES environmental data system. scopes/us-nh/harvest_permits.py searches it by every plant and lead name through the JSON service behind the map (POST /ext/nsite/ss/explorersites with the New Hampshire bounding box) and reads the permit rows. On 2026-12-10 it held wetlands and Alteration of Terrain files for Schiller, Merrimack Station and Seabrook Station, no air files. A cross-check, and the place air files will move to.",
+  "proof": {
+   "kind": "json",
+   "expect": "NHEnviro"
+  }
+ },
+ {
+  "id": "des-air-notices",
+  "role": "permit_notices",
+  "name": "NHDES air permit public notices (news feed data call)",
+  "url": "https://www.des.nh.gov/content/api/news?text=Env-A+621&sort=date%7Cdesc&view=list&size=100",
+  "what": "Every draft air permit notice (Env-A 621 temporary and state permits, Env-A 622 Title V). harvest_permits.py reads this feed and the page of each power-like notice, and writes work/permits/_notices.md. A notice lists only permits that went to public notice, so it is not the complete record (see des-onestop-air).",
+  "proof": {
+   "kind": "json",
+   "expect": "list_content"
+  }
+ },
+ {
+  "id": "des-public-comment",
+  "role": "permit_notices",
+  "name": "NHDES public comment opportunities (air category)",
+  "url": "https://www.des.nh.gov/public-comment-opportunities?category=Air",
+  "what": "The page a person reads for open air comment periods. It is filled by script from the same news feed.",
+  "proof": {
+   "kind": "html",
+   "expect": "Public Comment"
+  }
+ },
+ {
+  "id": "des-ard-guidance",
+  "name": "NHDES Air Resources Division permit guidance",
+  "url": "https://www.des.nh.gov/air/industrial-sources/permit-guidance",
+  "what": "Explains which engines and turbines need a temporary or state permit and the Title V threshold, to judge whether a data center generator fleet needs a permit and so appears in OneStop.",
+  "proof": {
+   "kind": "html",
+   "expect": "permit"
+  }
+ },
+ {
+  "id": "puc-docket-book",
+  "name": "Public Utilities Commission Virtual File Room, docket book by year (includes Site Evaluation Committee dockets, prefix SEC)",
+  "url": "https://www.puc.nh.gov/VirtualFileRoom/DocketBook.aspx?DocketYear=2026",
+  "what": "One static table per year, 2012 to 2026: docket number, petitioner, description. harvest_psc.py reads 2022 to now and keeps generation, siting, plan, ownership and large load dockets. Every active SEC docket has been here since December 2025.",
+  "proof": {
+   "kind": "html",
+   "expect": "Docketbook 2026"
+  }
+ },
+ {
+  "id": "puc-docket-page",
+  "name": "Public Utilities Commission Virtual File Room, docket page and filings",
+  "url": "https://www.puc.nh.gov/VirtualFileRoom/Docket.aspx?DocketNumber=SEC%2026-005",
+  "what": "Every filing in a docket with a ShowDocument.aspx link to the PDF. SEC 26-005 is the Vistra purchase of Essential Power Newington. Documents answer 403 to plain curl and open through the fetch ladder.",
+  "proof": {
+   "kind": "html",
+   "expect": "Essential Power Newington"
+  }
+ },
+ {
+  "id": "puc-docket-filings",
+  "name": "Public Utilities Commission docket filings (daily list)",
+  "url": "https://www.puc.nh.gov/DocketFilings/DocketFilings.aspx",
+  "what": "ASP.NET form listing recent filings by docket number. Use the docket book and docket page instead; this list is for spotting a filing in the last days.",
+  "proof": {
+   "kind": "html",
+   "expect": "Docket Filings"
+  }
+ },
+ {
+  "id": "sec-docket-pages",
+  "name": "Site Evaluation Committee docket list, historic projects and archive",
+  "url": "https://www.nhsec.nh.gov/sec-dockets",
+  "what": "Points to the Virtual File Room for active dockets and to the archive of dockets before December 2025 (project pages nhsec.nh.gov/projects/<yyyy-nn>/<yyyy-nn>.htm). The SEC licenses energy facilities of 30 MW and more, which includes gas plants.",
+  "proof": {
+   "kind": "html",
+   "expect": "SEC Dockets"
+  },
+  "human_wall": "The archive of older dockets is a Box shared folder (nhsftp.app.box.com/s/176e0jud4i42uolma762j81xl1o276t4) that needs a browser. A person opens it only for a pre-2025 docket that a project page or news story names."
+ },
+ {
+  "id": "puc-gas-lcirp",
+  "name": "Gas utility least cost integrated resource plans (Northern Utilities DG 23-041, Liberty EnergyNorth DG 22-064)",
+  "url": "https://www.puc.nh.gov/VirtualFileRoom/ShowDocument.aspx?DocumentId=a767ebb9-acd2-4e50-aa88-b8ba0f71d4f5",
+  "what": "The only least cost plans New Hampshire still requires are for gas utilities. Read in full for any gas fired generation or fuel supply to a power plant.",
+  "proof": {
+   "kind": "pdf",
+   "expect": "Integrated Resource Plan"
+  }
+ },
+ {
+  "id": "local-londonderry",
+  "role": "local_records",
+  "name": "Londonderry town boards (Granite Ridge)",
+  "url": "https://www.londonderrynh.gov/AgendaCenter",
+  "what": "harvest_local.py reads the CivicPlus Agenda Center categories for planning, zoning and the town council since 2024-01-01.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "local-newington",
+  "role": "local_records",
+  "name": "Newington town boards (Newington Station, Essential Power Newington)",
+  "url": "https://www.newingtonnh.gov/AgendaCenter",
+  "what": "harvest_local.py reads the Agenda Center categories for planning, zoning and the select board.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "local-merrimack",
+  "role": "local_records",
+  "name": "Merrimack town boards",
+  "url": "https://www.merrimacknh.gov/AgendaCenter",
+  "what": "harvest_local.py reads the Agenda Center categories for planning, zoning and the town council.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "local-bow",
+  "role": "local_records",
+  "name": "Bow town boards (Merrimack Station and the data center proposal of September 2026)",
+  "url": "https://www.bownh.gov/AgendaCenter",
+  "what": "harvest_local.py reads the Agenda Center categories for planning, zoning and the select board. Granite Shore Power and a data center developer were in talks with the town in September 2026; the town considered a moratorium in December 2026.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "local-hampton",
+  "role": "local_records",
+  "name": "Hampton town boards (next to Seabrook Station)",
+  "url": "https://www.hamptonnh.gov/AgendaCenter",
+  "what": "harvest_local.py reads the Agenda Center categories for planning and zoning.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "local-unscripted",
+  "role": "local_records",
+  "name": "Other town and city records (Portsmouth, Seabrook, Berlin, Manchester, Rochester, Nottingham and every town with a lead)",
+  "url": "https://www.portsmouthnh.gov/",
+  "what": "Each town's own meeting page, searched by name for every lead and every in-development plant (Schiller Station in Portsmouth, Burgess Biopower in Berlin, the Nottingham data center plan, any data center fleet).",
+  "proof": {
+   "kind": "html",
+   "expect": "Portsmouth"
+  },
+  "human_wall": "These towns do not use the Agenda Center address (404 on 2026-12-10) and no other agenda host was identified. A person or the Chrome step opens each town's board page and searches it for the lead names."
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO air facility list for New Hampshire, as a cross-check",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities",
+  "what": "harvest_permits.py reads the New Hampshire power facility list (13 rows on 2026-12-10). A cross-check on the state record, never the only record.",
+  "proof": {
+   "kind": "json",
+   "expect": "Results"
+  }
+ },
+ {
+  "id": "market ISO-NE",
+  "name": "ISO New England interconnection request queue (public queue file and the older IRTT report)",
+  "url": "https://www.iso-ne.com/system-planning/interconnection-service/interconnection-request-queue/",
+  "what": "No reader is built, so it is read by hand. The public queue file downloads without a sign-in from https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx (sheet Public Queue, header on row 3). On 2026-12-10 it held 47 rows (MA 23, ME 16, CT 7, VT 1) and none in New Hampshire. Older requests are in the IRTT report at https://irtt.iso-ne.com/reports/external; read every New Hampshire row there and answer as 'market ISO-NE'. Batteries are never staged.",
+  "proof": {
+   "kind": "html",
+   "expect": "Interconnection"
+  }
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA-860M monthly generator inventory",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "match_ids.py joins the newest monthly file to the export and lists EIA plants GEM lacks (gate ids_followup).",
+  "proof": {
+   "kind": "html",
+   "expect": "860M"
+  }
+ },
+ {
+  "id": "data-centers",
+  "name": "Data center backup generator fleets and on-site gas",
+  "url": "https://www.des.nh.gov/air/industrial-sources/permit-guidance",
+  "what": "data_center_fleets.py --state 'New Hampshire' lists every data center site from the permit harvest, ECHO and the local records. Leads: the Bow site near Merrimack Station (Granite Shore Power, September 2026 reports), the Nottingham plan that was withdrawn, and any generator fleet in a Merrimack, Nashua, Manchester or Seacoast notice.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "captive-lng",
+  "name": "Captive LNG workbook and the LNG tracker download",
+  "url": "https://globalenergymonitor.org/projects/global-gas-infrastructure-tracker/",
+  "what": "captive_lng.py --state 'New Hampshire' joins the LNG team's workbook to New Hampshire plants. Do not cite the tracker page.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "irp-plans",
+  "name": "New Hampshire resource plans",
+  "url": "https://www.iso-ne.com/about/where-we-are-going/regional-electricity-outlook/celt-report/",
+  "what": "Use scopes/us-nh/irp_plans.json. New Hampshire electric utilities file no electric least cost plan; the gas plans and the ISO New England forecast are read in full.",
+  "proof": {
+   "kind": "html",
+   "expect": "CELT"
+  }
+ },
+ {
+  "id": "nh-sos-business",
+  "name": "New Hampshire Secretary of State business search",
+  "url": "https://quickstart.sos.nh.gov/online/BusinessInquire",
+  "what": "Owner and project company lookup for a lead with no named owner.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "The business search is a session form; a person looks up each project company when a lead needs an owner."
+ }
+]

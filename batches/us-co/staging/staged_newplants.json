@@ -1,0 +1,870 @@
+{
+  "meta": {
+    "lane": "newplants",
+    "scope": {
+      "country": "United States",
+      "state": "Colorado",
+      "postal": "co",
+      "kind": "state",
+      "slug": "colorado",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-10T13:58:58-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 3
+    }
+  },
+  "records": [
+    {
+      "plant_name": "Fountain Valley power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Colorado",
+        "Local area (taluk, county)": "El Paso",
+        "City": "Fountain",
+        "Other Name(s)": "Fountain Valley Power Facility, Fountain Valley Power Plant",
+        "Latitude": "38.5569",
+        "Longitude": "-104.6875",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Fountain Valley Power [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps?q=38.5569,-104.6875",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Owners Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AWutiPgp1vpcWkCpblOYzyxFgn0i165UTB9qaZMHFKut22Vx3%C3%89%C3%81EEy8V1LJWjsrydtCWMGFjyMJmiQqVhl6K77Q%3D/"
+        ],
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/",
+          "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AWutiPgp1vpcWkCpblOYzyxFgn0i165UTB9qaZMHFKut22Vx3%C3%89%C3%81EEy8V1LJWjsrydtCWMGFjyMJmiQqVhl6K77Q%3D/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA monthly generator file for October 2026, sheet Operating. Six rows for plant 55453, Fountain Valley Power Facility, owner Fountain Valley Power LLC, county El Paso, generators S1 to S6, nameplate 38 MW each, technology Natural Gas Fired Combustion Turbine, energy source NG, operating month 7 of 2001 for S1 to S5 and 8 of 2001 for S6, latitude 38.5569, longitude -104.6875."
+        },
+        {
+          "url": "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Black Hills Energy Ventures news release of August 17, 2001, reprinted by Power Engineering. It says the Fountain Valley power generation facility near Colorado Springs is now in operation and calls it a 240 MW gas-fired plant."
+        },
+        {
+          "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AWutiPgp1vpcWkCpblOYzyxFgn0i165UTB9qaZMHFKut22Vx3%C3%89%C3%81EEy8V1LJWjsrydtCWMGFjyMJmiQqVhl6K77Q%3D/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Colorado air agency letter of May 17, 2023 to the plant manager of Fountain Valley Power, LLC at 18693 Boca Raton Heights, Fountain, about renewing Title V operating permit 02OPEP246 for the Fountain Valley Power Plant, facility 041-0897. The attached comment table, row on the compliance method, speaks of each of the six combustion turbines at the plant."
+        },
+        {
+          "url": "https://www.google.com/maps?q=38.5569,-104.6875",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google Maps pin at 38.5569, -104.6875, the coordinates in the EIA file rows. The point is not checked in imagery, so the accuracy is approximate."
+        }
+      ],
+      "tier": "high",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "operating",
+          "year": "2001",
+          "period": "August",
+          "sources": [
+            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+            "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/"
+          ]
+        }
+      ],
+      "not_found": {
+        "Equipment Manufacturer/Model": "Searched the EIA file, the 2001 news release and the state Title V renewal letter; none names a turbine maker or model."
+      },
+      "researcher_notes": "An operating gas plant GEM lacks: six gas turbines of 38 MW, 228 MW in all, near Fountain in El Paso County. The EIA monthly generator file for October 2026, sheet Operating, lists it as plant 55453, Fountain Valley Power Facility, generators S1 to S6, in service July and August 2001, owner Fountain Valley Power LLC. A state air agency letter of May 17, 2023 on its Title V permit 02OPEP246 names the same company at 18693 Boca Raton Heights, Fountain, and speaks of the six combustion turbines. The 2001 Black Hills news release called it a 240 MW plant; the EIA nameplate is used. The state letter gives no megawatts, so capacity rests on the EIA file. The owner is the operating company in both documents, Fountain Valley Power, which already exists in the entity list; no source read says who owns that company today. A search of the full GEM list by name and within 10 kilometers found only Front Range power plant, 8.1 kilometers north, Ray Nixon and Williams Creek, all different plants.",
+      "action": "Create the Fountain Valley power station with the six unit rows S1 to S6 below.",
+      "units": [
+        {
+          "unit_name": "S1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "38.0",
+            "Start year": "2001"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "EIA monthly generator file for October 2026, sheet Operating. Six rows for plant 55453, Fountain Valley Power Facility, owner Fountain Valley Power LLC, county El Paso, generators S1 to S6, nameplate 38 MW each, technology Natural Gas Fired Combustion Turbine, energy source NG, operating month 7 of 2001 for S1 to S5 and 8 of 2001 for S6, latitude 38.5569, longitude -104.6875."
+            },
+            {
+              "url": "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Black Hills Energy Ventures news release of August 17, 2001, reprinted by Power Engineering. It says the Fountain Valley power generation facility near Colorado Springs is now in operation and calls it a 240 MW gas-fired plant."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2001",
+              "period": "July",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit S1 is generator S1 of plant 55453 in the EIA monthly file for October 2026, sheet Operating: 38 MW nameplate, Natural Gas Fired Combustion Turbine, fuel NG, status Operating, operating month July 2001. The 2001 news release says the plant came into operation in August 2001."
+        },
+        {
+          "unit_name": "S2",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "38.0",
+            "Start year": "2001"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "EIA monthly generator file for October 2026, sheet Operating. Six rows for plant 55453, Fountain Valley Power Facility, owner Fountain Valley Power LLC, county El Paso, generators S1 to S6, nameplate 38 MW each, technology Natural Gas Fired Combustion Turbine, energy source NG, operating month 7 of 2001 for S1 to S5 and 8 of 2001 for S6, latitude 38.5569, longitude -104.6875."
+            },
+            {
+              "url": "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Black Hills Energy Ventures news release of August 17, 2001, reprinted by Power Engineering. It says the Fountain Valley power generation facility near Colorado Springs is now in operation and calls it a 240 MW gas-fired plant."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2001",
+              "period": "July",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit S2 is generator S2 of plant 55453 in the EIA monthly file for October 2026, sheet Operating: 38 MW nameplate, Natural Gas Fired Combustion Turbine, fuel NG, status Operating, operating month July 2001. The 2001 news release says the plant came into operation in August 2001."
+        },
+        {
+          "unit_name": "S3",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "38.0",
+            "Start year": "2001"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "EIA monthly generator file for October 2026, sheet Operating. Six rows for plant 55453, Fountain Valley Power Facility, owner Fountain Valley Power LLC, county El Paso, generators S1 to S6, nameplate 38 MW each, technology Natural Gas Fired Combustion Turbine, energy source NG, operating month 7 of 2001 for S1 to S5 and 8 of 2001 for S6, latitude 38.5569, longitude -104.6875."
+            },
+            {
+              "url": "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Black Hills Energy Ventures news release of August 17, 2001, reprinted by Power Engineering. It says the Fountain Valley power generation facility near Colorado Springs is now in operation and calls it a 240 MW gas-fired plant."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2001",
+              "period": "July",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit S3 is generator S3 of plant 55453 in the EIA monthly file for October 2026, sheet Operating: 38 MW nameplate, Natural Gas Fired Combustion Turbine, fuel NG, status Operating, operating month July 2001. The 2001 news release says the plant came into operation in August 2001."
+        },
+        {
+          "unit_name": "S4",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "38.0",
+            "Start year": "2001"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "EIA monthly generator file for October 2026, sheet Operating. Six rows for plant 55453, Fountain Valley Power Facility, owner Fountain Valley Power LLC, county El Paso, generators S1 to S6, nameplate 38 MW each, technology Natural Gas Fired Combustion Turbine, energy source NG, operating month 7 of 2001 for S1 to S5 and 8 of 2001 for S6, latitude 38.5569, longitude -104.6875."
+            },
+            {
+              "url": "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Black Hills Energy Ventures news release of August 17, 2001, reprinted by Power Engineering. It says the Fountain Valley power generation facility near Colorado Springs is now in operation and calls it a 240 MW gas-fired plant."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2001",
+              "period": "July",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit S4 is generator S4 of plant 55453 in the EIA monthly file for October 2026, sheet Operating: 38 MW nameplate, Natural Gas Fired Combustion Turbine, fuel NG, status Operating, operating month July 2001. The 2001 news release says the plant came into operation in August 2001."
+        },
+        {
+          "unit_name": "S5",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "38.0",
+            "Start year": "2001"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "EIA monthly generator file for October 2026, sheet Operating. Six rows for plant 55453, Fountain Valley Power Facility, owner Fountain Valley Power LLC, county El Paso, generators S1 to S6, nameplate 38 MW each, technology Natural Gas Fired Combustion Turbine, energy source NG, operating month 7 of 2001 for S1 to S5 and 8 of 2001 for S6, latitude 38.5569, longitude -104.6875."
+            },
+            {
+              "url": "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Black Hills Energy Ventures news release of August 17, 2001, reprinted by Power Engineering. It says the Fountain Valley power generation facility near Colorado Springs is now in operation and calls it a 240 MW gas-fired plant."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2001",
+              "period": "July",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit S5 is generator S5 of plant 55453 in the EIA monthly file for October 2026, sheet Operating: 38 MW nameplate, Natural Gas Fired Combustion Turbine, fuel NG, status Operating, operating month July 2001. The 2001 news release says the plant came into operation in August 2001."
+        },
+        {
+          "unit_name": "S6",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "38.0",
+            "Start year": "2001"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "EIA monthly generator file for October 2026, sheet Operating. Six rows for plant 55453, Fountain Valley Power Facility, owner Fountain Valley Power LLC, county El Paso, generators S1 to S6, nameplate 38 MW each, technology Natural Gas Fired Combustion Turbine, energy source NG, operating month 7 of 2001 for S1 to S5 and 8 of 2001 for S6, latitude 38.5569, longitude -104.6875."
+            },
+            {
+              "url": "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Black Hills Energy Ventures news release of August 17, 2001, reprinted by Power Engineering. It says the Fountain Valley power generation facility near Colorado Springs is now in operation and calls it a 240 MW gas-fired plant."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2001",
+              "period": "August",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit S6 is generator S6 of plant 55453 in the EIA monthly file for October 2026, sheet Operating: 38 MW nameplate, Natural Gas Fired Combustion Turbine, fuel NG, status Operating, operating month August 2001. The 2001 news release says the plant came into operation in August 2001."
+        }
+      ],
+      "record_id": "us-co:new:fountain-valley-power-station"
+    },
+    {
+      "plant_name": "Amazon Aurora DEN-22 Data Center power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Colorado",
+        "Local area (taluk, county)": "Arapahoe",
+        "City": "Aurora",
+        "Other Name(s)": "DEN-22, Amazon Data Services DEN-22",
+        "Latitude": "39.7243",
+        "Longitude": "-104.7675",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Amazon Data Services Inc [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+        ],
+        "Owners Data Source": [
+          "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+        ],
+        "links": [
+          "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The air permit gives the issued to name as Amazon Data Services, Inc., the facility name DEN-22 and the physical location 19650 Winter Park Avenue, Aurora, Arapahoe County, on page 1. The point 39.7243, -104.7675 is the street level point the Nominatim geocoder gives for East Winter Park Avenue in Aurora."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        39
+      ],
+      "irp": false,
+      "milestones": [],
+      "not_found": {
+        "Start year": "The permit history shows the first phase engine serial numbers were added in August 2020 but no document found gives a start year for the campus."
+      },
+      "researcher_notes": "This is a back-up diesel engine fleet at an Amazon data center in Aurora, Arapahoe County. The Colorado air permit 19AR0178, issuance 4, dated August 31, 2026, lists 45 diesel engines: 18 Caterpillar 3516C-HD on Pad 1, one Caterpillar 3516C house engine, and 26 Caterpillar 3516E on Pad 2. The permit gives horsepower only, 3,634, 2,937 and 4,043 horsepower. The permit has no kilowatt figure, so the capacity cells are blank. The horsepower alone adds up to about 173,000 horsepower, which is about 129 megawatts of shaft power, so the fleet is well above the 50 megawatt line even after generator losses. The point is a street level geocode of the permit address, so the location is approximate. An application cover letter of June 2025 for a general land development permit at the same facility describes the land as east of Havana Street and north of Quincy Avenue in Aurora, which is a different part of the city. The location step should settle which is right. A page 11 history says issuance 1 of May 23, 2019 was issued to Haras Developments LLC and renamed to Amazon Data Services in issuance 2 of August 11, 2020. The Amazon entity already exists in the GEM entity list as Amazon Data Services Inc. Unit P1 is the fifteen Pad 1 engines that have serial numbers, P1B the three Pad 1 engines without, P2H the Pad 2 house engine and P2 the twenty six Pad 2 engines, all counted from the permit's equipment list on pages 1 and 2 and Attachment B on page 17.",
+      "action": "Create the Amazon Aurora DEN-22 Data Center power station with the four unit rows below. Leave capacity blank on every unit. Set Backup Power to yes.",
+      "units": [
+        {
+          "unit_name": "P1",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "operating",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "15",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Status Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Capacity Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Captive Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Backup Power Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "A Colorado air permit, number 19AR0178, issuance 4, dated August 31, 2026, for a back-up electric power supply facility. Page 1 and page 2 list the diesel engines by pad. Attachment B on page 17 lists Pad 1 engines 1 to 15 as having completed self-certification, which is the final approval to operate."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2020",
+              "period": "August",
+              "sources": [
+                "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+              ]
+            }
+          ],
+          "not_found": {
+            "Capacity (MW)": "The permit gives each engine only as horsepower and gives no electrical kilowatt rating. The permit, the approval letter and the application cover letter were searched and none states a kilowatt figure.",
+            "Capacity Per Engine": "The permit gives only horsepower for each engine, so no electrical rating per engine is stated in any document found.",
+            "Start year": "The permit history gives August 2020 for the first phase engine serial numbers but no start year for each engine. The county records and the company release were searched and none gives a start year."
+          },
+          "researcher_notes": "Unit P1 is the first fifteen engines on Pad 1. Page 1 lists eighteen Caterpillar 3516C-HD engines of 3,634 horsepower each for Pad 1. Attachment B on page 17 shows Pad 1 engines 1 to 15 with serial numbers and Yes under self-certification complete. The permit history on page 11 says issuance 2 of August 11, 2020 added the serial numbers of the first phase engines. Capacity is left blank because only horsepower is stated."
+        },
+        {
+          "unit_name": "P1B",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "3",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Status Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Capacity Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Captive Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Backup Power Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "A Colorado air permit, number 19AR0178, issuance 4, dated August 31, 2026, for a back-up electric power supply facility. Page 1 and page 2 list the diesel engines by pad. Attachment B on page 17 shows Pad 1 engines 16 to 18 with no serial number and No under self-certification complete."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "August",
+              "sources": [
+                "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+              ]
+            }
+          ],
+          "not_found": {
+            "Capacity (MW)": "The permit gives each engine only as horsepower and gives no electrical kilowatt rating. The permit, the approval letter and the application cover letter were searched and none states a kilowatt figure.",
+            "Capacity Per Engine": "The permit gives only horsepower for each engine, so no electrical rating per engine is stated in any document found."
+          },
+          "researcher_notes": "Unit P1B is Pad 1 engines 16, 17 and 18. Attachment B on page 17 lists them as Caterpillar 3516C-HD of 3,634 horsepower with serial number TBD and says they had not completed self-certification when the permit was issued on August 31, 2026. They are permitted but not yet built, so the status is pre-construction."
+        },
+        {
+          "unit_name": "P2H",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "1",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Status Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Capacity Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Captive Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Backup Power Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "A Colorado air permit, number 19AR0178, issuance 4, dated August 31, 2026, for a back-up electric power supply facility. Page 1 and page 2 list the diesel engines by pad. Page 1 lists one Caterpillar 3516C engine of 2,937 horsepower as the Pad 2 house engine, AIRS point 002. Attachment B shows serial number TBD."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "August",
+              "sources": [
+                "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+              ]
+            }
+          ],
+          "not_found": {
+            "Capacity (MW)": "The permit gives each engine only as horsepower and gives no electrical kilowatt rating. The permit, the approval letter and the application cover letter were searched and none states a kilowatt figure.",
+            "Capacity Per Engine": "The permit gives only horsepower for each engine, so no electrical rating per engine is stated in any document found."
+          },
+          "researcher_notes": "Unit P2H is the one house engine on Pad 2, a Caterpillar 3516C of 2,937 horsepower at design rating. The permit history on page 11 says issuance 4 added this engine and 26 more as initial approval to operate. Attachment B on page 17 shows serial number TBD and No for self-certification."
+        },
+        {
+          "unit_name": "P2",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "26",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Status Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Capacity Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Captive Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ],
+            "Backup Power Data Source": [
+              "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "A Colorado air permit, number 19AR0178, issuance 4, dated August 31, 2026, for a back-up electric power supply facility. Page 1 and page 2 list the diesel engines by pad. Page 2 lists twenty six Caterpillar 3516E engines of 4,043 horsepower each on Pad 2, AIRS point 003. Attachment B shows serial numbers TBD."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "August",
+              "sources": [
+                "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+              ]
+            }
+          ],
+          "not_found": {
+            "Capacity (MW)": "The permit gives each engine only as horsepower and gives no electrical kilowatt rating. The permit, the approval letter and the application cover letter were searched and none states a kilowatt figure.",
+            "Capacity Per Engine": "The permit gives only horsepower for each engine, so no electrical rating per engine is stated in any document found."
+          },
+          "researcher_notes": "Unit P2 is the twenty six engines on Pad 2, Pad 2-1 to Pad 2-26. Page 2 lists them as Caterpillar 3516E engines of 4,043 horsepower at design rating. The permit history on page 11 says issuance 4 of August 31, 2026 added them. Attachment B on page 17 shows no serial numbers and No for self-certification, so they are permitted but not yet built."
+        }
+      ],
+      "record_id": "us-co:new:amazon-aurora-den-22-data-center-power-station"
+    },
+    {
+      "plant_name": "Fort Lupton 230 kV queue power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Colorado",
+        "Local area (taluk, county)": "Weld",
+        "City": "Fort Lupton",
+        "Latitude": "40.0922",
+        "Longitude": "-104.796",
+        "Location accuracy": "approximate"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps?q=40.0922,-104.796"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/psco-gi-2026-11",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Queue tracker page for Public Service Company of Colorado request GI-2026-11. It says: gas project with 199.99 MW, Weld County, active, queue date April 24, 2026, proposed completion April 1, 2031, point of interconnection Ft. Lupton 230 kV Substation. The developer field is locked."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/psco-gi-2026-13",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Queue tracker page for request GI-2026-13. Same facts as GI-2026-11: gas, 199.99 MW, Weld County, queued April 24, 2026, completion April 1, 2031, Ft. Lupton 230 kV Substation."
+        },
+        {
+          "url": "https://www.google.com/maps?q=40.0922,-104.796",
+          "ok": true,
+          "contains_value": true,
+          "name_found": false,
+          "note": "Google Maps pin at 40.0922, -104.796, the coordinates GEM holds for the existing Fort Lupton power station beside the Fort Lupton substations. It stands in for the 230 kV substation, so the accuracy is approximate."
+        }
+      ],
+      "tier": "low",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "April",
+          "sources": [
+            "https://www.interconnection.fyi/project/psco-gi-2026-11",
+            "https://www.interconnection.fyi/project/psco-gi-2026-13"
+          ]
+        }
+      ],
+      "not_found": {
+        "Turbine/Engine Technology": "Searched the queue tracker pages, the Berkeley Lab file (it ends in 2025), the Southwest Power Pool queue file, the Colorado commission docket list and the harvested local records; none describes the design.",
+        "Owner(s)": "Searched the same sources; none names the developer or owner. The queue tracker locks the developer field and the utility's own queue page could not be opened.",
+        "Latitude and Longitude": "The substation point is not published in the sources read, so the Fort Lupton plant point stands in."
+      },
+      "researcher_notes": "Public Service Company of Colorado queue requests GI-2026-11 and GI-2026-13 were both filed April 24, 2026 for 199.99 MW of gas at the Ft. Lupton 230 kV Substation in Weld County, with completion April 1, 2031. Only the queue tracker interconnection.fyi shows them; the Berkeley Lab file ends in 2025 and Xcel's own queue page did not load. They are not the Fort Lupton 3 turbine GEM holds as Fort Lupton 2 power station: that one is a single 200 MW turbine at the 115 kV substation, request 5RSC-2024-01, due December 2028. The 2031 date matches the gas Xcel is buying in Phase 2 of its Just Transition Solicitation, which GEM holds only as the placeholder Xcel IRP 2024 power stations, 1,375 MW, 2031, with no site. No document read ties these requests to a bid. A web search for the two request numbers found nothing beyond the queue tracker. The two requests are two units so the reviewer can merge them. The point is the one GEM holds for Fort Lupton power station, which a satellite look shows is an empty field, so it is approximate. The name comes from the point of interconnection; rename the plant when a project name is found. Only a queue tracker page supports this add, so confidence is low.",
+      "action": "Create the Fort Lupton 230 kV queue power station with two announced gas units of 199.99 MW, owner and technology unknown. If Xcel's Phase 2 report names these requests, move the megawatts out of the Xcel IRP 2024 placeholder.",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Turbine/Engine Technology": "unknown",
+            "Capacity (MW)": "199.99",
+            "Start year": "2031"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.interconnection.fyi/project/psco-gi-2026-11"
+            ],
+            "Status Data Source": [
+              "https://www.interconnection.fyi/project/psco-gi-2026-11"
+            ],
+            "Capacity Data Source": [
+              "https://www.interconnection.fyi/project/psco-gi-2026-11"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.interconnection.fyi/project/psco-gi-2026-11"
+            ],
+            "Start Year Data Source": [
+              "https://www.interconnection.fyi/project/psco-gi-2026-11"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.interconnection.fyi/project/psco-gi-2026-11",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Queue tracker page for Public Service Company of Colorado request GI-2026-11. It says: gas project with 199.99 MW, Weld County, active, queue date April 24, 2026, proposed completion April 1, 2031, point of interconnection Ft. Lupton 230 kV Substation. The developer field is locked."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2026",
+              "period": "April",
+              "sources": [
+                "https://www.interconnection.fyi/project/psco-gi-2026-11"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit 1 is queue request GI-2026-11. The queue tracker page lists gas, 199.99 MW, queued April 24, 2026 and proposed completion April 1, 2031. The page also gives summer and winter ratings of 295.4 MW, which are not used."
+        },
+        {
+          "unit_name": "2",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Turbine/Engine Technology": "unknown",
+            "Capacity (MW)": "199.99",
+            "Start year": "2031"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.interconnection.fyi/project/psco-gi-2026-13"
+            ],
+            "Status Data Source": [
+              "https://www.interconnection.fyi/project/psco-gi-2026-13"
+            ],
+            "Capacity Data Source": [
+              "https://www.interconnection.fyi/project/psco-gi-2026-13"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.interconnection.fyi/project/psco-gi-2026-13"
+            ],
+            "Start Year Data Source": [
+              "https://www.interconnection.fyi/project/psco-gi-2026-13"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.interconnection.fyi/project/psco-gi-2026-13",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Queue tracker page for request GI-2026-13. Same facts as GI-2026-11: gas, 199.99 MW, Weld County, queued April 24, 2026, completion April 1, 2031, Ft. Lupton 230 kV Substation."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2026",
+              "period": "April",
+              "sources": [
+                "https://www.interconnection.fyi/project/psco-gi-2026-13"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit 2 is queue request GI-2026-13. The queue tracker page lists gas, 199.99 MW, queued April 24, 2026 and proposed completion April 1, 2031. The page also gives summer and winter ratings of 295.4 MW, which are not used."
+        }
+      ],
+      "record_id": "us-co:new:fort-lupton-230-kv-queue-power-station"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+[
+ {
+  "id": "deq-ydo-permits",
+  "role": "permit_record",
+  "name": "Oregon DEQ Your DEQ Online public permit search (air permits and their issued documents)",
+  "url": "https://ydo.oregon.gov/pub/pub-rcd/",
+  "what": "The complete DEQ air permit record. harvest_permits.py searches it by name for every GEM plant, owner, data center operator and sweep city through the portal's JSON service (it signs in as the portal's built-in public inquiry user, posts GetPermitByCriteria, then reads the issued permit documents), saves each permit PDF and reads engine fleets from it. Opened for every lead.",
+  "proof": {
+   "kind": "json",
+   "method": "POST",
+   "sample": "https://ordeq-edms-service.govonlinesaas.com/Anon/Authentication/LoginUserAPI",
+   "json": {
+    "uid": "PublicInquiry",
+    "password": "FF7320E8DB8CB5CDA1742572A48",
+    "isPublic": true
+   },
+   "headers": {
+    "Origin": "https://ordeq-edms-public.govonlinesaas.com"
+   },
+   "expect": "token"
+  },
+  "gap": "Documents filed before November 2024 are in the legacy air permit site (deq-legacy-air-permits); the harvester reads both."
+ },
+ {
+  "id": "deq-legacy-air-permits",
+  "role": "permit_record",
+  "name": "DEQ legacy air quality permits online (documents before November 2024)",
+  "url": "https://deqonline.deq.state.or.us/aq/aqpermitsonline/SearchResult.asp?sourcename=Portland+General&city=Boardman",
+  "what": "harvest_permits.py searches it by facility name for every GEM plant; each result row links the permit PDF. Covers permits issued before DEQ moved to Your DEQ Online.",
+  "proof": {
+   "kind": "html",
+   "expect": "Portland General"
+  }
+ },
+ {
+  "id": "deq-ydo-notices",
+  "role": "permit_notices",
+  "name": "DEQ public notices in Your DEQ Online (public notice only filter)",
+  "url": "https://ydo.oregon.gov/pub/pub-rcd/",
+  "what": "The notice feed: submittals marked for public notice, read through GetSubmissionByCriteria by harvest_permits.py into _notices.md. A lead list, since a standard permit for a data center engine fleet can issue without notice.",
+  "proof": {
+   "kind": "json",
+   "method": "POST",
+   "sample": "https://ordeq-edms-service.govonlinesaas.com/Anon/Authentication/LoginUserAPI",
+   "json": {
+    "uid": "PublicInquiry",
+    "password": "FF7320E8DB8CB5CDA1742572A48",
+    "isPublic": true
+   },
+   "headers": {
+    "Origin": "https://ordeq-edms-public.govonlinesaas.com"
+   },
+   "expect": "token"
+  }
+ },
+ {
+  "id": "lrapa-notices",
+  "role": "permit_notices",
+  "name": "Lane Regional Air Protection Agency public notices",
+  "url": "https://www.lrapa-or.gov/air-quality-protection/public-calendar/",
+  "what": "Lane County air permits and notices, read by harvest_permits.py. Lane County holds no GEM gas plant; a lead list only.",
+  "proof": {
+   "kind": "html",
+   "expect": "LRAPA"
+  }
+ },
+ {
+  "id": "deq-data-center-permits",
+  "name": "DEQ data center air permits and large generator counts",
+  "url": "https://www.oregon.gov/deq/aq/cao/nwr/pages/stack-infrastructure.aspx",
+  "what": "DEQ's Cleaner Air Oregon pages per data center (39 campuses and 2,482 large generators at 6,328 MW in the July 2026 presentation). Use work/permits/_data_centers.md from data_center_fleets.py --state Oregon.",
+  "proof": {
+   "kind": "html",
+   "expect": "STACK"
+  }
+ },
+ {
+  "id": "efsc-projects",
+  "name": "Energy Facility Siting Council projects under review",
+  "url": "https://www.oregon.gov/energy/facilities/Pages/EFSC-Project-Updates.aspx",
+  "what": "Every gas plant of 25 MW or more (and every amendment) needs a site certificate. harvest_permits.py reads the facilities under review into _efsc.md: Carty (amendment 4), Klamath Cogeneration (amendment 6), Big River, Speedway and others.",
+  "proof": {
+   "kind": "html",
+   "expect": "Carty"
+  }
+ },
+ {
+  "id": "opuc-edockets",
+  "name": "Public Utility Commission of Oregon eDockets (LC, UM, UE, UP and UI dockets)",
+  "url": "https://apps.puc.state.or.us/edockets/srchlist.asp?SearchType=Docket&Category=LC+&Company=",
+  "what": "harvest_psc.py lists the LC, UM, UE, UP and UI dockets since 2024 and reads the initial filing of each key docket (LC 88, LC 85, LC 87, UM 2274 and every docket that names a gas plant or request for proposals).",
+  "proof": {
+   "kind": "html",
+   "expect": "LC 88"
+  }
+ },
+ {
+  "id": "opuc-edocs-files",
+  "name": "Commission filed documents (edocs.puc.state.or.us)",
+  "url": "https://edocs.puc.state.or.us/efdocs/HAA/lc88haa349983029.pdf",
+  "what": "One real filing from the PGE 2026 resource plan docket, to prove the document host opens.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO air facility search (SIC 4911, 4931, 7374 in Oregon)",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=OR&p_sic=4911&p_act=Y",
+  "what": "Cross-check of permitted generation and data processing sites, read by harvest_permits.py. A lead list only.",
+  "proof": {
+   "kind": "json",
+   "expect": "Results"
+  }
+ },
+ {
+  "id": "queues-lbnl",
+  "name": "Berkeley Lab Queued Up interconnection queue file (Oregon rows for PGE, PacifiCorp, Idaho Power, BPA)",
+  "url": "https://emp.lbl.gov/queues",
+  "what": "pull_queues.py --state OR reads the newest Queued Up workbook (data through 2025) and lists every gas, oil or fuel-not-shown Oregon request. A request filed after 2025 is missing; answer those from the utilities' own queues below.",
+  "proof": {
+   "kind": "html",
+   "expect": "Queued Up"
+  }
+ },
+ {
+  "id": "queues-pge",
+  "name": "Portland General Electric generator interconnection queue (OATI OASIS)",
+  "url": "https://www.oasis.oati.com/PGE/",
+  "what": "The queue is on OASIS, a script page. Answer under queues as market PGE: list every gas or oil request, or write that none is posted. Check the Boardman area points (Carty, Coyote Springs).",
+  "proof": {
+   "kind": "html",
+   "insecure": true,
+   "expect": "OASIS"
+  },
+  "human_wall": "The OASIS queue page for Portland General Electric is a browser script page that no script reaches. A person opens https://www.oasis.oati.com/PGE/ (Generator Interconnection, Queue), lists every gas or oil request with its number, megawatts, point of interconnection and date, and compares it with the Berkeley Lab rows. No script signs in."
+ },
+ {
+  "id": "queues-pacificorp",
+  "name": "PacifiCorp generator interconnection queue (OATI OASIS)",
+  "url": "https://www.oasis.oati.com/PPW/",
+  "what": "The queue is on OASIS, a script page. Answer under queues as market PacifiCorp: list every gas or oil request in Oregon, or write that none is posted.",
+  "proof": {
+   "kind": "html",
+   "insecure": true,
+   "expect": "OASIS"
+  },
+  "human_wall": "The OASIS queue page for PacifiCorp is a browser script page that no script reaches. A person opens https://www.oasis.oati.com/PPW/ (Generator Interconnection, Queue), lists every Oregon gas or oil request with its number, megawatts, point of interconnection and date, and compares it with the Berkeley Lab rows. No script signs in."
+ },
+ {
+  "id": "queues-idaho-power",
+  "name": "Idaho Power generator interconnection queue (OASIS) and redacted study reports",
+  "url": "https://idahopower.com/about-us/working-with-us/generator-interconnection/generator-interconnection-study-reports/",
+  "what": "The queue is on OASIS (https://www.oasis.oati.com/ipco/), a script page. The public file is the list of redacted study reports on idahopower.com. Answer under queues as market Idaho Power: list every Oregon gas or oil request, or write that none is posted.",
+  "proof": {
+   "kind": "html",
+   "expect": "Redacted"
+  },
+  "human_wall": "The OASIS queue page for Idaho Power is a browser script page that no script reaches. A person opens https://www.oasis.oati.com/ipco/ (Generator Interconnection, Queue), lists every Oregon gas or oil request with its number, megawatts, point of interconnection and date, and compares it with the Berkeley Lab rows. No script signs in."
+ },
+ {
+  "id": "queues-bpa",
+  "name": "Bonneville Power Administration generator interconnection queue and cluster study pages",
+  "url": "https://www.bpa.gov/energy-and-services/transmission/interconnection",
+  "what": "BPA posts the interconnection request queue spreadsheet on OASIS and the cluster study reports on the queue reform page. Answer under queues as market BPA: list every Oregon gas or oil request, or write that none is posted.",
+  "proof": {
+   "kind": "html",
+   "expect": "nterconnection"
+  },
+  "human_wall": "BPA's queue spreadsheet is on OASIS and needs an OASIS account. A person signs in at https://www.oasis.oati.com/bpat/, lists every Oregon gas or oil request with its number, megawatts and point of interconnection, and compares the list with the Phase One cluster study reports on the queue reform page. No script signs in."
+ },
+ {
+  "id": "irp-plans",
+  "name": "PGE, PacifiCorp, Idaho Power, Avista, EWEB, BPA and Council resource plans",
+  "url": "https://edocs.puc.state.or.us/efdocs/HAA/lc88haa349983029.pdf",
+  "what": "irp_plans.py downloads and indexes every plan listed in scopes/us-or/irp_plans.json; the sweep reads each in full, every alternative portfolio included.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "local-planning-records",
+  "role": "local_records",
+  "name": "County and city meeting records (agendas, packets, minutes, conditional use permits, rezonings, development agreements, data center ordinances)",
+  "url": "https://www.co.crook.or.us/AgendaCenter",
+  "what": "Use batches/us-or/harvest/local_records.md from scopes/us-or/harvest_local.py: the Crook County, Prineville and Klamath County agenda centers, Hillsboro Planning and Zoning Hearings Board folders, and the meeting pages for Morrow County planning, Umatilla County, Boardman, Hermiston, The Dalles, Wasco County and Gilliam County. Every file since 2024-01-01 is searched for each GEM plant, lead and data center term. Opened for every lead and every in-development plant.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  },
+  "human_wall": "Washington County and the Hillsboro council (Legistar answers Akamai Access Denied to every route), Morrow County's meeting calendar, Columbia County, Deschutes County, Bend, Redmond, Madras and the Port of Morrow have no archive a script reaches. A person, or the sweep by hand for the leads in each county only, opens each body's meeting page and searches for the plant or lead name."
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA-860M newest monthly generator file",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "Read the Operating, Planned, Retired and Canceled or Postponed sheets for Oregon in the newest file (work/eia/) and account for every gas or oil plant of 50 MW or more that GEM does not list.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "state-news",
+  "name": "Oregon news on gas plants and data center generators",
+  "url": "https://www.oregonlive.com/business/",
+  "what": "Search news for the Carty expansion, Klamath cogeneration, Hillsboro, Prineville, The Dalles and Boardman data center generators; news starts a search and is never the only source.",
+  "proof": {
+   "kind": "html"
+  }
+ }
+]

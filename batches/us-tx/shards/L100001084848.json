@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "plant_id": "L100001084848",
+  "plant_name": "Tract Austin Power Plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:40:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001096397",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Backup Power",
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "No document I opened gives a turbine model for Unit 1 or states Backup Power."
+  },
+  {
+   "gem_unit_id": "G100001096411",
+   "unit_name": "Phase 2",
+   "findings": {},
+   "not_found": [
+    "Backup Power",
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "Turbine/Engine Technology"
+   ],
+   "notes": "Technology stays unknown. A commercial data site (Aterio) lists the Caldwell Valley site once as reciprocating engines and once as combined cycle, so sources conflict. No primary document names the design. Places searched: the Tract announcement, Austin Monitor, Texas Tribune, the harvest, and web searches for the Lower Colorado River Authority and Bluebonnet Electric Cooperative."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "Tract [100%]",
+   "refs": [
+    "https://www.tract.com/news/tract-closes-acquisition-of-1515-acres-in-caldwell-county-texas-for-multi-gigawatt-data-center-technology-park/"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.tract.com/news/tract-closes-acquisition-of-1515-acres-in-caldwell-county-texas-for-multi-gigawatt-data-center-technology-park/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Tract's own news release at https://www.tract.com/news/tract-closes-acquisition-of-1515-acres-in-caldwell-county-texas-for-multi-gigawatt-data-center-technology-park/ announces that Tract closed the purchase of 1,515 acres in Caldwell County, Texas for a multi-gigawatt data center technology park. This restates the current owner. It does not mention the power plant."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001096411",
+   "concern_type": "Turbine/Engine Technology",
+   "question": "What generating technology will Tract use at Lockhart?",
+   "finding": "No primary source states it. A data site lists both reciprocating engines and combined cycle for the same project.",
+   "recommendation": "Leave unknown for Phase 2 and keep combined cycle on Unit 1 until a permit or utility filing names the design.",
+   "note": "Searched https://austinmonitor.com/stories/2025/05/new-data-center-planned-for-lockhart-in-2028/, https://www.texastribune.org/2025/06/05/texas-data-centers-gas-power-plants-ai/ and https://www.tract.com/news/tract-closes-acquisition-of-1515-acres-in-caldwell-county-texas-for-multi-gigawatt-data-center-technology-park/. The Austin Monitor and Texas Tribune pieces describe a 2,000 MW campus with some on-site generation and some purchased gas power. Neither names the equipment.",
+   "refs": [
+    "https://austinmonitor.com/stories/2025/05/new-data-center-planned-for-lockhart-in-2028/",
+    "https://www.texastribune.org/2025/06/05/texas-data-centers-gas-power-plants-ai/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001096397",
+   "concern_type": "Backup Power",
+   "question": "Is Backup Power no correct for the Tract plant?",
+   "finding": "No document I opened states Backup Power for either unit.",
+   "recommendation": "Leave Backup Power as no.",
+   "note": "The ERCOT queue entries named in the brief are leads only and give no backup information. Possible matches are 29INR0167 and 30INR0031, but none names Tract, so I did not link them.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100001096397",
+   "concern_type": "other",
+   "question": "Do the ERCOT queue entries near Zorn belong to Tract?",
+   "finding": "The harvest lists six gas requests near the Zorn and Lytton Springs substations in ERCOT. None names Tract, and I found no document that ties them to the data center.",
+   "recommendation": "Do not add them to Tract. Check them in the Caldwell County area sweep.",
+   "note": "Queue page: https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933. I did not open the queue file in this pass.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.tract.com/news/tract-closes-acquisition-of-1515-acres-in-caldwell-county-texas-for-multi-gigawatt-data-center-technology-park/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Tract acquisition release."
+  },
+  {
+   "url": "https://austinmonitor.com/stories/2025/05/new-data-center-planned-for-lockhart-in-2028/",
+   "used_for": [
+    "Location",
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Lockhart campus, 2,000 MW."
+  },
+  {
+   "url": "https://www.texastribune.org/2025/06/05/texas-data-centers-gas-power-plants-ai/",
+   "used_for": [
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Describes the campus."
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "plant_id": "L100001063530",
+  "plant_name": "SWEPCO 2024 power station 8",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T13:00:00-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001073019",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Status Detail": {
+     "value": "February 14, 2025: Southwestern Electric Power Company filed its 2024 Arkansas resource plan, which includes a generic new gas combustion turbine resource of up to 720 MW a year. It is a modeled option with no site.\nhttps://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf",
+     "refs": [
+      "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "February",
+       "sources": [
+        "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf"
+       ],
+       "note": "the 2024 Arkansas resource plan report is dated February 14, 2025"
+      }
+     ],
+     "note": "This unit is a generic resource in the utility's 2024 resource plan, not a named project.\n\nStatus and date:\n- Open https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf and go to the cover page, which reads 'February 14, 2025'. The plan was filed with the Arkansas Public Service Commission on that date.\n- Section 6.1.2.1 on the page numbered 66 says the model could pick 'the 240MW F-Class unit' and that 'The maximum annual capacity addition is 720MW'.\n- The plan does not give this unit a site, a turbine maker or an owner decision beyond the utility itself."
+    },
+    "Latest Activity": {
+     "value": "Year: 2025, Month: 2, Day: 14",
+     "refs": [
+      "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The newest report found is the resource plan dated February 14, 2025 at https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf (cover page). That is more than a year before December 2026. I found no later filing that names this unit. The search covered the plan text and a web search for the plan and its 2043 and 720 MW values."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Operator(s)",
+    "City",
+    "Backup Power",
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "CHP"
+   ],
+   "notes": "Unit 1 IRP is a modeled generic gas combustion turbine in the 2024 Arkansas resource plan. I found no site, turbine maker or backup power statement. The existing 720 MW, 2043 and gas turbine values are consistent with the plan's text and are unchanged."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001073019",
+   "concern_type": "existence",
+   "question": "Should this generic resource plan unit stay in the tracker with no site?",
+   "finding": "The 2024 Arkansas resource plan at https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf models a generic 240 MW F-Class combustion turbine with a maximum addition of 720 MW a year (page numbered 66). It names no site, and the plan says the only named project is the Hallsville turbine at the former Pirkey plant.",
+   "recommendation": "Leave the unit as is, because a gas project in a draft plan is enough to add it, and look again when the next plan names a site. The point in the database is a rough placeholder near the Arkansas and Texas line.",
+   "note": "Location:\n- I searched the plan text for a site and found none for this unit, so the location could not be improved. No point was changed.\n- The utility's Hallsville turbine is a different project at the former Pirkey site, covered in a separate record.\n\nBackup Power and City:\n- The plan text has no statement on backup use, and no city for a generic resource, so both stay blank.\n\nPublic Utility Commission docket 57376 from the harvest list was not opened in this pass.",
+   "refs": [
+    "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf",
+   "used_for": [
+    "Status Detail",
+    "Latest Activity",
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Verifier passed for 720MW, 240MW F-Class and 2043."
+  }
+ ]
+}

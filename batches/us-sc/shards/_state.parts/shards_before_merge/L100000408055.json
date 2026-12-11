@@ -1,0 +1,332 @@
+{
+ "meta": {
+  "plant_id": "L100000408055",
+  "plant_name": "Parr GT power station",
+  "state": "South Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000411215",
+   "unit_name": "GT5",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The unit is operating. This agrees with the current value, so it is not a change of status.\n\nEIA monthly generator table for October 2026:\n- Download https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and open the Operating sheet. Plant 3291, generator GT5, status '(OP) Operating', operating month 12 and year 2025, nameplate 65.4 MW.\n\nDominion 2026 resource plan:\n- Open https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb and go to page 20. The text reads 'Construction of the replacement Parr Station units (\"Parr CT #1\" and \"Parr CT #2\") was completed in the summer of 2025 and these units entered commercial operation on December 1, 2025'.\n- The 2026 plan replaces the Dominion web page that no longer opens. That page is still kept in the Status Data Source box.\n\nThe Environmental Integrity Project Oil and Gas Watch page lists the plant as proposed. Its record link does not load now, so I could not read it. The two documents above are later and say it is operating.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2025,
+       "period": "December",
+       "sources": [
+        "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+       ],
+       "note": "Commercial operation began December 1, 2025 per the Dominion 2026 resource plan, page 20."
+      }
+     ]
+    },
+    "Start year": {
+     "value": "2025",
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The start year of 2025 is confirmed.\n\n- Open https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb and go to page 20. It says the replacement Parr units 'entered commercial operation on December 1, 2025'.\n- The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3291, shows operating year 2025."
+    },
+    "Planned retire": {
+     "value": "2065",
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The 2065 retirement date still stands.\n\n- Open https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb and go to page 33, in the table of existing generating resources. Under Simple Cycle Combustion Turbines the row 'Parr 1 and 2, \u2013 Parr, SC' shows a probable retirement date of 2065.\n- The row still shows the 1969 in-service date of the old turbines. The 2065 date matches the new units because the old Parr turbines retired in 2023.\n- The date is a scheduled event. The human adds a new scheduled retirement event with a source year of 2026."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The units serve the grid, so Backup Power stays no.\n\n- Open https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb and go to page 20, under the heading 'Peaking Generation Replacements'. Dominion says it retired older peaking turbines and built modern aeroderivative combustion turbines at Parr as replacements, to keep grid reliability.\n- Page 33 lists Parr in the system's simple cycle turbines that run on natural gas or low sulfur fuel oil.\n- No document describes them as standby power for a single customer site."
+    },
+    "Fuel": {
+     "value": "fossil gas: natural gas, fossil liquids: fuel oil",
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Fuel is confirmed.\n\n- Open https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb and go to page 33, note 4. It says 'All simple cycle CTs and comb...' operate on either natural gas or ultra low sulfur fuel oil.\n- The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists natural gas as the energy source for this generator."
+    }
+   },
+   "not_found": [
+    "Operator(s)",
+    "Latest Activity"
+   ],
+   "notes": "The unit is operating since December 2025. Neither document names an operator, so that field stays blank."
+  },
+  {
+   "gem_unit_id": "G100000411214",
+   "unit_name": "GT6",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The unit is operating. This agrees with the current value, so it is not a change of status.\n\nEIA monthly generator table for October 2026:\n- Download https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and open the Operating sheet. Plant 3291, generator GT6, status '(OP) Operating', operating month 12 and year 2025, nameplate 65.4 MW.\n\nDominion 2026 resource plan:\n- Open https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb and go to page 20. The text reads 'Construction of the replacement Parr Station units (\"Parr CT #1\" and \"Parr CT #2\") was completed in the summer of 2025 and these units entered commercial operation on December 1, 2025'.\n- The 2026 plan replaces the Dominion web page that no longer opens. That page is still kept in the Status Data Source box.\n\nThe Environmental Integrity Project Oil and Gas Watch page lists the plant as proposed. Its record link does not load now, so I could not read it. The two documents above are later and say it is operating.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2025,
+       "period": "December",
+       "sources": [
+        "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+       ],
+       "note": "Commercial operation began December 1, 2025 per the Dominion 2026 resource plan, page 20."
+      }
+     ]
+    },
+    "Start year": {
+     "value": "2025",
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The start year of 2025 is confirmed.\n\n- Open https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb and go to page 20. It says the replacement Parr units 'entered commercial operation on December 1, 2025'.\n- The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3291, shows operating year 2025."
+    },
+    "Planned retire": {
+     "value": "2065",
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The 2065 retirement date still stands.\n\n- Open https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb and go to page 33, in the table of existing generating resources. Under Simple Cycle Combustion Turbines the row 'Parr 1 and 2, \u2013 Parr, SC' shows a probable retirement date of 2065.\n- The row still shows the 1969 in-service date of the old turbines. The 2065 date matches the new units because the old Parr turbines retired in 2023.\n- The date is a scheduled event. The human adds a new scheduled retirement event with a source year of 2026."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The units serve the grid, so Backup Power stays no.\n\n- Open https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb and go to page 20, under the heading 'Peaking Generation Replacements'. Dominion says it retired older peaking turbines and built modern aeroderivative combustion turbines at Parr as replacements, to keep grid reliability.\n- Page 33 lists Parr in the system's simple cycle turbines that run on natural gas or low sulfur fuel oil.\n- No document describes them as standby power for a single customer site."
+    },
+    "Fuel": {
+     "value": "fossil gas: natural gas, fossil liquids: fuel oil",
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Fuel is confirmed.\n\n- Open https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb and go to page 33, note 4. It says 'All simple cycle CTs and comb...' operate on either natural gas or ultra low sulfur fuel oil.\n- The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists natural gas as the energy source for this generator."
+    }
+   },
+   "not_found": [
+    "Operator(s)",
+    "Latest Activity"
+   ],
+   "notes": "The unit is operating since December 2025. Neither document names an operator, so that field stays blank."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000411214",
+   "concern_type": "Capacity (MW)",
+   "question": "Should GT6 capacity be 65.4 MW instead of 65.0 MW?",
+   "finding": "GEM shows 65.0 MW for GT6 and 65.4 MW for GT5. The EIA table for October 2026 gives 65.4 MW nameplate for both.",
+   "recommendation": "Change GT6 capacity to 65.4 MW unless Amalia Llano set 65.0 MW from a document that says so.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3291, generators GT5 and GT6, column 'Nameplate Capacity (MW)'. Both read 65.4. Dominion's plan at https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb, page 21, gives a combined 104 MW, which is a summer figure and not nameplate.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "65.4"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Start year",
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "EIA monthly table October 2026, plant 3291, GT5 and GT6 operating from December 2025, 65.4 MW each."
+  },
+  {
+   "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+   "used_for": [
+    "Status",
+    "Start year",
+    "Planned retire",
+    "Backup Power",
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Dominion 2026 resource plan, pages 20, 21 and 33."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d4f1u60q7easr8ra1fr0",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "The page loads as an empty script shell. A real Chrome load shows a 404 Not Found page. Plain fetch, then render were tried."
+  },
+  {
+   "url": "https://www.dominionenergy.com/south-carolina/updates/parr",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "dead",
+   "note": "Existing link, kept in the box. The Dominion 2026 resource plan replaces it as the source."
+  }
+ ]
+}

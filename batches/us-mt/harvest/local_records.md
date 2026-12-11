@@ -1,0 +1,3903 @@
+# Montana local county and city records (2026-12-10)
+
+Agendas, packets and minutes posted since 2024-01-01 by the bodies around the GEM plants and the leads, searched for plant and developer names and for power and data center words. A record is a lead: open the document at its address and cite it there. Copies are in scopes/us-mt/work/local/ and are not committed.
+
+## Bodies read
+
+- Butte-Silver Bow Council of Commissioners and boards (Silver Bow County, agendacenter): 155 documents listed since 2024-01-01, 154 read (11 by OCR)
+- Gallatin County Commission (Gallatin County, agendacenter): 18 documents listed since 2024-01-01, 18 read
+- Cascade County Commission (Cascade County, agendacenter): 332 documents listed since 2024-01-01, 327 read (15 by OCR)
+- Yellowstone County Board of County Commissioners (Yellowstone County, linkpage): 19 documents listed since 2024-01-01, 19 read (6 by OCR)
+- Rosebud County Commissioners (monthly minutes) (Rosebud County, linkpage): 15 documents listed since 2024-01-01, 15 read
+- Lewis and Clark County Commission (minutes) (Lewis and Clark County, linkpage): 301 documents listed since 2024-01-01, 301 read (19 by OCR)
+- City of Laurel Council, workshops and Planning Board (Yellowstone County, civicclerk): 488 documents listed since 2024-01-01, 488 read (122 by OCR)
+- Missoula County Commissioners and Planning Board (Missoula County, civicclerk): 1070 documents listed since 2024-01-01, 1070 read
+
+## Records that name a GEM plant
+
+### Basin Creek Plant (L100000409201), silver bow County
+
+- Butte-Silver Bow Council of Commissioners and boards, 2026-12-09, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_12092026-5322
+  - Leads named: Basin Creek
+  - "EMERGENCY PREPAREDNESS/ GRANTS • Homeland Security Applications – Updates ➢ BSB Water Utility Division- Basin Creek Water Treatment Plant Security ➢ BSB Fire Department- Drone • National Weather Service Update -Jeff Kitsmiller D."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-12-08, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_12082026-5318
+  - Leads named: Basin Creek
+  - "Members ➢ STAFF/MEMBER REPORT Steve Hinick, Chair ➢ BASIN CREEK PARK HISTORIC DISTRICT UPDATE- BSB Parks & Bobbi Stauffer, Vice-Chair Rec Director and Great West Engineering Russell O’Leary ➢ BUTTE HISTORIC REVITALIZATION SUBGRANT PROGRAM John Weitzel UPDATE Cameron Beardslee Mike Hogan Dayne Robins"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-12-02, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_12022026-5313
+  - Leads named: Basin Creek, Data center
+  - Also mentions: zoning
+  - "Hold in the Committee of the Whole Pending Interview Process 15.COMMUNICATION NO. 2026-578 Shawn Fredrickson, Parks & Recreation Director requesting Council of Commissioners permission to schedule a presentation on December 9, 2026, for an update on the Basin Creek Park Rehabilitation Project and a "
+  - "COMMUNICATIONS 1.COUNCIL BILL 2026-03 ORDINANCE NO. 2026-03 AN INTERIM ZONING ORDINANCE OF THE BUTTE-SILVER BOW COUNCIL OF COMMISSIONERS IMPOSING A MORATORIUM ON THE APPROVAL, CONSTRUCTION, DEVELOPMENT, EXPANSION, OR ESTABLISHMENT OF HYPER-SCALE DATA CENTERS WITHIN BUTTE-SILVER BOW COUNTY AND DIRECT"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-11-10, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_11102026-5289
+  - Leads named: Basin Creek
+  - "STAFF/MEMBER REPORT BASIN CREEK PARK HISTORIC DISTRICT UPDATE BUTTE HISTORIC REVITALIZATION SUBGRANT PROGRAM UPDATE NEW/OLD BUSINESS Design Review COA: 206 West Galena Street (The Elks Building) Design Review COA: 434 North Main Street (St."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-11-04, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_11042026-5282
+  - Leads named: Basin Creek, Data center
+  - Also mentions: zoning
+  - "Concur and Place on File 20.COMMUNICATION NO. 2026-552 406 People First, requesting Council of Commissioners to refer this updated proposal of the Data Center Moratorium to the Judiciary Committee regarding Council Bill No. 2026-03."
+  - "COMMUNICATIONS 1.COUNCIL BILL 2026-03 ORDINANCE NO. 2026-03 AN INTERIM ZONING ORDINANCE OF THE BUTTE-SILVER BOW COUNCIL OF COMMISSIONERS IMPOSING A MORATORIUM ON THE APPROVAL, CONSTRUCTION, DEVELOPMENT, EXPANSION, OR ESTABLISHMENT OF HYPER-SCALE DATA CENTERS WITHIN BUTTE-SILVER BOW COUNTY AND DIRECT"
+  - "Note and Place on File 7.COMMUNICATION NO. 2026-496 Mark Neary, Public Works Director requesting Council of Commissioners permission to schedule a public hearing on October 21, 2026, for Sole-Sourcing of Aqua-Aerobic Systems, Inc. for Basin Creek Water Treatment Plant."
+  - "Hold in Abeyance Committee Members Present /Absent Eric Mankins, Chair P Josh O’Neill, Vice Chair P Bill Boyle A Dan Callahan P Russ O’Leary P Trudy Healy P JUDICIARY COMMITTEE MEETING REPORT OCTOBER 28, 2026 7:00 PM BUTTE SILVER-BOW COURTHOUSE CHAMBERS 1.COMMUNICATION NO. 2026-435 Michele Shea, Dis"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-11-04, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_11042026-5282
+  - Leads named: Basin Creek, Data center
+  - Also mentions: zoning
+  - "BUTTE-SILVER BOW COUNCIL OF COMMISSIONERS REGULAR MEETING AGENDA WEDNESDAY NOVEMBER 4, 2026 7:30 PM COURTHOUSE COUNCIL CHAMBERS CALL TO ORDER ROLL CALL 11 Present, 1 Presiding-John Morgan PRAYER AND PLEDGE Tommy Walker PUBLIC COMMENT ON ANY ITEMS ON THE AGENDA Logan Warner, 2026-545, the solar speed"
+  - "Concur and Place on File 20.COMMUNICATION NO. 2026-552 406 People First, requesting Council of Commissioners to refer this updated proposal of the Data Center Moratorium to the Judiciary Committee regarding Council Bill No. 2026-03."
+  - "COMMUNICATIONS 1.COUNCIL BILL 2026-03 ORDINANCE NO. 2026-03 AN INTERIM ZONING ORDINANCE OF THE BUTTE-SILVER BOW COUNCIL OF COMMISSIONERS IMPOSING A MORATORIUM ON THE APPROVAL, CONSTRUCTION, DEVELOPMENT, EXPANSION, OR ESTABLISHMENT OF HYPER-SCALE DATA CENTERS WITHIN BUTTE-SILVER BOW COUNTY AND DIRECT"
+  - "Note and Place on File 7.COMMUNICATION NO. 2026-496 Mark Neary, Public Works Director requesting Council of Commissioners permission to schedule a public hearing on October 21, 2026, for Sole-Sourcing of Aqua-Aerobic Systems, Inc. for Basin Creek Water Treatment Plant."
+  - "Hold in Abeyance Committee Members Present /Absent Eric Mankins, Chair P Josh O’Neill, Vice Chair P Bill Boyle A City and County of Butte-Silver Bow 9|Page Dan Callahan P Russ O’ Leary P Trudy Healy P JUDICIARY COMMITTEE MEETING REPORT OCTOBER 28, 2026 7:00 PM BUTTE SILVER-BOW COURTHOUSE CHAMBERS 1."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-10-28, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_10282026-5275
+  - Leads named: Basin Creek
+  - "(October 28th) ➢ BSB Water Utility Division- Basin Creek Water Treatment Plant Security ➢ BSB Fire Department- Drone • National Weather Service Update -Jeff Kitsmiller C."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-10-21, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_10212026-5269
+  - Leads named: Basin Creek, Data center
+  - Also mentions: zoning
+  - "BID OPENINGS, PUBLIC HEARINGS, PRESENTATIONS AND/OR PETITIONS PUBLIC HEARINGS 1.COMMUNICATION NO. 2026-496 Mark Neary, Public Works Director requesting Council of Commissioners permission to schedule a public hearing on October 21, 2026, for Sole-Sourcing of Aqua-Aerobic Systems, Inc. for Basin Cree"
+  - "Place on File City and County of Butte-Silver Bow 9|Page 13.COMMUNICATION NO. 2026-496 Mark Neary, Public Works Director requesting Council of Commissioners permission to schedule a public hearing on October 21, 2026, for Sole-Sourcing of Aqua-Aerobic Systems, Inc. for Basin Creek Water Treatment Pl"
+  - "Move to Final Reading 7.COUNCIL BILL 2026-03 ORDINANCE NO. 2026-03 AN INTERIM ZONING ORDINANCE OF THE BUTTE-SILVER BOW COUNCIL OF COMMISSIONERS IMPOSING A MORATORIUM ON THE APPROVAL, CONSTRUCTION, DEVELOPMENT, EXPANSION, OR ESTABLISHMENT OF HYPER-SCALE DATA CENTERS WITHIN BUTTE-SILVER BOW COUNTY AND"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-10-21, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_10212026-5269
+  - Leads named: Basin Creek, Data center
+  - Also mentions: zoning
+  - "Gallagher said that last week a person came up and said jobs were posted for data center applications."
+  - "This was in another state, and data centers cannot just come without BSB knowing about water and land."
+  - "BID OPENINGS, PUBLIC HEARINGS, PRESENTATIONS AND/OR PETITIONS PUBLIC HEARINGS 1.COMMUNICATION NO. 2026-496 Mark Neary, Public Works Director requesting Council of Commissioners permission to schedule a public hearing on October 21, 2026, for Sole-Sourcing of Aqua-Aerobic Systems, Inc. for Basin Cree"
+  - "City and County of Butte-Silver Bow 10|Page Place on File 13.COMMUNICATION NO. 2026-496 Mark Neary, Public Works Director requesting Council of Commissioners permission to schedule a public hearing on October 21, 2026, for Sole-Sourcing of Aqua-Aerobic Systems, Inc. for Basin Creek Water Treatment P"
+  - "Move to Final Reading 7.,COUNCIL BILL 2026-03 ORDINANCE NO. 2026-03 AN INTERIM ZONING ORDINANCE OF THE BUTTE-SILVER BOW COUNCIL OF COMMISSIONERS IMPOSING A MORATORIUM ON THE APPROVAL, CONSTRUCTION, DEVELOPMENT, EXPANSION, OR ESTABLISHMENT OF HYPER-SCALE DATA CENTERS WITHIN BUTTE-SILVER BOW COUNTY AN"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-10-07, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_10072026-5235
+  - Leads named: Basin Creek, Data center
+  - Also mentions: zoning
+  - "Concur and Place on File 16.COMMUNICATION NO. 2026-496 Mark Neary, Public Works Director requesting Council of Commissioners permission to schedule a public hearing on October 21, 2026, for Sole-Sourcing of Aqua-Aerobic Systems, Inc. for Basin Creek Water Treatment Plant."
+  - "Move to Committee of the Whole Committee Members Present /Absent Eric Mankins, Chair P Josh O’Neill, Vice Chair P Bill Boyle A Russ O’Leary P Trudy Healy P Dan Callahan P JUDICIARY COMMITTEE MEETING REPORT SEPTEMBER 23, 2026 7:00 PM BUTTE SILVER-BOW COURTHOUSE CHAMBERS 1.COMMUNICATION NO. 2026-435 M"
+  - "Move to Final Reading 6.COUNCIL BILL 2026-03 ORDINANCE NO. 2026-03 AN INTERIM ZONING ORDINANCE OF THE BUTTE-SILVER BOW COUNCIL OF COMMISSIONERS IMPOSING A MORATORIUM ON THE APPROVAL, CONSTRUCTION, DEVELOPMENT, EXPANSION, OR ESTABLISHMENT OF HYPER-SCALE DATA CENTERS WITHIN BUTTE-SILVER BOW COUNTY AND"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-10-07, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_10072026-5235
+  - Leads named: Basin Creek, Data center
+  - Also mentions: zoning
+  - "City and County of Butte-Silver Bow 4|Page Concur and Place on File 16.COMMUNICATION NO. 2026-496 Mark Neary, Public Works Director requesting Council of Commissioners permission to schedule a public hearing on October 21, 2026, for Sole-Sourcing of Aqua-Aerobic Systems, Inc. for Basin Creek Water T"
+  - "Move to Committee of the Whole Committee Members Present /Absent Eric Mankins, Chair P Josh O'Neill, Vice Chair P Bill Boyle A Russ O’ Leary P City and County of Butte-Silver Bow 11|Page Trudy Healy P Dan Callahan P JUDICIARY COMMITTEE MEETING REPORT SEPTEMBER 23, 2026 7:00 PM BUTTE SILVER-BOW COURT"
+  - "Move to Final Reading 6.COUNCIL BILL 2026-03 ORDINANCE NO. 2026-03 AN INTERIM ZONING ORDINANCE OF THE BUTTE-SILVER BOW COUNCIL OF COMMISSIONERS IMPOSING A MORATORIUM ON THE APPROVAL, CONSTRUCTION, DEVELOPMENT, EXPANSION, OR ESTABLISHMENT OF HYPER-SCALE DATA CENTERS WITHIN BUTTE-SILVER BOW COUNTY AND"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-10-06, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_10062026-5233
+  - Leads named: Basin Creek
+  - "Members  STAFF/MEMBER REP ORT Steve Hinick, Chair  BASIN CREEK PARK HISTORIC DISTRICT UPDATE Bobbi Stauffer, Vice- Chair  BUTTE HISTORIC REVITALIZATION SUBGRANT PROGRAM Russell O’Leary UPDATE John Weitzel Cameron Beardslee NEW/OLD BUSINESS Mike Hogan Dayne Robinson A."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-10-06, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_10062026-5233
+  - Leads named: Basin Creek
+  - "She showed a photo of Pete Brown, Director of State Historic Preservation Office (SHPO), speaking about the state-wide Economic Impact Study on historic preservation that will be occurring in the near future, with BSB partnering with SHPO and Preserve Montana to hire PlaceEconomics to perform the re"
+  - "Basin Creek Caretaker’s House and Historic District update The Brownsfield cleanup is complete."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-09-01, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_09012026-5198
+  - Leads named: Basin Creek
+  - "Members ➢ STAFF/MEMBER REPORT Steve Hinick, Chair ➢ BASIN CREEK PARK HISTORIC DISTRICT UPDATE Bobbi Stauffer, Vice-Chair ➢ BUTTE HISTORIC REVITALIZATION SUBGRANT PROGRAM Russell O’Leary UPDATE John Weitzel Cameron Beardslee Mike Hogan NEW/OLD BUSINESS Dayne Robinson A."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-09-01, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_09012026-5198
+  - Leads named: Basin Creek
+  - "Basin Creek Caretaker’s House and Historic District update Mr."
+  - "Hinick asked for an update on the logging operations at Basin Creek."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-08-04, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_08042026-5164
+  - Leads named: Basin Creek
+  - "Members ➢ STAFF/MEMBER REPORT Steve Hinick, Chair ➢ BASIN CREEK PARK HISTORIC DISTRICT UPDATE Bobbi Stauffer, Vice-Chair ➢ BUTTE HISTORIC REVITALIZATION SUBGRANT PROGRAM Russell O’Leary UPDATE John Weitzel Cameron Beardslee Mike Hogan NEW/OLD BUSINESS Dayne Robinson A."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-07-13, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_07132026-5143
+  - Leads named: Basin Creek
+  - Also mentions: site plan
+  - "Motion was approved. • Public Comment • No public comment. • Director’s Report – Shawn Fredrickson • Basin Creek Park Rehabilitation Project presentation • Shawn Fredrickson introduced Logan Dunlap, project manager with Great West Engineering who shared the conceptual design and site plan."
+  - "Basin Creek Rehabilitation Project -- conceptual design and site plan from Great West Engineering 2."
+  - "Page 6 Butte-Silver Bow Parks and Recreation Basin Creek Park Rehabilitation Conceptual Design Discussion July 2026 Great West Engineering & Land Design, Inc."
+  - "Project Overview A rehabilitation project funded for Basin Creek Park will deliver ADA improvements, vegetation restoration, and a new interpretive signage program — all designed to honor the park's historic character."
+  - "Review architectural elements from Foreman's House and Pavilion to inform new pavilion design Interpretation & Wayfinding Signage A $25,000 signage program telling the story of Basin Creek's history and contributing resources."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-07-07, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_07072026-5138
+  - Leads named: Basin Creek
+  - "Members ➢ STAFF/MEMBER REPORT Steve Hinick, Chair ➢ BASIN CREEK PARK HISTORIC DISTRICT UPDATE Bobbi Stauffer, Vice-Chair o EPA Brownfields Abatement Public Hearing with Russell O’Leary Headwaters RC&D & Weston Solutions John Weitzel o Basin Creek Park Rehabilitation Design Discussion with Cameron Be"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-07-07, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_07072026-5138
+  - Leads named: Basin Creek
+  - "Mitzi Rossillon spoke about the design of the new pavilion at Basin Creek Historic Park."
+  - "Basin Creek Caretaker’s House and Historic District update Brownfields Public Hearing Headwaters RC&D staff member Brennan Hammer and Andy Wanta from Weston Solutions held a public hearing at this HPC meeting (a pre-existing public meeting) to discuss the work that they will be performing under the "
+  - "Basin Creek Park Rehabilitation discussion- Great West Engineering Logan Dunlap of Great West updated the HPC on the status of the park project."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-06-23, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_06232026-5124
+  - Leads named: Basin Creek
+  - "Basin Creek Caretakers Cottage the Grand Hotel there on Broadway Street is under assessment, the Salvation Army building over on Broadway is under assessment and then the Thomas Block is in the pipeline and that is where the Ax Bar is."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-06-09, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_06092026-5099
+  - Leads named: Basin Creek
+  - "STAFF/MEMBER REPORT BASIN CREEK PARK HISTORIC DISTRICT UPDATE BUTTE HISTORIC REVITALIZATION SUBGRANT PROGRAM UPDATE NEW/OLD BUSINESS Design Review COA:"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-06-09, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_06092026-5099
+  - Leads named: Basin Creek
+  - "Basin Creek Caretaker’s House and Historic District update Ms."
+  - "Basin Creek Park Historic District Improvements with BSB Parks & Recreation Director Shawn Fredrickson Director Fredrickson started by saying that, in regard to the use of the fire pits, they would not prefer any open flames in the park for fear of fire damage."
+  - "Chairman Hinick suggested that the pavilion be better integrated into the setting with care, citing that the pavilion shown as an example from Hyalite Canyon does not fit in with the aesthetic of Basin Creek."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-05-11, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_05112026-5057
+  - Leads named: Basin Creek
+  - "Page 1 BSB Parks and Recreation Board Meeting MINUTES May 11, 2026 • Basin Creek Park Rehabilitation Project Contractor Award • The selection of a consultant was conducted, and Kate McCourt, Angie Mullikin, Jim Keenan, and Mark Neary were on the selection committee."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-05-05, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_05052026-5042
+  - Leads named: Basin Creek
+  - "Steve Hinick, Chair Bobbi Stauffer, Vice-Chair • STAFF/MEMBER REPORT Russell O’Leary • BASIN CREEK PARK HISTORIC DISTRICT UPDATE Jennifer Petersen Ayme Swartz • BUTTE HISTORIC REVITALIZATION SUBGRANT PROGRAM John Weitzel UPDATE Cameron Beardslee NEW/OLD BUSINESS A."
+  - "Basin Creek Park Historic District Improvements with BSB Parks & Recreation Director Shawn Fredrickson B."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-05-05, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_05052026-5042
+  - Leads named: Basin Creek
+  - "Basin Creek Caretaker’s House and Historic District update Ms."
+  - "Basin Creek Park Historic District Improvements with BSB Parks & Recreation Director Shawn Fredrickson Director Fredrickson started by saying that, in regard to the use of the fire pits, they would not prefer any open flames in the park for fear of fire damage."
+  - "Chairman Hinick suggested that the pavilion be better integrated into the setting with care, citing that the pavilion shown as an example from Hyalite Canyon does not fit in with the aesthetic of Basin Creek."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-05-04, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_05042026-5046
+  - Leads named: Basin Creek
+  - "That incorrect location was approx Butte rather than "Basin Creek by road from the actual fire location ..."
+  - "Little Basin Creek, southwest of Timber Road· leading to the Basin Creek Reservoir. are not for structure fires, but An important fact of fire protection in B-SB. 80% of the emergency service calls Departments only medical emergencies (the last time I had access to those statistics)."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-03-10, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_03102026-4967
+  - Leads named: Basin Creek
+  - "Little Basin Creek had 7 calls in 2025, none of which were inside their district boundary."
+  - "Call nature within district boundaries and this is important to know because Little Basin Creek is not a Volunteer Fire Department, they are a Volunteer Fire Companies, so they do not have a legal district."
+  - "I feel it's also worth noting, for the sake of this conversation, at a safety meeting two months ago, the new chief of Little Basin Creek made it abundantly clear to everybody in the room, that they have the capability to fight structure fires, however they do not have the want or willpower to fight"
+  - "So, with that being said, if you're a citizen that lives out in the area Fire Advisory Committee of Little Basin Creek station is located and your house catches on fire, Little Basin Creek will not respond to your emergency, because they want nothing to do with structure fires, at all."
+  - "If engine 4 and engine 1 goes enroute at 15:00 and Little Basin Creek goes in at 15:10 and dispatch doesn’t hear that and they go on-scene, more than likely you're going to get in route and on-scene at the same time."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-03-03, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_03032026-4966
+  - Leads named: Basin Creek
+  - "Russell O’Leary Jennifer Petersen Ayme Swartz • STAFF/MEMBER REPORT John Weitzel Cameron Beardslee • BASIN CREEK CARETAKER’S HOUSE UPDATE • BUTTE HISTORIC REVITALIZATION SUBGRANT PROGRAM UPDATE NEW/OLD BUSINESS A."
+  - "Basin Creek Fuel Reduction Project Discussion with BSB Public Works Dept., Public B."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-03-03, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_03032026-4966
+  - Leads named: Basin Creek
+  - Also mentions: well
+  - "Basin Creek Caretaker’s House project update Ms."
+  - "Basin Creek Fuel Reduction Project & Log Staging Area at Basin Creek Historic Park Ms."
+  - "McCourt introduced the project, stating that Jim Keenan, BSB Water Superintendent, provided some slides and would talk about the fuel reduction project and its background, as well as the current phase that involves the Basin Creek Historic Park District."
+  - "Keenan explained that the Basin Creek watershed is mainly owned by the U.S."
+  - "Despite that, the timber removal project being staged at the park has had an adverse effect on the Basin Creek Historic Park District."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-02-03, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_02032026-4931
+  - Leads named: Basin Creek
+  - "Jennifer Petersen Ayme Swartz John Weitzel • STAFF/MEMBER REPORT Cameron Beardslee • BASIN CREEK CARETAKER’S HOUSE UPDATE • BUTTE HISTORIC REVITALIZATION SUBGRANT PROGRAM UPDATE NEW/OLD BUSINESS A."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-02-03, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_02032026-4931
+  - Leads named: Basin Creek
+  - "Basin Creek Caretaker’s House project update After announcing that BSB would finally be using the funding that SHPO had allocated to the Caretaker’s House for the redesign and installation of the septic system, we learned that the money was no longer there for our use, as funds have been frozen to e"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-01-28, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_01282026-4924
+  - Leads named: Basin Creek
+  - "The Forester who submitted a proposal has completed projects for Basin Creek and Helena, Montana."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-01-27, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_01272026-4922
+  - Leads named: Basin Creek, Data center, Dave Gates
+  - "Minutes Butte-Silver Bow Data Center Impact Chief Executive Ad-Hoc Committee Date: 1/27/2026 Time: 4 PM Location:"
+  - "Keenan said it would be more than a cemetery and like what the Dave Gates power center uses currently. e Mrs."
+  - "Morris said the data center would be equivalent to 2 household garden hoses all the time. = Mr."
+  - "Keenan said that REC is similar and that they use water like the amount that the data center would use. e Mrs."
+  - "Morris said that the estimation was for the full buildout of a 200-megawatt facility. e Mr."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-01-26, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_01262026-4921
+  - Leads named: Basin Creek
+  - "That means Floral Park, Centerville, Terra Verde, Little Basin Creek these departments that are answering very few calls are getting the equipment."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-01-06, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_01062026-4894
+  - Leads named: Basin Creek
+  - "That means Floral Park, Centerville, Terra Verde, Little Basin Creek these departments that are answering very few calls are getting the equipment."
+- Butte-Silver Bow Council of Commissioners and boards, 2025-06-17, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_06172025-4697
+  - Leads named: Basin Creek
+  - "Next meeting scheduled July 15th at 11:00 at the Edible Food Forest in Basin Creek near the reservoir picnic area."
+- Butte-Silver Bow Council of Commissioners and boards, 2024-09-03, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_09032024-4376
+  - Leads named: Basin Creek
+  - "John Riordan Ayme Swartz John Weitzel STAFF/MEMBER REPORT Cameron Beardslee BASIN CREEK CARETAKER’S HOUSE UPDATE NEW/OLD BUSINESS A."
+- Butte-Silver Bow Council of Commissioners and boards, 2024-09-03, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_09032024-4376
+  - Leads named: Basin Creek
+  - "Basin Creek Caretaker’s House project update Chief Executive Gallagher has signed the contract for W.E.T. to begin working on the new septic system."
+- Butte-Silver Bow Council of Commissioners and boards, 2024-06-10, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_06102024-4304
+  - Leads named: Basin Creek, NorthWestern peaking
+  - "Little league is still going • Northwestern Energy gas line replacement through Bullock Soccer Fields • Forest service did a little clearing up Lion’s Den Park i."
+  - "Pete Schonsberg: no, never heard from them again • Mark Neary Basin Creek Dam historic gantry piece being taken down."
+
+### Culbertson generation station (L100000401737), roosevelt County
+
+- City of Laurel Council, workshops and Planning Board, 2025-03-11, packet: City Council Meeting MEET-Packet-45439978fa8a48a6a191caa32bf12421, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1757,plainText=false)
+  - Leads named: Colstrip, Quantica Big Sky Campus
+  - Also mentions: annex, mou, subdivision, well, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution Of The City Council Authorizing The Adoption Of The 2024 Eastern Montana Region Hazard Mitigation Plan And Annex K For Yellowstone County. 16."
+- City of Laurel Council, workshops and Planning Board, 2025-03-04, packet: City Council Workshop MEET-Packet-477af0eb89b449fa989a9996ada0fc52, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2196,plainText=false)
+  - Leads named: Colstrip, Quantica Big Sky Campus
+  - Also mentions: annex, mou, subdivision, well, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council Authorizing The Adoption Of The 2024 Eastern Montana Region Hazard Mitigation Plan And Annex K For Yellowstone County. 4."
+  - "Resolution - A Resolution Of The City Council Authorizing The Adoption Of The 2024 Eastern Montana Region Hazard Mitigation Plan And Annex K For Yellowstone County. 22 RESOLUTION NO."
+  - "R25-_____ A RESOLUTION OF THE CITY COUNCIL AUTHORIZING THE ADOPTION OF THE 2024 EASTERN MONTANA REGION HAZARD MITIGATION PLAN AND ANNEX K FOR YELLOWSTONE COUNTY."
+  - "WHEREAS, Yellowstone County, City of Laurel resides within the Planning Area, and fully participated in the mitigation planning process to prepare this Hazard Mitigation Plan; and WHEREAS, the Montana Disaster & Emergency Services and Federal Emergency Management Agency, Region VIII officials have r"
+- City of Laurel Council, workshops and Planning Board, 2025-02-04, minutes: City Council Workshop MEET-Minutes-0f508d840dd342f2ac3e31f557f1e5bb, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1957,plainText=false)
+  - "Dan Dan Clark Director MSU Local Government Center Culbertson Hall 235-A P.O."
+
+### Dave Gates generating station (L100000402141), deer lodge County
+
+- Butte-Silver Bow Council of Commissioners and boards, 2026-01-27, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_01272026-4922
+  - Leads named: Basin Creek, Data center, Dave Gates
+  - "Minutes Butte-Silver Bow Data Center Impact Chief Executive Ad-Hoc Committee Date: 1/27/2026 Time: 4 PM Location:"
+  - "Keenan said it would be more than a cemetery and like what the Dave Gates power center uses currently. e Mrs."
+  - "Morris said the data center would be equivalent to 2 household garden hoses all the time. = Mr."
+  - "Keenan said that REC is similar and that they use water like the amount that the data center would use. e Mrs."
+  - "Morris said that the estimation was for the full buildout of a 200-megawatt facility. e Mr."
+
+### Yellowstone County Generating Station (L100000408876), yellowstone County
+
+- Butte-Silver Bow Council of Commissioners and boards, 2025-11-14, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_11142025-4848
+  - Leads named: Colstrip, Data center
+  - Also mentions: well
+  - "Data center operations feature high-skill, high-wage roles in clean, safe environments, and sustained construction and maintenance work."
+  - "We prioritize local hiring where possible and partner with school districts and colleges on programs that prepare students for careers in data centers and the trades."
+  - "Each data center job supports additional jobs across the local company."
+  - "John stated that the question has come up that some data centers employee between 5 to 10 employees throughout the year, but what would be their answer to that question."
+  - "John Morgan stated that the last statement he would make on this is that the full-time staff at the facilities but guessing by the amount of union representatives at this meeting today, you guys would be utilized or have been utilized for some of these data centers."
+- Gallatin County Commission, 2026-09-03, minutes: minutes, https://www.gallatinmt.gov/AgendaCenter/ViewFile/Minutes/_09032026-109
+  - "Madison Rd area, Baxter Lane touch up, West Yellowstone, and purple loosestrife found on private property adjacent to old location along i90."
+- Gallatin County Commission, 2026-08-06, minutes: minutes, https://www.gallatinmt.gov/AgendaCenter/ViewFile/Minutes/_08062026-108
+  - "John updated the group on the variety of locations that the Weed Dist. has been spraying including: gravel pits, landfill, airport, Three Forks area, West Yellowstone area, Jackson Creek, and Sixteen Mile Rd."
+- Gallatin County Commission, 2026-06-04, minutes: minutes, https://www.gallatinmt.gov/AgendaCenter/ViewFile/Minutes/_06042026-107
+  - "Bernie will present the award alongside Zach, both speaking about Ed’s legacy and the award."
+  - "NEW BUSINESS: • Monthly Report Q&A, Discussion Included: ▪ Jane inquired about the 4/13 called regarding Tartarian Honeysuckle and how invasive it is in Montana. ▪ Jane asked about the call from the Yellowstone County Weed District regarding a name change (removal of weed) and if any other counties "
+- Cascade County Commission, 2026-11-24, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_11242026-1036?packet=true
+  - "Lewis ond Clork County, WORKED IN THE PRIVATE Anocondo, Kolispell, Heleno, Yellowstone SECTOR FOR THE STATE OF MONTANA AND A LOCAT MUNICIPALITY I6+ Counl, Box Elder, Hovre."
+- Cascade County Commission, 2026-10-27, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_10272026-1023?packet=true
+  - "Fergus, Gallatin' Madison' Park stillwater' sweet Grass' and Yellowstone Ravalli, sanders, and sifuer Bow wast€rn Reglon:"
+  - "Eighotn, Carbon, CMHD, Crow, Fergus, callatin, Madison, park, Stillwate, Sweet Grass, an d yellowstone Western Region:"
+  - "However , lhe views expressed The office (PHEP) and Heahhcare Prepaledness Health and Health PreParedness ot the U.S. the Montana's DPHHS Public not officially reflect the Policies bY speakers, lrainers, or other DPHHS employees do implY theit or al practices, or organizations wri en or electronlc P"
+  - "Carbon, Cascade, and Yellowstone County CRI representatives and DPHHS PHEP SNS Coordinator will, at a minimum, meet during Q1 and Q3 of the grant cycle to review CRI Action Plans and progress."
+  - "At a minimum, Carbon, Cascade, and Yellowstone Counties will meet with the SNS Coordinator, at a minimum Ql and Q3 to discuss proqress of various action items."
+- Cascade County Commission, 2026-10-13, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_10132026-1017?packet=true
+  - "Big Hole National Banlefield Bighom Canyon National Recreation Area Fort Union Trading Post National Historic Site Glacier National Park GranrKohrs Ranch National Historic Site Lewis & Clark National Historic Trail Little Bighom Battlefield National Monument Nez Perce National Historical Park Yellow"
+- Cascade County Commission, 2026-08-25, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_08252026-1003?packet=true
+  - "Billings / Yellowstone County ."
+- Cascade County Commission, 2026-08-11, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_08112026-999?packet=true
+  - "DJ Proposal for Cascade Counu Community Wildfire Patection Plan Facilitation May 2026 &cl Table 1 of Ke Team Member ce Key Team Member Projects The City and RavalliCounty -I Yellowstone Musselshell Judith Basin Blaine County County of CWPP Update County CWPP County CWPP County CWPP CWPP Updale Eutte"
+  - "(406) 4754541 Email: [email removed] Yellowstone County Community Wildfire Protection Plan Update ln 2025, DJ&A updated the CWPP for Yellowstone County."
+  - "We submitted the Yellowstone County CWPP Update this year for the ACEC Engineering Excellence category of Studies, Research, and Consulting, for which we received the award. 4lPage DJ Proposal for Cascade County Community Wildfire Protection Plan Facilitation &o May 2026 Derek Yeager - Director of E"
+- Cascade County Commission, 2026-06-12, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_06122026-976?packet=true
+  - "Alliance for Youth, Dynamic Recovery, Illumination Recovery, Bear Paw Recovery Center, Many Rivers Whole Health, Power of Healing, Yellowstone Boys & Girls Ranch and Misfits LLC."
+  - "I move that the Commission APPROVE Contract 26-56, Service Provider form designating Alliance for Youth %, Dynamic Recovery Illumination Recovery o/o Bear Paw Recovery Center %o, Many Rivers Whole Health Power of Healir,g Yellowstone Boys & Girls Ranch -%,LLC and Misfits -oh' -% -%- -o%, MOTION TO D"
+  - "Program Name o 2a) c) O,E I Alliance for Youth Dynamic Recovery x x II lllumination Recovery Bear Paw Recovery Center x x II I F Many Rivers Whole Health x x Power of Healing x Yellowstone Boys and Girls Ranch = x Misfits, LLC x Fiscal Year: 2027 (07/01126 - 06130/27) = Service Provider Desisnation "
+- Cascade County Commission, 2026-06-09, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_06092026-975?packet=true
+  - "Alliance for Youth, Dynamic Recovery, Illumination Recovery, Bear Paw Recovery Center, Many Rivers Whole Health, Power of Healing, Yellowstone Boys & Girls Ranch and Misfits LLC."
+  - "I move that the Commission APPROVE Contract 26-56, Service Provider form designating Alliance for Youth Dynamic Recovery Illumination Recovery o/o Bear Paw Recovery Center Many fuvers Whole Health Power of Healing -%, Yellowstone Boys & Girls Ranch and Misfits -02, LLC -Yo' -olo,-% -%. -o%, MOTION T"
+- Cascade County Commission, 2026-04-28, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_04282026-958?packet=true
+  - "Brinq in outside speakers ."
+  - "The Cascade County Election Administrator ("Election Administrator") is, generally speaking, charged under state law to administer and conduct local, state and federal elections in Cascade County ("County")."
+  - "Billings / Yellowstone County ."
+- Cascade County Commission, 2026-04-16, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_04162026-956?packet=true
+  - Also mentions: air quality, rezon, special use, zoning
+  - "The Urquharts submitted their rezoning application on October 30, 2007, to allow for the construction and operation of SME’s proposed coal-fired power plant, known as the Highwood Generating Station (HGS)."
+  - "SME changed its proposal for the HGS to a natural gas fired plant following the Department of Environmental Quality’s revocation of SME’s air quality permit."
+  - "The Urquharts had agreed to sell the property to SME before the County approved the rezone. ¶7 The Urquharts’ rezone application claimed that “the requested zoning to heavy industrial use is a prerequisite to the planned construction and operation of an electric generating station.” The Cascade Coun"
+  - "The SME letter contained, in pertinent part, an agreement by SME that “as a condition of rezoning to heavy industrial use, such use shall be solely for purposes of an electrical power plant.” ¶10 Plains Grains claims to have been unaware of the SME letter until the Commission’s public hearing on the"
+  - "SME submitted an array of documentation at the public hearing, including a traffic impact study, a baseline noise study, a report on the health impacts of coal-fired power plants, a property appraisal report, and a landscape plan."
+- Cascade County Commission, 2026-03-24, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_03242026-947?packet=true
+  - "Joseph Cenko, Zeke Lloyd, Tom Lynch, Stephanie Gannon, Kristy Longfellow, Bill Branson, Alissa Enge[, Ted Stimac, Candice Stimac, Ryan Bufiington, Mitchell Peters- Teton County, Cindy Hallen, Paul Wages, Colleen Stewart, RLM Coffner-Yellowstone County, Justin Metan, Phil Ickson, Tell Houston Zoom Me"
+- Cascade County Commission, 2026-03-10, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_03102026-940?packet=true
+  - "Within the state of Montana, portions of the Kootenai River, the Missouri River, and the Yellowstone Riverl are considered a navigable water of the U.S."
+  - "Struclures or work outside the limits defined for navigable waters of the United States require a Section 10 permit if the 1 Section l0 waters in Montana are the Kootenai River (from the lnternalional Border between the United States and Canada downstream to Jennings Rapids near Jennings, Montana), "
+  - "Navigable waters in Montana include the Missouri River, most of the Yellowstone River and a portion of the Kootenai River, their impoundments and side channels."
+  - "United States Coast Guard (USCG): ln Montana, the Missouri River, portions of the Kootenai River, and the majority of the Yellowstone River are considered navigable waters of the U.S. as determined by USACE."
+- Cascade County Commission, 2026-03-04, minutes: minutes, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Minutes/_03042026-939
+  - "Joseph Cenko, Zeke Lloyd, Tom Lynch, Stephanie Gannon, Kristy Longfellow, Bill Branson, Alissa Engel, Ted Stimac, Candice Stimac, Ryan Buffington, Mitchell Peters- Teton County, Cindy Hallen, Paul Wages, Colleen Stewart, RLM Coffner-Yellowstone County, Justin Metan, Phil Ickson, Tell Houston Zoom Me"
+- Yellowstone County Board of County Commissioners, 2026-12-10, document: Renewal of ESRI Licensing for GIS Program, https://www.yellowstonecountymt.gov/BOCCDocs/2026/BOCCDIS/20261210_1640/17292_FY27_ESRI_Quote.pdf
+  - "County of Yellowstone GIS Dept Fax #:"
+  - "Environmental Systems Research Institute, Inc. 380 New York Street Redlands, CA 92373-8100 County of Yellowstone Attn:"
+- Yellowstone County Board of County Commissioners, 2026-12-10, document: Stillwater County Adult Detention Services Agreement, https://www.yellowstonecountymt.gov/BOCCDocs/2026/BOCCDIS/20261210_1640/17288_Stillwater_County_-_Adult_Detention_Services_Agreement.pdf
+  - "INTERLOCAL AGREEMENT FOR ADULT DETENTION SERVICES YELLOWSTONE COUNTY AND STILLWATER COUNTY This Interlocal Agreement (is made pursuant to Title 7, Chapter 11, Part 1, Montana Code Annotated) on this _____ day of _______________, 2026 with an EFFECTIVE DATE of January 1, 2027, between Yellowstone Cou"
+  - "ARTICLE I PURPOSE The purpose of this IA is to provide the terms and conditions for Stillwater to detain those adults under confinement after arrest and punished for criminal offenses under conditions imposed by law (Inmate) at the Yellowstone County Detention Center in Billings (YCDF) for a fee tha"
+  - "Yellowstone shall pay all costs of operation of its detention center to include food, clothing, basic routine medical care, and all other costs normally associated with actual detention of inmates."
+  - "Stillwater shall defend, indemnify, and hold Yellowstone harmless for any claim, damage, loss, expense, cost, fee, action or charge arising out of any such medical expenses for an inmate not caused by an act of Yellowstone."
+  - "Stillwater shall pay Yellowstone $130.00 per day for each inmate."
+- Yellowstone County Board of County Commissioners, 2026-12-08, agenda: Agenda Only, https://www.yellowstonecountymt.gov/BOCCDocs/2026/BOCCREG/20261208_1635/Agenda.pdf
+  - "Board of County Commissioners Yellowstone County, Montana Ostlund Building 2825 3rd Ave N, Room 309 Billings, MT Pledge to the Flag:"
+  - "Yellowstone County Courthouse Renovation b."
+  - "Yellowstone County Noxious Weed Management Plan 6."
+  - "Yellowstone County Weed District 2."
+- Yellowstone County Board of County Commissioners, 2026-12-08, packet: Full Agenda Packet, https://www.yellowstonecountymt.gov/BOCCDocs/2026/BOCCREG/20261208_1635/AGENDApacket__12-08-26_0829_1635.pdf
+  - Leads named: Quantica Big Sky Campus
+  - Also mentions: mou, subdivision
+  - "Board of County Commissioners Yellowstone County, Montana Ostlund Building 2825 3rd Ave N, Room 309 Billings, MT Pledge to the Flag:"
+  - "Yellowstone County Courthouse Renovation b."
+  - "Yellowstone County Noxious Weed Management Plan 6."
+  - "Yellowstone County Weed District 2."
+  - "The American Council of Engineering Companies (ACEC) of Montana awarded the 2027 Engineering Excellence Honor Award to Great West Engineering for the Yellowstone County Duck Creek Bridge Scour Repairs in the category of Special Projects."
+- Yellowstone County Board of County Commissioners, 2026-12-08, document: Beth Allen, https://www.yellowstonecountymt.gov/BOCCDocs/2026/BOCCREG/20261208_1635/17276_Appointment_Letter_-_Beth_Allen_to_DUI_Task_Force.pdf
+  - "Allen, The Board of County Commissioners of Yellowstone County has appointed you to represent Yellowstone County as a member on the above-named board."
+  - "Sincerely, BOARD OF COUNTY COMMISSIONERS YELLOWSTONE COUNTY, MONTANA Mark Morse, Chair Michael J."
+- Yellowstone County Board of County Commissioners, 2026-12-08, minutes: Board Minutes, https://www.yellowstonecountymt.gov/BOCCDocs/2026/BOCCREG/20261208_1635/17278_November_DUI_Task_Force_Board_Minutes.pdf
+  - "Ｌ pul e v. e Yellowstone County DUI Task Force e 人 六 PO Box 20982 fowsta ae ge Billings, MT 59104 i Yellowstone County DUI Task Force AOD Symposium Planning Minutes November 19, 2026 Present:"
+  - "Karen and Darla shared information on a potential project that would elevate the Symposium experience for attendees by bringing national-level speakers to Billings."
+  - "We could advertise both events, and their agenda will tie in with our speakers."
+  - "Meeting adjourned at 11:30 AM. e 11 _@ v @ Yellowstone County DUI Task Force 해 4 , PO Box 20982 Yellowstone County DU!"
+  - "Montana Highway Patrol Trooper Brennen Plucker Laurel Police Department Officer Killian Mayo Motor Carrier Services Corporal Justin Moran Yellowstone County Sheriffs Office Deputy Devin Aiello Billings Police Department Officer Kathy Brown Kevin made a motion to approve all nominations."
+- Yellowstone County Board of County Commissioners, 2026-12-08, document: Broadview Agreement, https://www.yellowstonecountymt.gov/BOCCDocs/2026/BOCCREG/20261208_1635/17259_270101_YCPW_BOCC_Broadview_Quote_Revised.pdf
+  - Leads named: Quantica Big Sky Campus
+  - "Yellowstone County Public Works Monica Plecker Date: 11/30/2026 P.O."
+  - "Purchase, deliver and stockpile 3/4" minus gravel from Townsend, MT to a stockpile near 15425 Cemetery Rd in Broadview, MT."
+- Yellowstone County Board of County Commissioners, 2026-12-08, document: Laurel Agreement, https://www.yellowstonecountymt.gov/BOCCDocs/2026/BOCCREG/20261208_1635/17259_270101_YCPW_BOCC_Laurel_Quote.pdf
+  - "Yellowstone County Public Works Monica Plecker Date: 11/23/2026 P.O."
+- Yellowstone County Board of County Commissioners, 2026-12-08, document: MP Trust Check Log Nov 2026, https://www.yellowstonecountymt.gov/BOCCDocs/2026/BOCCREG/20261208_1635/17277_MetraPark_Trust_Check_Log_Nov_2026.pdf
+  - "Copies are retained in event files, and for daily reconciliations and A101s. ‘ 6 Submitted by: ! ^ 2 for” 9:48 AM COUNTY OF YELLOWSTONE 12101/26 Check Detail November 2026 一 Type Num Date Name Memo Account { Paid Amount Original Amount Check 11/02/2026 SHIFT4 CONC CC FEES OCTOBER 2026."
+- Yellowstone County Board of County Commissioners, 2026-12-08, document: RM88 2024 November General Election, https://www.yellowstonecountymt.gov/BOCCDocs/2026/BOCCREG/20261208_1635/17264_2026-03_RM88_Records_Destruction.pdf
+  - "Yellowstone Couunty Elections NAME:"
+- Yellowstone County Board of County Commissioners, 2026-12-08, document: RM88 2025 Novemeber Municipal Election, https://www.yellowstonecountymt.gov/BOCCDocs/2026/BOCCREG/20261208_1635/17264_2026-02_RM88_Records_Destruction.pdf
+  - "Yellowstone County Elections NAME:"
+- Yellowstone County Board of County Commissioners, 2026-12-08, document: Yellowstone County Noxious Weed Management Plan, https://www.yellowstonecountymt.gov/BOCCDocs/2026/BOCCREG/20261208_1635/17272_2026_Yellowstone_County_Noxious_Weed_Management_Plan.pdf
+  - Leads named: Quantica Big Sky Campus
+  - Also mentions: mou, subdivision
+  - "YELLOWSTONE COUNTY NOXIOUS WEED MANAGEMENT PLAN December 1, 2026 34 PURPOSE STATEMENT Yellowstone County encompasses nearly 2,648 square miles and is home to Montana’s largest city."
+  - "Noxious weeds have become established and are rapidly spreading in Yellowstone County and the entire state."
+  - "It is Yellowstone County’s intent to comply with the Noxious Weed Law as set forth in the Montana Weed Management Act, Title 7, Chapter 22, Sections 2101 through 2153 of Montana Codes Annotated."
+  - "The Yellowstone County Weed District has built this plan on four pillars; education/prevention, biological control, chemical control, and enforcement."
+  - "With the use of IWM, Yellowstone County Weed District can help control the propagation and spread of noxious weeds in Yellowstone County."
+- Yellowstone County Board of County Commissioners, 2026-12-08, packet: Full Agenda Packet, https://www.yellowstonecountymt.gov/BOCCDocs/2026/BOCCDIS/20261210_1640/AGENDApacket__12-08-26_1233_1640.pdf
+  - "Discuss Attachments Adult Detention Services Agreement INTERLOCAL AGREEMENT FOR ADULT DETENTION SERVICES YELLOWSTONE COUNTY AND STILLWATER COUNTY This Interlocal Agreement (is made pursuant to Title 7, Chapter 11, Part 1, Montana Code Annotated) on this _____ day of _______________, 2026 with an EFF"
+  - "ARTICLE I PURPOSE The purpose of this IA is to provide the terms and conditions for Stillwater to detain those adults under confinement after arrest and punished for criminal offenses under conditions imposed by law (Inmate) at the Yellowstone County Detention Center in Billings (YCDF) for a fee tha"
+  - "Yellowstone shall pay all costs of operation of its detention center to include food, clothing, basic routine medical care, and all other costs normally associated with actual detention of inmates."
+  - "Stillwater shall defend, indemnify, and hold Yellowstone harmless for any claim, damage, loss, expense, cost, fee, action or charge arising out of any such medical expenses for an inmate not caused by an act of Yellowstone."
+  - "Stillwater shall pay Yellowstone $130.00 per day for each inmate."
+- Yellowstone County Board of County Commissioners, 2026-04-30, minutes: Weed Department Minutes, https://www.yellowstonecountymt.gov/BOCCDocs/2026/BOCCREG/20261208_1635/17285_04-30-26.pdf
+  - "Potential name change |e Joe and Caleb are exploring changing the name of the “Yellowstone for the “Yellowstone County Weed District” due to confusion with the marijuana industry."
+  - "County Weed District” |e This confusion causes unnecessary phone calls to the office and apprehension in schools. e The hope is to change to the “Yellowstone County Invasive Plant Department”. e Discussions during the board meeting initially seemed optimistic. e It was tabled by Commissioner Morse ¢"
+- Yellowstone County Board of County Commissioners, date not shown, agenda: Agenda Only, https://www.yellowstonecountymt.gov/Commissioners/SpecialAgenda/Agenda.pdf
+  - Also mentions: zoning
+  - "Board of County Commissioners Yellowstone County, Montana Laurel High School Auditorium 203 E. 8th Street Laurel, MT In an effort to honor your right to participate and allow for public comment, we have set up a conference call line."
+  - "PUBLIC HEARING State of Montana's Intent to Use Land Contrary to Zoning in the Yellowstone County Jurisdictional Zoning Area Around the City of Laurel *Public Hearings are an opportunity for individuals to address the Board."
+- Rosebud County Commissioners (monthly minutes), date not shown, document: November 2026, https://rosebudcountymt.gov/wp-content/uploads/2026/12/November-2026.pdf
+  - Also mentions: tax abatement
+  - "Commissioner Hein announced that a public hearing on an application for a tax abatement for a solar farm and battery storage project located just east of Forsyth would follow the board meeting at 10:30 a.m."
+  - "OF COUNTIES) 402.38 166250 YELLOWSTONE NEWS GROUP 13.00 166188 MACO - (MT ASSN."
+- Rosebud County Commissioners (monthly minutes), date not shown, document: August 2026, https://rosebudcountymt.gov/wp-content/uploads/2026/08/August-2026.pdf
+  - Leads named: Colstrip
+  - "Now comes the time to approve the Grounds Improvement & Irrigation System for the Human Services Building in Colstrip, which houses the Senior Center and Bicentennial Library."
+  - "Commissioner Lee moved to approve Resolution 2026-23, a resolution to place on the November 3rd general election whether to adopt the amendment to the existing charter proposed for the city of Colstrip as proposed by the Colstrip Local Government Review Commission."
+  - "INC. 116.16 165310 VALLEY AUTO SUPPLY INC. 61.72 165361 NAPA AUTO PARTS - FULTON AUTO PARTS 3040.69 165311 YELLOWSTONE PHARMACY 9.98 165362 ON TRACK VIDEO 276.00 165312 BOSS INCORPORATED 886.84 165363 PAYER IRONWORKS 3200.00 165313 CENTURYLINK 72.44 165364 PETERSON QUALITY OFFICE 334.95 165314 COLEM"
+- Rosebud County Commissioners (monthly minutes), date not shown, document: September 2025, https://rosebudcountymt.gov/wp-content/uploads/2025/10/September-2025.pdf
+  - Leads named: Colstrip
+  - "Discussion included Commissioner Lee stating that there was a drop in value for a mill due to the depreciation of the power plant, so the general fund increased by seven mills."
+  - "Commissioner Lee motioned to accept the letter of resignation for Kyla Schueling, Colstrip EMS Director, and Dawne Buck, Road Department Secretary."
+  - "Commissioner Joiner motioned to appoint a new Colstrip EMS Director."
+  - "Commissioner Joiner added that this recommendation came from the group of Colstrip EMS workers."
+  - "DBA LEXISNEXIS 299.91 162198 STERICYCLE, INC 199.34 162155 T-MOBILE 109.80 162199 TADSEN DIRT AND DEMO 27150.00 162156 TACOMA SCREW PRODUCTS, INC 32.00 162200 TAYLOR'S ACE HARDWARE INC. 6.59 162157 SCHONENBACH, ROGER OR CATHY 300.00 162201 TRACTOR & EQUIPMENT 103.82 162158 NILE, BEVERLY J. 651.90 16"
+- Lewis and Clark County Commission (minutes), 2026-04-14, document: 4-14-26 (PDF, 1MB), https://www.lccountymt.gov/files/assets/county/v/1/government/commission-bocc/documents/bocc-minutes/2026/4-14-26.pdf
+  - "The second bid was from Yellowstone Pavement Solutions of Belgrade, Montana in the amount of $186,148.44."
+- Lewis and Clark County Commission (minutes), 2026-02-24, document: 2-24-26 (PDF, 1MB), https://www.lccountymt.gov/files/assets/county/v/1/government/commission-bocc/documents/bocc-minutes/2026/2-24-26.pdf
+  - "Contract Between Lewis and Clark Public Health and Yellowstone City-County Health Department."
+  - "(Sarah Sandau) [43 :09] Sarah Sandau, Public Health Grant Specialist, presented a contract with Yellowstone City- County Health Department, OBA Riverstone Health, in the amount of $11,400 to provide nurse supervision for the Nurse-Family Partnership home visiting program with a contract timeline fro"
+- Lewis and Clark County Commission (minutes), 2025-03-18, minutes: 3-18-25 (PDF, 752KB), https://www.lccountymt.gov/files/assets/county/v/1/government/commission-bocc/documents/bocc-minutes/2025/3-18-25-minutes.pdf
+  - "The fourth bid was from Yellowstone Pavement Solutions of Belgrade, Montana in the amount of $94,192.29."
+- Lewis and Clark County Commission (minutes), 2024-11-21, minutes: 11-21-24 (PDF, 848KB), https://www.lccountymt.gov/files/assets/county/v/1/government/commission-bocc/documents/bocc-minutes/2024/november/11-21-24-minutes.pdf
+  - Also mentions: mou
+  - "Staff recommends approval of the MOU. [4:20] Chris Norris, Corporal, listed other agencies that assist at MSU events including, but not limited to, Great Falls Police Department, Gallatin County Sheriffs Office, and Yellowstone Police Department."
+- Lewis and Clark County Commission (minutes), 2024-02-15, minutes: 2-15-24 (PDF, 1MB), https://www.lccountymt.gov/files/assets/county/v/1/government/commission-bocc/documents/bocc-minutes/2024/february/2-15-24-bocc-minutes.pdf
+  - "The third bid is from Yellowstone Pavement Solutions of Belgrade, Mt for $152,630.28."
+  - "The fourth bid is from Yellowstone Pavement Solutions of Belgrade, MT for $114,687.30."
+- City of Laurel Council, workshops and Planning Board, 2026-12-08, agenda: City Council Meeting City Council Agenda 12.8.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8611,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Affirm appointment of Racheal Delacruz to the Yellowstone Historic Preservation Board. 20."
+- City of Laurel Council, workshops and Planning Board, 2026-12-08, packet: City Council Meeting City Council Packet 12.8.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8614,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Affirm appointment of Racheal Delacruz to the Yellowstone Historic Preservation Board. 20."
+- City of Laurel Council, workshops and Planning Board, 2026-12-01, agenda: City Council Workshop Council Workshop Agenda 12.1.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8601,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Affirm appointment of Racheal Delacruz to the Yellowstone Historic Preservation Board."
+- City of Laurel Council, workshops and Planning Board, 2026-12-01, packet: City Council Workshop Council Workshop Packet 12.1.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8602,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Affirm appointment of Racheal Delacruz to the Yellowstone Historic Preservation Board."
+- City of Laurel Council, workshops and Planning Board, 2026-11-24, packet: City Council Meeting - 4th Tuesday City Council Packet 11.24.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7586,plainText=false)
+  - Leads named: Data center, Quantica Big Sky Campus
+  - Also mentions: memorandum of understanding, mou
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2026-11-17, packet: City Council Workshop - 3rd Tuesday Council Workshop Packet 11.17.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7567,plainText=false)
+  - Also mentions: annex, memorandum of understanding, mou, subdivision, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "WHEREAS, the City of Laurel, as a participating entity in the District, is required to execute a Memorandum of Understanding by and between the Beartooth RC&D and the Yellowstone County Commissioners, in cooperation with the City of Billings, the City of Laurel, and Big Sky EDA; and WHEREAS, the att"
+- City of Laurel Council, workshops and Planning Board, 2026-11-10, agenda: City Council Meeting Council Agenda 11-10-26, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6552,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Resolution Of The City Council Approving The Final Plat Of The Property Legally Described As Parcel 1a Of Certificate Of Survey 3034, Amended (24), Being The Cherry Hill Subdivision, 4th Filing, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With I"
+- City of Laurel Council, workshops and Planning Board, 2026-11-10, packet: City Council Meeting Agenda Packet 11-10-26, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6555,plainText=false)
+  - Also mentions: annex, subdivision, well, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Resolution Of The City Council Approving The Final Plat Of The Property Legally Described As Parcel 1a Of Certificate Of Survey 3034, Amended (24), Being The Cherry Hill Subdivision, 4th Filing, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With I"
+- City of Laurel Council, workshops and Planning Board, 2026-11-02, agenda: City Council Workshop Council Workshop Agenda 11.2.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6538,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - Resolution Of The City Council Approving The Final Plat Of The Property Legally Described As Parcel 1a Of Certificate Of Survey 3034, Amended (24), Being The Cherry Hill Subdivision, 4th Filing, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Mo"
+- City of Laurel Council, workshops and Planning Board, 2026-11-02, packet: City Council Workshop Council Workshop Packet 11.2.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6539,plainText=false)
+  - Also mentions: annex, subdivision, well, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - Resolution Of The City Council Approving The Final Plat Of The Property Legally Described As Parcel 1a Of Certificate Of Survey 3034, Amended (24), Being The Cherry Hill Subdivision, 4th Filing, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Mo"
+- City of Laurel Council, workshops and Planning Board, 2026-10-27, packet: City Council Meeting - 4th Tuesday City Council Packet 10.27.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6532,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2026-10-21, packet: City/County Planning Board CCPB agenda packet, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6510,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Box 10 FAX 628-2241 Laurel, Montana 59044 Office of the City Planner PUBLIC HEARING NOTICE The Laurel – Yellowstone City-County Planning Board and Zoning Commission will conduct a public hearing on Wednesday, October 21, 2026, on the following application."
+  - "Laurel-Yellowstone City-County Planning Board FROM:"
+  - "The proposal is to create 74 residential lots from 26.74 acres described as Lot 18 Nutting Brothers Subdivision 2nd Filing and lots 19 to 24 Nutting Brothers 3rd Filing in Section 10, Township 2 South, Rage 24 East, P.M.M., City of Laurel, Yellowstone County, Montana."
+  - "Lot 18 Nutting Brothers Subdivision 2nd Filing and lots 19 to 24 Nutting Brothers 3rd Filing in Section 10, Township 2 South, Rage 24 East, P.M.M., City of Laurel, Yellowstone County, Montana S16, T02 S, R24 E, C.O.S. 1841, PARCEL 2, NW Parcel Size: 26.74 Acres Gross 19.58 Acres Net Existing Land Us"
+- City of Laurel Council, workshops and Planning Board, 2026-10-21, minutes: City/County Planning Board City/County Planning Board Minutes 10.21.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7564,plainText=false)
+  - Also mentions: annex, subdivision
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "The planning board needs to consider, when a developer is trying to solve housing in Laurel or Yellowstone County, they are given a set of rules from St of MT and planning board, and if they follow the rules as they knew them and as they were presented."
+  - "Conservation District Vacancy Letter Letter was received from LaVerne lve, District Administrator, recommended Brad Kraft to fill the term on the Laurel-Yellowstone City/County Planning Board."
+  - "A motion was made by Judy Goldsby to approve Brad Kraft to fill the term for the Conservation District to the Yellowstone City/County Planning Board."
+  - "We don’t have a window in how long that would run to spend time and city tax dollars on looking at extending MLUPA into Yellowstone County due to the Moratorium that the board doesn’t have the authority to override."
+- City of Laurel Council, workshops and Planning Board, 2026-10-20, packet: City Council Workshop - 3rd Tuesday Council Workshop Packet 10.20.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6517,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "SHEET PROFILE VIEW 66 Page 46 of 143 EXISTING PARKING LOT YELLOWSTONE BANK EXISTING BUILDING EXTENTS EXISTING COMM LINE EXISTING OVERHEAD POWER EXISTING POWER POLES REVISIONS 82 DESCRIPTION +3 8 .3 EXISTING SEWER MANHOLE TYPE IV INLET - 2 1 EXISTING SEWER MAIN 5.65' 82+33.31 CL-CL ALLEY FLOW ALLEY F"
+- City of Laurel Council, workshops and Planning Board, 2026-10-13, packet: City Council Meeting City Council Packet 10.13.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6493,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2026-10-13, minutes: City Council Meeting City Council Minutes 10.13.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6544,plainText=false)
+  - Also mentions: subdivision, well
+  - "The Public Works Director explained that the contract with Askin Construction, in the amount of $16,000, would provide excavation services to remove accumulated material from the City's upstream Yellowstone River water intake."
+  - "The 2025 Montana Legislature voted to fund the proposed facility because the state has a significant need for additional mental health beds and it thought it desirable to locate the facility in the Billings area because, as the state’s most populous county, Yellowstone County sends a significant num"
+  - "The facility is in Yellowstone County."
+  - "Yellowstone County zoned the property."
+  - "There is no subdivision proposal before Yellowstone County as the facility is being built on existing tracts of land with no division of the property."
+- City of Laurel Council, workshops and Planning Board, 2026-10-06, packet: City Council Workshop Council Workshop Packet, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6483,plainText=false)
+  - Also mentions: annex
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Coordinate with key infrastructure stakeholders, including Morrison-Maierle, the City, and Yellowstone County Public Works, to ensure the Future Land Use Map and land use recommendations are aligned with existing and planned infrastructure capacities, constraints, and service needs."
+- City of Laurel Council, workshops and Planning Board, 2026-09-24, packet: Special City Council Special City Council Packet, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6470,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2026-09-22, packet: City Council Meeting - 4th Tuesday City Council Packet, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6464,plainText=false)
+  - Also mentions: subdivision, tax increment
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2026-09-15, packet: City Council Workshop - 3rd Tuesday Workshop Packet 9.15.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6453,plainText=false)
+  - Also mentions: subdivision, tax increment
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Senior Fellow, Smith Garson 750 First Street NE Suite 1130 | Washington, DC 20002 Page 19 of 40 Executive Summary The City of Laurel is a city of 7,251 people in Yellowstone County, organized in 1908, with 2,918 water customers and 58.098 miles of streets and alleys."
+- City of Laurel Council, workshops and Planning Board, 2026-09-14, packet: Special City Council Special City Council Packet 9.14.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6454,plainText=false)
+  - Also mentions: well
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2026-09-08, packet: City Council Meeting City Council Packet 9.8.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6438,plainText=false)
+  - Also mentions: well
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2026-09-01, packet: City Council Workshop Council Workshop Packet, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6409,plainText=false)
+  - Also mentions: well
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "SHEET PROFILE VIEW 66 Page 93 of 174 EXISTING PARKING LOT YELLOWSTONE BANK EXISTING BUILDING EXTENTS EXISTING COMM LINE EXISTING OVERHEAD POWER EXISTING POWER POLES REVISIONS 82 DESCRIPTION +3 8 .3 EXISTING SEWER MANHOLE TYPE IV INLET - 2 1 EXISTING SEWER MAIN 5.65' 82+33.31 CL-CL ALLEY FLOW ALLEY F"
+- City of Laurel Council, workshops and Planning Board, 2026-08-25, packet: City Council Meeting - 4th Tuesday City Council Packet 8.25.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6402,plainText=false)
+  - Also mentions: well
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2026-08-19, minutes: City/County Planning Board Minutes 8.19.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6441,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "POPULATION * Relatively Stable 。 Growth has been more gradual than in Billings, Yellowstone County, or Montana Laurel Billings | Yellowstone Montana | | _County | Compound Annual Growth Rate 0 40% 111% 1.01% 0.97% (2010 - 2025) * Laurel's population is projected to reach 7,810 in 2045."
+  - "This is much more gradual than the growth rates experienced in Billings, Yellowstone County, or Montana over the same period of time."
+- City of Laurel Council, workshops and Planning Board, 2026-08-18, agenda: City Council Workshop - 3rd Tuesday Council Workshop Agenda 8.18.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6403,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Yellowstone County Jail Expansion Project Executive Review 4."
+- City of Laurel Council, workshops and Planning Board, 2026-08-18, packet: City Council Workshop - 3rd Tuesday Council Workshop Packet 8.18.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5389,plainText=false)
+  - Also mentions: well
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Yellowstone County Jail Expansion Project Executive Review 4."
+- City of Laurel Council, workshops and Planning Board, 2026-08-11, packet: City Council Meeting City Council Packet 8.11.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5378,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2026-08-04, packet: City Council Workshop Council Workshop Packet 8.4.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5366,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Staff has been working with the City’s engineering firm to evaluate potential solutions, and the preferred option is to install new stormwater infrastructure along Yellowstone Avenue and ultimately connect the system at Woodland Avenue and West 4th Street."
+- City of Laurel Council, workshops and Planning Board, 2026-07-28, packet: City Council Meeting - 4th Tuesday City Council Packet 7.28.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5360,plainText=false)
+  - Also mentions: zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2026-07-15, minutes: City/County Planning Board City/County Planning Board Minutes 7.15.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5368,plainText=false)
+  - Also mentions: zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Parcel B1 A2 on COS 2385 (24) located in Section 9, Township 02 South, Range 24 East, P.M.M.., City of Laurel, Yellowstone County, Montana."
+  - "This Statement of Standards shall be approved as to form by the City Attorney and upon approval by the City Council, recorded in the land records of Yellowstone County."
+  - "Staff Recommends that the Zoning Commission find that the requested zoning, subject to conditions, is consistent with the Laurel-Yellowstone Growth Policy; that the PUD is consistent with the purpose and intent of the Laurel Zoning, that the PUD generally complies with the required Standards, and wi"
+  - "Further, that the Zoning Commission recommend that the City Council adopt the Zoning Classification of RLMF - PUD on Parcel B1 A2 on COS 2385 (24) located in Section 9, Township 02 South, Range 24 East, P.M.M., City of Laurel, Yellowstone County, Montana."
+- City of Laurel Council, workshops and Planning Board, 2026-07-07, packet: City Council Workshop MEET-Packet-fb08c26f059549018ec01c1170b96b06, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1918,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "The Parties agree that venue is proper within the Courts of Yellowstone County, Montana."
+- City of Laurel Council, workshops and Planning Board, 2026-06-23, agenda: City Council Meeting MEET-Agenda-1bf8f5aaf4a0425282a8fd85cfcb93db, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1853,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution Of The City Council Authorizing The Mayor To Execute An Agreement For Provision Of Fire Services For The Yellowstone Boys And Girls Ranch. 14."
+- City of Laurel Council, workshops and Planning Board, 2026-06-23, packet: City Council Meeting MEET-Packet-1bf8f5aaf4a0425282a8fd85cfcb93db, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1854,plainText=false)
+  - Also mentions: conditional use, subdivision, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution Of The City Council Authorizing The Mayor To Execute An Agreement For Provision Of Fire Services For The Yellowstone Boys And Girls Ranch. 14."
+- City of Laurel Council, workshops and Planning Board, 2026-06-16, agenda: City Council Workshop MEET-Agenda-1899487dad024f1bbe08799a88fe0cfe, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2138,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute An Agreement For Provision Of Fire Services For The Yellowstone Boys And Girls Ranch. 12."
+- City of Laurel Council, workshops and Planning Board, 2026-06-16, packet: City Council Workshop MEET-Packet-1899487dad024f1bbe08799a88fe0cfe, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2139,plainText=false)
+  - Also mentions: conditional use, subdivision, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute An Agreement For Provision Of Fire Services For The Yellowstone Boys And Girls Ranch. 12."
+  - "WHEREAS, Love’s Travel Stops & Country Stores, through its authorized agent, submitted an application for a Conditional Use Permit for recreational vehicle parking in the Highway Commercial (HC) zoning district, located in Westbrook Subdivision, Lot 7A1, Amended Tract 6A and 7A and a portion of Trac"
+  - "That a Revised Preliminary Plat showing the details of the RV Park layout, spaces, amenities, utilities, and support buildings shall be filed with the Yellowstone County Clerk and Recorder. c."
+  - "Westbrook Subdivision, Lot 7A1, Amended Tract 6A and 7A and a portion of Tract 5 less Highway right-of-way in Section 17, Township 02 South, Range 24 East, P.M.M., City of Laurel, Yellowstone County, Montana."
+- City of Laurel Council, workshops and Planning Board, 2026-06-09, agenda: City Council Meeting MEET-Agenda-1453e2dfbead40e2a551d35e280a9e14, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1786,plainText=false)
+  - Also mentions: subdivision
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution Of The City Council Of The City Of Laurel Changing A Portion Of Great Northern Road To “North Great Northern Road” Within The Iron Horse Station Subdivision To Facilitate Proper Address Assignment, Emergency Response Identification, And Consistency With Yellowstone County GIS Addressing"
+- City of Laurel Council, workshops and Planning Board, 2026-06-09, packet: City Council Meeting MEET-Packet-1453e2dfbead40e2a551d35e280a9e14, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1787,plainText=false)
+  - Also mentions: subdivision
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution Of The City Council Of The City Of Laurel Changing A Portion Of Great Northern Road To “North Great Northern Road” Within The Iron Horse Station Subdivision To Facilitate Proper Address Assignment, Emergency Response Identification, And Consistency With Yellowstone County GIS Addressing"
+- City of Laurel Council, workshops and Planning Board, 2026-06-02, agenda: City Council Workshop MEET-Agenda-37713c730b354a9fae0059a64e64af93, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2074,plainText=false)
+  - Also mentions: subdivision
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council Of The City Of Laurel Changing A Portion Of Great Northern Road To “North Great Northern Road” Within The Iron Horse Station Subdivision To Facilitate Proper Address Assignment, Emergency Response Identification, And Consistency With Yellowstone County G"
+- City of Laurel Council, workshops and Planning Board, 2026-06-02, packet: City Council Workshop MEET-Packet-37713c730b354a9fae0059a64e64af93, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2075,plainText=false)
+  - Also mentions: subdivision
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council Of The City Of Laurel Changing A Portion Of Great Northern Road To “North Great Northern Road” Within The Iron Horse Station Subdivision To Facilitate Proper Address Assignment, Emergency Response Identification, And Consistency With Yellowstone County G"
+  - "Yellowstone County Admin Parking Lot – Complete by end of July 2."
+  - "Resolution - A Resolution Of The City Council Of The City Of Laurel Changing A Portion Of Great Northern Road To “North Great Northern Road” Within The Iron Horse Station Subdivision To Facilitate Proper Address Assignment, Emergency Response Identification, And Consistency With Yellowstone County G"
+  - "R26-_____ A RESOLUTION OF THE CITY COUNCIL OF THE CITY OF LAUREL CHANGING A PORTION OF GREAT NORTHERN ROAD TO “NORTH GREAT NORTHERN ROAD” WITHIN THE IRON HORSE STATION SUBDIVISION TO FACILITATE PROPER ADDRESS ASSIGNMENT, EMERGENCY RESPONSE IDENTIFICATION, AND CONSISTENCY WITH YELLOWSTONE COUNTY GIS "
+- City of Laurel Council, workshops and Planning Board, 2026-05-26, packet: City Council Meeting MEET-Packet-be48fd7155c14b22bea42ad6790a2a7b, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1399,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2026-05-20, packet: City/County Planning Board MEET-Packet-62322d93028a4e29ac275b45aba959ab, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2477,plainText=false)
+  - Also mentions: conditional use, subdivision, well, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Box 10 FAX 628-2241 Laurel, Montana 59044 Office of the City Planner PUBLIC HEARING NOTICE POSTPONEMENT Moving Public Hearing to May 20, 2026 The Laurel – Yellowstone City-County Planning Board and Zoning Commission will conduct a public hearing on Wednesday, May 20th 2026, on the following conditio"
+  - "The property is part of the Laurel Highway Commercial Zoning District and is located in Section 17, Township 02 South, Range 24 East P.M.M., City of Laurel, Yellowstone County, Montana., Range 24 East, P.M.M., City of Laurel, Yellowstone County, Montana."
+  - "Public comment is encouraged and can be provided in person at the public hearing on May 20th, 2026, at the Laurel-Yellowstone City-County Planning Board meeting."
+  - "The proposed RV stalls will be situated on Yellowstone Tax Parcel Number 03-0821-17-2-07-01-0000, west of 19th Avenue W."
+- City of Laurel Council, workshops and Planning Board, 2026-05-19, packet: City Council Workshop MEET-Packet-09364a1e087e4d308b60748bef1466d1, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2120,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Forum and Venue Selection This engagement is governed by the laws of the State of Montana, and any disputes shall be resolved in the courts located in Yellowstone County, Montana. 12."
+- City of Laurel Council, workshops and Planning Board, 2026-05-12, packet: City Council Meeting MEET-Packet-4bfd4dbfacc24efea1e1599ad24dce2c, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1478,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2026-05-05, packet: City Council Workshop MEET-Packet-7bc14fc3ae6147629c69c5b3cb689abb, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2301,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "THEREFORE, I, Dave Waggoner of the City of Laurel, County of Yellowstone, Montana, do hereby proclaim this 22nd day of May 2026, as POPPY DAY and ask that all citizens pay tribute to those who have made the ultimate sacrifice in the name of freedom by wearing the Memorial Poppy on this day."
+- City of Laurel Council, workshops and Planning Board, 2026-04-28, packet: City Council Meeting MEET-Packet-79aed3a16dac418590f64eeda136782d, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1449,plainText=false)
+  - Leads named: Colstrip, Data center, NorthWestern peaking, Quantica Big Sky Campus
+  - Also mentions: power purchase, well
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2026-04-21, packet: City Council Workshop MEET-Packet-8e62501f342b42e59f4176fc194c94db, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2131,plainText=false)
+  - Leads named: Colstrip, Data center, NorthWestern peaking, Quantica Big Sky Campus
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "The City of Laurel has determined that it is appropriate to communicate with the Federal Energy Regulatory Commission (“FERC”) regarding NorthWestern Energy’s move to change the 370 MW of generation received, at no cost, from Puget Sound and Energy from rate based to market based (“Cost Based Tariff"
+  - "With great concern we learned of NorthWestern Energy’s move to change the 370 MW of generation received, at no cost, from Puget Sound and Energy from rate based to market based (Cost Based Tariff)."
+  - "Rate basing the 370MW mentioned would not only take us out of an illiquid energy market, thus providing relief to a stressed grid, but also provide a capacity for economic growth to all; not just a few or one data center."
+  - "Yes, even the “new large load” customers would benefit from rate basing this resource as indicated in NWE’s recent Large Load Tariff filing with the Mt."
+- City of Laurel Council, workshops and Planning Board, 2026-04-15, packet: City/County Planning Board MEET-Packet-950b4d7b10304a0f8c49ff5a0ece92e7, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2587,plainText=false)
+  - Also mentions: subdivision
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Westbrook Subdivision, Lot 7A1, Amended Tract 6A and 7A and a portion of Tract 5 less Highway right-of-way in Section 17, Township 02 South, Range 24 East, P.M.M., City of Laurel, Yellowstone County, Montana."
+  - "That a Revised Preliminary Plat showing the details of the RV Park layout, spaces, amenities, utilities, and support buildings shall be filed with the Yellowstone County Clerk and Recorder. 3."
+  - "The proposed RV stalls will be situated on Yellowstone Tax Parcel Number 03-0821-17-2-07-01-0000, west of 19th Avenue W."
+  - "ALL SHRUB AND GROUND COVER BEDS SHALL RECEIVE 4" DEPTH OF 1-1/8"-2" 'RUSTIC SANDSTONE' LANDSCAPE ROCK AS WALK AVAILABLE FROM YELLOWSTONE VALLEY ROCK SUPPLY, BILLINGS, MT, 406-697-6587 OR APPROVED EQUAL."
+- City of Laurel Council, workshops and Planning Board, 2026-04-15, minutes: City/County Planning Board MEET-Minutes-950b4d7b10304a0f8c49ff5a0ece92e7, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2588,plainText=false)
+  - Also mentions: zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "When we’re dealing with action items, you will still fill the role as the city county planning board for Laurel Yellowstone."
+  - "I've emailed, I've called a bunch of them, I've emailed all of them and I've copied the Yellowstone County Commissioners along with Representative Deming because I've also been working with them since January quietly but I've invited them all and I'll follow up because it's next Wednesday I'll follo"
+  - "Deputy Clerk Treasurer BOARD OF INVESTMENTS March 24, 2026 Anna Vickers Yellowstone County Planning Division Manager 316 N. 26th Street Billings, MT 59101 RE:"
+  - "NOTICE TO Yellowstone County, Zoning Change The State of Montana is actively conducting due diligence on a property in Yellowstone County."
+- City of Laurel Council, workshops and Planning Board, 2026-04-14, packet: City Council Meeting MEET-Packet-780fafce1c94485bab4bc12d8afc68bf, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1737,plainText=false)
+  - Leads named: Colstrip, Data center, NorthWestern peaking, Quantica Big Sky Campus
+  - Also mentions: variance, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2026-04-07, packet: City Council Workshop MEET-Packet-b60df34de680481eb377807628ce02cc, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2158,plainText=false)
+  - Also mentions: variance, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "WHEREAS, the subject property is located at Lots 19 and 20, Block12, Laurel Original Townsite, located in Section 9, Township 02 South, Range 24 East, P.M.M., City of Laurel, Yellowstone County, Montana;"
+  - "The subject property address is 201 N 5th Avenue and may be described as Lots 19 and 20 Block12, Laurel Original Townsite, located in Section 9, Township 02 South, Range 24 East, P.M.M., City of Laurel, Yellowstone County, Montana."
+  - "Lots 19 and 20 Block12, Laurel Original Townsite, located in Section 9, Township 02 South, Range 24 East, P.M.M., City of Laurel, Yellowstone County, Montana."
+  - "The Zoning Commission recommends that the City Council adopt their Findings of Fact and Grant the requested variance to the Side Corner setback on Lots 19 and 20 Block12, Laurel Original Townsite, located in Section 9, Township 02 South, Range 24 East, P.M.M., City of Laurel, Yellowstone County, Mon"
+- City of Laurel Council, workshops and Planning Board, 2026-03-24, packet: City Council Meeting MEET-Packet-82724f7a36e54eb6bb57d4fe7e530442, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1795,plainText=false)
+  - Leads named: Data center, Quantica Big Sky Campus
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2026-03-24, minutes: City Council Meeting City Council Minutes 3.24.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5371,plainText=false)
+  - "Formal Complaints Yellowstone County Mayor Waggoner, Filed Feb 13, 2026;"
+  - "Laurel FOIA response outstanding As a native montanan, born and raised in Yellowstone county, it upsets me to see the integrity of our public offices tarnished by conduct that can negatively impact the livelihoods of my neighbors and community members."
+- City of Laurel Council, workshops and Planning Board, 2026-03-18, agenda: City/County Planning Board MEET-Agenda-cde039bee5cf4a0783899835343ee159, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2520,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Laurel-Yellowstone City-County Planning Board Bylaws Other Items Announcements 5."
+- City of Laurel Council, workshops and Planning Board, 2026-03-18, packet: City/County Planning Board MEET-Packet-cde039bee5cf4a0783899835343ee159, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2521,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Laurel-Yellowstone City-County Planning Board Bylaws Other Items Announcements 5."
+  - "The subject property address is 201 N 5th Avenue and may be described as Lots 19 and 20 Block12, Laurel Original Townsite, located in Section 9, Township 02 South, Range 24 East, P.M.M., City of Laurel, Yellowstone County, Montana."
+  - "Lots 19 and 20 Block12, Laurel Original Townsite, located in Section 9, Township 02 South, Range 24 East, P.M.M., City of Laurel, Yellowstone County, Montana."
+  - "Laurel-Yellowstone City-County Planning Board Bylaws 22 Laurel – Yellowstone County City County Planning Board Bylaws (Red Lined -1) ARTICLE I Section 1."
+- City of Laurel Council, workshops and Planning Board, 2026-03-18, minutes: City/County Planning Board MEET-Minutes-cde039bee5cf4a0783899835343ee159, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2522,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Laurel-Yellowstone City-County Board By-Laws Ron Benner made a few changes to the Laurel-Yellowstone City-County Board By-Laws."
+  - "A motion was made by Tom Canape to approve the Laurel-Yellowstone City-County Board By-Laws with the current jurisdiction map as presented."
+  - "The subject property address is 201 N 5" Avenue and may be described as Lots 19 and 20 Block12, Laurel Original Townsite, located in Section 9, Township 02 South, Range 24 East, P.M.M., City of Laurel, Yellowstone County, Montana."
+  - "Lots 19 and 20 Block12, Laurel Original Townsite, located in Section 9, Township 02 South, Range 24 East, P.M.M., City of Laurel, Yellowstone County, Montana."
+- City of Laurel Council, workshops and Planning Board, 2026-03-10, packet: City Council Meeting MEET-Packet-3cf9c8aaca9a46c5956cb92625106571, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1714,plainText=false)
+  - Also mentions: subdivision
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2026-03-03, packet: City Council Workshop MEET-Packet-dbeadc4ef7b6497ba50c7aa426836ad9, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2144,plainText=false)
+  - Also mentions: subdivision
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "WHEREAS, this matter was heard by the Laurel-Yellowstone Planning Board on February 18, 2026;"
+  - "The final plat shall comply with all requirements of the Laurel – Yellowstone County Subdivision Regulations, the changes recommended by the various City and County Departments, and the laws and Administrative Rules of the State of Montana."
+  - "Yellowstone Valley Electric Cooperative Telephone:"
+  - "Sanbell 1300 North Transtech Way Billings, MT 59102 Subdivision Improvements Agreement This agreement is made and entered into this _______ day of ____________, 202___, by and between Solberg Enterprises, L.L.C., whose address for the purpose of this agreement is 500 SE 4th Street Laurel, MT 59044, "
+- City of Laurel Council, workshops and Planning Board, 2026-02-24, minutes: City Council Meeting MEET-Minutes-03de3999b5074f94ba6baf6937b6c7a3, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1688,plainText=false)
+  - Also mentions: well
+  - "I’ve lived in Yellowstone county nearly my whole life, Laurel for well over a decade."
+  - "The proposed facility furthers none of these things for Laurel or for Yellowstone County."
+  - "Yellowstone County shall be the appropriate ： venue for any disputes arising under this Agreement."
+  - "In an effort to gain more understanding from your communities, I'd like to invite you, your pertinent staff and your respective councils to site tours in Yellowstone County for areas that are being considered for the new Behavioral Health Facility authorized in HBS (2025)."
+- City of Laurel Council, workshops and Planning Board, 2026-02-18, agenda: City/County Planning Board MEET-Agenda-ede3463f6f1140e5b3a04d187df9d476, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2464,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Appointment of Mike Waters to the Laurel - Yellowstone City-County Planning Board New Business 3."
+  - "Laurel-Yellowstone City-County Planning Board Bylaws Other Items Announcements 5."
+- City of Laurel Council, workshops and Planning Board, 2026-02-18, packet: City/County Planning Board MEET-Packet-ede3463f6f1140e5b3a04d187df9d476, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2465,plainText=false)
+  - Also mentions: subdivision
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Appointment of Mike Waters to the Laurel - Yellowstone City-County Planning Board New Business 3."
+  - "Laurel-Yellowstone City-County Planning Board Bylaws Other Items Announcements 5."
+  - "Appointment of Mike Waters to the Laurel - Yellowstone City-County Planning Board 5 6 File Attachments for Item: 3."
+  - "The project will be presented to the Laurel – Yellowstone City County Planning Board on February 18, 2026, with the decision being made by the Laurel City Council."
+- City of Laurel Council, workshops and Planning Board, 2026-02-18, minutes: City/County Planning Board MEET-Minutes-ede3463f6f1140e5b3a04d187df9d476, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2466,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Appointment of Mike Waters to the Laurel-Yellowstone City-County Planning Board Mike Waters introduced himself."
+  - "Commissioner Mike Waters, District 3 County Commissioner with Yellowstone County for over 1 year."
+  - "Laurel-Yellowstone City-County Planning board Bylaws Ron Benner worked on updating the bylaws and presented the bylaws with a redline copy for the board to review."
+- City of Laurel Council, workshops and Planning Board, 2026-02-10, packet: City Council Meeting MEET-Packet-21850c611db146678903f77578e554ea, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1845,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2026-02-10, minutes: City Council Meeting MEET-Minutes-21850c611db146678903f77578e554ea, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1846,plainText=false)
+  - "The Yellowstone County detention Center and the site of the proposed new Yellowstone County Detention Center are across the street from several homes."
+  - "Those schools are a similar distance from the Yellowstone County facility as is likely to occur from the West Elementary School to the new facility in Laurel."
+  - "Yellowstone County and the Montana Women’s Prison know how to keep the people safely incarcerated that we put in their care."
+  - "By contrast, the two schools in Billings with the closest proximity to the Yellowstone County Detention Center are 1100 and 1140 yards respectively from that facility's property line."
+  - "Hopefully, it provides some helpful information about the genesis of this effort at the Legislature and how some of the challenges of Yellowstone County were tied to it from the beginning."
+- City of Laurel Council, workshops and Planning Board, 2026-02-03, packet: City Council Workshop MEET-Packet-e5073586af0b4d8195774bfff0b6dff8, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2037,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "The Laurel Transit System has stepped up its advertising strategies by designing and distributing flyers with route information and publishing that flyer in the Yellowstone County News on a 3|Page 9 regular basis."
+  - "Discussion - BNSF Communications Tower 11 Phase I Background Investigation for the Laurel East Tower TCNS 305527 Yellowstone County, Montana January 2026 12 This page intentionally left blank. 13 Phase I Background Investigation for the Laurel East Tower, Yellowstone County, Montana Prepared For:"
+  - "Amy Leuchtmann, Archaeologist HDR 10450 Holmes Rd., Suite 600 Kansas City, MO 64131 January 2026 14 This page intentionally left blank. 15 BNSF Railway | Laurel East Tower Background Investigation ABSTRACT Abstract Under contract to BNSF Railway (BNSF), HDR conducted a Phase I background investigati"
+  - "This report presents the results of the cultural resources literature search completed for the proposed Laurel East Tower in Yellowstone County, Montana."
+- City of Laurel Council, workshops and Planning Board, 2026-02-03, minutes: City Council Workshop Minutes 2.3.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6444,plainText=false)
+  - "Highway 212 South, Laurel, thanked the Council for their service and stated she was speaking as a private citizen."
+  - "Pauline Hammer, 1111 Yellowstone Avenue, Laurel, stated she shared many of the concerns expressed by previous speakers regarding the proposed facility."
+  - "Sincerely, Shawna Hopper | would like to thank you all for your service. |am speaking on behalf of myself, a life long resident of Laurel and the surrounding area, a local business owner and community advocate."
+  - "Sincerely, Shawna Hopper | would like to thank you all for your service. 1am speaking on behalf of myself, a life long resident of Laurel and the surrounding area, a local business owner and community advocate."
+  - "Proposed Mental Health Facility and City Council Considerations Please see the attached letter concerning the proposed Mental Health Facility Sincerely, Patricia Tatman Yellowstone County resident of the Laurel Community 1 February 3", 2026 To:"
+- City of Laurel Council, workshops and Planning Board, 2026-01-27, minutes: City Council Meeting MEET-Minutes-5d2f4bffd51b48369e587fd889e7a1bd, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1567,plainText=false)
+  - "Members of City Council, I'm speaking today as a parent and as a homeowner, and I am firmly opposed to the proposed forensic mental health facility being placed near our homes and our schools."
+  - "That power plant that went in is not the issue here, but it does impact people."
+  - "Mayor Wagner, City Council, my name's Mark Morris, Chairman of the Yellowstone County Board of Commissioners."
+  - "Without detail, I cannot support this facility being in Yellowstone County."
+  - "Yellowstone County already has the Montana Women's Prison, the largest number of pre-release centers, the largest number of criminal the largest number of sober living facilities, and several other state programs, including treatment for sex offenders."
+- City of Laurel Council, workshops and Planning Board, 2026-01-21, packet: City/County Planning Board MEET-Packet-b534c0b7b78343a7861f8cb19ca6ac1c, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2512,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Yellowstone County, Montana 5."
+  - "The governing body of Yellowstone County 6."
+- City of Laurel Council, workshops and Planning Board, 2026-01-20, minutes: City Council Workshop MEET-Minutes-592b3ad4f910434d8e1c443007341a40, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2014,plainText=false)
+  - "Site Location While DPHHS remains interested in site opportunities in Yellowstone County, it is important that all Eastern Montana communities equipped with adequate infrastructure and a potential workforce are afforded the opportunity to submit proposals for hosting our new facility."
+- City of Laurel Council, workshops and Planning Board, 2026-01-13, agenda: City Council Meeting MEET-Agenda-e44a42e97b524170ba99fa4bc3a8ce29, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1847,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Appointment of Tony Contreraz to the Yellowstone Historic Preservation Board for the remainder of a two year term ending December 31, 2026. 14."
+- City of Laurel Council, workshops and Planning Board, 2026-01-13, packet: City Council Meeting MEET-Packet-e44a42e97b524170ba99fa4bc3a8ce29, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1848,plainText=false)
+  - Leads named: Data center
+  - Also mentions: annex, planned unit development, subdivision, well, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Appointment of Tony Contreraz to the Yellowstone Historic Preservation Board for the remainder of a two year term ending December 31, 2026. 14."
+- City of Laurel Council, workshops and Planning Board, 2026-01-13, minutes: City Council Meeting MEET-Minutes-e44a42e97b524170ba99fa4bc3a8ce29, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1849,plainText=false)
+  - Also mentions: annex, planned unit development, subdivision, well, zoning
+  - "Vote carried 8-0. e Appointment of Tony Contreraz to the Yellowstone Historic Preservation Board for the remainder of a two-year term ending December 31, 2026."
+  - "Motion by Council Member to approve the Mayor’s appointment of Tony Contreraz to the Yellowstone Historic Preservation Board for the remainder of a two-year term ending December 31, 2026, seconded by Council Member Wilke."
+  - "The subject property is generally described as described as Tract 7A-1 of Westbrook’s Subdivision located in Section 17, Township 2 South, Range 24 East, into the City of Laurel, Yellowstone County, Montana."
+  - "The annexation petition and requested initial zoning has been scheduled for consideration and a public hearing by the Laurel - Yellowstone City County Planning Board and Zoning Commission for 6:00 p.m. on Thursday December 18, 2025."
+  - "These options include but are not limited to Planned Unit Developments > The initial zoning must be considered under City Resolution R-08-22 (Annexation), the Laurel Municipal Code Title 17 (Zoning). > The question of annexation and initial zoning must be heard by the Laurel — Yellowstone City Count"
+- City of Laurel Council, workshops and Planning Board, 2026-01-06, agenda: City Council Workshop MEET-Agenda-cf7df71ce13a453d87118ed2c79ae107, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2171,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Appointment of Tony Contreraz to the Yellowstone Historic Preservation Board for the remainder of a two year term ending December 31, 2026."
+- City of Laurel Council, workshops and Planning Board, 2026-01-06, packet: City Council Workshop MEET-Packet-cf7df71ce13a453d87118ed2c79ae107, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2172,plainText=false)
+  - Also mentions: annex, planned unit development, subdivision, well, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Appointment of Tony Contreraz to the Yellowstone Historic Preservation Board for the remainder of a two year term ending December 31, 2026."
+  - "Appointment of Tony Contreraz to the Yellowstone Historic Preservation Board for the remainder of a two year term ending December 31, 2026. 2 3 4 5 6 7 8 File Attachments for Item: 3."
+  - "The board shall constitute seven five voting commissioners, all of whom, with the exception of the Yellowstone County and Laurel Schools commissioners, must maintain residency in the city limits."
+  - "With the exception of the Yellowstone County and Laurel Schools commissioners, any person may be appointed as a commissioner if he/she maintains residency within the city limits."
+- City of Laurel Council, workshops and Planning Board, 2026-01-06, minutes: City Council Workshop MEET-Minutes-cf7df71ce13a453d87118ed2c79ae107, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2173,plainText=false)
+  - "Appointment of Tony Contreraz to the Yellowstone Historic Preservation Board for the remainder of a two-year term ending December 31, 2026."
+- City of Laurel Council, workshops and Planning Board, 2025-12-22, packet: City Council Meeting MEET-Packet-ff3777cbeb2543408fcfcddd04f3ed33, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1766,plainText=false)
+  - Also mentions: subdivision
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2025-12-18, packet: City/County Planning Board MEET-Packet-28c12923117d4e3b842cf7125ac90a5f, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2579,plainText=false)
+  - Also mentions: annex, planned unit development, subdivision, well, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "The subject site is a portion of Yellowstone County Tax Parcel Number 0382117207010000, legally described as Tract 7A-1 of Westbrook’s Subdivision."
+  - "LOT 7A-1, OF THE AMENDED PLAT OF TRACTS 6A AND 7A, OF THE AMENDED PLAT OF TRACTS 6 AND 7, OF WESTBROOKS SUBDIVISION, YELLOWSTONE COUNTY, MONTANA, ACCORDING TO THE OFFICIAL PLAT ON FILE IN THE OFFICE OF THE CLERK AND RECORDER OF SAID COUNTY, UNDER DOCUMENT 1684287."
+  - "At the time of survey, there was no observable evidence of the POWER POLE WESTBROOK'S SUBDIVISION YELLOWSTONE COUNTY, MT SECTION 17, T2S, R24E, PMM UG P subject property being used as a solid waste dump, sump or sanitary landfill."
+  - "P OH SCALE: 1" = 70' 30 NO BUILDINGS 33 X 35 THE LAND REFERRED TO HEREON AND IS DESCRIBED AS FOLLOWS: 33 P OH 42 LOT 7A-1, OF THE AMENDED PLAT OF TRACTS 6A AND 7A, OF THE AMENDED PLAT OF 70' 33 TRACTS 6 AND 7, OF WESTBROOKS SUBDIVISION, YELLOWSTONE COUNTY, MONTANA, X X ACCORDING TO THE OFFICIAL PLAT"
+- City of Laurel Council, workshops and Planning Board, 2025-12-16, packet: City Council Workshop MEET-Packet-8e22d9515d424819964f37cc013c9880, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1971,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "The board shall constitute seven five voting commissioners, all of whom, with the exception of the Yellowstone County and Laurel Schools commissioners, must maintain residency in the city limits."
+  - "With the exception of the Yellowstone County and Laurel Schools commissioners, any person may be appointed as a commissioner if he/she maintains residency within the city limits."
+- City of Laurel Council, workshops and Planning Board, 2025-12-09, packet: City Council Meeting MEET-Packet-f458c903b7d64d91be8ba266dd97dbde, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1651,plainText=false)
+  - Also mentions: memorandum of understanding, mou
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2025-12-02, packet: City Council Workshop MEET-Packet-68bf6cf2bd6644c49d66b4e25ab120e1, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2277,plainText=false)
+  - Also mentions: memorandum of understanding, mou
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "WHEREAS, the City of Laurel, as a participating entity in the District, is required to execute a Memorandum of Understanding by and between the Beartooth RC&D and the Yellowstone County Commissioners, in cooperation with the City of Billings, the City of Laurel, and Big Sky EDA; and WHEREAS, the att"
+  - "In recognition of Yellowstone County's larger population, we suggested a smaller adjustment of 7 cents per capita, bringing Yellowstone's rate to 26 cents."
+  - "At the same time, we are mindful of the budget challenges Yellowstone County and its entities have faced this year."
+  - "The Yellowstone County MOU-shared among the County, the Cities of Billings and Laurel, and Big Sky Economic Development-will remain at 19 cents per capita for 2026."
+- City of Laurel Council, workshops and Planning Board, 2025-12-02, minutes: City Council Workshop MEET-Minutes-68bf6cf2bd6644c49d66b4e25ab120e1, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2278,plainText=false)
+  - "There will be a ceremony at the Yellowstone National Cemetery at noon and the City Cemetery at 2 p.m."
+  - "COMMUNITY & REGIONAL INITIATIVES 1 Economic 1 Community & Investment Regional Initiatives ae ' 5 RLF Loans Totaling $377,264 ㆍ Facilitated a total of $408,264 in & & plus a $210K loan pending. funding (loans, grants, and technical 3 ' support) for businesses and projects ES & Business Enhancement Pr"
+  - "By leading the Beartooth RC&D now controls $1.46 Million showcase available sites and attract new Eastern Montana REAP effort, Beartooth ensures _($460K Assessment Grant + $1M RLF) in 아디 ints itontacmesi acral that City of Laurel businesses have priority dedicated funding to clean up and redevelop Y"
+  - "It connects 4 by 그 " ＊ Strengthens economic resilience across businesses, investors, and . : developers with the information they = Big Hom, Carbon, Stillwater, Sweet Grass, need to make location decisions and Yellowstone Counties. quickly and confidently."
+- City of Laurel Council, workshops and Planning Board, 2025-11-25, packet: City Council Meeting MEET-Packet-7ab61d010bfa46abac9d4efd35527ae6, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1451,plainText=false)
+  - Also mentions: memorandum of understanding, mou
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2025-11-18, packet: City Council Workshop MEET-Packet-5317864c79044d5aa98ad8790a4d5286, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2324,plainText=false)
+  - Also mentions: memorandum of understanding
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "WHEREAS, this Memorandum of Understanding (“Agreement”) is entered into between Yellowstone County (“County”), the City of Billings (“Billings”) and the City of Laurel (“Laurel”) (collectively “the Parties”) for purposes of creating and implementing processes and procedures for complying with requir"
+- City of Laurel Council, workshops and Planning Board, 2025-11-10, packet: City Council Meeting MEET-Packet-a66b53fd29a6483ca641153e57efc186, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1337,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2025-11-04, packet: City Council Workshop MEET-Packet-7fbf17b5bd7f46cf95ea9b7ceb1a773e, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2199,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "To that end, I have discussed the nature of the services required with Cole Catlin, of Catlin Law, PLLC, who has considerable legal experience in these types of cases as a former prosecutor for the Yellowstone County Attorneys Office."
+- City of Laurel Council, workshops and Planning Board, 2025-10-21, minutes: City Council Workshop MEET-Minutes-44675779a6b84bbda826ad6a3f8fc22b, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2260,plainText=false)
+  - Also mentions: well
+  - "To Yellowstone County Commissioners, Billings City Council and Mayor, other interested local leadership in the Behavioral Health Provider Groups, and all other interested parties, including the Laurel City Council members, and Mayor:"
+  - "There are individuals detained in the Yellowstone County that have been waiting in that facility for some kind of forensic intervention for months to years."
+  - "In that vein, we remain willing to work along with you to make this project work out well for the citizens of Yellowstone County, and for the good of the state’s population as a whole."
+  - "Home to Montana’s largest mental health and correctional infrastructure, including Yellowstone County Detention Facility and Billings Clinic’s psychiatric services. e Draw:"
+  - "Site Location While DPHHS remains interested in site opportunities in Yellowstone County, it is important that all Eastern Montana communities equipped with adequate infrastructure and a potential workforce are afforded the opportunity to submit proposals for hosting our new facility."
+- City of Laurel Council, workshops and Planning Board, 2025-10-15, packet: City/County Planning Board MEET-Packet-4247c23ec15541fdaa54bae58e707ec5, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2538,plainText=false)
+  - Also mentions: subdivision, variance, well
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "G-2222-98879 That part of the SW1/4 of Section 15, Township 2 South, Range 23 East, PMM, described as Tract 1A of Amended Tract 1 of Certificate of Survey No. 3855, according to the official plat on file in the office of the Clerk and Recorder of Yellowstone County, Montana, under Document No. 40679"
+  - "Easement granted to Yellowstone Valley Electrification Association, recorded March 11, 1939 in Book 210, Page 208, under Document No. 336241. 3."
+  - "Public Records Search We have examined the Judgment and Income Tax Lien records in the office of the Clerk and Recorder and the Clerk of Court for Yellowstone County, Montana and find no judgments or liens affecting the real property herein, or the proposed Buyers, other than as excepted in Schedule"
+  - "YELLOWSTONE COUNTY, County Attorney MONTANA Reviewed by: ________________ SCALE: 1" = 80' SURVEYED:"
+- City of Laurel Council, workshops and Planning Board, 2025-10-14, packet: City Council Meeting MEET-Packet-b9bbc1ecf6aa49e699831caf757d74cf, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1355,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2025-10-07, minutes: City Council Workshop MEET-Minutes-e17e45f0d4034e28866e49de1798acf4, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2035,plainText=false)
+  - "Certified. speakers as needed TOTAL AMOUNT TO A Title and $5790.00 Delivery PAY 一 -一 一 = We do offer Trade ins. $343,426.00 Payment_and wire transfer account information:"
+  - "The Laurel Ambulance Service provides emergency medical and public safety services for the City of Laurel and surrounding territory in Yellowstone County, serving approximately 205 square miles."
+  - "The Parties agree that venue is proper within the Courts of Yellowstone County, Montana."
+- City of Laurel Council, workshops and Planning Board, 2025-09-23, agenda: City Council Meeting MEET-Agenda-df2981f0384d4cacadbbd4a8258ea698, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1791,plainText=false)
+  - Also mentions: memorandum of understanding
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution Of The City Council Authorizing The Mayor To Sign A Memorandum Of Understanding Between The City Of Laurel And Yellowstone County For GIS Services. 18."
+- City of Laurel Council, workshops and Planning Board, 2025-09-23, packet: City Council Meeting MEET-Packet-df2981f0384d4cacadbbd4a8258ea698, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1792,plainText=false)
+  - Also mentions: memorandum of understanding, mou, rezon, subdivision, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution Of The City Council Authorizing The Mayor To Sign A Memorandum Of Understanding Between The City Of Laurel And Yellowstone County For GIS Services. 18."
+- City of Laurel Council, workshops and Planning Board, 2025-09-16, agenda: City Council Workshop MEET-Agenda-d385456c509e41008499a51acfae48f8, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2240,plainText=false)
+  - Also mentions: memorandum of understanding
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Sign A Memorandum Of Understanding Between The City Of Laurel And Yellowstone County For GIS Services. 3."
+- City of Laurel Council, workshops and Planning Board, 2025-09-16, packet: City Council Workshop MEET-Packet-d385456c509e41008499a51acfae48f8, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2241,plainText=false)
+  - Also mentions: memorandum of understanding, rezon, subdivision, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Sign A Memorandum Of Understanding Between The City Of Laurel And Yellowstone County For GIS Services. 3."
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Sign A Memorandum Of Understanding Between The City Of Laurel And Yellowstone County For GIS Services. 2 RESOLUTION NO."
+  - "R25-_____ A RESOLUTION OF THE CITY COUNCIL AUTHORIZING THE MAYOR TO SIGN A MEMORANDUM OF UNDERSTANDING BETWEEN THE CITY OF LAUREL AND YELLOWSTONE COUNTY FOR GIS SERVICES."
+  - "NOW, THEREFORE, BE IT RESOLVED by the City Council of the City of Laurel, Montana, that the Mayor is authorized to sign the Agreement with Yellowstone County for the year 2025."
+- City of Laurel Council, workshops and Planning Board, 2025-09-16, minutes: City Council Workshop MEET-Minutes-d385456c509e41008499a51acfae48f8, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2242,plainText=false)
+  - Also mentions: memorandum of understanding, rezon, subdivision, well, zoning
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Sign A Memorandum Of Understanding Between The City Of Laurel And Yellowstone County For GIS Services."
+  - "Yellowstone County GIS houses all of the City's data."
+  - "Mike Powell, Yellowstone County GIS, stated he is the manager of the GIS department."
+  - "All of Block 6, Lots 1 and 2, Block 7 Iron Horse Station Subdivision located in Section 9, Township 24 East, Range 2 South, P.M.M., City of Laurel, Yellowstone County, Montana."
+  - "The Zoning Commission finds that the requested zoning is INCONSISTENT with the Laurel- Yellowstone Growth Policy; that the rational nexus for the adoption of zoning is not met, due to expressed concerns with traffic, lack of adequate infrastructure to support the increased density, and that the citi"
+- City of Laurel Council, workshops and Planning Board, 2025-09-09, agenda: City Council Meeting MEET-Agenda-b6ddd160ad9b47298784a831caf05c4d, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1668,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Resolution Of The City Council Approving The Preliminary Plat Of The Property Legally Described As Parcel 1a Of Certificate Of Survey 3034, Amended (24), Being The Proposed Cherry Hill Subdivision, 4th Filing, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, "
+- City of Laurel Council, workshops and Planning Board, 2025-09-09, packet: City Council Meeting MEET-Packet-b6ddd160ad9b47298784a831caf05c4d, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1669,plainText=false)
+  - Also mentions: annex, conditional use, rezon, subdivision, well, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Resolution Of The City Council Approving The Preliminary Plat Of The Property Legally Described As Parcel 1a Of Certificate Of Survey 3034, Amended (24), Being The Proposed Cherry Hill Subdivision, 4th Filing, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, "
+- City of Laurel Council, workshops and Planning Board, 2025-09-02, agenda: City Council Workshop MEET-Agenda-1bc7224ad73a409a89382eeaa1fcdaf3, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1952,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - Resolution Of Intent Of The City Council To Annex The Property Legally Described As Parcel 1a Of Certificate Of Survey 3034, Amended (24), Being The Proposed Cherry Hill Subdivision, 4th Filing, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Mo"
+- City of Laurel Council, workshops and Planning Board, 2025-09-02, packet: City Council Workshop MEET-Packet-1bc7224ad73a409a89382eeaa1fcdaf3, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1953,plainText=false)
+  - Also mentions: annex, conditional use, rezon, subdivision, well, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - Resolution Of Intent Of The City Council To Annex The Property Legally Described As Parcel 1a Of Certificate Of Survey 3034, Amended (24), Being The Proposed Cherry Hill Subdivision, 4th Filing, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Mo"
+  - "All of Block 6, Lots 1 and 2, Block 7 Iron Horse Station Subdivision located in Section 9, Township 24 East, Range 2 South, P.M.M., City of Laurel, Yellowstone County, Montana."
+  - "The Zoning Commission finds that the requested zoning is INCONSISTENT with the Laurel- Yellowstone Growth Policy; that the rational nexus for the adoption of zoning is not met, due to expressed concerns with traffic, lack of adequate infrastructure to support the increased density, and that the citi"
+  - "Further, that the Zoning Commission recommend that the City Council DENY the Zoning Classification of RMF on all of Block 6, Lots 1 and 2, Block 7 Iron Horse Station Subdivision located in Section 9, Township 24 East, Range 2 South, P.M.M., City of Laurel, Yellowstone County, Montana (on a 4-3 vote)"
+- City of Laurel Council, workshops and Planning Board, 2025-09-02, minutes: City Council Workshop MEET-Minutes-1bc7224ad73a409a89382eeaa1fcdaf3, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1954,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "Resolution - Resolution Of Intent Of The City Council To Annex The Property Legally Described As Parcel 1a Of Certificate Of Survey 3034, Amended (24), Being The Proposed Cherry Hill Subdivision, 4th Filing, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Mo"
+- City of Laurel Council, workshops and Planning Board, 2025-08-26, packet: City Council Meeting MEET-Packet-ca2d0749fec6458aa5542e9e7b8fff26, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1410,plainText=false)
+  - Leads named: Data center
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2025-08-20, packet: City/County Planning Board MEET-Packet-7fe805f970d94cdc9f5a07b73e19343b, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2417,plainText=false)
+  - Also mentions: annex, subdivision, well
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "The Annexation Agreement, Waiver of Right to Protest, and the City Council Resolution approving annexation shall be filed with the Yellowstone County Clerk & Recorder within 90-days of annexation approval. 2."
+  - "The Preliminary Plat, Subdivision Improvements Agreement, and City Council Resolution granting approval shall be filed with the Yellowstone County Clerk & Recorder within 90- days of preliminary plat approval. 3."
+  - "A Weed Management Plan shall be prepared for the project and approved by the Yellowstone County Weed District."
+  - "Enclosed is an application for Preliminary Plat for the Cherry Hill Subdivision – 4th Filing, located in the North ½ of Section 8, Township 2 South, Range 24 East, Yellowstone County, Montana as COS #3034."
+- City of Laurel Council, workshops and Planning Board, 2025-08-19, packet: City Council Workshop MEET-Packet-7cc8c74043cd498c9d58051fa35a6d04, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1870,plainText=false)
+  - Leads named: Data center
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "That upon passage and approval of this resolution, the Clerk-Treasurer is hereby directed to certify a copy thereof and send the same to the County Treasurer of Yellowstone County, Montana, who shall extend the within tax levy upon the assessment rolls of the State and County and collect said taxes "
+  - "The Clerk-Treasurer is hereby directed upon final passage and approval of this resolution to certify a copy of the same to the County Treasurer of Yellowstone County, Montana."
+  - "The Clerk-Treasurer is hereby directed upon final passage and approval of this resolution, to publish notice as required by § MCA, Section 7-12-4426 and provide a certified copy of the same to the County Treasurer of Yellowstone County, Montana. 8."
+  - "The Clerk-Treasurer is hereby directed upon final passage and approval of this resolution, to certify a copy of the same to the County Treasurer of Yellowstone County, Montana."
+- City of Laurel Council, workshops and Planning Board, 2025-08-12, agenda: City Council Meeting MEET-Agenda-3bb862670e344ed9b6ddae78917986f5, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1683,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Resolution Of City Council Approving Final Annexation Of Property Legally Described As The Amended Plat Of Lots 1 & 2 Of Nutting Brothers Subdivision, Second Filing, Lot 1a, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of"
+- City of Laurel Council, workshops and Planning Board, 2025-08-12, packet: City Council Meeting MEET-Packet-3bb862670e344ed9b6ddae78917986f5, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1684,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience 1 Participation is limited to three minutes."
+  - "Resolution Of City Council Approving Final Annexation Of Property Legally Described As The Amended Plat Of Lots 1 & 2 Of Nutting Brothers Subdivision, Second Filing, Lot 1a, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of"
+- City of Laurel Council, workshops and Planning Board, 2025-08-05, agenda: City Council Workshop MEET-Agenda-4d27068e12694000a1421e22f0c5fc94, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1922,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - Resolution Of City Council Approving Final Annexation Of Property Legally Described As The Amended Plat Of Lots 1 & 2 Of Nutting Brothers Subdivision, Second Filing, Lot 1a, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurren"
+- City of Laurel Council, workshops and Planning Board, 2025-08-05, packet: City Council Workshop MEET-Packet-4d27068e12694000a1421e22f0c5fc94, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1923,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - Resolution Of City Council Approving Final Annexation Of Property Legally Described As The Amended Plat Of Lots 1 & 2 Of Nutting Brothers Subdivision, Second Filing, Lot 1a, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurren"
+  - "Resolution - Resolution Of City Council Approving Final Annexation Of Property Legally Described As The Amended Plat Of Lots 1 & 2 Of Nutting Brothers Subdivision, Second Filing, Lot 1a, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurren"
+  - "WHEREAS, the real property is generally described as the Amended Plat of Lots 1 & 2 of Nutting Brothers Subdivision, Second Filing, Lot 1A, Yellowstone County, Montana."
+  - "Amended Plat of Lots 1 & 2 of Nutting Brothers Subdivision, Second Filing, Lot 1A, Yellowstone County, Montana."
+- City of Laurel Council, workshops and Planning Board, 2025-08-05, minutes: City Council Workshop MEET-Minutes-4d27068e12694000a1421e22f0c5fc94, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1924,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "Resolution - Resolution Of City Council Approving Final Annexation Of Property Legally Described As The Amended Plat Of Lots 1 & 2 Of Nutting Brothers Subdivision, Second Filing, Lot 1a, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurren"
+- City of Laurel Council, workshops and Planning Board, 2025-07-22, packet: City Council Meeting MEET-Packet-cf71b57ad7034f32a2649efd73eb8153, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1648,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2025-07-16, packet: City/County Planning Board MEET-Packet-4c2aa8ee35fd427098957570ddb73161, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2497,plainText=false)
+  - Leads named: NorthWestern peaking
+  - Also mentions: subdivision, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "DRY HYDRANT EASEMENT as on the plat within the Lazy KU Subdivision, 3rd Filing recorded with the Yellowstone County Clerk and Recorder under Document No. ________________."
+  - "Cherryl Ann Kramer, Manager Lazy KU Estates, LLC STATE OF MONTANA ) :ss COUNTY OF Yellowstone ) On this day of __________________, 20_____, before me a Notary Public for the State of Montana, personally appeared Cherryl Ann Kramer, Manager of Lazy KU Page 1 of 2 3 Estates, LLC, who executed the fore"
+  - "Acknowledgement and Acceptance of Conveyance The Yellowstone County Board of County Commissioners acknowledges receipt of this conveyance and accepts on behalf of Yellowstone County the property interest conveyed through this instrument."
+  - "SOILS/GEOTECHNICAL STUDY .......................................................................................................... 6 i 6 LAZY KU SUBDIVISION, 3rd FILING This agreement is made and entered into this day of , 20 , by and between Lazy KU Estates LLC, whose address for the purpose of th"
+- City of Laurel Council, workshops and Planning Board, 2025-07-08, agenda: City Council Meeting MEET-Agenda-0735cbe616a34ab0b196c851acb829b6, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1750,plainText=false)
+  - Also mentions: annex, subdivision
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Resolution Of Annexation Of City Owned Park Land That Is Contiguous To The City Limits, Such Annexation To Include All Of The Adjacent And Adjoining Rights-Of-Way Of The Annexed Property, In Yellowstone County, Montana, And Amending Previous Resolutions Nos."
+- City of Laurel Council, workshops and Planning Board, 2025-07-08, packet: City Council Meeting MEET-Packet-0735cbe616a34ab0b196c851acb829b6, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1751,plainText=false)
+  - Also mentions: annex, subdivision
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Resolution Of Annexation Of City Owned Park Land That Is Contiguous To The City Limits, Such Annexation To Include All Of The Adjacent And Adjoining Rights-Of-Way Of The Annexed Property, In Yellowstone County, Montana, And Amending Previous Resolutions Nos."
+- City of Laurel Council, workshops and Planning Board, 2025-07-01, agenda: City Council Workshop MEET-Agenda-96adb6155304494483ea9885adf26ecc, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2192,plainText=false)
+  - Also mentions: annex
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - Resolution Of Annexation Of City Owned Park Land That Is Contiguous To The City Limits, Such Annexation To Include All Of The Adjacent And Adjoining Rights-Of-Way Of The Annexed Property, In Yellowstone County, Montana, And Amending Previous Resolutions Nos."
+  - "Police - Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute The Agreement Between The City Of Laurel And The Yellowstone Valley Animal Shelter, For The Provision Of Animal Shelter Services. 5."
+- City of Laurel Council, workshops and Planning Board, 2025-07-01, packet: City Council Workshop MEET-Packet-96adb6155304494483ea9885adf26ecc, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2193,plainText=false)
+  - Also mentions: annex
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - Resolution Of Annexation Of City Owned Park Land That Is Contiguous To The City Limits, Such Annexation To Include All Of The Adjacent And Adjoining Rights-Of-Way Of The Annexed Property, In Yellowstone County, Montana, And Amending Previous Resolutions Nos."
+  - "Police - Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute The Agreement Between The City Of Laurel And The Yellowstone Valley Animal Shelter, For The Provision Of Animal Shelter Services. 5."
+  - "R25-_____ RESOLUTION OF ANNEXATION OF CITY OWNED PARK LAND THAT IS CONTIGUOUS TO THE CITY LIMITS, SUCH ANNEXATION TO INCLUDE ALL OF THE ADJACENT AND ADJOINING RIGHTS-OF-WAY OF THE ANNEXED PROPERTY, IN YELLOWSTONE COUNTY, MONTANA, AND AMENDING PREVIOUS RESOLUTIONS NOS."
+  - "WHEREAS, the Mayor of the City of Laurel has also specifically authorized that the ownership of these lots be recorded with the Clerk and Recorder of Yellowstone County as Documents Nos. 3628830 and 3628831 (Copies of the Recorded Quitclaim Deeds are attached hereto);"
+- City of Laurel Council, workshops and Planning Board, 2025-07-01, minutes: City Council Workshop MEET-Minutes-96adb6155304494483ea9885adf26ecc, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2194,plainText=false)
+  - Also mentions: annex
+  - "Resolution - Resolution Of Annexation Of City Owned Park Land That Is Contiguous To The City Limits, Such Annexation To Include All Of The Adjacent And Adjoining Rights-Of-Way Of The Annexed Property, In Yellowstone County, Montana, And Amending Previous Resolutions Nos."
+  - "Police - Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute The Agreement Between The City Of Laurel And The Yellowstone Valley Animal Shelter, For The Provision Of Animal Shelter Services."
+  - "The City holds dogs for 72 hours before they are taken to the Yellowstone Valley Animal Shelter."
+- City of Laurel Council, workshops and Planning Board, 2025-06-24, agenda: City Council Meeting MEET-Agenda-e225e2f649334944bf311d7caf186385, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1360,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution Of The City Council Authorizing The Mayor To Execute A Memorandum Of Agreement By And Between The City Of Laurel And Yellowstone City- County Health Department, D/B/A Riverstone Health. 23."
+- City of Laurel Council, workshops and Planning Board, 2025-06-24, packet: City Council Meeting MEET-Packet-e225e2f649334944bf311d7caf186385, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1361,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution Of The City Council Authorizing The Mayor To Execute A Memorandum Of Agreement By And Between The City Of Laurel And Yellowstone City- County Health Department, D/B/A Riverstone Health. 23."
+- City of Laurel Council, workshops and Planning Board, 2025-06-17, agenda: City Council Workshop MEET-Agenda-e5cbbe20dd2640c3935f5549f64c244b, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2062,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Yellowstone Historic Preservation Board Appointment(1 Vacancies, 0 Letters of Interest Received, 2 Year Term Limit) Executive Review 9."
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute A Memorandum Of Agreement By And Between The City Of Laurel And Yellowstone City- County Health Department, D/B/A Riverstone Health. 10."
+- City of Laurel Council, workshops and Planning Board, 2025-06-17, packet: City Council Workshop MEET-Packet-e5cbbe20dd2640c3935f5549f64c244b, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2063,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Yellowstone Historic Preservation Board Appointment(1 Vacancies, 0 Letters of Interest Received, 2 Year Term Limit) Executive Review 9."
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute A Memorandum Of Agreement By And Between The City Of Laurel And Yellowstone City- County Health Department, D/B/A Riverstone Health. 10."
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute A Memorandum Of Agreement By And Between The City Of Laurel And Yellowstone City- County Health Department, D/B/A Riverstone Health. 10 RESOLUTION NO."
+  - "R25-_____ A RESOLUTION OF THE CITY COUNCIL AUTHORIZING THE MAYOR TO EXECUTE A MEMORANDUM OF AGREEMENT BY AND BETWEEN THE CITY OF LAUREL AND YELLOWSTONE CITY-COUNTY HEALTH DEPARTMENT, D/B/A RIVERSTONE HEALTH."
+- City of Laurel Council, workshops and Planning Board, 2025-06-17, minutes: City Council Workshop MEET-Minutes-e5cbbe20dd2640c3935f5549f64c244b, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2064,plainText=false)
+  - "Yellowstone Historic Preservation Board Appointment(1 Vacancies, 0 Letters of Interest Received, 2 Year Term Limit) Council questioned if the vacancies listed are after the number of letters of interest received."
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute A Memorandum Of Agreement By And Between The City Of Laurel And Yellowstone City-County Health Department, D/B/A Riverstone Health."
+- City of Laurel Council, workshops and Planning Board, 2025-06-10, agenda: City Council Meeting MEET-Agenda-b30d40670f054e1bbdb64f9c93b393d6, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1456,plainText=false)
+  - Also mentions: annex
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution Of The City Council Authorizing The Mayor To Execute An Agreement For Provision Of Fire Services For The Yellowstone Boys And Girls Ranch. 13."
+- City of Laurel Council, workshops and Planning Board, 2025-06-10, packet: City Council Meeting MEET-Packet-b30d40670f054e1bbdb64f9c93b393d6, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1457,plainText=false)
+  - Also mentions: annex
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution Of The City Council Authorizing The Mayor To Execute An Agreement For Provision Of Fire Services For The Yellowstone Boys And Girls Ranch. 13."
+- City of Laurel Council, workshops and Planning Board, 2025-06-03, agenda: City Council Workshop MEET-Agenda-68d1de79877045b29d8143f5699358a1, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2009,plainText=false)
+  - Also mentions: annex
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute An Agreement For Provision Of Fire Services For The Yellowstone Boys And Girls Ranch. 3."
+  - "Resolution - Resolution Of Intent To Extend The City Boundaries Of The City Of Laurel By Annexing A Parcel Of City Owned Park Land That Is Contiguous To The City Limits, Such Annexation To Include All Of The Adjacent And Adjoining Rights-Of-Way Of The Annexed Property, In Yellowstone County, Montana"
+- City of Laurel Council, workshops and Planning Board, 2025-06-03, packet: City Council Workshop MEET-Packet-68d1de79877045b29d8143f5699358a1, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2010,plainText=false)
+  - Also mentions: annex
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute An Agreement For Provision Of Fire Services For The Yellowstone Boys And Girls Ranch. 3."
+  - "Resolution - Resolution Of Intent To Extend The City Boundaries Of The City Of Laurel By Annexing A Parcel Of City Owned Park Land That Is Contiguous To The City Limits, Such Annexation To Include All Of The Adjacent And Adjoining Rights-Of-Way Of The Annexed Property, In Yellowstone County, Montana"
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute An Agreement For Provision Of Fire Services For The Yellowstone Boys And Girls Ranch. 9 RESOLUTION NO."
+  - "R25-__ A RESOLUTION OF THE CITY COUNCIL AUTHORIZING THE MAYOR TO EXECUTE AN AGREEMENT FOR PROVISION OF FIRE SERVICES FOR THE YELLOWSTONE BOYS AND GIRLS RANCH."
+- City of Laurel Council, workshops and Planning Board, 2025-06-03, minutes: City Council Workshop MEET-Minutes-68d1de79877045b29d8143f5699358a1, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2011,plainText=false)
+  - Also mentions: annex
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute An Agreement For Provision Of Fire Services For The Yellowstone Boys And Girls Ranch."
+  - "Resolution - Resolution Of Intent To Extend The City Boundaries Of The City Of Laurel By Annexing A Parcel Of City-Owned Park Land That Is Contiguous To The City Limits, Such Annexation To Include All Of The Adjacent And Adjoining Rights-Of-Way Of The Annexed Property, In Yellowstone County, Montana"
+  - "The Parties agree that venue is proper within the Courts of Yellowstone County, Montana."
+- City of Laurel Council, workshops and Planning Board, 2025-05-27, packet: City Council Meeting MEET-Packet-d7bb6b89082a433e8225b2036246c003, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1693,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience 1 Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2025-05-20, packet: City Council Workshop MEET-Packet-e1a07db119614282a1ddc04058c7bd43, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2286,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "The Parties agree that venue is proper within the Courts of Yellowstone County, Montana."
+- City of Laurel Council, workshops and Planning Board, 2025-05-13, packet: City Council Meeting MEET-Packet-e1f14486506a4766a585c7aca29320f6, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1742,plainText=false)
+  - Also mentions: well
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2025-05-06, packet: City Council Workshop MEET-Packet-1043553723664e7ca77416c9cc505e61, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1909,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "THEREFORE, I, Dave Waggoner of the City of Laurel, County of Yellowstone, Montana, do hereby proclaim this 23rd day of May 2025, as POPPY DAY and ask that all citizens pay tribute to those who have made the ultimate sacrifice in the name of freedom by wearing the Memorial Poppy on this day."
+  - "Notice of the public rate hearing shall be published once a week for three consecutive weeks in the Yellowstone County News, a newspaper that conforms to the requirements of MCA § 7-1-4127, and the first such publication shall not R25-__ Approve Water and Wastewater Rate Changes and Set Public Heari"
+- City of Laurel Council, workshops and Planning Board, 2025-04-22, agenda: City Council Meeting MEET-Agenda-76b7ee5ad51a41c5820f6ffb6390c18a, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1511,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution Of The City Council Authorizing The Mayor To Execute The Agreement Between The City Of Laurel And The Yellowstone Valley Animal Shelter, For The Provision Of Animal Shelter Services. 12."
+- City of Laurel Council, workshops and Planning Board, 2025-04-22, packet: City Council Meeting MEET-Packet-76b7ee5ad51a41c5820f6ffb6390c18a, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1512,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution Of The City Council Authorizing The Mayor To Execute The Agreement Between The City Of Laurel And The Yellowstone Valley Animal Shelter, For The Provision Of Animal Shelter Services. 12."
+- City of Laurel Council, workshops and Planning Board, 2025-04-15, agenda: City Council Workshop MEET-Agenda-b7df61caa3ae451e86ae9d62a68913de, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2210,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute The Agreement Between The City Of Laurel And The Yellowstone Valley Animal Shelter, For The Provision Of Animal Shelter Services. 2."
+- City of Laurel Council, workshops and Planning Board, 2025-04-15, packet: City Council Workshop MEET-Packet-b7df61caa3ae451e86ae9d62a68913de, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2211,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute The Agreement Between The City Of Laurel And The Yellowstone Valley Animal Shelter, For The Provision Of Animal Shelter Services. 2."
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute The Agreement Between The City Of Laurel And The Yellowstone Valley Animal Shelter, For The Provision Of Animal Shelter Services. 2 RESOLUTION NO."
+  - "R25-_____ A RESOLUTION OF THE CITY COUNCIL AUTHORIZING THE MAYOR TO EXECUTE THE AGREEMENT BETWEEN THE CITY OF LAUREL AND THE YELLOWSTONE VALLEY ANIMAL SHELTER, FOR THE PROVISION OF ANIMAL SHELTER SERVICES."
+  - "The Agreement by and between the City of Laurel and the Yellowstone Valley Animal Shelter, a copy attached hereto and incorporated herein, is hereby approved."
+- City of Laurel Council, workshops and Planning Board, 2025-04-15, minutes: City Council Workshop MEET-Minutes-b7df61caa3ae451e86ae9d62a68913de, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2212,plainText=false)
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute The Agreement Between The City Of Laurel And The Yellowstone Valley Animal Shelter For The Provision Of Animal Shelter Services."
+- City of Laurel Council, workshops and Planning Board, 2025-04-08, agenda: City Council Meeting MEET-Agenda-3c8fd8202b2a475bbf2031cd5912bb60, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1415,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution To Submit Regularly Elected Officers To The Electorate And Notifying The Yellowstone County Election Administrator Of The City Of Laurel’s Desire To Conduct The Primary (If Held) And The General Elections By Mail-In Ballot In Accordance With Mont."
+- City of Laurel Council, workshops and Planning Board, 2025-04-08, packet: City Council Meeting MEET-Packet-3c8fd8202b2a475bbf2031cd5912bb60, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1416,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution To Submit Regularly Elected Officers To The Electorate And Notifying The Yellowstone County Election Administrator Of The City Of Laurel’s Desire To Conduct The Primary (If Held) And The General Elections By Mail-In Ballot In Accordance With Mont."
+- City of Laurel Council, workshops and Planning Board, 2025-04-01, agenda: City Council Workshop MEET-Agenda-f1f5f6fd9ffd463aab95fa1495f30b05, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2389,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution To Submit Regularly Elected Officers To The Electorate And Notifying The Yellowstone County Election Administrator Of The City Of Laurel’s Desire To Conduct The Primary (If Held) And The General Elections By Mail-In Ballot In Accordance With Mont."
+- City of Laurel Council, workshops and Planning Board, 2025-04-01, packet: City Council Workshop MEET-Packet-f1f5f6fd9ffd463aab95fa1495f30b05, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2390,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution To Submit Regularly Elected Officers To The Electorate And Notifying The Yellowstone County Election Administrator Of The City Of Laurel’s Desire To Conduct The Primary (If Held) And The General Elections By Mail-In Ballot In Accordance With Mont."
+  - "R25-_____ A RESOLUTION TO SUBMIT REGULARLY ELECTED OFFICERS TO THE ELECTORATE AND NOTIFYING THE YELLOWSTONE COUNTY ELECTION ADMINISTRATOR OF THE CITY OF LAUREL’S DESIRE TO CONDUCT THE PRIMARY (IF HELD) AND THE GENERAL ELECTIONS BY MAIL-IN BALLOT IN ACCORDANCE WITH MONT."
+  - "WHEREAS, the Yellowstone County Election Administrator, K."
+  - "Code Ann. § 13-19-104, such elections can be conducted by a mail-in ballot election and the Yellowstone County Election Administrator has determined that a mail-in ballot election conducted in accordance with the provisions of Title 13, Chapter 19, Parts 1-3, MCA, is in the best interests of the Cit"
+- City of Laurel Council, workshops and Planning Board, 2025-04-01, minutes: City Council Workshop MEET-Minutes-f1f5f6fd9ffd463aab95fa1495f30b05, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2391,plainText=false)
+  - "Resolution - A Resolution To Submit Regularly Elected Officers To The | Electorate And Notifying The Yellowstone County Election Administrator Of The City ;"
+- City of Laurel Council, workshops and Planning Board, 2025-03-25, agenda: City Council Meeting MEET-Agenda-55e930c5f9474f0b94957d3c7619fed4, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1556,plainText=false)
+  - Also mentions: annex, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Resolution Of City Council Approving Final Annexation, Right-Of- Way Dedications, And Zoning For Approximately One Acre Of Property Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana. 20."
+- City of Laurel Council, workshops and Planning Board, 2025-03-25, packet: City Council Meeting MEET-Packet-55e930c5f9474f0b94957d3c7619fed4, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1557,plainText=false)
+  - Also mentions: annex, subdivision, well, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Resolution Of City Council Approving Final Annexation, Right-Of- Way Dedications, And Zoning For Approximately One Acre Of Property Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana. 20."
+- City of Laurel Council, workshops and Planning Board, 2025-03-18, agenda: City Council Workshop MEET-Agenda-fd2a044a258c405b9c04aeeb84338460, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2264,plainText=false)
+  - Also mentions: annex, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - Resolution Of City Council Approving Final Annexation, Right-Of- Way Dedications, And Zoning For Approximately One Acre Of Property Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana. 2."
+- City of Laurel Council, workshops and Planning Board, 2025-03-18, packet: City Council Workshop MEET-Packet-fd2a044a258c405b9c04aeeb84338460, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2265,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - Resolution Of City Council Approving Final Annexation, Right-Of- Way Dedications, And Zoning For Approximately One Acre Of Property Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana. 2."
+  - "Resolution - Resolution Of City Council Approving Final Annexation, Right-Of- Way Dedications, And Zoning For Approximately One Acre Of Property Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana. 2 RESOLUTION NO."
+  - "R25-_____ RESOLUTION OF CITY COUNCIL APPROVING FINAL ANNEXATION, RIGHT- OF-WAY DEDICATIONS, AND ZONING FOR APPROXIMATELY ONE ACRE OF PROPERTY ADJACENT TO THE CITY OF LAUREL, AS AN ADDITION TO THE CITY OF LAUREL, YELLOWSTONE COUNTY, MONTANA."
+  - "WHEREAS, a Petition for Annexation and Concurrent Zoning Designation was submitted to the City of Laurel by Lance Hull, who is the property owner (hereinafter “Petitioner”) of certain real property situated in Yellowstone County, Montana;"
+- City of Laurel Council, workshops and Planning Board, 2025-03-18, minutes: City Council Workshop MEET-Minutes-fd2a044a258c405b9c04aeeb84338460, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2266,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "His service will be next Thursday, March 27": at 10:00 a.m. at the Yellowstone National Cemetery."
+  - "Resolution - Resolution Of City Council Approving Final Annexation, Right-Of-Way Dedications, And Zoning For Approximately One Acre Of Property Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana."
+  - "R25- RESOLUTION OF CITY COUNCIL APPROVING FINAL ANNEXATION, RIGHT- OF-WAY DEDICATIONS, AND ZONING FOR APPROXIMATELY ONE ACRE OF PROPERTY ADJACENT TO THE CITY OF LAUREL, AS AN ADDITION TO THE CITY OF LAUREL, YELLOWSTONE COUNTY, MONTANA."
+  - "WHEREAS, a Petition for Annexation and Concurrent Zoning Designation was submitted to the City of Laurel by Lance Hull, who is the property owner (hereinafter “Petitioner”) of certain real property situated in Yellowstone County, Montana;"
+  - "WHEREAS, the real property is generally described as that portion of Section 8, Township 2 South, Range 24 East, P.M.M., Yellowstone County, Montana, on Certificate of Survey No. 1642 amended Parcel Al Less Herman Addition., Yellowstone County, Montana."
+- City of Laurel Council, workshops and Planning Board, 2025-03-11, agenda: City Council Meeting MEET-Agenda-45439978fa8a48a6a191caa32bf12421, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1756,plainText=false)
+  - Also mentions: annex
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution Of The City Council Authorizing The Adoption Of The 2024 Eastern Montana Region Hazard Mitigation Plan And Annex K For Yellowstone County. 16."
+- City of Laurel Council, workshops and Planning Board, 2025-03-11, packet: City Council Meeting MEET-Packet-45439978fa8a48a6a191caa32bf12421, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1757,plainText=false)
+  - Leads named: Colstrip, Quantica Big Sky Campus
+  - Also mentions: annex, mou, subdivision, well, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution Of The City Council Authorizing The Adoption Of The 2024 Eastern Montana Region Hazard Mitigation Plan And Annex K For Yellowstone County. 16."
+- City of Laurel Council, workshops and Planning Board, 2025-03-04, agenda: City Council Workshop MEET-Agenda-477af0eb89b449fa989a9996ada0fc52, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2195,plainText=false)
+  - Also mentions: annex
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council Authorizing The Adoption Of The 2024 Eastern Montana Region Hazard Mitigation Plan And Annex K For Yellowstone County. 4."
+- City of Laurel Council, workshops and Planning Board, 2025-03-04, packet: City Council Workshop MEET-Packet-477af0eb89b449fa989a9996ada0fc52, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2196,plainText=false)
+  - Leads named: Colstrip, Quantica Big Sky Campus
+  - Also mentions: annex, mou, subdivision, well, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council Authorizing The Adoption Of The 2024 Eastern Montana Region Hazard Mitigation Plan And Annex K For Yellowstone County. 4."
+  - "Resolution - A Resolution Of The City Council Authorizing The Adoption Of The 2024 Eastern Montana Region Hazard Mitigation Plan And Annex K For Yellowstone County. 22 RESOLUTION NO."
+  - "R25-_____ A RESOLUTION OF THE CITY COUNCIL AUTHORIZING THE ADOPTION OF THE 2024 EASTERN MONTANA REGION HAZARD MITIGATION PLAN AND ANNEX K FOR YELLOWSTONE COUNTY."
+  - "WHEREAS, Yellowstone County, City of Laurel resides within the Planning Area, and fully participated in the mitigation planning process to prepare this Hazard Mitigation Plan; and WHEREAS, the Montana Disaster & Emergency Services and Federal Emergency Management Agency, Region VIII officials have r"
+- City of Laurel Council, workshops and Planning Board, 2025-03-04, minutes: City Council Workshop MEET-Minutes-477af0eb89b449fa989a9996ada0fc52, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2197,plainText=false)
+  - Also mentions: annex
+  - "Resolution - A Resolution Of The City Council Authorizing The Adoption Of The 2024 Eastern Montana Region Hazard Mitigation Plan And Annex K For Yellowstone County."
+- City of Laurel Council, workshops and Planning Board, 2025-02-11, packet: City Council Meeting MEET-Packet-61c84269329b4703b1d01b284783315a, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1343,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience 1 Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2025-02-04, packet: City Council Workshop MEET-Packet-0f508d840dd342f2ac3e31f557f1e5bb, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1956,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "City of Laurel, Yellowstone County, Montana, commonly known as the “Old Laurel Middle School,” 410 Colorado Avenue."
+- City of Laurel Council, workshops and Planning Board, 2025-01-28, packet: City Council Meeting MEET-Packet-bf0fbb00ef68421591c0dcbfd733b9b3, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1797,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience 1 Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2025-01-21, packet: City Council Workshop MEET-Packet-fcbe245a26c94f45ba5e4da9e6b7616f, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2045,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "The Parties agree that venue is proper within the Courts of Yellowstone County, Montana."
+  - "Yellowstone County shall be the appropriate venue for any disputes arising under this Agreement."
+- City of Laurel Council, workshops and Planning Board, 2025-01-14, agenda: City Council Meeting MEET-Agenda-ec08c4c07a354c97a69f2b5b78c74a21, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1400,plainText=false)
+  - Also mentions: memorandum of understanding
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Resolution Of The City Council Authorizing The Mayor To Sign A Memorandum Of Understanding For Operation And Cost Sharing For Public Transportation Services With The Adult Resource Alliance Of Yellowstone County. 15."
+- City of Laurel Council, workshops and Planning Board, 2025-01-14, packet: City Council Meeting MEET-Packet-ec08c4c07a354c97a69f2b5b78c74a21, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1401,plainText=false)
+  - Leads named: Colstrip
+  - Also mentions: memorandum of understanding, well
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Resolution Of The City Council Authorizing The Mayor To Sign A Memorandum Of Understanding For Operation And Cost Sharing For Public Transportation Services With The Adult Resource Alliance Of Yellowstone County. 15."
+- City of Laurel Council, workshops and Planning Board, 2025-01-07, agenda: City Council Workshop MEET-Agenda-baa74b97adf64dfc8b259c27f1341703, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2204,plainText=false)
+  - Also mentions: memorandum of understanding
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - Resolution Of The City Council Authorizing The Mayor To Sign A Memorandum Of Understanding For Operation And Cost Sharing For Public Transportation Services With The Adult Resource Alliance Of Yellowstone County. 5."
+- City of Laurel Council, workshops and Planning Board, 2025-01-07, packet: City Council Workshop MEET-Packet-baa74b97adf64dfc8b259c27f1341703, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2205,plainText=false)
+  - Also mentions: memorandum of understanding, mou
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - Resolution Of The City Council Authorizing The Mayor To Sign A Memorandum Of Understanding For Operation And Cost Sharing For Public Transportation Services With The Adult Resource Alliance Of Yellowstone County. 5."
+  - "Resolution - Resolution Of The City Council Authorizing The Mayor To Sign A Memorandum Of Understanding For Operation And Cost Sharing For Public Transportation Services With The Adult Resource Alliance Of Yellowstone County. 7 RESOLUTION NO."
+  - "R25-_____ RESOLUTION OF THE CITY COUNCIL AUTHORIZING THE MAYOR TO SIGN A MEMORANDUM OF UNDERSTANDING FOR OPERATION AND COST SHARING FOR PUBLIC TRANSPORTATION SERVICES WITH THE ADULT RESOURCE ALLIANCE OF YELLOWSTONE COUNTY."
+  - "WHEREAS, this Memorandum of Understanding (“Agreement”) is entered into between Yellowstone County (“County”), the City of Billings (“Billings”) and the City of Laurel (“Laurel”) (collectively “the Parties”) for purposes of creating and implementing processes and procedures for complying with requir"
+- City of Laurel Council, workshops and Planning Board, 2025-01-07, minutes: City Council Workshop MEET-Minutes-baa74b97adf64dfc8b259c27f1341703, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2206,plainText=false)
+  - Also mentions: memorandum of understanding
+  - "Resolution - Resolution Of The City Council Authorizing The Mayor To Sign A Memorandum Of Understanding For Operation And Cost Sharing For Public Transportation Services With The Adult Resource Alliance Of Yellowstone County."
+  - "Without The Adult Resource Alliance of Yellowstone County, there would not be a transit program."
+- City of Laurel Council, workshops and Planning Board, 2024-12-18, packet: City/County Planning Board MEET-Packet-f827c58d7f5c4cca8fa74c6633df7d82, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2463,plainText=false)
+  - Also mentions: subdivision, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Recommendation for zone change application for 410 Colorado Avenue. 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 NOTICE OF PUBLIC HEARING The Laurel Yellowstone City-County Planning Board acting as the Zoning Commission for the City of Laurel will conduct a public h"
+- City of Laurel Council, workshops and Planning Board, 2024-12-10, packet: City Council Meeting MEET-Packet-e04d8ca6565340faa3bfb767760ff59f, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1708,plainText=false)
+  - Also mentions: memorandum of understanding, mou
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2024-12-03, packet: City Council Workshop MEET-Packet-fed703b633fa4dc69aa10efe13a4f40b, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1897,plainText=false)
+  - Also mentions: memorandum of understanding, mou
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "WHEREAS, the City of Laurel, as a participating entity in the District, is required to execute a Memorandum of Understanding by and between the Beartooth RC&D and the Yellowstone County Commissioners, in cooperation with the City of Billings, the City of Laurel, and Big Sky EDA; and WHEREAS, the att"
+  - "However, due to Yellowstone’s much larger population, we are recommending only a 7 cents per capita increase, bringing Yellowstone County’s 2026 MOU to 26 cents per capita."
+- City of Laurel Council, workshops and Planning Board, 2024-12-03, minutes: City Council Workshop MEET-Minutes-fed703b633fa4dc69aa10efe13a4f40b, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1898,plainText=false)
+  - "Other Items Kurt Markegard took a moment to thank the Yellowstone County Sheriff's Department, Laurel Volunteer Fire Department, and Laurel Dispatch for their assistance in searching for missing hunters last week."
+- City of Laurel Council, workshops and Planning Board, 2024-11-26, packet: City Council Meeting MEET-Packet-7d2af2e9d84a45b4ac815d62b219d6fe, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1480,plainText=false)
+  - Leads named: Quantica Big Sky Campus
+  - Also mentions: well
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2024-11-19, packet: City Council Workshop MEET-Packet-868f6a85187b4b7ab4688437b713a1e8, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2160,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Notice of the public rate hearing shall be published once a week for three consecutive weeks in the Yellowstone County News, a newspaper that conforms R24-__ Approve Water and Sanitary Service Rate Changes 13 to the requirements of MCA § 7-1-4127, and the first such publication shall not be more tha"
+- City of Laurel Council, workshops and Planning Board, 2024-11-12, packet: City Council Meeting MEET-Packet-3074634b24d144639ce39a9ab92d8f0e, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1630,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2024-10-22, packet: City Council Meeting MEET-Packet-67b47d6d14a34879bf179878c55a6cd9, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1621,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2024-10-15, packet: City Council Workshop MEET-Packet-5f10eb00099840d8807858797288f72d, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2069,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Advertise the RFQ in Laurel Outlook and in the Yellowstone County News. 10."
+- City of Laurel Council, workshops and Planning Board, 2024-10-08, packet: City Council Meeting MEET-Packet-661335951bfd4f24a4f4ef722f1710eb, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1836,plainText=false)
+  - Also mentions: zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2024-10-01, packet: City Council Workshop MEET-Packet-5ac98d1de6844a42aba139ee1b60d93d, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1983,plainText=false)
+  - Also mentions: zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "WHEREAS, the Laurel Municipal Code authorizes such action upon City Council approval through the Special Review Procedure; and WHEREAS, the Applicant submitted an Application for Special Review to the Laurel- Yellowstone City-County Planning Board (acting as the Zoning Commission) for review and con"
+  - "The Parties agree that venue is proper within the Courts of Yellowstone County, Montana."
+- City of Laurel Council, workshops and Planning Board, 2024-09-24, packet: City Council Meeting MEET-Packet-db5c0ec347214a168d31bdd4c6e89add, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1728,plainText=false)
+  - Also mentions: well
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2024-09-17, packet: City Council Workshop MEET-Packet-9e16887e8e4d46869f264126011e25c9, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2004,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "The Parties agree that venue is proper within the Courts of Yellowstone County, Montana."
+- City of Laurel Council, workshops and Planning Board, 2024-09-10, packet: City Council Meeting MEET-Packet-d0e73c38f33643fbb439bf53bacf26c0, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1731,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2024-09-03, packet: City Council Workshop MEET-Packet-acedb20e33b64262b13317a1a698feda, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1912,plainText=false)
+  - Also mentions: well
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "State or Federal agency/bureau or Tribal Government 16 United States Department of the Interior National Park Service / National Register of Historic Places Registration Form NPS Form 10-900 OMB Control No. 1024-0018 Riverside Park Yellowstone County, MT Name of Property County and State ___________"
+  - "The second-oldest park in Laurel, the property nestles along the south bank of the Yellowstone River approximately one mile south of the Laurel Downtown Historic District (NR Reference #10000768).1 Riverside Park’s beginnings date to 1923, when a private owner constructed a dance hall."
+  - "Setting and Location Laurel, Montana rises just north of the Yellowstone River, one mile west of and upriver from its confluence with the Clarks Fork of the Yellowstone, and approximately 16 miles west-southwest 1 Elsie P."
+  - "Section 7 page 4 19 United States Department of the Interior National Park Service / National Register of Historic Places Registration Form NPS Form 10-900 OMB Control No. 1024-0018 Riverside Park Yellowstone County, MT Name of Property County and State of the state’s largest city, Billings."
+- City of Laurel Council, workshops and Planning Board, 2024-08-27, packet: City Council Meeting MEET-Packet-de0a865eb4e74b4882d2b32b346807ba, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1699,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience 1 Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2024-08-20, packet: City Council Workshop MEET-Packet-2b8fa0a57a584e9b809ea1b1fcf8f529, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2229,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "That upon passage and approval of this resolution, the Clerk-Treasurer is hereby directed to certify a copy thereof and send the same to the County Treasurer of Yellowstone County, Montana, who shall extend the within tax levy upon the assessment rolls of the State and County and collect said taxes "
+  - "The Clerk-Treasurer is hereby directed upon final passage and approval of this resolution to certify a copy of the same to the County Treasurer of Yellowstone County, Montana."
+  - "The Clerk-Treasurer is hereby directed upon final passage and approval of this resolution, to publish notice as required by § MCA, Section 7-12-4426 and provide a certified copy of the same to the County Treasurer of Yellowstone County, Montana. 8."
+  - "The Clerk-Treasurer is hereby directed upon final passage and approval of this resolution, to certify a copy of the same to the County Treasurer of Yellowstone County, Montana."
+- City of Laurel Council, workshops and Planning Board, 2024-08-20, minutes: City Council Workshop MEET-Minutes-2b8fa0a57a584e9b809ea1b1fcf8f529, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2230,plainText=false)
+  - "Fund 2702 - Expendable Grant e Amount available for reconstruction on the North Shore of the Yellowstone River is $134,000."
+  - "Expenditures: ㅇ $39,523.00 has been budgeted for the bus drivers that are employed by the Adult Resource Alliance of Yellowstone County."
+- City of Laurel Council, workshops and Planning Board, 2024-08-13, packet: City Council Meeting MEET-Packet-385f38b8718b4f2da7031a5731607335, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1340,plainText=false)
+  - Also mentions: subdivision
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2024-08-06, packet: City Council Workshop MEET-Packet-84336a8587574517aecbeeccb92c554a, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2372,plainText=false)
+  - Also mentions: subdivision
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "WHEREAS, the general location of the street is in Section 16, Township 2 South, Range 24 East, PMM, and the street is adjacent to Block 5, Lots 1-8, Hageman Subdivision, Second Filing, and Tract A1A1, Certificate of Survey 1424, Amended A1A, all within the City of Laurel, Yellowstone County, Montana"
+  - "WHEREAS, South Montana Avenue borders the Eastern portion of Hageman Subdivision in the City of Laurel, Yellowstone County, Montana, and intersects with East Railroad Street in a “T” intersection that is uncontrolled;"
+- City of Laurel Council, workshops and Planning Board, 2024-08-06, minutes: City Council Workshop MEET-Minutes-84336a8587574517aecbeeccb92c554a, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2373,plainText=false)
+  - "BY ORDER OF THE CITY COUNCIL October 5, 1976 = Pub. 2 t = CERTIFICATE Office of the City Clerk City of Laurel, Montana State of Montana ) County of Yellowstone ) ss."
+  - "CY | 7 2 wD wid a ~ @ v CERTIFICATE Office of the City Clerk Laurel, Montana State of Montana ) County of Yellowstone ) ss."
+  - "Bundy, duly appointed and qualified Clerk of the City of Laurel, Yellowstone County, do hereby certify that the fore«~ going is the Original Resolution Ne. 11523, passed by the City Council of the City of Laurel, and approved by the Mayor on the 2nd day of November, 1976. ro A ly, City Cler:"
+  - "The City Clerk published notice twice, at least five (5) days prior to the hearing, in the Yellowstone County News, as provided in Section 7-1-4127, MCA. | 8."
+- City of Laurel Council, workshops and Planning Board, 2024-07-23, packet: City Council Meeting MEET-Packet-bd15f2b431974746b677905a40519355, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1606,plainText=false)
+  - Also mentions: subdivision
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2024-07-16, packet: City Council Workshop MEET-Packet-c086f0ffb0544c9fbf33393f10abbbd1, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1977,plainText=false)
+  - Also mentions: subdivision
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "The Parties agree that venue is proper within the Courts of Yellowstone County, Montana."
+  - "WHEREAS, the general location of the street is in Section 16, Township 2 South, Range 24 East, PMM, and the street is adjacent to Block 5, Lots 1-8, Hageman Subdivision, Second Filing, and Tract A1A1, Certificate of Survey 1424, Amended A1A, all within the City of Laurel, Yellowstone County, Montana"
+  - "WHEREAS, South Montana Avenue borders the Eastern portion of Hageman Subdivision in the City of Laurel, Yellowstone County, Montana, and intersects with East Railroad Street in a “T” intersection that is uncontrolled;"
+  - "This Agreement shall be governed under the laws of the State of Montana, and any dispute regarding this Agreement shall be resolved in Yellowstone County, State of Montana. 10."
+- City of Laurel Council, workshops and Planning Board, 2024-07-16, minutes: City Council Workshop MEET-Minutes-c086f0ffb0544c9fbf33393f10abbbd1, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1978,plainText=false)
+  - "Pub* 2 t 1 0 11 C E R T I F I C A T E of the City Clerk City of Laurel, Montana State of Montana County of Yellowstone ss."
+  - "Bundy., duly appointed and qualified Clerk of the City of Laurel., Yellowstone County., do hereby certify that the fore- going is the Original Resolution No. 1569 passed by the City Council of the City of Laurel, and approved by the Mayor on the 5th day of October, 1976."
+  - "Bundy,, duly appointed and qualified Clark of the City of Lau 12 Yellowstone County., do hereby certify that the fere. going is the Original Resolution No. 1. 103s passed by the Cite Council of the City of Laurel,, and approved by the Mayor on the 2nd day of November, 1976."
+  - "The City Clerk published notice twice, at least five ( 5) days prior to the hearing, in the Yellowstone County News, as provided in Section 7- 1- 4127, MCA. 8."
+- City of Laurel Council, workshops and Planning Board, 2024-07-09, packet: City Council Meeting MEET-Packet-9b5c4942d052437a97a4e387f44ce1e0, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1815,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2024-07-02, packet: City Council Workshop MEET-Packet-c66fb1fd179f492ebb325e09178e8c8f, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2086,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "The Parties agree that venue is proper within the Courts of Yellowstone County, Montana."
+- City of Laurel Council, workshops and Planning Board, 2024-06-25, packet: City Council Meeting MEET-Packet-7ffe3b8656d24d0bb28bde69727615b3, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1803,plainText=false)
+  - Also mentions: well
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2024-06-19, packet: City/County Planning Board MEET-Packet-eebf193a77874490b04440c91a7d9197, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2453,plainText=false)
+  - Also mentions: annex, subdivision
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "PVC Pipe Lateral/s Sprinkler Box Access Riser YELLOWSTONE COUNTY - 10.000 ACRES Sprinkler Box Access Riser 2952 BOGGIO LN, LAUREL, MT 59044 6" Dia."
+  - "PVC Sleeve Filled with Water Resistant Insulation PRESSURIZED LATERAL DETAIL (TYP) NOT TO SCALE ~SHEET~ ARC36LP - Low Profile Chambers 4 15 7 Low-Profile Chambers RISER TO GRADE NOT TO SCALE CONTROL PANEL W/ELECTRICAL LAYOUT (GENERIC DOSING TANK) AND CHECK VALVE QUICK DISCONNECT TO DRAIN FIELD ESTAB"
+  - "YELLOWSTONE COUNTY - 10.000 ACRES · Conserve water."
+  - "YELLOWSTONE COUNTY, MONTANA 3337 VICINITY MAP 333 4 SURVEYED FOR:"
+- City of Laurel Council, workshops and Planning Board, 2024-06-18, packet: City Council Workshop MEET-Packet-5371e7ac9e4949868d175118d3ed50c7, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2054,plainText=false)
+  - Also mentions: subdivision, well
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "WHEREAS, the general location of the street is in Section 16, Township 2 South, Range 24 East, PMM, and the street is adjacent to Block 5, Lots 1-8, Hageman Subdivision, Second Filing, and Tract A1A1, Certificate of Survey 1424, Amended A1A, all within the City of Laurel, Yellowstone County, Montana"
+  - "WHEREAS, South Montana Avenue borders the Eastern portion of Hageman Subdivision in the City of Laurel, Yellowstone County, Montana, and intersects with East Railroad Street in a “T” intersection that is uncontrolled;"
+  - "COMMUNITY BACKGROUND The City of Laurel originated in 1806 when Captain William Clark, of the Lewis and Clark expedition, camped at the mouth of the Clarks Fork River where it meets the Yellowstone River."
+  - "Eventually, Laurel moved north and west (further away from the Yellowstone River), to locate where it is today."
+- City of Laurel Council, workshops and Planning Board, 2024-06-18, minutes: City Council Workshop MEET-Minutes-5371e7ac9e4949868d175118d3ed50c7, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2055,plainText=false)
+  - Also mentions: subdivision
+  - "Code of OFS ces 16.00.010 - Title. 3 These regulations will be known and may be cited as "The Subdivision Regulations of the Laurel- Yellowstone City-County Planning Board and hereinafter referred to as "these regulations." (Ord."
+  - "Refers to either the City Council of Laurel or the Board of County Commissioners of Yellowstone County."
+  - "Subdivision located in Yellowstone County shall be reviewed by the County Commissioners of Yellowstone County and subdivisions located in the city of Laurel shall be reviewed by the Laurel City Council."
+  - "Yellowstone vounty, wontens; said treet of Lend being wore partioularly described se follows, to-wit;"
+  - "Yellowstone Corny, /rTin dy 200 17100" Oc bober 499 By Yarnawarone Sugwirieca Chet Sar CE te 2/6 ES. . ‘ls as 1 H bi 和 OPT 001 기 1 ‘ ee ee 재어 ee ee ee en i. te AAA ar STREET SOUTH 3 주 jp pt et rrr ptt [분 ~ Ny) Ay is wt."
+- City of Laurel Council, workshops and Planning Board, 2024-06-11, agenda: City Council Meeting MEET-Agenda-54e23ede9b254e3aa87fe8700c583a6c, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1823,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "A Resolution Of The City Council For Annexation Of Property Legally Described As A Portion Of Lot 7a-1, Of The Amended Plat Of Tracts 6a And 7a, Of The Amended Plat Of Tracts 6 And 7, Of Westbrooks Subdivision, Yellowstone County, Montana, According To The Official Plat On File In The Office Of The "
+  - "Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of Zoning Designation Upon Annexation Of The Property."
+- City of Laurel Council, workshops and Planning Board, 2024-06-11, packet: City Council Meeting MEET-Packet-54e23ede9b254e3aa87fe8700c583a6c, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1824,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "A Resolution Of The City Council For Annexation Of Property Legally Described As A Portion Of Lot 7a-1, Of The Amended Plat Of Tracts 6a And 7a, Of The Amended Plat Of Tracts 6 And 7, Of Westbrooks Subdivision, Yellowstone County, Montana, According To The Official Plat On File In The Office Of The "
+  - "Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of Zoning Designation Upon Annexation Of The Property."
+- City of Laurel Council, workshops and Planning Board, 2024-06-04, agenda: City Council Workshop MEET-Agenda-c4ea74609d8445329d05fa6d1f596abf, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2392,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council For Annexation Of Property Legally Described As A Portion Of Lot 7a-1, Of The Amended Plat Of Tracts 6a And 7a, Of The Amended Plat Of Tracts 6 And 7, Of Westbrooks Subdivision, Yellowstone County, Montana, According To The Official Plat On File In The O"
+  - "Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of Zoning Designation Upon Annexation Of The Property. 2."
+- City of Laurel Council, workshops and Planning Board, 2024-06-04, packet: City Council Workshop MEET-Packet-c4ea74609d8445329d05fa6d1f596abf, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2393,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council For Annexation Of Property Legally Described As A Portion Of Lot 7a-1, Of The Amended Plat Of Tracts 6a And 7a, Of The Amended Plat Of Tracts 6 And 7, Of Westbrooks Subdivision, Yellowstone County, Montana, According To The Official Plat On File In The O"
+  - "Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of Zoning Designation Upon Annexation Of The Property. 2."
+  - "Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of Zoning Designation Upon Annexation Of The Property. 3 RESOLUTION NO."
+  - "R24-__ A RESOLUTION OF THE CITY COUNCIL FOR ANNEXATION OF PROPERTY LEGALLY DESCRIBED AS A PORTION OF LOT 7A-1, OF THE AMENDED PLAT OF TRACTS 6A AND 7A, OF THE AMENDED PLAT OF TRACTS 6 AND 7, OF WESTBROOKS SUBDIVISION, YELLOWSTONE COUNTY, MONTANA, ACCORDING TO THE OFFICIAL PLAT ON FILE IN THE OFFICE "
+- City of Laurel Council, workshops and Planning Board, 2024-06-04, minutes: City Council Workshop MEET-Minutes-c4ea74609d8445329d05fa6d1f596abf, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2394,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "Resolution - A Resolution Of The City Council For Annexation Of Property Legally Described As A Portion Of Lot 7a-1, Of The Amended Plat Of Tracts 6a And 7a, Of The Amended Plat Of Tracts 6 And 7, Of Westbrooks Subdivision, Yellowstone County, Montana, According To The Official Plat On File In The O"
+  - "Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of Zoning Designation Upon Annexation Of The Property."
+  - "The subject property is generally described as a Lot 7A1, A portion of Westbrook’s Subdivision Tract 7A-1 of the amended plat of Tracts 6A and 7A of the amended plat of tracts 6 and 7 of Westbrook’s Subdivision and a portion of Tract 5 of Westbrook’s Subdivision less Highway ROW Section 17, Township"
+  - "The annexation petition and requested initial zoning has been scheduled for consideration and a public hearing by the Laurel — Yellowstone City County Planning Board and Zoning Commission for 6 p.m. on Wednesday, April 17, 2024."
+  - "This property is not conducive to residential development. > The subject property was presumed to be zoned “Highway Commercial” and is now 0 presumed to be not zoned but Yellowstone County is in the process to zone it “Highway Commercial”. > Highway commercial (HC) district - The purpose of this dis"
+- City of Laurel Council, workshops and Planning Board, 2024-05-28, agenda: City Council Meeting MEET-Agenda-b12269a54dcf45448205dda7c05c5bcb, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1799,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Public Hearing on A Resolution Of The City Council To Adopt Updated Growth Management Policy For The City Of Laurel-Yellowstone County Joint Planning Jurisdiction. 3."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+- City of Laurel Council, workshops and Planning Board, 2024-05-28, packet: City Council Meeting MEET-Packet-b12269a54dcf45448205dda7c05c5bcb, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1800,plainText=false)
+  - Also mentions: annex, subdivision, well, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Public Hearing on A Resolution Of The City Council To Adopt Updated Growth Management Policy For The City Of Laurel-Yellowstone County Joint Planning Jurisdiction. 3."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+- City of Laurel Council, workshops and Planning Board, 2024-05-21, agenda: City Council Workshop MEET-Agenda-6c7baac21d654700bec6741a2e3debd1, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2116,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council To Adopt Updated Growth Management Policy For The City Of Laurel-Yellowstone County Joint Planning Jurisdiction. 4."
+- City of Laurel Council, workshops and Planning Board, 2024-05-21, packet: City Council Workshop MEET-Packet-6c7baac21d654700bec6741a2e3debd1, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2117,plainText=false)
+  - Also mentions: annex, subdivision, well, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council To Adopt Updated Growth Management Policy For The City Of Laurel-Yellowstone County Joint Planning Jurisdiction. 4."
+  - "Resolution - A Resolution Of The City Council To Adopt Updated Growth Management Policy For The City Of Laurel-Yellowstone County Joint Planning Jurisdiction. 9 RESOLUTION NO."
+  - "R24-_____ A RESOLUTION OF THE CITY COUNCIL TO ADOPT UPDATED GROWTH MANAGEMENT POLICY FOR THE CITY OF LAUREL-YELLOWSTONE COUNTY JOINT PLANNING JURISDICTION."
+  - "WHEREAS, the City of Laurel City Council tasked the City of Laurel-Yellowstone County Joint Planning Board (hereinafter “the Planning Board”) with the preparation of an Updated Growth Management Policy for the City of Laurel-Yellowstone County Joint Planning Jurisdiction;"
+- City of Laurel Council, workshops and Planning Board, 2024-05-21, minutes: City Council Workshop MEET-Minutes-6c7baac21d654700bec6741a2e3debd1, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2118,plainText=false)
+  - "Resolution - A Resolution Of The City Council To Adopt Updated Growth Management Policy For The City Of Laurel-Yellowstone County Joint Planning Jurisdiction."
+- City of Laurel Council, workshops and Planning Board, 2024-05-14, agenda: City Council Meeting MEET-Agenda-8801ccd39c424b22ab310de318a977b5, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1312,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Resolution Of Annexation Of Property Legally Described As The Amended Plat Of Lots 1 & 2 Of Nutting Brothers Subdivision, Second Filing, Lot 1a, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of Zoning Designation Upon Anne"
+- City of Laurel Council, workshops and Planning Board, 2024-05-14, packet: City Council Meeting MEET-Packet-8801ccd39c424b22ab310de318a977b5, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1313,plainText=false)
+  - Leads named: Data center
+  - Also mentions: annex, development agreement, subdivision, well, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Resolution Of Annexation Of Property Legally Described As The Amended Plat Of Lots 1 & 2 Of Nutting Brothers Subdivision, Second Filing, Lot 1a, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of Zoning Designation Upon Anne"
+- City of Laurel Council, workshops and Planning Board, 2024-05-07, agenda: City Council Workshop MEET-Agenda-8a079eea264c488e9af90db77d2b1c77, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1887,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution Of Annexation Of Property Legally Described As The Amended Plat Of Lots 1 & 2 Of Nutting Brothers Subdivision, Second Filing, Lot 1a, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of Zoning Designation Upon Anne"
+- City of Laurel Council, workshops and Planning Board, 2024-05-07, packet: City Council Workshop MEET-Packet-8a079eea264c488e9af90db77d2b1c77, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1888,plainText=false)
+  - Also mentions: annex, development agreement, subdivision, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution Of Annexation Of Property Legally Described As The Amended Plat Of Lots 1 & 2 Of Nutting Brothers Subdivision, Second Filing, Lot 1a, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of Zoning Designation Upon Anne"
+  - "THEREFORE, I, Dave Waggoner of the City of Laurel, County of Yellowstone, Montana, do hereby proclaim this 24th day of May 2024, as POPPY DAY and ask that all citizens pay tribute to those who have made the ultimate sacrifice in the name of freedom by wearing the Memorial Poppy on this day."
+  - "Resolution Of Annexation Of Property Legally Described As The Amended Plat Of Lots 1 & 2 Of Nutting Brothers Subdivision, Second Filing, Lot 1a, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of Zoning Designation Upon Anne"
+  - "R24-_____ RESOLUTION OF ANNEXATION OF PROPERTY LEGALLY DESCRIBED AS THE AMENDED PLAT OF LOTS 1 & 2 OF NUTTING BROTHERS SUBDIVISION, SECOND FILING, LOT 1A, ADJACENT TO THE CITY OF LAUREL, AS AN ADDITION TO THE CITY OF LAUREL, YELLOWSTONE COUNTY, MONTANA, WITH CONCURRENT APPROVAL OF ZONING DESIGNATION"
+- City of Laurel Council, workshops and Planning Board, 2024-05-07, minutes: City Council Workshop MEET-Minutes-8a079eea264c488e9af90db77d2b1c77, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1889,plainText=false)
+  - Also mentions: annex, subdivision, zoning
+  - "Resolution Of Annexation Of Property Legally Described As The Amended Plat Of Lots 1 & 2 Of Nutting Brothers Subdivision, Second Filing, Lot la, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of Zoning Designation Upon Anne"
+  - "WHEREAS, Owner is the owner of certain real property situated in Yellowstone County, Montana, more particularly described as follows (the “Owner Tract”):"
+  - "City Clerk STATE OF MONTANA ) :SS County of Yellowstone ) On this day of. ,20___, before me, a Notary Public for the State of Montana, personally appeared , and , known to me to be the Mayor and City Clerk, respectively, of the City of Laurel, Montana, whose names are subscribed to the foregoing ins"
+  - "County of Yellowstone ) On this day of , 2024, before me, a Notary Public in and for the State of Montana, personally appeared , known to me to be the person who signed the foregoing instrument as of Laurel Public Schools, and who acknowledged to me that said the Owner executed the same."
+  - "The City of Laurel, Montana, an incorporated City located in Yellowstone County, Montana. 1 EXISTING CONDITION:"
+- City of Laurel Council, workshops and Planning Board, 2024-04-23, agenda: City Council Meeting MEET-Agenda-8ae5aa9640e44e388db467434048cfb6, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1497,plainText=false)
+  - Also mentions: annex, memorandum of understanding, subdivision, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Resolution Of Annexation Of Property Legally Described As The Amended Plat Of Lots 1 & 2 Of Nutting Brothers Subdivision, Second Filing, Lot 1a, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of Zoning Designation Upon Anne"
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+- City of Laurel Council, workshops and Planning Board, 2024-04-23, packet: City Council Meeting MEET-Packet-8ae5aa9640e44e388db467434048cfb6, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1498,plainText=false)
+  - Leads named: Data center
+  - Also mentions: annex, memorandum of understanding, mou, subdivision, well, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Resolution Of Annexation Of Property Legally Described As The Amended Plat Of Lots 1 & 2 Of Nutting Brothers Subdivision, Second Filing, Lot 1a, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of Zoning Designation Upon Anne"
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+- City of Laurel Council, workshops and Planning Board, 2024-04-23, minutes: City Council Meeting MEET-Minutes-8ae5aa9640e44e388db467434048cfb6, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1499,plainText=false)
+  - Also mentions: annex, planned unit development, subdivision, zoning
+  - "The subject property is generally described as that portion of NW 1/4 Section 10, Township 2 South, Range 24 East, P.M.M., Yellowstone County, Montana, for a proposed amended Nutting Brothers Subdivision Second Filing Lot1A."
+  - "The annexation petition and requested initial zoning consideration was presented at a public hearing by the Laurel — Yellowstone City County Planning Board and Zoning Commission at 6 p.m. on Wednesday, March 20, 2024."
+  - "These options include but are not | limited to Planned Unit Developments > The initial zoning must be considered under City Resolution R-08-22 (Annexation), the Laurel Municipal Code Title 17 (Zoning). » The question of annexation and initial zoning must be heard by the Laurel — Yellowstone City Cou"
+- City of Laurel Council, workshops and Planning Board, 2024-04-17, packet: City/County Planning Board MEET-Packet-b567867602dd4a0da1c9879ec9aaac9b, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2507,plainText=false)
+  - Also mentions: subdivision, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "The subject site is a portion of Yellowstone County Tax Parcel Number 0382117207010000, legally described as Tract 7A-1 of Westbrook’s Subdivision."
+  - "JSA Civil, LLC - 111 Tumwater Blvd SE, Suite C210 - Tumwater, WA 98501 13 PUBLIC HEARING NOTICE The Laurel-Yellowstone City-County Planning Board and Laurel’s Zoning Commission will conduct a public hearing on April 17, 2024."
+  - "All statements within the certification, and other references located POWER POLE S00°49'16"E - 677.06' (M) WESTBROOK'S SUBDIVISION YELLOWSTONE COUNTY, MT SECTION 17, T2S, R24E, PMM elsewhere hereon, related to: utilities, improvements, structures, buildings, party walls, parking, easements, servitud"
+  - ""W -2 1/22/2024 -2 69 Recording No.: 1684287 LOT 7A-1, OF THE AMENDED PLAT OF TRACTS 6A AND 7A, OF THE AMENDED PLAT OF X 69 .56 .62 ' (M ' (M UG ) 5 TRACTS 6 AND 7, OF WESTBROOKS SUBDIVISION, YELLOWSTONE COUNTY, MONTANA, ) P Bargain and Sale Deed 13 MDT RIGHT OF WAY ACCORDING TO THE OFFICIAL PLAT ON"
+- City of Laurel Council, workshops and Planning Board, 2024-04-16, agenda: City Council Workshop MEET-Agenda-8be7e5626ecf4b22bd4439a123db5b39, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1979,plainText=false)
+  - Also mentions: annex, memorandum of understanding, subdivision, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute The Agreement For Provision Of Fire Services By And Between The City Of Laurel And Yellowstone Boys And Girls Ranch. 6."
+  - "Resolution - A Resolution Of The City Council Approving A Memorandum Of Understanding By And Between The City Of Laurel And Yellowstone County For The W. 12th Street Overlay Project. 7."
+  - "Resolution - Resolution Of Intent To Adopt Updated Growth Management Policy For The City Of Laurel-Yellowstone County Joint Planning Jurisdiction And Provide For A Thirty (30) Day Public Comment Period. 9."
+  - "Resolution - Resolution Of Annexation Of Property Legally Described As The Amended Plat Of Lots 1 & 2 Of Nutting Brothers Subdivision, Second Filing, Lot 1a, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of Zoning Designat"
+- City of Laurel Council, workshops and Planning Board, 2024-04-16, packet: City Council Workshop MEET-Packet-8be7e5626ecf4b22bd4439a123db5b39, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1980,plainText=false)
+  - Leads named: Data center
+  - Also mentions: annex, memorandum of understanding, mou, subdivision, well, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute The Agreement For Provision Of Fire Services By And Between The City Of Laurel And Yellowstone Boys And Girls Ranch. 6."
+  - "Resolution - A Resolution Of The City Council Approving A Memorandum Of Understanding By And Between The City Of Laurel And Yellowstone County For The W. 12th Street Overlay Project. 7."
+  - "Resolution - Resolution Of Intent To Adopt Updated Growth Management Policy For The City Of Laurel-Yellowstone County Joint Planning Jurisdiction And Provide For A Thirty (30) Day Public Comment Period. 9."
+  - "Resolution - Resolution Of Annexation Of Property Legally Described As The Amended Plat Of Lots 1 & 2 Of Nutting Brothers Subdivision, Second Filing, Lot 1a, Adjacent To The City 1 Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of Zoning Design"
+- City of Laurel Council, workshops and Planning Board, 2024-04-16, minutes: City Council Workshop MEET-Minutes-8be7e5626ecf4b22bd4439a123db5b39, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1981,plainText=false)
+  - Also mentions: annex, memorandum of understanding, subdivision, zoning
+  - "Resolution - A Resolution Of The City Council Authorizing The Mayor To Execute The Agreement For Provision Of Fire Services By And Between The City Of Laurel And Yellowstone Boys And Girls Ranch."
+  - "Resolution - A Resolution Of The City Council Approving A Memorandum Of Understanding By And Between The City Of Laurel And Yellowstone County For The W. 12th Street Overlay Project."
+  - "Resolution - Resolution Of Intent To Adopt Updated Growth Management Policy For The City Of Laurel- Yellowstone County Joint Planning Jurisdiction And Provide For A Thirty (30) Day Public Comment Period."
+  - "Resolution - Resolution Of Annexation Of Property Legally Described As The Amended Plat Of Lots 1 & 2 Of Nutting Brothers Subdivision, Second Filing, Lot 1a, Adjacent To The City Of Laurel, As An Addition To The City Of Laurel, Yellowstone County, Montana, With Concurrent Approval Of Zoning Designat"
+  - "The subject property is generally described as that portion of NW 1/4 Section 10, Township 2 South, Range 24 East, P.M.M., Yellowstone County, Montana, for a proposed amended Nutting Brothers Subdivision Second Filing Lot1A, An annexation Exhibit, which is incorporated into this report by reference,"
+- City of Laurel Council, workshops and Planning Board, 2024-04-09, packet: City Council Meeting MEET-Packet-2f6f7e072c064724a17ab7245ba5c1b5, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1705,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2024-04-02, packet: City Council Workshop MEET-Packet-ddeccfa59e7a4b759768fd4c053fd0b6, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2396,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "The Parties agree that venue is proper within the Courts of Yellowstone County, Montana."
+- City of Laurel Council, workshops and Planning Board, 2024-03-26, agenda: City Council Meeting MEET-Agenda-0efa7e63c62a4c399fca756565448102, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1538,plainText=false)
+  - Also mentions: memorandum of understanding
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution Of The City Council Approving A Memorandum Of Understanding By And Between The City Of Laurel And Yellowstone County For The Golf Course Road Paving Project. 14."
+- City of Laurel Council, workshops and Planning Board, 2024-03-26, packet: City Council Meeting MEET-Packet-0efa7e63c62a4c399fca756565448102, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1539,plainText=false)
+  - Leads named: Colstrip
+  - Also mentions: memorandum of understanding, mou, well
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "A Resolution Of The City Council Approving A Memorandum Of Understanding By And Between The City Of Laurel And Yellowstone County For The Golf Course Road Paving Project. 14."
+- City of Laurel Council, workshops and Planning Board, 2024-03-20, packet: City/County Planning Board MEET-Packet-263a960f901043338491603ac1986525, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2479,plainText=false)
+  - Also mentions: annex, planned unit development, subdivision, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "The school district property looking to be annexed is located just outside the northeast boundary of the Laurel city limits, along the east side of Alder Avenue in Yellowstone County, Montana."
+  - "WHEREAS, the Developer is the owner of certain real property situated in Yellowstone County, Montana, more particularly described as follows:"
+  - "County of Yellowstone ) On this ____ day of , 2024, before me, a Notary Public in and for the State of Montana, personally appeared _______________________, known to me to be the person who signed the foregoing instrument as _____________________ of Laurel Public Schools, and who acknowledged to me "
+  - "City Clerk “City” STATE OF MONTANA ) :ss County of Yellowstone ) On this _____ day of , 2024, before me, a Notary Public for the State of Montana, personally appeared __________________________________, and , known to me to be the Mayor and City Clerk, respectively, of the City of Laurel, Montana, w"
+- City of Laurel Council, workshops and Planning Board, 2024-03-19, agenda: City Council Workshop MEET-Agenda-98bf82d7bdb84faf9bc87e0785796e11, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2154,plainText=false)
+  - Also mentions: memorandum of understanding
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council Approving A Memorandum Of Understanding By And Between The City Of Laurel And Yellowstone County For The Golf Course Road Paving Project. 5."
+- City of Laurel Council, workshops and Planning Board, 2024-03-19, packet: City Council Workshop MEET-Packet-98bf82d7bdb84faf9bc87e0785796e11, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2155,plainText=false)
+  - Also mentions: memorandum of understanding, mou
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - A Resolution Of The City Council Approving A Memorandum Of Understanding By And Between The City Of Laurel And Yellowstone County For The Golf Course Road Paving Project. 5."
+  - "Building on the analysis in Task 2.1, this analysis will include:  Development of peaking factors for each customer class."
+  - "To the extent that the City had AMI meters, we can use a statistical sample to estimate peaking factors."
+  - "Raftelis will use the base-extra capacity method with noncoincidental class peaking factors for cost allocation."
+- City of Laurel Council, workshops and Planning Board, 2024-03-19, minutes: City Council Workshop MEET-Minutes-98bf82d7bdb84faf9bc87e0785796e11, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2156,plainText=false)
+  - Also mentions: memorandum of understanding
+  - "Resolution - A Resolution Of The City Council Approving A Memorandum Of Understanding By And Between The City Of Laurel And Yellowstone County For The Golf Course Road Paving Project."
+- City of Laurel Council, workshops and Planning Board, 2024-03-12, packet: City Council Meeting MEET-Packet-a405fb20a673423082617a3038121517, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1551,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2024-02-27, packet: City Council Meeting MEET-Packet-ee86b4cf387b498fb636bfb0871f21cb, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1734,plainText=false)
+  - Also mentions: subdivision, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2024-02-21, packet: City/County Planning Board MEET-Packet-34bf1d1c663e45f5a4d5648323a1092a, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2481,plainText=false)
+  - Also mentions: annex, subdivision, well, zoning
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "WHEREAS, the Developer is the owner of certain real property situated in Yellowstone County, Montana, more particularly described as follows:"
+  - "County of Yellowstone ) On this ____ day of , 2024, before me, a Notary Public in and for the State of Montana, personally appeared _______________________, known to me to be the person who signed the foregoing instrument as _____________________ of Laurel Golf Club, and who acknowledged to me that "
+  - "City Clerk “City” STATE OF MONTANA ) :ss County of Yellowstone ) On this _____ day of , 20___, before me, a Notary Public for the State of Montana, personally appeared __________________________________, and , known to me to be the Mayor and City Clerk, respectively, of the City of Laurel, Montana, "
+  - "The proposed land use within the area to be annexed must conform to the goals of the Laurel-Yellowstone City-County Planning Board Growth Policy."
+- City of Laurel Council, workshops and Planning Board, 2024-02-20, packet: City Council Workshop MEET-Packet-c2b88da874054eaebaa9a73c73893a1c, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2244,plainText=false)
+  - Leads named: Data center
+  - Also mentions: well
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "An “outside boulevard” is the boulevard areas on the street side of the sidewalk. • "Building Sewer" means the privately-owned extension of the building drain to the public sanitary sewer or other place of disposal. • "City" or "City of Laurel" means the City of Laurel in the County of Yellowstone a"
+  - "Design ﬂows shall be determined by considera�on of the following factors: 11.1 Drainage Basin Area to Be Served 11.2 Popula�on Within the Area to Be Served 11.3 Land Use Within the Area to Be Served 11.4 Per Capita Sewage Flow 11.5 Commercial, Industrial, or Ins�tu�onal Users to Be Served 11.6 Inﬁlt"
+  - "If water use records are not available, 100 gpcd per residen�al connec�on shall be used and an appropriate peaking factor. 30.1.2 Hydraulic calcula�ons shall use the Manning's formula with a roughness coeﬃcient of n = 0.013. 30.1.3 Hydraulic design shall be based upon an approximately ½ pipe at 20-y"
+  - "CAPACITY 9.1 Design ﬂows shall be determined by considera�on of the following factors: 9.1.1 Service area to be served 9.1.2 Popula�on within the area to be served 9.1.3 Land use within the area to be served 9.1.4 Per capita water consump�on 9.1.5 Commercial, industrial, or ins�tu�onal users to be s"
+- City of Laurel Council, workshops and Planning Board, 2024-02-13, agenda: City Council Meeting MEET-Agenda-6fa21bed9e8c4322a0b58a57ad029b63, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1595,plainText=false)
+  - Also mentions: memorandum of understanding
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Resolution Of The City Council Authorizing The Mayor To Sign A Memorandum Of Understanding For Operation And Cost Sharing For Public Transportation Services With The Adult Resource Alliance Of Yellowstone County. 23."
+- City of Laurel Council, workshops and Planning Board, 2024-02-13, packet: City Council Meeting MEET-Packet-6fa21bed9e8c4322a0b58a57ad029b63, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1596,plainText=false)
+  - Also mentions: annex, memorandum of understanding, zoning
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "Resolution Of The City Council Authorizing The Mayor To Sign A Memorandum Of Understanding For Operation And Cost Sharing For Public Transportation Services With The Adult Resource Alliance Of Yellowstone County. 23."
+- City of Laurel Council, workshops and Planning Board, 2024-02-06, agenda: City Council Workshop MEET-Agenda-bee0379634eb4ea18e30eb0d298b5688, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2362,plainText=false)
+  - Also mentions: memorandum of understanding
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - Resolution Of The City Council Authorizing The Mayor To Sign A Memorandum Of Understanding For Operation And Cost Sharing For Public Transportation Services With The Adult Resource Alliance Of Yellowstone County. 5."
+- City of Laurel Council, workshops and Planning Board, 2024-02-06, packet: City Council Workshop MEET-Packet-bee0379634eb4ea18e30eb0d298b5688, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2363,plainText=false)
+  - Also mentions: memorandum of understanding
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Resolution - Resolution Of The City Council Authorizing The Mayor To Sign A Memorandum Of Understanding For Operation And Cost Sharing For Public Transportation Services With The Adult Resource Alliance Of Yellowstone County. 5."
+  - "Resolution - Resolution Of The City Council Authorizing The Mayor To Sign A Memorandum Of Understanding For Operation And Cost Sharing For Public Transportation Services With The Adult Resource Alliance Of Yellowstone County. 34 RESOLUTION NO."
+  - "R24-_____ RESOLUTION OF THE CITY COUNCIL AUTHORIZING THE MAYOR TO SIGN A MEMORANDUM OF UNDERSTANDING FOR OPERATION AND COST SHARING FOR PUBLIC TRANSPORTATION SERVICES WITH THE ADULT RESOURCE ALLIANCE OF YELLOWSTONE COUNTY."
+  - "WHEREAS, this Memorandum of Understanding (“Agreement”) is entered into between Yellowstone County (“County”), the City of Billings (“Billings”) and the City of Laurel (“Laurel”) (collectively “the Parties”) for purposes of creating and implementing processes and procedures for complying with requir"
+- City of Laurel Council, workshops and Planning Board, 2024-02-06, minutes: City Council Workshop MEET-Minutes-bee0379634eb4ea18e30eb0d298b5688, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2364,plainText=false)
+  - Also mentions: memorandum of understanding, subdivision, well, zoning
+  - "Resolution - Resolution Of The City Council Authorizing The Mayor To Sign A Memorandum Of Understanding For Operation And Cost Sharing For Public Transportation Services With The Adult Resource Alliance Of Yellowstone County."
+  - "This agreement is with the Adult Resource Alliance of Yellowstone County."
+  - "Fast Food-3 = ent 9 BW Yellowstone Crossing a e Cenex > Taco Bell : 더 Zz Carlton Depot 9 人 Spy Rall Qreiars Cotfes Cabin 3 W Eatery 8 Alenouse Chicken Tacos: 기 e : © e @ © crane ° 로 . 분 SE 4p St E 4M St e 아다 ㅇ @ ee ‥ sean ®@ © ° e e oe! @ ~ Inst 일 ° a e se gth @ fa.) 一 ^ 8 0 Bute Pa Downtown Sidewal"
+  - "Thank you FILED 02/05/2024 Terry Halpin CLERK Yellowstone County District Court STATE OF MONTANA By:"
+  - "Robyn Schierholt DV-56-2022-0001087-OC MONTANA THIRTEENTH JUDICIAL DISTRICT COURT Fehr, Jessica 39.00 YELLOWSTONE COUNTY THIEL ROAD COALITION, NORTHERN PLAINS RESOURCE Cause No."
+- City of Laurel Council, workshops and Planning Board, 2024-01-23, packet: City Council Meeting MEET-Packet-5a22d6c607654c12a25677d40bff66b1, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1548,plainText=false)
+  - Leads named: Colstrip
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+- City of Laurel Council, workshops and Planning Board, 2024-01-17, agenda: City/County Planning Board MEET-Agenda-f189637b303a4e809afd2c115d16bb3f, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2433,plainText=false)
+  - Also mentions: zoning
+  - "Public Comment Period Disclosure of Conflict of Interest Disclosure of Ex-Parte Communication Old Business  Tabled Growth Management Policy Update  City of Laurel Zoning Ordinance Discussion due to Judge Salvagni Ruling  Yellowstone County's request to consider Zoning Regulations around Laurel in"
+- City of Laurel Council, workshops and Planning Board, 2024-01-17, minutes: City/County Planning Board MEET-Minutes-f189637b303a4e809afd2c115d16bb3f, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2435,plainText=false)
+  - Also mentions: zoning
+  - "Public Comment Period Carol Blades,1809 Denittis Lane, - started speaking at 1 minute and 16 seconds until 3 minutes and 50 seconds."
+  - "Pricilla Bell, 1310 Wild Horse Drive, - started speaking at 4 minutes and 7 seconds until 7 minutes and 6 seconds."
+  - "Greg Childs, Theil Road, started speaking at 7 minutes and 20 seconds until 8 minutes and 24 seconds."
+  - "Allen Catchpole, 4603 Palisades Park Drive, started speaking at 8 minutes and 35 seconds until 12 minutes and 20 seconds."
+  - "Phil Gibert, 320Fairway View Drive, started speaking at 12 minutes and 38 seconds until 16 minutes and 20 seconds."
+- City of Laurel Council, workshops and Planning Board, 2024-01-16, packet: City Council Workshop MEET-Packet-c537b5b70e0146cc922e1a13e073f287, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1915,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "In June of 2014, the local government entities of Yellowstone County had the question on the ballot."
+- City of Laurel Council, workshops and Planning Board, 2024-01-02, packet: City Council Workshop MEET-Packet-cb4312704ab943c6967ccb822c2e98a6, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2309,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "In June of 2014, the local government entities of Yellowstone County had the question on the ballot."
+- Missoula County Commissioners and Planning Board, 2026-12-08, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet December 8, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18788,plainText=false)
+  - "No Commissioner Commissioner Action Date 79 MISSOULA COUNTY PROFESSIONAL SERVICES AGREEMENT This Agreement is entered into by and between the Missoula City-County Health Department dba Missoula Public Health, a division of Missoula County, hereinafter referred to as "[the] County", and the Yellowsto"
+  - "Contractor is a multi-jurisdictional service district duly created and organized under an interlocal agreement among Yellowstone County, Montana, the City of Billings, Montana, and the City of Laurel, Montana, with authority to provide health department and health services functions in Montana, incl"
+  - "PSA_RiverStone Health (MCCHD NFP Supervisor)(2026.01.01-2026.09.30) Page 9 of 13 88 89 March 24th 90 March 24 91 March 24 92 93 MISSOULA COUNTY PROFESSIONAL SERVICES AGREEMENT AMENDMENT This Agreement is entered into by and between the Missoula City-County Health Department, dba Missoula Public Heal"
+  - "Yellowstone City-County Health Department dba RiverStone Health ________________________ Jonathan Forte, President & CEO BOARD OF COUNTY COMMISSIONERS Missoula County, Montana ________________________ Chair ________________________ Commissioner ________________________ Commissioner ATTEST: _________"
+- Missoula County Commissioners and Planning Board, 2026-12-03, packet: Commissioners' Public Meeting BCC Public Meeting Agenda Packet December 03, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18760,plainText=false)
+  - "INSTALL FRONT DRIVE LIGHT, RESERVE SWITCH RELAY, 4RBW EMERGENCY LIGHTS TO PUSH BUMBER, SIREN SPEAKER, RADAR SYSTEM, CENTER CONSOLE, COMPUTER STAND, COMM RADIO, TOP LIGHT BAR, M500 CAMERA, SIDE INTERSECTION, BK, GUNLOCKS, TAIL LIGHTS, DC DISTRIBUTION, & PRISONER CAGE EAS LLC 4001 Reserve 411280 PUBLI"
+  - "The subject property is approximately 2.6 miles away from the Missoula County Sheriff’s substation office, located on Pine Drive."
+  - "After speaking to Mr."
+  - "Hybridization between Westslope and Yellowstone Cutthroat Trout can produce a spectrum of spotting and coloration ranging between the typical patterns of each subspecies."
+  - "Reported in Montana over a broad elevation range (579 to 2774 m; 1900 to 9100 ft) during August, the highest record from treeline along the Gravelly Range road (Madison County), the lowest from the Yellowstone River near Sidney (Richland County); probably most common throughout summer in Montana at "
+- Missoula County Commissioners and Planning Board, 2026-11-10, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting November 10, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18697,plainText=false)
+  - "When speaking with people who surrender litters of kittens from their property, the most common story we hear is that they have 4–8 other adult cats they would have fixed if they could afford it or find access."
+  - "The Nine Metropolitan Regions having populations of 30,000 or more are Yellowstone, Missoula, Gallatin, Flathead, Cascade, Lewis & Clark, Silver Bow, Ravalli, and Lake Counties, provided they participate in this Agreement."
+- Missoula County Commissioners and Planning Board, 2026-10-20, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet October 20, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18615,plainText=false)
+  - "Amy Tenney Chief Executive Officer, Boyd Andrew Community Services Sincerely, Scott Twito Yellowstone County Attorney Kayla Bragg Executive Director Montana Board of Crime Control 35 STATE OF MONTANA BOARD OF CRIME CONTROL Contact information for awarding official: 5 S Last Chance Gulch – Helena MT "
+  - "District Court Judge 12th Judicial District Amy Tenney Chief Executive Officer, Boyd Sincerely, Andrew Community Services Scott Twito Yellowstone County Attorney Kayla Bragg Executive Director Montana Board of Crime Control 53 STATE OF MONTANA BOARD OF CRIME CONTROL Contact information for awarding "
+- Missoula County Commissioners and Planning Board, 2026-08-06, packet: Commissioners' Public Meeting BCC Public Meeting Agenda Packet August 06, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18340,plainText=false)
+  - Leads named: Data center
+  - "It is like Yellowstone and the Bison."
+  - "The onl AGREES DISAGREES REPLIES y safety hazard with the herd is (pardon me, but its true) stupid city people who think theyre all pets (remember the Yellowstone bison?) & dont know & teach their kids how to behave a 0 0 0 round them."
+  - "Yellowstone continues to have to do this reg arding elk and bison."
+  - "As in Yellowstone, people have made poor choices in approaching and som etimes petting the horses in Miller Creek."
+  - "Speaking of population control, we aren’t focusing enough on how to treat our numbers of d eer which not only live but crawl deep within our city, why are we suddenly more concerned with our equine friends?"
+- Missoula County Commissioners and Planning Board, 2026-07-30, packet: Commissioners' Public Meeting BCC Public Meeting Agenda Packet July 30, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18306,plainText=false)
+  - "District 4 – Billings, Miles City and Sidney: includes Big Horn, Carbon, Carter, Custer, Daniels, Dawson, Fallon, Garfield, McCone, Musselshell, Powder River, Prairie, Richland, Roosevelt, Rosebud, Sheridan, Stillwater, Treasure, Valley, Wibaux, and Yellowstone."
+- Missoula County Commissioners and Planning Board, 2026-07-14, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet July 14, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17261,plainText=false)
+  - "Attorney Kaydee Snipes Ruiz District Court Judge 12th Judicial District Sincerely, Amy Tenney Chief Executive Officer, Boyd Andrew Community Services Scott Twito Yellowstone County Attorney Kayla Bragg Rob Weber Executive Director Representative Montana Board of Crime Control MT Association of Chief"
+  - "Kaydee Snipes Ruiz District Court Judge 12th Judicial District Sincerely, Amy Tenney Chief Executive Officer, Boyd Andrew Community Services Scott Twito Kayla Bragg Yellowstone County Attorney Executive Director Rob Weber Montana Board of Crime Control Representative MT Association of Chiefs of Poli"
+- Missoula County Commissioners and Planning Board, 2026-07-01, packet: Consolidated Land Use Board Consolidated Land Use Board Agenda Packet July 1, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17197,plainText=false)
+  - Leads named: Data center
+  - Also mentions: zoning
+  - "STAFF ANNOUNCEMENTS [Time stamp – 3:51] Karen Hughes, Director of the Missoula County Planning, Development and Sustainability (PDS) Department provided an update on the proposed Bonner Data Center Special Exception application."
+  - "He also expressed concerns about the proposed AI data center, including water and energy use."
+  - "I'm sure you've all been hearing about a proposed special exception that's coming towards the board slowly for the data center that's proposed out in Bonner."
+  - "I mean, we know that there's a request to have a data center which requires a special exception review."
+  - "The the section that provides the standards for data centers is the same As for cryptocurrency mining operations, and that's in Chapter 4 the use standards."
+- Missoula County Commissioners and Planning Board, 2026-06-30, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet June 30, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17206,plainText=false)
+  - "Individual council members, when speaking on behalf of a Community Council, shall promote the perspective and recommendation of the Community Council and be careful to distinguish when a position is their own personal opinion and not that of the Community Council."
+  - "Please keep in mind the following: • The purpose of a public comment period is to provide members of the community with an opportunity to inform the Community Council about their views on an issue. • During the public comment period, it is best for council members to refrain from speaking or engagin"
+  - "POINT OF PRIVILEGE This term refers to the right of the person speaking to have the floor and not be interrupted by others."
+  - "POINT OF INFORMATION This term refers to the method used to ask the speaker a question."
+  - "When writing or speaking about people with disabilities, it is important to put the person first."
+- Missoula County Commissioners and Planning Board, 2026-06-11, packet: Commissioners' Public Meeting BCC Public Meeting Agenda Packet June 11, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17121,plainText=false)
+  - Leads named: Data center
+  - "It is like Yellowstone and the Bison."
+  - "The onl AGREES DISAGREES REPLIES y safety hazard with the herd is (pardon me, but its true) stupid city people who think theyre all pets (remember the Yellowstone bison?) & dont know & teach their kids how to behave a 0 0 0 round them."
+  - "Yellowstone continues to have to do this reg arding elk and bison."
+  - "As in Yellowstone, people have made poor choices in approaching and som etimes petting the horses in Miller Creek."
+  - "Speaking of population control, we aren’t focusing enough on how to treat our numbers of d eer which not only live but crawl deep within our city, why are we suddenly more concerned with our equine friends?"
+- Missoula County Commissioners and Planning Board, 2026-04-09, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting Agenda Packet April 09, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16784,plainText=false)
+  - "Vital Ground’s Ninemile Project. https://www.vitalground.org/vital-ground-yellowstone-to-yukon-safeguard-habitat- link-across-clark-fork-river-and-interstate-90/ V."
+- Missoula County Commissioners and Planning Board, 2026-03-26, packet: BCC Commissioners' Public Meeting BCC Commissioners' Public Meeting Agenda Packet March 26, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16703,plainText=false)
+  - Leads named: Colstrip, Dave Gates
+  - Also mentions: subdivision
+  - "Cascade Yes Industrial Districts Yes Flathead Yes Industrial Districts No Gallatin Yes Commercial & Industrial Districts Yes with 660 feet of Interstate Lewis & Clark No NA No Yellowstone No* (can only install new Commercial & Industrial Districts Yes billboard if old billboard is in the Interstate "
+  - "Because much of Miss Charlie Burzynski oula's power comes from the Northwestern energy 55% stake in the Colstrip power pla nt, I believe that reducing the amount of power consumed within the city is an important step in reducing the amount of pollution created by the Colstrip plant."
+  - "The Colstrip pow AGREES DISAGREES REPLIES er plant is unique for how outdated and dirty its power generation is."
+  - "Speciﬁcally, the un it 4 of the power plant has the highest degree of arsenic and lead output in the entire c 0 0 0 ountry."
+  - "This article highlights the outrageous levels of pollution created by the Colstrip plant. https://meic.org/montanans-dont-deserve-highes t-coal-plant-pollution-rate-in-the-nation/ Page 6 of 7 166 Missoula County Voice :"
+- Missoula County Commissioners and Planning Board, 2026-03-24, agenda: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda March 24, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16669,plainText=false)
+  - "Request board approve professional services agreement (PSA) between Yellowstone City-County Health Department dba Riverstone Health (Riverstone) and the Missoula City-County Health Department (MCCHD) for NFP Nurse Supervision services."
+- Missoula County Commissioners and Planning Board, 2026-03-24, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet March 24, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16670,plainText=false)
+  - "Request board approve professional services agreement (PSA) between Yellowstone City-County Health Department dba Riverstone Health (Riverstone) and the Missoula City-County Health Department (MCCHD) for NFP Nurse Supervision services."
+  - "Health Department Yellowstone City-County Health Submitted: 03/16/2026 Department dba Riverstone Health E-mail: [email removed];"
+- Missoula County Commissioners and Planning Board, 2026-03-24, minutes: Commissioners' Administrative Meeting BCC Administrative Public Meeting Minutes March 24, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16706,plainText=false)
+  - "Request board approve professional services agreement (PSA) between Yellowstone City-County Health Department dba Riverstone Health (Riverstone) and the Missoula City-County Health Department (MCCHD) for NFP Nurse Supervision services."
+- Missoula County Commissioners and Planning Board, 2026-03-12, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting Agenda Packet March 12, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16719,plainText=false)
+  - Leads named: Data center, NorthWestern peaking
+  - Also mentions: subdivision, zoning
+  - "This fish has been seriously reduced in its range by two primary factors: # Observations: 19082 hybridization with Rainbow and/or Yellowstone Cutthroat Trout, and habitat loss and degradation."
+  - "Coloration varies, but generally is silver with yellowish hints, though bright yellow, orange, and especially red colors can be expressed to a much greater extent than on coastal or Yellowstone Cutthroat Trout (Behnke 1992)."
+  - "Hybridization between Westslope and Yellowstone Cutthroat Trout can produce a spectrum of spotting and coloration ranging between the typical patterns of each subspecies."
+  - "Reported in Montana over a broad elevation range (579 to 2774 m; 1900 to 9100 ft) during August, the highest record from treeline along the Gravelly Range road (Madison County), the lowest from the Yellowstone River near Sidney (Richland County); probably most common throughout summer in Montana at "
+  - "The second parcel is legally described as STATE ALLOCATION - BONNER SUB-STATION - IN NE4NE4 and contains an energy substation."
+- Missoula County Commissioners and Planning Board, 2026-03-05, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting Agenda Packet March 05, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16577,plainText=false)
+  - Leads named: Data center, NorthWestern peaking
+  - Also mentions: subdivision, zoning
+  - "Included fundraising, grant writing, customer service, event support, money management, public speaking and marketing support 2014-2017 Appraiser Trainee at Stevens & Company under the mentorship of Thomas G."
+  - "The second parcel is legally described as STATE ALLOCATION - BONNER SUB-STATION - IN NE4NE4 and contains an energy substation."
+  - "Rick shared with the Board that he is the Chair of the of the Bonner Milltown Community Council, but stated that he was speaking in the professional capacity as a planner."
+  - "She cited examples from other communities where data centers have strained their water supply and energy demands."
+  - "BOARD DISCUSSION Rick shared with the Board that he is the Chair of the of the Bonner Milltown Community Council, but stated that he was speaking in the professional capacity as a planner."
+- Missoula County Commissioners and Planning Board, 2026-03-04, packet: Consolidated Land Use Board Consolidated Land Use Board Agenda Packet March 4, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16546,plainText=false)
+  - "We'll be observing a speaking limit of three minutes so we can hear from anyone in the room or on."
+  - "Cascade Yes Industrial Districts Yes Flathead Yes Industrial Districts No Gallatin Yes Commercial & Industrial Districts Yes with 660 feet of Interstate Lewis & Clark No NA No Yellowstone No* (can only install new Commercial & Industrial Districts Yes billboard if old billboard is in the Interstate "
+- Missoula County Commissioners and Planning Board, 2026-02-03, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet February 3, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14428,plainText=false)
+  - Leads named: Data center
+  - Also mentions: well, zoning
+  - "She cited examples from other communities where data centers have strained their water supply and energy demands."
+  - "BOARD DISCUSSION Rick shared with the Board that he is the Chair of the of the Bonner Milltown Community Council, but stated that he was speaking in the professional capacity as a planner."
+  - "Board members noted that the County has previously addressed cryptocurrency mining and data center uses through zoning regulations."
+  - "But I learned about the data centers and what they're using water supply wise and that rural communities are starting to be in an uproar because, you know, the AI data centers that medium to large data centre, which could come in and apply."
+  - "That's how much water one medium to large data center uses."
+- Missoula County Commissioners and Planning Board, 2026-01-20, minutes: Planning Board Missoula Consolidated Planning Board Minutes January 20, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14464,plainText=false)
+  - Leads named: Data center
+  - Also mentions: well, zoning
+  - "She cited examples from other communities where data centers have strained their water supply and energy demands."
+  - "BOARD DISCUSSION Rick shared with the Board that he is the Chair of the of the Bonner Milltown Community Council, but stated that he was speaking in the professional capacity as a planner."
+  - "Board members noted that the County has previously addressed cryptocurrency mining and data center uses through zoning regulations."
+  - "But I learned about the data centers and what they're using water supply wise and that rural communities are starting to be in an uproar because, you know, the AI data centers that medium to large data centre, which could come in and apply."
+  - "That's how much water one medium to large data center uses."
+- Missoula County Commissioners and Planning Board, 2025-12-09, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet December 9, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14257,plainText=false)
+  - Leads named: Data center
+  - Also mentions: zoning
+  - "Environmental Health Yellowstone Pipeline Company Missoula City/County Health Dept:"
+  - "Working group members include the Gallatin Watershed Council, Trout Unlimited, Greater Yellowstone Coalition, Gallatin Conservation District, WGM Group, and members of the Gallatin County Planning Staff."
+  - "(c) Minor electrical substations;"
+  - "Data Center A use involving a building or premises in which the majority of the use is occupied by computers, telecommunications, or related equipment, including supporting equipment, where information is processed, transferred, and stored, as reflected in MCA § 69-3-1."
+  - "Usually a group of computers working at a single site that consume more than 1 megawatt of energy on an average annual basis for the purpose of generating digital assets by securing a blockchain network, as reflected in MCA § 69-3-1. 1."
+- Missoula County Commissioners and Planning Board, 2025-12-04, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet December 4, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14232,plainText=false)
+  - Leads named: Data center
+  - Also mentions: zoning
+  - "Environmental Health Yellowstone Pipeline Company Missoula City/County Health Dept:"
+  - "(c) Minor electrical substations;"
+  - "Data Center A use involving a building or premises in which the majority of the use is occupied by computers, telecommunications, or related equipment, including supporting equipment, where information is processed, transferred, and stored, as reflected in MCA § 69-3-1."
+  - "Usually a group of computers working at a single site that consume more than 1 megawatt of energy on an average annual basis for the purpose of generating digital assets by securing a blockchain network, as reflected in MCA § 69-3-1. 1."
+  - "Home Digital Asset Mining Digital asset mining conducted in residential zones, consuming less than 1 megawatt of electricity annually, per MCA § 69-3-1."
+- Missoula County Commissioners and Planning Board, 2025-12-02, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet December 2, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14221,plainText=false)
+  - Leads named: Data center
+  - Also mentions: zoning
+  - "Nice to be speaking in this group."
+  - "I should have clarified it was mainly speaking on Ellie adjacent where you know, I often think."
+  - "I think there's areas of the code that don't quite hit that and I'm mainly Speaking of the zoning code."
+  - "Environmental Health Yellowstone Pipeline Company Missoula City/County Health Dept:"
+  - "(c) Minor electrical substations;"
+- Missoula County Commissioners and Planning Board, 2025-11-20, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet November 20, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14152,plainText=false)
+  - Leads named: Data center
+  - Also mentions: zoning
+  - "Environmental Health Yellowstone Pipeline Company Missoula City/County Health Dept:"
+  - "(c) Minor electrical substations;"
+  - "Data Center A use involving a building or premises in which the majority of the use is occupied by computers, telecommunications, or related equipment, including supporting equipment, where information is processed, transferred, and stored, as reflected in MCA § 69-3-1."
+  - "Usually a group of computers working at a single site that consume more than 1 megawatt of energy on an average annual basis for the purpose of generating digital assets by securing a blockchain network, as reflected in MCA § 69-3-1. 1."
+  - "Home Digital Asset Mining Digital asset mining conducted in residential zones, consuming less than 1 megawatt of electricity annually, per MCA § 69-3-1."
+- Missoula County Commissioners and Planning Board, 2025-11-18, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet November 18, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14133,plainText=false)
+  - Leads named: Data center
+  - Also mentions: well, zoning
+  - "Karen shared cryptocurrency mining operations and data centers are limited to areas zoned for industrial use and must provide renewable energy sources."
+  - "And another utilize methods to convert those biosolids into gas until bio gas product that they can use for power generation as well."
+  - "Discussions built into concerns over like pressures to develop data centers."
+  - "So Missoula County is possibly the only county in the United States that has zoning related to cryptocurrency mining operations and data centers."
+  - "The legislature, the legislature required that data centers meet the have the same standards applied to them as cryptocurrency mining operations."
+- Missoula County Commissioners and Planning Board, 2025-11-13, packet: Commissioners' Public Meeting BCC Public Meeting Agenda Packet November 13, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14077,plainText=false)
+  - Also mentions: subdivision
+  - "The subject property has a 100-foot-wide Yellowstone Pipeline easement that runs through Lots 1-3."
+  - "(Missoula County Subdivision Regulations Appendix E.5-6) BPA/Yellowstone Pipeline 15."
+  - "Phillips 66 (Yellowstone) Pipeline Company Inquiry 6."
+  - "The Yellowstone Pipeline Company highpressure petroleum pipeline consisting of a 100’ wide easement and no-build zone."
+  - "Please see the correspondence with both Yellowstone Pipeline and Bonneville Power included in Section E of this submittal."
+- Missoula County Commissioners and Planning Board, 2025-11-04, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet November 4, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14048,plainText=false)
+  - "Attorney Brett Schandelson Director, Office of Sincerely, State Public Defender Kaydee Snipes Ruiz District Court Judge 12th Judicial District Kayla Bragg Amy Tenney Chief Executive Officer, Boyd Executive Director Andrew Community Services Montana Board of Crime Control Scott Twito Yellowstone Coun"
+  - "Notify all persons associated with the recipient (or any subrecipient) who are or will be involved in activities under this award of both-- (1) this award requirement for verification of employment eligibility, and (2) the associated provisions in 8 U.S.C. 1324a(a)(1) that, generally speaking, make "
+- Missoula County Commissioners and Planning Board, 2025-10-16, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet October 16, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13971,plainText=false)
+  - "Attorney Brett Schandelson Director, Office of State Public Defender Kayla Bragg Kaydee Snipes Ruiz Executive Director District Court Judge 12th Judicial District Montana Board of Crime Control Amy Tenney Chief Executive Officer, Boyd Andrew Community Services Scott Twito Yellowstone County Attorney"
+  - "Attorney Brett Schandelson Director, Office of State Public Defender Kayla Bragg Kaydee Snipes Ruiz Executive Director District Court Judge 12th Judicial District Montana Board of Crime Control Amy Tenney Chief Executive Officer, Boyd Andrew Community Services Scott Twito Yellowstone County Attorney"
+- Missoula County Commissioners and Planning Board, 2025-09-02, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet September 2, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13838,plainText=false)
+  - Leads named: NorthWestern peaking
+  - Also mentions: subdivision
+  - "Location in packet NorthWestern Energy will provide electricity and natural gas to the subdivision, numerous wireless providers will provide telephone service, Direct TV and Dish Network will provide Cable TV, and Republic Services will provide solid waste collection and disposal."
+  - "Using the number of units, the base assumptions listed in Table 2, and these peaking factors, the Average Day Demand, Maximum Day Demand, and Peak Hour Demands for Paisley Park Subdivision can be calculated."
+  - "Equation 1 shows the peaking factor calculation. √ Equation 1. √ Where PF Peaking Factor P Population (thousands of people) With the average daily wastewater flows calculated in Table 2 and the peaking factor shown in Equation 1, the peak instantaneous wastewater flow can be calculated for each catc"
+  - "Equation 2 shows the calculation of the peak instantaneous wastewater flow. ∗ Equation 2. , Where PID Peak Instantaneous Wastewater Flow (gallons per minute) PF Peaking Factor ADD Average Daily Wastewater Flow (gallons per day) The peak flows, calculated in Table 3, will subsequently be used to anal"
+  - "Critical habitat includes substantial areas of boreal forests in northwestern Montana and the Greater Yellowstone Ecosystem."
+- Missoula County Commissioners and Planning Board, 2025-08-14, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting August 14, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13757,plainText=false)
+  - "MRFD AMBULANCE BAY ADDITION MISSOULA RURAL FIRE DISTRICT Missoula, MT REVISION SCHEDULE # DESCR DATE 1 PROJECT # 25.013 E DATE 06.02.2025 F MECHANICAL ROOF PLAN MECHANICAL ROOF PLAN NORTH 1 1/4" = 1'-0" MH121 92 GAS DETECTION AND VENTILATION SCHEDULE GAS-FIRED UNIT HEATER SCHEDULE MO NT A NA ACCESSO"
+  - "SPD DITEK FAA ELECTRICAL DATA CONTROL DISCONNECT / STARTER DISCONNECT FEEDER DTK FPK1 MARK DESCRIPTION NOTES ENCLOSURE COPPER WIRE CONDUIT (MAIN ENTRANCE) LOAD MOCP VOLT-PHASE TYPE DIV TYPE DIV SIZE (NEMA) SWITCH (AMPS) FUSE (AMPS) (NEMA) (AWG) (INCHES) EF-3 EXHAUST FAN 0.125 HP -- 120-1 VE 26/26 MS"
+  - "DPS DOOR POSITION SWITCH QTY QUANTITY INDICATES SIMPLEX CATEGORY 6 OUTLET FOR SPEAKER - WALL MOUNT www.m-m.net 406.523.8880 (E), EX."
+  - "FOR THE MAINTENANCE, INSPECTION AND ARCHIVING OF THE TEST 2.1 INSTALL NEW SPEAKER AS INDICATED ON DRAWINGS."
+  - "INSTALL SPEAKERS PARALLEL AND PERPENDICULAR TO SURFACES OR EXPOSED ARCHI T E C TS 2."
+- Missoula County Commissioners and Planning Board, 2025-08-05, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet August 5, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13705,plainText=false)
+  - "The only other Federal Avia on seaplane loca on in Montana is near Yellowstone In considera on of the op ons, the owners desire to maintain the seaplane landing both for tourism, recrea on, and safety purposes for the area."
+  - "Sediment-rich, shallow, and stagnant areas increase the risk of pathogen presence, including Giardia, Cryptosporidium, and fecal coliforms."
+  - "The closest seaplane landing strip is in Idaho and Montana only has one other licensed location at Yellowstone (See Figure 7, 7A & 7B) for a map and historical plane access imagery."
+- Missoula County Commissioners and Planning Board, 2025-08-05, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet August 5, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13713,plainText=false)
+  - "Attorney Brett Schandelson Director, Office of State Public Defender Kaydee Snipes Ruiz District Court Judge 12th Judicial District Amy Tenney Chief Executive Officer, Boyd Andrew Community Services Scott Twito Yellowstone County Attorney Robert Weber Chief of Police, Glasgow Police Department 117 S"
+  - "Notify all persons associated with the recipient (or any subrecipient) who are or will be involved in activities under this award of both-- (1) this award requirement for verification of employment eligibility, and (2) the associated provisions in 8 U.S.C. 1324a(a)(1) and (2) that, generally speakin"
+- Missoula County Commissioners and Planning Board, 2025-07-08, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet July 8, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13625,plainText=false)
+  - "Belknap, Glacier, Hill, Jefferson, Lewis & Clark, Liberty, Meagher, Pondera, Rocky Boy, Teton, and Toole Southern Region:Bighorn, Carbon, CMHD, Crow, Fergus, Gallatin, Madison, Park, Stillwater, Sweet Grass, and Yellowstone Western Region:"
+  - "Bighorn, Carbon, CMHD, Crow, Fergus, Gallatin, Madison, Park, Stillwater, Sweet Grass, and Yellowstone Western Region:"
+  - "However, the views expressed in written or electronic publications, or by speakers, trainers, or other DPHHS employees do not officially reflect the policies of the U.S."
+  - "Attorney Brett Schandelson Director, Office of State Public Defender Kaydee Snipes Ruiz District Court Judge 12th Judicial District Amy Tenney Chief Executive Officer, Boyd Andrew Community Services Scott Twito Yellowstone County Attorney Robert Weber Chief of Police, Glasgow Police Department 134 S"
+  - "Bilingual staff play a pivotal role in promoting effective communication, fostering inclusivity, and facilitating seamless interaction between diverse language-speaking individuals or groups."
+- Missoula County Commissioners and Planning Board, 2025-01-21, packet: Planning Board Missoula Consolidated Planning Board Agenda January 21, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13030,plainText=false)
+  - Leads named: Data center
+  - Also mentions: annex
+  - "Before Yellowstone."
+  - "We've previous speakers have said and thanking staff for all the hard work."
+  - "My name's Dave Ashworth, and I'm here speaking as a grandfather and a father."
+  - "Few caveats has been mentioned to bring some things in alignment with our annexation policy and speaking to annexation."
+  - "Otherwise, thanks everyone for coming to give public comment and speaking about the this great draft land use plan."
+- Missoula County Commissioners and Planning Board, 2024-12-03, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet December 3, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12850,plainText=false)
+  - "Karen Alley, MACo Associate General Counsel, - Missoula County Planning Board Training Missoula Consolidated Planning Board Meeting Minutes November 12, 2024 Page 1|4 3 SPEAKER PRESENTATION Karen Alley introduced the fundamentals of Planning Boards and effective governance practices."
+  - "The speaker shared what constitutes a "gift of substantial value" under Montana law."
+  - "If it's the I don't even I think it's the Yellowstone Club that does it."
+  - "So speaking, I guess of the subgroup, but probably more informally like imagine a few people from planning board or any board for that matter."
+  - "Here I am speaking for the city."
+- Missoula County Commissioners and Planning Board, 2024-12-03, minutes: Planning Board Missoula Consolidated Planning Board Minutes December 3, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13031,plainText=false)
+  - "Glacier to Yellowstone or South End Idaho."
+  - "I think we have a lot of capacity in, in Missoula, you know it might take a little bit longer at at 50 clock to get where you need to go, but generally speaking you know 2023 out of the 24 hours of the day we."
+- Missoula County Commissioners and Planning Board, 2024-11-19, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet November 19, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12816,plainText=false)
+  - "Recent inflationary pressures, particularly with the U.S. inflation rate peaking at around 9.1% in June 2022, have further strained residents financially."
+  - "The functions are broken into five mission areas of emergency management, including: prevention, protection, mitigation, response, and recovery To plan for growth, the University of Montana doubled the size of its dining center, is adding a new 600 bed residence hall, and is upgrading its central he"
+  - "Out of the six major counties in Montana Missoula County’s Gini Coefficient ranks the dation, and Food Services most inequitable, followed by Yellowstone County at 0.466 and Gallatin County at 0.466."
+  - "ACS 5-Year Estimates Missoula 0.475 Yellowstone 0.469 Gallatin 0.466 Flathead 0.450 Cascade 0.444 Lewis & Clark 0.434 Source:"
+  - "This plan is updated regularly and provides residents and land developers with resources to mitigate Particulate matter includes coarse particles that arise from dust and wind-blown soil and fine particles wildfire threats. produced from combustion-related activities such as fuel burned in automobil"
+- Missoula County Commissioners and Planning Board, 2024-11-19, minutes: Planning Board Missoula Consolidated Planning Board Minutes November 19, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13032,plainText=false)
+  - Also mentions: annex
+  - "Before Yellowstone."
+  - "We've previous speakers have said and thanking staff for all the hard work."
+  - "My name's Dave Ashworth, and I'm here speaking as a grandfather and a father."
+  - "Few caveats has been mentioned to bring some things in alignment with our annexation policy and speaking to annexation."
+  - "Otherwise, thanks everyone for coming to give public comment and speaking about the this great draft land use plan."
+- Missoula County Commissioners and Planning Board, 2024-11-12, minutes: Planning Board Missoula Consolidated Planning Board Minutes November 12, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12861,plainText=false)
+  - "Karen Alley, MACo Associate General Counsel, - Missoula County Planning Board Training Missoula Consolidated Planning Board Meeting Minutes November 12, 2024 Page 1|4 SPEAKER PRESENTATION Karen Alley introduced the fundamentals of Planning Boards and effective governance practices."
+  - "The speaker shared what constitutes a "gift of substantial value" under Montana law."
+  - "If it's the I don't even I think it's the Yellowstone Club that does it."
+  - "So speaking, I guess of the subgroup, but probably more informally like imagine a few people from planning board or any board for that matter."
+  - "Here I am speaking for the city."
+- Missoula County Commissioners and Planning Board, 2024-10-29, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet October 29, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12760,plainText=false)
+  - "Attorney (406) 444-4763 Michael Sanders Chief of Police, East Helena Brett Schandelson Director, Office of State Public Defender Kaydee Snipes Ruiz District Court Judge 12th Judicial District Amy Tenney Chief Executive Officer, Boyd Andrew Community Services Scott Twito Yellowstone County Attorney K"
+- Missoula County Commissioners and Planning Board, 2024-10-24, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet October 24, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12737,plainText=false)
+  - "Attorney (406) 444-4763 Michael Sanders Chief of Police, East Helena Brett Schandelson Director, Office of State Public Defender Kaydee Snipes Ruiz District Court Judge 12th Judicial District Amy Tenney Chief Executive Officer, Boyd Andrew Community Services Scott Twito Yellowstone County Attorney K"
+- Missoula County Commissioners and Planning Board, 2024-10-15, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet October 15, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12708,plainText=false)
+  - Leads named: NorthWestern peaking
+  - Also mentions: subdivision
+  - "I'm just trying to identify the gentleman that was just speaking."
+  - "This subdivision will be served by NorthWestern Energy for electricity and gas within appropriate easements and by various wireless and cable providers for internet, telephone, and cable service."
+  - "Dry Utilities- The area is served by Northwestern Energy gas and power, Blackfoot Telephone, and various internet and phone providers."
+  - "Flagged Yellowstone Pipe Line Company and Phillips 66 do not have assets in this speciﬁc area, no concerns."
+- Missoula County Commissioners and Planning Board, 2024-08-22, packet: Commissioners' Public Meeting BCC Public Meeting Agenda Packet August 22, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12546,plainText=false)
+  - Leads named: NorthWestern peaking
+  - "I we I have to turn off my volume when she's speaking, otherwise we get feedback."
+  - "Local Services Utilities provided to the park are Northwestern Energy for natural gas, Missoula Electric Cooperative for power, Access Montana for phone/ internet, CenturyLink for cable, Republic Services for solid waste disposal and Grizzly Disposal for recycling."
+  - "To maintain the peaceful enjoyment of the resort by all, use of outdoor speakers or amplification systems is not permitted at any time."
+  - "Generally speaking, Missoula is a low-crime area."
+  - "Vital Ground’s Ninemile Project. https://www.vitalground.org/vital-ground-yellowstone-to-yukon-safeguard-habitat- link-across-clark-fork-river-and-interstate-90/ V."
+- Missoula County Commissioners and Planning Board, 2024-08-06, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet August 6, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12457,plainText=false)
+  - Also mentions: subdivision
+  - "C:\USERS\SEANAMUNDSON\406\406 ENGINEERING - DOCUMENTS\406 WORK\1_PROJECTS\2021 PROJECTS\21-001 DENOVA S W W W S WS CROSSC S W S UTWWAY S S W S X S W S X ASPIRE SUBDIVISION W PROJECT LOCATION W S WS G W OH S W S X S X X W E AN SO EL WS W IN S M X W LUP MW S ER S X OHEET S X W X UE ST X X EN W RS S AV"
+  - "C:\USERS\SEANAMUNDSON\406\406 ENGINEERING - DOCUMENTS\406 WORK\1_PROJECTS\2021 PROJECTS\21-001 DENOVA S W W S W S WS CROSSC S W S UTWWAY S W S WW S X S W S X ASPIRE SUBDIVISION PROJECT LOCATION W S WS G W OH S W S COVER SHEET S X S X X W E AN SO EL WS W IN S M X W LUP MW S ER S X OHEET S X W X UE ST"
+  - "Are you speaking in terms of a three bedroom?"
+  - "Annual Daily Demand, Qadd: 33.3 45.5 79 gpm = Qave/1440 minutes Maximum Day Demand, Qmax‐day: 96,000 131,000 227,000 gpd = 200% Qave DEQ Cir 2 Maximum Day Demand, Qmax: 66.7 91.0 158 gpm = Qmax‐day/1440 minutes Peaking Factor (PF): 3.98 3.91 3.76 = (18 + (P/1000)0.5)/(4 + (P/1000)0.5) DEQ Cir 2 Peak"
+  - "Does not compute peaking factor and peak flow."
+- Missoula County Commissioners and Planning Board, 2024-08-06, packet: BCC Commissioners' Special Public Meeting BCC Public Meeting Agenda Packet August 06, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12475,plainText=false)
+  - Also mentions: variance
+  - "But that's okay because I think my neighborhood, my community, is worth speaking up for."
+  - "Agency Comment Generally speaking, agency comments were fairly neutral except for comments from Parks, Trails, and Open Lands (PTOL) and Fish, Wildlife and Parks."
+  - "The models were created using data from the Northern Continental Divide Ecosystem (NCDE) and were evaluated for their accuracy in predicting habitat use in the Selkirk Ecosystem (SE), Cabinet-Yaak Ecosystem (CYE), and Greater Yellowstone Ecosystem (GYE)."
+  - "Montana FWP commented that this site is within the modeling path of the 2023 Sells study and provided maps (attached) that show medium to high predicted use of this area by grizzly bears (females = medium, males = high) within the Bitterroot Ecosystem as they move from the North Continental Divide E"
+  - "We applied iSSFs in a >300,000 km2 area including the NCDE, Cabinet–Yaak (CYE), Dispersal Bitterroot (BE), and Greater Yellowstone (GYE) Ecosystems."
+- Missoula County Commissioners and Planning Board, 2024-07-16, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet July 16, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12352,plainText=false)
+  - Leads named: NorthWestern peaking
+  - Also mentions: subdivision
+  - "A NorthWestern Energy high-pressure gas pipeline crosses the southwest corner of the property."
+  - "The preliminary plat shows an existing NorthWestern Energy high-pressure gas pipeline within a 40’ easement crossing the southwest corner of the property."
+  - "Northwestern Energy will also provide natural gas."
+  - "A NorthWestern Energy gas pipeline bisects the southwest corner of the property."
+  - "C:\USERS\SEANAMUNDSON\406\406 ENGINEERING - DOCUMENTS\406 WORK\1_PROJECTS\2021 PROJECTS\21-001 DENOVA S W W W S WS CROSSC S W S UTWWAY S S W S X S W S X ASPIRE SUBDIVISION W PROJECT LOCATION W S WS G W OH S W S X S X X W E AN SO EL WS W IN S M X W LUP MW S ER S X OHEET S X W X UE ST X X EN W RS S AV"
+- Missoula County Commissioners and Planning Board, 2024-06-20, packet: Commissioners' Special Public Meeting BCC Special Public Meeting Agenda Packet June 20, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12274,plainText=false)
+  - "But that's okay because I think my neighborhood, my community, is worth speaking up for."
+  - "Agency Comment Generally speaking, agency comments were fairly neutral except for comments from Parks, Trails, and Open Lands (PTOL) and Fish, Wildlife and Parks."
+  - "The models were created using data from the Northern Continental Divide Ecosystem (NCDE) and were evaluated for their accuracy in predicting habitat use in the Selkirk Ecosystem (SE), Cabinet-Yaak Ecosystem (CYE), and Greater Yellowstone Ecosystem (GYE)."
+  - "Montana FWP commented that this site is within the modeling path of the 2023 Sells study and provided maps (attached) that show medium to high predicted use of this area by grizzly bears (females = medium, males = high) within the Bitterroot Ecosystem as they move from the North Continental Divide E"
+  - "We applied iSSFs in a >300,000 km2 area including the NCDE, Cabinet–Yaak (CYE), Dispersal Bitterroot (BE), and Greater Yellowstone (GYE) Ecosystems."
+- Missoula County Commissioners and Planning Board, 2024-06-18, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet June 18, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12265,plainText=false)
+  - "Attorney Michael Sanders Chief of Police, East Helena Brett Schandelson Director, Office of State Public Defender Kaydee Snipes Ruiz District Court Judge 12th Judicial District Amy Tenney Chief Executive Officer, Boyd Andrew Community Services Scott Twito Yellowstone County Attorney Katie Weston Dep"
+- Missoula County Commissioners and Planning Board, 2024-05-30, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet May 30, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12170,plainText=false)
+  - "Percent of fatal crashes with an Rank Top 5 most populated Counties Total Fatal Crashes Alcohol Impaired Driver 1 Missoula 31% 157 2 Flathead 42% 166 3 Yellowstone 43% 191 4 Cascade 44% 111 5 Gallatin 47% 86 Page 10 of 21 13 Impaired driving has a devastating impact on the quality of life."
+  - "Assessment Compliance Checks Coordinating Team Enforcement/Prosecution/Adjudication Marketing/Media Policy/Legislation Youth Other Education and training for DUI Task Force Members o Guest speakers may attend DUI Task Force meetings to provide training. o Encourage members to attend the Annual Trans"
+- Missoula County Commissioners and Planning Board, 2024-05-28, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet May 28, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12153,plainText=false)
+  - "Bighorn, Carbon, CMHD, Crow, Fergus, Gallatin, Madison, Park, Stillwater, Sweet Grass, and Yellowstone. • Eastern Regional HCC:"
+  - "Southern Region: 3rd Quarter TTX, March 19, 2025  Bighorn, Carbon, CMHD, Crow, Fergus, Gallatin, Madison, Park, Stillwater, Sweet Grass, and Yellowstone."
+  - "March 1, 2024 40 Southern Region: 3rd Quarter TTX, March 19, 2025  Bighorn, Carbon, CMHD, Crow, Fergus, Gallatin, Madison, Park, Stillwater, Sweet Grass, and Yellowstone."
+  - "However, the views expressed in written or electronic publications, or by speakers, trainers, or other DPHHS employees do not officially reflect the policies of the U.S."
+- Missoula County Commissioners and Planning Board, 2024-05-02, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting Agenda Packet May 02, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12037,plainText=false)
+  - "But that's okay because I think my neighborhood, my community, is worth speaking up for."
+  - "Agency Comment Generally speaking, agency comments were fairly neutral except for comments from Parks, Trails, and Open Lands (PTOL) and Fish, Wildlife and Parks."
+  - "The models were created using data from the Northern Continental Divide Ecosystem (NCDE) and were evaluated for their accuracy in predicting habitat use in the Selkirk Ecosystem (SE), Cabinet-Yaak Ecosystem (CYE), and Greater Yellowstone Ecosystem (GYE)."
+  - "Montana FWP commented that this site is within the modeling path of the 2023 Sells study and provided maps (attached) that show medium to high predicted use of this area by grizzly bears (females = medium, males = high) within the Bitterroot Ecosystem as they move from the North Continental Divide E"
+  - "We applied iSSFs in a >300,000 km2 area including the NCDE, Cabinet–Yaak (CYE), Dispersal Bitterroot (BE), and Greater Yellowstone (GYE) Ecosystems."
+- Missoula County Commissioners and Planning Board, 2024-04-04, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting Agenda Packet April 4, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11812,plainText=false)
+  - "But that's okay because I think my neighborhood, my community, is worth speaking up for."
+  - "Agency Comment Generally speaking, agency comments were fairly neutral except for comments from Parks, Trails, and Open Lands (PTOL) and Fish, Wildlife and Parks."
+  - "The models were created using data from the Northern Continental Divide Ecosystem (NCDE) and were evaluated for their accuracy in predicting habitat use in the Selkirk Ecosystem (SE), Cabinet-Yaak Ecosystem (CYE), and Greater Yellowstone Ecosystem (GYE)."
+  - "Montana FWP commented that this site is within the modeling path of the 2023 Sells study and provided maps (attached) that show medium to high predicted use of this area by grizzly bears (females = medium, males = high) within the Bitterroot Ecosystem as they move from the North Continental Divide E"
+  - "We applied iSSFs in a >300,000 km2 area including the NCDE, Cabinet–Yaak (CYE), Dispersal Bitterroot (BE), and Greater Yellowstone (GYE) Ecosystems."
+- Missoula County Commissioners and Planning Board, 2024-02-22, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting Agenda Packet February 22, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11645,plainText=false)
+  - Leads named: NorthWestern peaking
+  - "Northwestern Energy has both a high pressure natural gas pipeline easement and a high voltage electric power line easement on/near this location."
+  - "Agency Comment Generally speaking, agency comments were fairly neutral except for comments from Parks, Trails, and Open Lands (PTOL) and Fish, Wildlife and Parks."
+  - "The models were created using data from the Northern Continental Divide Ecosystem (NCDE) and were evaluated for their accuracy in predicting habitat use in the Selkirk Ecosystem (SE), Cabinet-Yaak Ecosystem (CYE), and Greater Yellowstone Ecosystem (GYE)."
+  - "Montana FWP commented that this site is within the modeling path of the 2023 Sells study and provided maps (attached) that show medium to high predicted use of this area by grizzly bears (females = medium, males = high) within the Bitterroot Ecosystem as they move from the North Continental Divide E"
+  - "We applied iSSFs in a >300,000 km2 area including the NCDE, Cabinet–Yaak (CYE), Dispersal Bitterroot (BE), and Greater Yellowstone (GYE) Ecosystems."
+- Missoula County Commissioners and Planning Board, 2024-02-22, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet February 22, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11642,plainText=false)
+  - Leads named: Data center, NorthWestern peaking
+  - "NorthWestern Energy provides natural gas service and is generally less available outside the city."
+  - "NorthWestern Energy operates an eight-inch underground high-pressure natural gas line in the foothills east of the Bitterroot River."
+  - "Twenty-nine (29) miles of the Yellowstone Pipeline Company petroleum pipeline run through the county."
+  - "In particular, the electric substations, transmission lines, fuel tanks, and radio transmission towers are not often equipped to withstand the heat from a wildfire."
+  - "EPA, 2023; https://enviro.epa.gov/triexplorer/tri_release.facility The Yellowstone Pipe Line (YPL) Company operates a 725-mile petroleum products pipeline system that originates from refineries in Billings and transports products to markets in Montana, northern Idaho and eastern Washington."
+- Missoula County Commissioners and Planning Board, 2024-02-01, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting February 1, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11566,plainText=false)
+  - Also mentions: well
+  - "Beaverhead, Broadwater, Deer Lodge, Jefferson, River, Prairie, Rosebud, Stillwater, Sweet Grass, Treasure, & Lewis & Clark, Powell, & Silver Bow Counties Yellowstone Counties BOZEMAN:"
+- Missoula County Commissioners and Planning Board, 2024-01-04, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet January 4, 2023, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11477,plainText=false)
+  - "Attorney Mark Thatcher Michael Sanders (406) 444-3605 Chief of Police, East Helena Brett Schandelson Director, Office of State Public Defender Kaydee Snipes Ruiz District Court Judge 12th Judicial District Amy Tenney Chief Executive Officer, Boyd Andrew Community Services Scott Twito Yellowstone Cou"
+  - "Notify all persons associated with the recipient (or any subrecipient) who are or will be involved in activities under this award of both-- (1) this award requirement for verification of employment eligibility, and (2) the associated provisions in 8 U.S.C. 1324a(a)(1) that, generally speaking, make "
+
+## Records that name a lead
+
+- Butte-Silver Bow Council of Commissioners and boards, 2026-11-18, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_11182026-5296
+  - Leads named: Data center
+  - Also mentions: zoning
+  - "COMMUNICATIONS 1.COUNCIL BILL 2026-03 ORDINANCE NO. 2026-03 AN INTERIM ZONING ORDINANCE OF THE BUTTE-SILVER BOW COUNCIL OF COMMISSIONERS IMPOSING A MORATORIUM ON THE APPROVAL, CONSTRUCTION, DEVELOPMENT, EXPANSION, OR ESTABLISHMENT OF HYPER-SCALE DATA CENTERS WITHIN BUTTE-SILVER BOW COUNTY AND DIRECT"
+  - "Hold in Abeyance Committee Members Present /Absent Eric Mankins, Chair A Josh O’Neill, Vice Chair P Bill Boyle A Dan Callahan P Russ O’Leary P Trudy Healy P JUDICIARY COMMITTEE MEETING REPORT NOVEMBER 10, 2026 7:00 PM BUTTE SILVER-BOW COURTHOUSE CHAMBERS 1.COMMUNICATION NO. 2026-435 Michele Shea, Di"
+  - "Refer to Planning Department for Draft and Revision and Hold in Judiciary 3.COMMUNICATION NO. 2026-552 406 People First, requesting Council of Commissioners to refer this updated proposal of the Data Center Moratorium to the Judiciary Committee regarding Council Bill No. 2026-03."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-11-18, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_11182026-5296
+  - Leads named: Data center
+  - Also mentions: zoning
+  - "COMMUNICATIONS 1.COUNCIL BILL 2026-03 ORDINANCE NO. 2026-03 AN INTERIM ZONING ORDINANCE OF THE BUTTE-SILVER BOW COUNCIL OF COMMISSIONERS IMPOSING A MORATORIUM ON THE APPROVAL, CONSTRUCTION, DEVELOPMENT, EXPANSION, OR ESTABLISHMENT OF HYPER-SCALE DATA CENTERS WITHIN BUTTE-SILVER BOW COUNTY AND DIRECT"
+  - "Hold in Abeyance Committee Members Present /Absent Eric Mankins, Chair A Josh O’Neill, Vice Chair P Bill Boyle A Dan Callahan P Russ O’ Leary P Trudy Healy 上 City and County of Butte-Silver Bow 7|Page JUDICIARY COMMITTEE MEETING REPORT NOVEMBER 10, 2026 7:00 PM BUTTE SILVER-BOW COURTHOUSE CHAMBERS 1"
+  - "Refer to Planning Department for Draft and Revision and Hold in Judiciary 3.COMMUNICATION NO. 2026-552 406 People First, requesting Council of Commissioners to refer this updated proposal of the Data Center Moratorium to the Judiciary Committee regarding Council Bill No. 2026-03."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-11-10, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_11102026-5288
+  - Leads named: Data center
+  - Also mentions: zoning
+  - "COMMUNICATIONS 1.COUNCIL BILL 2026-03 ORDINANCE NO. 2026-03 AN INTERIM ZONING ORDINANCE OF THE BUTTE-SILVER BOW COUNCIL OF COMMISSIONERS IMPOSING A MORATORIUM ON THE APPROVAL, CONSTRUCTION, DEVELOPMENT, EXPANSION, OR ESTABLISHMENT OF HYPER- SCALE DATA CENTERS WITHIN BUTTE-SILVER BOW COUNTY AND DIREC"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-10-28, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_10282026-5274
+  - Leads named: Data center
+  - "JUDICIARY COMMITTEE MEETING OCTOBER 28, 2026 7:00 PM BUTTE SILVER-BOW COURTHOUSE CHAMBERS 1.COMMUNICATION NO. 2026-435 Michele Shea, District 2 Commissioner requesting Council of Commissioners concurrence to direct the County Attorney to prepare and introduce a temporary moratorium on data center de"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-10-14, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_10142026-5250
+  - Leads named: Data center
+  - Also mentions: zoning
+  - "PUBLIC WORKS COMMITTEE MEETING OCTOBER 14, 2026 6:30 PM BUTTE SILVER-BOW COURTHOUSE CHAMBERS No Meeting will be held JUDICIARY COMMITTEE MEETING OCTOBER 14, 2026 7:00 PM BUTTE SILVER-BOW COURTHOUSE CHAMBERS 1.COMMUNICATION NO. 2026-435 Michele Shea, District 2 Commissioner requesting Council of Comm"
+  - "PROVIDING FOR THE REPEAL OF ALL PARTS OF RESOLUTIONS IN CONFLICT HEREWITH AND PROVIDING FOR AN EFFECTIVE DATE HEREIN. 7.COUNCIL BILL 2026-03 ORDINANCE NO. 2026-03 AN INTERIM ZONING ORDINANCE OF THE BUTTE-SILVER BOW COUNCIL OF COMMISSIONERS IMPOSING A MORATORIUM ON THE APPROVAL, CONSTRUCTION, DEVELOP"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-09-24, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_09242026-5220
+  - Leads named: Data center
+  - "The summary of changes since August 27th 2026, outstanding portions of the update, data center updates and again to discuss the potential timeline going forward."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-09-23, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_09232026-5222
+  - Leads named: Data center
+  - Also mentions: zoning
+  - "City and County of Butte-Silver Bow 3|Page JUDICIARY COMMITTEE MEETING SEPTEMBER 23, 2026 7:00 PM BUTTE SILVER-BOW COURTHOUSE CHAMBERS 1.COMMUNICATION NO. 2026-435 Michele Shea, District 2 Commissioner requesting Council of Commissioners concurrence to direct the County Attorney to prepare and intro"
+  - "City and County of Butte-Silver Bow 4|Page 6.COUNCIL BILL 2026-03 ORDINANCE NO. 2026-03 AN INTERIM ZONING ORDINANCE OF THE BUTTE-SILVER BOW COUNCIL OF COMMISSIONERS IMPOSING A MORATORIUM ON THE APPROVAL, CONSTRUCTION, DEVELOPMENT, EXPANSION, OR ESTABLISHMENT OF HYPER - SCALE DATA CENTERS WITHIN BUTT"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-09-17, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_09172026-5219
+  - Leads named: Data center
+  - "The summary of changes since August 27th 2026, outstanding portions of the update, data center updates and again to discuss the potential timeline going forward."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-09-16, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_09162026-5218
+  - Leads named: Data center
+  - "City and County of Butte-Silver Bow 10 | P a g e Committee Members Present /Absent Eric Mankins, Chair P Josh O’Neill, Vice Chair P Bill Boyle P Russ O’Leary P Trudy Healy P Dan Callahan P JUDICIARY COMMITTEE MEETING REPORT AUGUST 26, 2026 7:00 PM BUTTE SILVER-BOW COURTHOUSE CHAMBERS 1.COMMUNICATION"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-09-16, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_09162026-5218
+  - Leads named: Data center
+  - "Committee Members Present /Absent Eric Mankins, Chair P Josh O’ Neill, Vice Chair P Bill Boyle P Russ O’ Leary P Trudy Healy P A) City and County of Butte-Silver Bow 12|Page Dan Callahan P JUDICIARY COMMITTEE MEETING REPORT AUGUST 26, 2026 7:00 PM BUTTE SILVER-BOW COURTHOUSE CHAMBERS 1.COMMUNICATION"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-09-09, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_09092026-5206
+  - Leads named: Data center
+  - "JUDICIARY COMMITTEE MEETING SEPTEMBER 9, 2026 7:00 PM BUTTE SILVER-BOW COURTHOUSE CHAMBERS 1.COMMUNICATION NO. 2026-435 Michele Shea, District 2 Commissioner requesting Council of Commissioners concurrence to direct the County Attorney to prepare and introduce a temporary moratorium on data center d"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-09-02, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_09022026-5203
+  - Leads named: Data center
+  - "Hold in the Committee of the Whole Pending Presentation / Public Hearing 3.COMMUNICATION TO BE READ AND ACTED UPON 1.COMMUNICATION NO. 2026-435 Michele Shea, District 2 Commissioner requesting Council of Commissioners concurrence to direct the County Attorney to prepare and introduce a temporary mor"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-09-02, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_09022026-5203
+  - Leads named: Data center
+  - Also mentions: zoning
+  - "Gallagher thanks everyone for coming tonight and wants to hear from everyone about the data center and other items on the agenda."
+  - "Hold in the Committee of the Whole Pending Presentation / Public Hearing 3.COMMUNICATION TO BE READ AND ACTED UPON 1.COMMUNICATION NO. 2026-435 Michele Shea, District 2 Commissioner requesting Council of Commissioners concurrence to direct the County Attorney to prepare and introduce a temporary mor"
+  - "County Attorney Enrooth states the definition has to be changed as it is too broad of a statement, being that we have data centers in Butte like NWE, Town Pump, Hospital, etc., and that it will not be a ordinance, it will be an intern zoning ordinance and he will work with Julia Crain on this."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-06-12, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_06122026-5105
+  - Leads named: Data center
+  - "Todd stated that for example, with the data center the question was asked about how much would stay in the community and they would be able to answer that a lot better if they had some outline of an infrastructure plan."
+  - "Todd T asked if they had considered speaking with outside council in that language."
+  - "Rody asked about the Data Center if it was a nonissue at this time, after backing out of the purchase considering the first refusal of REC."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-05-19, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_05192026-5069
+  - Leads named: Data center
+  - "Agenda Butte-Silver Bow Data Center Impact Chief Executive Ad-Hoc Committee Date: 05/19/2026 Time: 3:30PM Location:"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-04-24, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_04242026-5031
+  - Leads named: Data center
+  - "Henry Klobucar 4.4 Sabey Data Centers (Horizons Montana, LLC) Update John Morgan 5.0 Items from previous Board meetings 5.1 Amendment to the Purchase and Sale Agreement for Horizons Montana, LLC (Sabey Data Centers)."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-04-24, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_04242026-5031
+  - Leads named: Data center
+  - "Butte Silver Bow will then buy back what they do not need. 4.4 Sabey Data Center (Horizons Montana, LLC) update- Kayla stated that they are still actively speaking with them and working with them about additional opportunities."
+  - "Sabey stated that they love this community and want to locate and invest here. 5.0 Items from previous Board meetings 5.1 Amendment to the purchase and Sale Agreement for Horizons Montana LLC (Sabe Data Centers)."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-04-14, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_04142026-5017
+  - Leads named: Data center, Quantica Big Sky Campus
+  - Also mentions: well
+  - "They are very busy working on the data center project for Montana Connections so Karen encourages everyone if they have questions to please reach out or if you have not looked at the web site which is the ad hock committee’s web site that was formed buttedatacenteronfo.com and if you have any questi"
+  - "Jim mentioned that Pauline came in during the discussion in case anyone had any questions and Jim went back to the data center and asked if Karen had traveled with the last group and Karen told him that she had traveled previously."
+  - "Rick explained that they are Atlas power which is the facility out just south of where Rick is located they are currently the largest customer in their system right now using about 65 megawatts and they are looking to go to 150 and HAS URD Board Meeting Minutes from April 14, 2026 pg. 2 then there i"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-04-08, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_04082026-5014
+  - Leads named: Data center
+  - Also mentions: well
+  - "Seeing the facilities (not just Sabey) for myself, at night, has reinforced my take, and that of the BLDC board, that the data center will be good for Butte."
+  - "The data center was extremely quiet and the lighting was dim."
+  - "Community members are very pleased with what the data centers (not just Sabey) have done for their town, like new infrastructure in the community as well as jobs, taxes and Community engagement and support."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-03-10, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_03102026-4973
+  - Leads named: Data center
+  - "In Butte as a general in the center of attention is a possible large data center in our community and their offices have researched a lot on this and are really excited about the possibilities it could be."
+  - "Erin went on to say when someone said data center my ears kind of perked, they partner a lot with amazon and a lot of the data centers especially around Pascoe, Boardman and Hermiston area."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-02-10, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_02102026-4945
+  - Leads named: Data center
+  - "Agenda BSB Data Center Impact Ad-Hoc Committee Date: 02/11/2026 Time: 4 PM Location:"
+  - "Council of Commissioners Chambers Call to Order Approval of Previous Meeting Minutes 02/03/2026 Short Power Data Center Estimated Impact Presentation (10-15 Min) Final Slide Deck PowerPoint Work Actions for Next Meeting Public Comments/Questions Adjournment Confirm next meeting date and time."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-02-03, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_02032026-4932
+  - Leads named: Data center
+  - "Agenda Butte-Silver Bow Data Center Impact Chief Executive Ad-Hoc Committee Date: 2/3/2026 Time: 4 PM Location:"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-01-30, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_01302026-4928
+  - Leads named: Data center
+  - "Mercury The City-County of Butte-Silver Bow Date 1.0 Call Meeting to Order Noon Friday 2.0 Approval of minutes from 11.14.25 and 12.12.25 January 30, 2026 3.0 Action Items Members 3.1 Amendment to the Purchase and Sale Agreement for Horizons Montana, LLC (Sabey Data Centers)."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-01-30, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_01302026-4928
+  - Leads named: Data center
+  - "Action items. 3.1 Amendment to the Purchase and Sale agreement for Horizons Montana, LLC (Sabey Data Centers)."
+  - "Kayla stated that there has been a lot of talk in the committee, that people have googled a lot of other data centers and they don’t provide that many jobs, and Sabey is just a data center that is run a lot differently than your average data center."
+  - "Kayla stated that they will be providing that information in phases and Kayla will section out what construction jobs are and what the jobs are directly for the data center once they’re built out."
+  - "John stated that the one thing to remember is that this data center is not a bit-coin mining operation, because the public is correlating that to this and the data center doesn’t open its walls to suck air in from the outside and push it through the roof like the south facility does."
+  - "Karen stated that from what research that they have done, that the amount of noise that it generates, the trains and interstate in the area make a much larger noise than compared to what a data center operating like Sabey makes."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-01-27, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_01272026-4922
+  - Leads named: Data center
+  - "Agenda Butte-Silver Bow Data Center Impact Chief Executive Ad-Hoc Committee Date: 1/27/2026 Time: 4 PM Location:"
+  - "Old Business • NEW Large Load Tariff • PJM vs MT Electric Market 6."
+- Butte-Silver Bow Council of Commissioners and boards, 2026-01-27, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_01272026-4923
+  - Leads named: Data center
+  - "Bob also wanted to know if there were any Mother Lode updates or the data center."
+  - "Pauline stated that they are working with the engineering and architecture firms consistently to get some numbers together for the Mother Lode and they have formed some meetings to take place for the data center to help answer and questions the public may have and Kayla is always open to contacting "
+- Butte-Silver Bow Council of Commissioners and boards, 2026-01-20, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_01202026-4913
+  - Leads named: Data center
+  - "Agenda Butte-Silver Bow Data Center Impact Chief Executive Ad-Hoc Committee Date: 1/20/2026 Time: 4 PM Location:"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-01-20, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_01202026-4913
+  - Leads named: Colstrip, Data center, Dave Gates, NorthWestern peaking
+  - Also mentions: well
+  - "Agenda Butte-Silver Bow Data Center Impact Chief Executive Ad-Hoc Committee Date: 1/13/2026 Time: 4 PM Location:"
+  - "(Attached) = Team can review and provide comments e MCBDP Board e Brian Sullivan gave the meeting over to Todd Tregidga to talk about the Montana Connections Business Development Park Board (background and ， discussions/approvals with Sabey Data Centers) e Todd T. passed out a map (see attached) a."
+  - "Explained that the MCBDP board is a stewart of the land and that the can only make recommendations ° Data Center Impact Assessment Infrastructure Impact - Power usage e Bob Morris passed out a 2 page document relating to data center power usage (see attached) a."
+  - "Mick Ringsak referred him to a study that was done in Florida relating to power usage and data centers. e Bob Morris- discussed PSC allowing Northwestern Energy to add acquired watts to the tax base."
+  - "PSC is the regulatory body. e Paul Babb discussed Colstrip is a bridge for providing power now and into the future, and it is a good thing for our customers and NorthWestern Energy. e Multiple Audience members asked if there are other data centers looking to come to Montana in the future and asked i"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-01-13, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_01132026-4906
+  - Leads named: Data center
+  - "Agenda Butte-Silver Bow Data Center Impact Chief Executive Ad-Hoc Committee Date: 01/09/2026 Time: 4 PM Location:"
+- Butte-Silver Bow Council of Commissioners and boards, 2026-01-13, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_01132026-4906
+  - Leads named: Data center
+  - "Butte-Silver Bow Data Center Impact Chief Executive Ad-Hoc Committee Date: 01/06/2026 Time: 4 PM Location:"
+  - "Information gathering, what the impact could be, questions have been asked about the ATLAS crypto-mining, and the public may want us to have answers Tight timeline before Feb 11 deadline Roll call & Introductions Tammy Burke over the phone, everyone else was in attendance."
+  - "Data Center Discussion How this came about:"
+  - "Karen Byrnes discussed how Sabey came to their department last year and was looking for land and were interested in Butte-Silver Bow and developing a data center in Butte."
+  - "Visited the site in Quincy WA, said that what Sabey has vs Atlas crypto mining is night and day."
+- Butte-Silver Bow Council of Commissioners and boards, 2025-10-28, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_10282025-4832
+  - Leads named: Data center, NorthWestern peaking
+  - Also mentions: well
+  - "Karen took a trip out to Quincy Washington to see the data center that is being proposed a complex like that for here in Butte with the Sabe Corporation."
+  - "It’s not what you would think of as a data center."
+  - "The data center has interacted with the school district it is like 24 different pathways within their high school, and the students can receive a certificate related to technology and data centers, electricity, all of those kinds of things."
+  - "Karen stated that everyone knows that the data centers are not going anywhere we will need them."
+  - "The technology of data centers is also advancing so everything that they do is going to get smaller and tighter as they advance as well."
+- Butte-Silver Bow Council of Commissioners and boards, 2024-05-08, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_05082024-4278
+  - Leads named: NorthWestern peaking
+  - "Northwestern Energy has requested an easement for a new gas line on the south end of the airfield."
+- Butte-Silver Bow Council of Commissioners and boards, 2024-04-03, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_04032024-4239
+  - Leads named: NorthWestern peaking
+  - "Northwestern Energy has requested an easement for a new gas line on the south end of the airfield."
+- Cascade County Commission, 2026-06-16, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_06162026-978?packet=true
+  - Leads named: Data center
+  - Also mentions: well, zoning
+  - "Kate McKainey: introduces herself and says she si the secretary for the Grandview Estates, but she is speaking for herself."
+  - "The term includes public and private pipeline pumping stations, sewage treatment plants, electrical substations, water towers, and the like."
+  - "DATA CENTERS AND DIGITAL MINING 0.0 0.0 76-2-1003."
+  - "Commented [MH63] Harris, Michael 6/11/2026 9:46:00 AM Updated to meet the state requirements on zoning and data centers."
+  - "There is no need to look at any special zoning conditions for data centers in this county aside from determining where they fit as a use, i.e., commercial, MU-20, I-2, etc."
+- Cascade County Commission, 2026-04-01, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_04012026-948?packet=true
+  - Leads named: Data center
+  - "Physical proteclion mechanisms for all information assets and information technology to ensure such assets and technology are stored and protected in appropriate data centers; b."
+  - "Encryptlon Standards Contraclor's encryption shall meet validation cryptography standards as specified by NIST in FIPS 14G2 (or latest revision) and subsequent seqJrity requirements or guidelines."
+- Cascade County Commission, 2026-02-17, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_02172026-933?packet=true
+  - Leads named: Colstrip
+  - "ACTIVE Owners: 4 BEARS LLC % TED STIMAC PO BOX 752 COLSTRIP, MT 59323-0752 ZAHARA-LUNDHOLM LLP % DENNIS G MINEMYER CPA 3700 S RUSSELL ST STE 112B MISSOULA, MT 59801 Priority Date:"
+  - "ACTIVE Owners: 4 BEARS LLC % TED STIMAC PO BOX 752 COLSTRIP, MT 59323-0752 Priority Date:"
+  - "MW MW 14 EW 5.00 AC LOT 23 MW 7' 8 13 465.84 '4 2.6 59 2.6 ' 2" 5.31 AC EE .6 PROPOSED BUILDINGS 9% 15 W 0' 429.42 LOT 4 D ' W ' 05 DR 6.46 AC 5' 0. 7 4.92 LOT 2 15 IV 5."
+  - "MW % RETENTION PONDS ' 94 14 E 639.33' 8.32 AC 5. 4. 5.04 DRAINFIELD (TYP) 52 25 554.22' T 3.86% (OPEN SPACE) % E T TEST PIT LOCATION 5' % SEE DETAIL 2/C5.1 0.0 E 99 ' 56 3."
+  - "CDF .62 S88°11'10"E 310.07' 54 MW 21 AND UTILITY 4.3 8' S86°01'48"E S86°01'48"E DESIGNED BY:"
+- Cascade County Commission, 2026-01-28, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_01282026-926?packet=true
+  - Leads named: Data center
+  - "Unless mandated by law or court order, no audits are allowed wilhin a data center for security and compliance reasons."
+  - "Audit- locations, if not remote will generally be those location(s) where Customer Data is accessed, or Processed, excluding data centers."
+  - "The data importer utilizes a global network of data centers and managemenUsupport facilities, and processing may take place in any jurisdiction where data importer or its Sub-processors utilize such facilities."
+  - "The data importer utilizes a global network of data centers and managemenvsupport facilities, and processing may take place in any jurisdiction where data importer or its Sub-processors utilize such facilities. ln accordance with the DPA, the data exporter agrees the data importer may hire other com"
+  - "During one of these power outages, the backup UPS will keep the critical items online until the backup generator and transfer switch have kicked on and switched over."
+- Cascade County Commission, 2026-01-22, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_01222026-923?packet=true
+  - Leads named: Data center
+  - "Ken Thorton: says it wouldn’t hurt to look at data centers."
+- Rosebud County Commissioners (monthly minutes), date not shown, document: October 2026, https://rosebudcountymt.gov/wp-content/uploads/2026/11/October-2026.pdf
+  - Leads named: Colstrip
+  - "Commissioner Joiner stated that the contract is for assistance with the Economic Development grant awarded from the appropriations bill to complete paving of the remainder of Castle Rock Road near Colstrip, MT, ensuring the grant is administered correctly until the project is finished."
+- Rosebud County Commissioners (monthly minutes), date not shown, document: September 2026, https://rosebudcountymt.gov/wp-content/uploads/2026/10/September-2026.pdf
+  - Leads named: Colstrip
+  - "Commissioner Lee moved to approve the call to advertise an RFQ for Tillit Field in Forsyth and Ricks Field in Colstrip."
+- Rosebud County Commissioners (monthly minutes), date not shown, document: July 2026, https://rosebudcountymt.gov/wp-content/uploads/2026/08/July-2026.pdf
+  - Leads named: Colstrip
+  - "Now it is time to select a cleaning bid for the Human Services Building and Law Enforcement Center in Colstrip."
+  - "Commissioner Joiner motioned to accept the Colstrip Cleaning bid from Cory Hert DBA CS Cleaning."
+- Rosebud County Commissioners (monthly minutes), date not shown, document: June 2026, https://rosebudcountymt.gov/wp-content/uploads/2026/07/June-2026.pdf
+  - Leads named: Colstrip
+  - "Commissioner Lee seconds the motion to take no action, motion carried, 3-0 It is now time to open bids for Cleaning and Maintenance services for Rosebud County buildings in Colstrip."
+- Rosebud County Commissioners (monthly minutes), date not shown, document: May 2026, https://rosebudcountymt.gov/wp-content/uploads/2026/06/May-2026.pdf
+  - Leads named: Colstrip
+  - Also mentions: mou
+  - "Commissioner Joiner motioned to approve the MOU between the City of Colstrip, Rosebud County, and Hanna Schantz for Conflict Cases."
+- Rosebud County Commissioners (monthly minutes), date not shown, document: March 2026, https://rosebudcountymt.gov/wp-content/uploads/2026/04/March-2026.pdf
+  - Leads named: Colstrip
+  - "Discussion included Commissioner Lee stating that our contract with KLJ has expired and must be renewed every five years, but this is just for the project to acquire snow equipment for the Colstrip Airport."
+  - "Commissioner Lee motioned to approve the C Green contracts for the Forsyth and Colstrip Libraries, along with the Forsyth and Colstrip Sheriff’s offices."
+- Rosebud County Commissioners (monthly minutes), date not shown, document: December 2025, https://rosebudcountymt.gov/wp-content/uploads/2026/01/December-2025.pdf
+  - Leads named: Colstrip
+  - "Colstrip Mayor Williams asked about the benefits to the county and why NextEra would seek an abatement if it didn’t benefit them financially."
+  - "OR VINCENT 70.00 162834 HEBERLE FORD 1403.99 162784 TRACTOR & EQUIPMENT 254.44 162835 HOODOO LAND HOLDINGS LLC 125.00 162785 CITY OF COLSTRIP 1303.41 162836 MACR-MT ASSN."
+- Rosebud County Commissioners (monthly minutes), date not shown, document: November 2025, https://rosebudcountymt.gov/wp-content/uploads/2025/12/November-2025.pdf
+  - Leads named: Colstrip
+  - "Sheriff Fulton announced that Range Telephone would shut down service for approximately an hour to add the Colstrip Sheriff's Office to the fiber server."
+- Lewis and Clark County Commission (minutes), 2026-04-28, document: 4-28-26 (PDF, 2MB), https://www.lccountymt.gov/files/assets/county/v/1/government/commission-bocc/documents/bocc-minutes/2026/4-28-26.pdf
+  - Leads named: Data center
+  - Also mentions: well
+  - "He thinks redundancies should be kept in and expansion should not be allowed to grandfathered properties. [1 :24:02][2 of 2] MaryAnn Dunwell, State Senator, she agrees with streamlining, but she feels the list of restrictions should remain and data centers should be added to the restrictions list. ["
+  - "After speaking to neighbors, found people don't feel fairly represented so don't bother going to any public meetings."
+- Missoula County Commissioners and Planning Board, 2026-12-02, packet: Consolidated Land Use Board Consolidated Land Use Board Agenda Packet December 2, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18753,plainText=false)
+  - Leads named: Data center
+  - Also mentions: air quality, well, zoning
+  - "Data Center Interim Zoning:"
+  - "Svein Newman, Climate Action Program Manager; and Patrick Swart, Planner III — Missoula County Planning, Development & Sustainability STAFF PRESENTATION Patrick Swart (Patrick), Planner III with Missoula County Planning, Development & Sustainability (PDS), introduced the special presentation on the "
+  - "Patrick explained that the study resulted from the interim zoning adopted by the County Commissioners on July 9, 2026, which established a one-year moratorium on new and expanded data centers in unincorporated Missoula County."
+  - "The draft study focuses primarily on potential impacts associated with data center development, while also considering future policy opportunities."
+  - "He noted that data centers vary significantly in size, location, design, and operation, and while not every facility would experience all 13 impacts, the study found that significant impacts are possible and should be considered in future policy decisions."
+- Missoula County Commissioners and Planning Board, 2026-11-12, agenda: Commissioners' Public Meeting BCC Commissioners' Public Meeting November 12, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18701,plainText=false)
+  - Leads named: Data center
+  - Also mentions: zoning
+  - "Accept the Data Center Interim Zoning Study and provide direction to County staff to mitigate impacts of data centers IX."
+- Missoula County Commissioners and Planning Board, 2026-11-12, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting November 12, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18702,plainText=false)
+  - Leads named: Data center, NorthWestern peaking, Quantica Big Sky Campus
+  - Also mentions: air quality, tax abatement, tax incentive, well, zoning
+  - "Accept the Data Center Interim Zoning Study and provide direction to County staff to mitigate impacts of data centers IX."
+  - "Accept the Data Center Interim Zoning Sustainability Department - Study and provide direction to County Data Center Team staff to mitigate impacts of data centers Department:"
+  - "Data Center Study Special Presentation and Public Hearing Project Location:"
+  - "Project/Contract End Date: 7/8/2027 Action Request Summary RECOMMENDED MOTION I MOVE to accept the Data Center Interim Zoning Study, based on the findings and conclusions and public testimony, and direct appropriate staff to proceed with the study’s recommended course of action by: 1."
+  - "Developing updated countywide zoning regulations to address identifiable data center land use impacts, with final regulations to be completed after the 2027 Montana Legislative Session so that any statutory changes can be addressed; 2."
+- Missoula County Commissioners and Planning Board, 2026-11-12, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes November 12, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18751,plainText=false)
+  - Leads named: Data center
+  - Also mentions: zoning
+  - "OTHER BUSINESS [Time stamp – 06:40] Data Center Interim Study Commissioner Strohmaier made the motion to accept the data center interim zoning study based on the findings and conclusions in public testimony and direct appropriate staff to proceed with the study's recommended course of action by: 1."
+  - "Developing updated countrywide zoning regulations to address identifiable data center land use impacts, with final regulations to be completed after the 2027 Montana legislative session so that any statutory changes can be addressed. 2."
+  - "Working with the county's legislative delegation, other local governments and departments, and interested organizations on appropriate regulations and legislation addressing data center impacts that cannot be adequately addressed through local zoning. 3."
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-11-04, agenda: Consolidated Land Use Board Consolidated Land Use Board Agenda November 4, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18651,plainText=false)
+  - Leads named: Data center
+  - Also mentions: zoning
+  - "Data Center Interim Zoning:"
+- Missoula County Commissioners and Planning Board, 2026-11-04, packet: Consolidated Land Use Board Consolidated Land Use Board Agenda Packet November 4, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18652,plainText=false)
+  - Leads named: Data center, NorthWestern peaking, Quantica Big Sky Campus
+  - Also mentions: air quality, tax abatement, tax incentive, well, zoning
+  - "Data Center Interim Zoning:"
+  - "Missoula, MT 59802 P: 406.258.4657 | F: 406.258.3920 E: [email removed] Data Center Zoning Study EXECUTIVE SUMMARY On July 9, 2026, the Missoula Board of County Commissioners adopted interim countywide zoning establishing a one-year moratorium on new or expanded data centers through July 8, 2027, un"
+  - "The study builds on information developed during consideration of the moratorium and the review of a proposed initially-7-megawatt artiﬁcial intelligence data center at the Bonner Mill."
+  - "Data centers can vary greatly in scale and operation, from comparatively small enterprise facilities to hyperscale campuses occupying hundreds of acres and consuming enormous amounts of electricity."
+  - "Data centers generally operate continuously and rely on cooling systems, backup generation, batteries, and other infrastructure that can create off-site impacts."
+- Missoula County Commissioners and Planning Board, 2026-11-04, minutes: Consolidated Land Use Board Consolidated Land Use Board Minutes November 4, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18779,plainText=false)
+  - Leads named: Data center
+  - Also mentions: air quality, well, zoning
+  - "Data Center Interim Zoning:"
+  - "Svein Newman, Climate Action Program Manager; and Patrick Swart, Planner III — Missoula County Planning, Development & Sustainability STAFF PRESENTATION Patrick Swart (Patrick), Planner III with Missoula County Planning, Development & Sustainability (PDS), introduced the special presentation on the "
+  - "Patrick explained that the study resulted from the interim zoning adopted by the County Commissioners on July 9, 2026, which established a one-year moratorium on new and expanded data centers in unincorporated Missoula County."
+  - "The draft study focuses primarily on potential impacts associated with data center development, while also considering future policy opportunities."
+  - "He noted that data centers vary significantly in size, location, design, and operation, and while not every facility would experience all 13 impacts, the study found that significant impacts are possible and should be considered in future policy decisions."
+- Missoula County Commissioners and Planning Board, 2026-08-05, packet: Consolidated Land Use Board Consolidated Land Use Board Agenda Packet August 5, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18323,plainText=false)
+  - Leads named: Data center
+  - Also mentions: zoning
+  - "COMMENTS FROM BOARD MEMBERS [Time stamp – 48:28] Rick updated the Board on the Board of County Commissioners' consideration of a moratorium and emergency zoning related to AI data centers 13."
+  - "The Board of County commissioners considering a moratorium and emergency zoning on AI data centers."
+- Missoula County Commissioners and Planning Board, 2026-07-09, agenda: Commissioners' Public Meeting BCC Public Meeting Agenda July 09, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17235,plainText=false)
+  - Leads named: Data center
+  - Also mentions: zoning
+  - "Data center moratorium interim zoning, Karen Hughes, Planning, Development, and Sustainability IX."
+- Missoula County Commissioners and Planning Board, 2026-07-09, packet: Commissioners' Public Meeting BCC Public Meeting Agenda Packet July 09, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17236,plainText=false)
+  - Leads named: Data center, NorthWestern peaking
+  - Also mentions: air quality, well, zoning
+  - "Data center moratorium interim zoning, Karen Hughes, Planning, Development, and Sustainability IX."
+  - "Rick shared with the Board that he is the Chair of the of the Bonner Milltown Community Council, but stated that he was speaking in the professional capacity as a planner."
+  - "The second parcel is legally described as STATE ALLOCATION - BONNER SUB-STATION - IN NE4NE4 and contains an energy substation."
+  - "There are only two other properties within this targeted economic development district, one of which is the Northwestern Energy Substation."
+  - "Due to legislative changes, the substation was able to reallocate their taxes, therefore no longer contributing to the development district."
+- Missoula County Commissioners and Planning Board, 2026-07-01, minutes: Consolidated Land Use Board Consolidated Land Use Board Minutes July 1, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18345,plainText=false)
+  - Leads named: Data center
+  - Also mentions: zoning
+  - "COMMENTS FROM BOARD MEMBERS [Time stamp – 48:28] Rick updated the Board on the Board of County Commissioners' consideration of a moratorium and emergency zoning related to AI data centers 13."
+  - "The Board of County commissioners considering a moratorium and emergency zoning on AI data centers."
+- Missoula County Commissioners and Planning Board, 2026-06-18, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet June 18, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17174,plainText=false)
+  - Leads named: Data center
+  - Also mentions: well
+  - "Action Request Summary On March 31st, NorthWestern Energy filed an application with the Montana Public Service Commission to establish a New Large Load Tariff Rule (Docket 2026.04.023)."
+  - "This is the principal proceeding in which the PSC will structurally determine how to handle potential data center electrical supply service by NorthWestern, including potential provisions to prevent cost shifting or subsidy by existing customers of transmission resources or power plants built to ser"
+  - "Under the proposed action, Missoula County would file to intervene in the large load tariff docket, represented by Uda Law."
+  - "A single backup generator is assumed for Wells 1 and 2. 94 7."
+- Missoula County Commissioners and Planning Board, 2026-06-03, minutes: Consolidated Land Use Board Missoula Consolidated Planning Board Minutes June 3, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17219,plainText=false)
+  - Leads named: Data center
+  - Also mentions: zoning
+  - "STAFF ANNOUNCEMENTS [Time stamp – 3:51] Karen Hughes, Director of the Missoula County Planning, Development and Sustainability (PDS) Department provided an update on the proposed Bonner Data Center Special Exception application."
+  - "He also expressed concerns about the proposed AI data center, including water and energy use."
+  - "I'm sure you've all been hearing about a proposed special exception that's coming towards the board slowly for the data center that's proposed out in Bonner."
+  - "I mean, we know that there's a request to have a data center which requires a special exception review."
+  - "The the section that provides the standards for data centers is the same As for cryptocurrency mining operations, and that's in Chapter 4 the use standards."
+- Missoula County Commissioners and Planning Board, 2026-05-28, packet: Commissioners' Public Meeting BCC Public Meeting Agenda Packet May 28, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17028,plainText=false)
+  - Leads named: Data center, Dave Gates
+  - Also mentions: rezon, subdivision, well, zoning
+  - "Agency review and technical analysis highlight several key issues affecting the area, including constrained transportation conditions near the interchange and school corridor, shallow and highly vulnerable groundwater within a sole source aquifer, wildfire hazard in surrounding upland areas, and the"
+  - "Mill Creek Ranches covenants 1969 3."
+  - "Mill Creek Ranches covenants 1974 4."
+  - "Mill Creek Ranches 67 2."
+  - "Petition #1 makes up approximately 397 acres bounded on the south by the Frenchtown Frontage Road, on the east by Mill Creek Road and Springhill Road, on the north generally by the section line, and on the west by the Frenchtown High School and mobile home park accessed by French Valley Lane."
+- Missoula County Commissioners and Planning Board, 2026-05-12, packet: Commissioners' Special Public Meeting BCC Special Public Meeting Agenda Packet May 12, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16937,plainText=false)
+  - Leads named: Colstrip, Data center, Dave Gates
+  - Also mentions: rezon, subdivision, well, zoning
+  - "Because much of Missoula' Charlie Burzynski s power comes from the Northwestern energy 55% stake in the Colstrip power plant, I belie ve that reducing the amount of power consumed within the city is an important step in reduc ing the amount of pollution created by the Colstrip plant."
+  - "The Colstrip power plant is unique AGREES DISAGREES REPLIES for how outdated and dirty its power generation is."
+  - "Speciﬁcally, the unit 4 of the power plant has the highest degree of arsenic and lead output in the entire country."
+  - "This article highlights the outrageous levels of pollution created by the Colstrip plant. https://meic.org/montanans-dont-deserve-highest-coal-plant-pollution-rate-in-the-nation/ GUEST BOOK Let us know what you think by logging in or creating an account and submitting your comment below. 08 March 26"
+  - "Reducing the amount of p Charlie Burzynski ower consumed in Missoula, speciﬁcally, power consumed from NorthWestern energy's 55 % stake in the Colstrip powerplant, is an important step to reducing emissions of not just car bon, but other toxic chemicals."
+- Missoula County Commissioners and Planning Board, 2026-04-30, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting Agenda Packet April 30, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16893,plainText=false)
+  - Leads named: Data center, Dave Gates
+  - Also mentions: rezon, subdivision, well, zoning
+  - "The surrounding properties are made up of similarly sized parcels all utilizing Mill Creek Road and Bud Lake Road for access to the frontage road running parallel to Interstate 90. b."
+  - "Agency review and technical analysis highlight several key issues affecting the area, including constrained transportation conditions near the interchange and school corridor, shallow and highly vulnerable groundwater within a sole source aquifer, wildfire hazard in surrounding upland areas, and the"
+  - "Mill Creek Ranches covenants 1969 3."
+  - "Mill Creek Ranches covenants 1974 4."
+  - "Mill Creek Ranches 279 2."
+- Missoula County Commissioners and Planning Board, 2026-04-16, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet April 16, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16819,plainText=false)
+  - Leads named: NorthWestern peaking
+  - "NorthWestern Energy is a three-state regulated electric and gas utility that provides service to much of urban Missoula County, and is seeking to merge with another large electric and gas utility -- Black Hills Corporation, which is headquartered in South Dakota."
+  - "Nothing in this settlement will be construed to preclude City or County from involvement in any other Commission proceedings or dockets relating to issues raised in the context of this merger, such as rate cases or a large load tariff."
+- Missoula County Commissioners and Planning Board, 2026-01-20, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet January 20, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14375,plainText=false)
+  - Leads named: Data center, NorthWestern peaking
+  - Also mentions: zoning
+  - "The way zoning has traditionally been done is that we have decided what we like and we set that as the top bar and generally speaking that has been dictated by wealthier neighborhoods and the the poorer neighborhoods have been the place where."
+  - "You might gently think that certain developments can happen over years, as one speaker addressed that think."
+  - "As a fall back 'cause, I think generally speaking it's these are really good amendments and they are."
+  - "I'd I'd have just a quick couple color points to exactly what you're speaking to."
+  - "So you you're speaking to like a progressive or like the 1st 30 do not apply and then your activity area begins counting towards 3132."
+- Missoula County Commissioners and Planning Board, 2026-01-08, packet: Commissioners' Public Meeting BCC Public Meeting Agenda Packet January 08, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14311,plainText=false)
+  - Leads named: Data center
+  - Also mentions: well, zoning
+  - "For purposes of this study, an EDU is defined as 2.3 people and 73 gallons per person per day with a peaking factor of 3.36."
+  - "Cryptocurrency Mining Operations:"
+  - "Questions were raised about cryptocurrency mining operations and whether this area would see an increase and if there are regulations regarding them."
+  - "Staff shared cryptocurrency mining operations and data centers are limited to areas zoned for industrial use and must provide renewable energy sources."
+  - "Karen shared cryptocurrency mining operations and data centers are limited to areas zoned for industrial use and must provide renewable energy sources."
+- Missoula County Commissioners and Planning Board, 2025-12-04, packet: Commissioners' Public Meeting Commissioners' Public Meeting Agenda Packet December 04, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14226,plainText=false)
+  - Leads named: Data center
+  - Also mentions: well, zoning
+  - "Cryptocurrency Mining Operations:"
+  - "Questions were raised about cryptocurrency mining operations and whether this area would see an increase and if there are regulations regarding them."
+  - "Staff shared cryptocurrency mining operations and data centers are limited to areas zoned for industrial use and must provide renewable energy sources."
+  - "Karen shared cryptocurrency mining operations and data centers are limited to areas zoned for industrial use and must provide renewable energy sources."
+  - "And another utilize methods to convert those biosolids into gas until bio gas product that they can use for power generation as well."
+- Missoula County Commissioners and Planning Board, 2025-11-04, minutes: Planning Board Missoula Consolidated Planning Board Minutes November 4, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14134,plainText=false)
+  - Leads named: Data center
+  - Also mentions: well, zoning
+  - "Karen shared cryptocurrency mining operations and data centers are limited to areas zoned for industrial use and must provide renewable energy sources."
+  - "And another utilize methods to convert those biosolids into gas until bio gas product that they can use for power generation as well."
+  - "Discussions built into concerns over like pressures to develop data centers."
+  - "So Missoula County is possibly the only county in the United States that has zoning related to cryptocurrency mining operations and data centers."
+  - "The legislature, the legislature required that data centers meet the have the same standards applied to them as cryptocurrency mining operations."
+- Missoula County Commissioners and Planning Board, 2025-08-28, packet: Commissioners' Administrative Meeting BCC Commissioners' Administrative Public Meeting Agenda Packet August 28, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13832,plainText=false)
+  - Leads named: Dave Gates
+  - "Pine Missoula, MT 59802 P: 406.258.4877 | F: 406.258.3943 E: [email removed] BCC 2025-134 Aug. 28, 2025 David Thompson 15660 Mill Creek Road Frenchtown, MT 59834 [email removed] Dear David, We are pleased to appoint you as a regular member of the West Valley Community Council."
+- Missoula County Commissioners and Planning Board, 2025-07-16, packet: Board of Adjustment Missoula County Zoning Board of Adjustment Agenda Packet July 16, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13632,plainText=false)
+  - Leads named: NorthWestern peaking
+  - Also mentions: well, zoning
+  - "NorthWestern Energy will provide electric and gas to the site."
+  - "A REMOVE 18,545 SY OF EXISTING GRAVEL °56 12 TP 3125 6 N6 ' (F B NEATLINE SAWCUT AND REMOVE 1,570 SY OF EXISTING ASPHALT TP ) GROUNDWATER MONITORING #4 S87°08'15"E, 77.32' (F) O 40.88 ' (F) 3'29"E, 2 TP RELOCATE TOPSOIL STOCKPILE, DO NOT DISTURB EXISTING O C GROUND SURFACE BENEATH STOCKPILE N83°2 TP"
+  - "SUBJECT PROPERTY IS LOCATED IN THE NORTHEAST 14 36 TP MW OF SECTION 2, TOWNSHIP 12 NORTH, RANGE 20 WEST, 7° DESCRIPTION P.M.M., MISSOULA COUNTY, MONTANA, CONTAINING S2 O 11.26 ACRES MORE OR LESS."
+  - "VERTICAL COORDINATES ARE NAVD88, DERIVED FROM 81 MW SURVEY GRADE RTK GPS OBSERVATION."
+  - "FF O ) GF ' (F F O F 7 F2.5 F , 70GF MW O "W PRELIMINARY - JUNE 2025 F 'FF0 0 35 O O ° 3 0G F 31 FF 6 8 O FS GF F F O F GF O O F FF O FF GF N F GF F F 1 F GF FF F W E GF FF F MISSOULA GF CONTROL POINT TABLE B S POINT # NORTHING EASTING ELEVATION DESCRIPTION 0 50 100 IN FEET 1 972647.29 825464.90 313"
+- Missoula County Commissioners and Planning Board, 2025-07-01, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet July 1, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13601,plainText=false)
+  - Leads named: Data center
+  - Also mentions: conditional use, zoning
+  - "Digital Asset Mining, Major Utilities and Services, Detention and Correctional Facilities, and Data Centers are conditional uses in the M1-2 / NC-MDP overlay zoning district."
+  - "Digital Asset Mining, Major Utilities and Services, Detention and Correctional Facilities, 5 63 and Data Centers are conditional uses in the M1-2 / NC-MDP overlay zoning district."
+- Missoula County Commissioners and Planning Board, 2025-06-26, packet: BCC Commissioners' Public Meeting BCC Commissioners' Public Meeting Agenda Packet June 26, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13607,plainText=false)
+  - Leads named: Dave Gates
+  - Also mentions: subdivision
+  - "The peak hourly flow is calculated by multiplying the average daily flow by a peaking factor (PF)."
+  - "The 100 gpcd figure must be used which, in conjunction with a peaking factor from equation (10-1), is intended to cover normal infiltration for systems built with modern construction techniques (refer to Section 31 Separation of Clear Water)."
+  - "The Black Cat Fire burned in timber and grasslands between roughly Mill Creek and west of the O’Keefe Creek Area, north of Hawthorn Springs Subdivision."
+  - "Some of the people now speaking o ut have not taken the time to reach out to us directly, even though we’ve made ourselv es available."
+- Missoula County Commissioners and Planning Board, 2025-06-17, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet June 17, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13553,plainText=false)
+  - Leads named: Data center
+  - "NICE will assist with all technical discussions with third parties where applicable. • The Customer will provide a remote connection to the DSG virtual machines deployed within the Customer environment, to enable NICE to install and support the product. • The Customer will provide the hardware and s"
+  - "These data centers provide enhanced security policies for access control and maintenance, sufficient to meet CJIS security policy requirements (https://www.fbi.gov/services/cjis/cjis-security- policy-resource-center/view)."
+  - "Connections are made to Customer’s data sources through a Data Source Gateway(s) (DSG) deployed within the Customer Infrastructure, via a secure encrypted link to the Justice SaaS Solution instance deployed within the MS Azure data centre."
+  - "All data is synchronously replicated across three different storage nodes within the same Azure datacentre."
+- Missoula County Commissioners and Planning Board, 2025-05-29, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting Packet May 29 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13475,plainText=false)
+  - Leads named: Dave Gates
+  - Also mentions: subdivision
+  - "The Black Cat Fire burned in timber and grasslands between roughly Mill Creek and west of the O’Keefe Creek Area, north of Hawthorn Springs Subdivision."
+  - "Some of the people now speaking o ut have not taken the time to reach out to us directly, even though we’ve made ourselv es available."
+- Missoula County Commissioners and Planning Board, 2025-05-22, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting Packet May 22, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13450,plainText=false)
+  - Leads named: Dave Gates
+  - Also mentions: subdivision
+  - "The Black Cat Fire burned in timber and grasslands between roughly Mill Creek and west of the O’Keefe Creek Area, north of Hawthorn Springs Subdivision."
+  - "Some of the people now speaking o ut have not taken the time to reach out to us directly, even though we’ve made ourselv es available."
+- Missoula County Commissioners and Planning Board, 2025-04-24, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting Agenda Packet April 24, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13325,plainText=false)
+  - Leads named: Data center, Dave Gates
+  - Also mentions: subdivision
+  - "The Black Cat Fire burned in timber and grasslands between roughly Mill Creek and west of the O’Keefe Creek Area, north of Hawthorn Springs Subdivision."
+  - "Some of the people now speaking o ut have not taken the time to reach out to us directly, even though we’ve made ourselv es available."
+  - "The precipitation depth of 1.60 inches was calculated using precipitation data from the Missoula Airport Weather Station dating back to 1948, available through the National Oceanic and Atmospheric Association National Climatic Data Center (NOAA NCDC)."
+  - "National Oceanic and Atmospheric Association National Climatic Data Center (NOAA NCDC), 2023a."
+  - "MDT’s frequency analysis was based on data from 1948 to 2013 collected from the National Oceanic and Atmospheric Association National Climatic Data Center (NOAA NCDC) and used the Gumbel Distribution of hourly and sub-hourly data, while excluding winter months (MDT, 2022)."
+- Missoula County Commissioners and Planning Board, 2025-04-03, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting Agenda Packet April 03, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13235,plainText=false)
+  - Leads named: NorthWestern peaking
+  - "At one time a Northwestern Energy gas line ran through the easement across the property, but NWE has confirmed the gas line has since been retired."
+- Missoula County Commissioners and Planning Board, 2025-03-27, packet: Commissioners' Public Meeting BCC Public Meeting Agenda Packet March 27, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13218,plainText=false)
+  - Leads named: Dave Gates
+  - Also mentions: subdivision
+  - "The Black Cat Fire burned in timber and grasslands between roughly Mill Creek and west of the O’Keefe Creek Area, north of Hawthorn Springs Subdivision."
+- Missoula County Commissioners and Planning Board, 2025-03-13, packet: Commissioners' Public Meeting BCC Public Meeting Agenda Packet March 13, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13156,plainText=false)
+  - Leads named: Data center, Dave Gates, NorthWestern peaking
+  - Also mentions: subdivision
+  - "The industrial portion of the subdivision is described with the Heavy Industrial Center land use designation and recommends land uses such as solid waste, power generation, processing, pipeline terminals and other similar uses."
+  - "Outside of the subdivision, there is a separate parcel that is owned by Northwestern Energy and includes an existing substation located within the RRB of the Blackfoot River."
+  - "The precipitation depth of 1.60 inches was calculated using precipitation data from the Missoula Airport Weather Station dating back to 1948, available through the National Oceanic and Atmospheric Association National Climatic Data Center (NOAA NCDC)."
+  - "National Oceanic and Atmospheric Association National Climatic Data Center (NOAA NCDC), 2023a."
+  - "MDT’s frequency analysis was based on data from 1948 to 2013 collected from the National Oceanic and Atmospheric Association National Climatic Data Center (NOAA NCDC) and used the Gumbel Distribution of hourly and sub-hourly data, while excluding winter months (MDT, 2022)."
+- Missoula County Commissioners and Planning Board, 2025-02-18, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet February 18, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13117,plainText=false)
+  - Leads named: Data center
+  - "Missoula County's pre-existing Avaya SBC Server will be configured for a new SIP trunk at the Main Datacenter location."
+  - "Gage will be adding HA, Duplex and Secondary servers to the Main Datacenter architecture where appropriate to increase resiliency."
+  - "Remote System/Session Manager Services will include:  Upgrade (1) Session Manager and (1) System Manager  Add (1) Session Manager to Main Datacenter  Back up translations and convert to R10  Load R10 translations on the new servers  Update firmware and apply patches if required."
+- Missoula County Commissioners and Planning Board, 2025-01-09, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting Agenda Packet January 09, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12942,plainText=false)
+  - Leads named: NorthWestern peaking
+  - Also mentions: subdivision, well
+  - "Broadly speaking, stormwater will be managed through use three (3) drywell sumps to infiltrate stormwater and mitigate any impacts of stormwater runoff from the subdivision onto adjacent lots and roadways the Clark Fork River."
+  - "NorthWestern Energy will provide natural gas services to the proposed lots."
+- Missoula County Commissioners and Planning Board, 2024-09-03, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet September 3 , 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12575,plainText=false)
+  - Leads named: NorthWestern peaking
+  - Also mentions: subdivision
+  - "This subdivision is proposed to be served by NorthWestern Energy for electricity and gas within appropriate easements and by various wireless and cable providers for internet, telephone, and cable service."
+- Missoula County Commissioners and Planning Board, 2024-08-20, packet: Planning Board Missoula Consolidated Planning Board Agenda August 20, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12527,plainText=false)
+  - Leads named: Data center, NorthWestern peaking
+  - "I we I have to turn off my volume when she's speaking, otherwise we get feedback."
+  - "The review and approval shall include, but not be limited to, sizing of facilities, site design and landscaping, security systems, SCADA systems, noise mitigation from pump stations, standby power generation and system appurtenances."
+  - "Construction application has been submitted to NorthWestern Energy (gas/electric) and coordination has begun with ISP (cable/telephone)."
+  - "List of existing and planned generators with 1 megawatt or greater of combined capacity that are utilizing coal ash impoundments."
+  - "EPICENTERS National Geographical Data Center National Geographical Data Center 303-497-6826 List of recent and historic earthquakes and information."
+- Missoula County Commissioners and Planning Board, 2024-08-08, packet: Commissioners' Public Meeting BCC Public Meeting Agenda Packet August 08, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12480,plainText=false)
+  - Leads named: NorthWestern peaking
+  - "A NorthWestern Energy high-pressure gas pipeline crosses the southwest corner of the property."
+  - "The preliminary plat shows an existing NorthWestern Energy high-pressure gas pipeline within a 40’ easement crossing the southwest corner of the property."
+  - "Northwestern Energy will also provide natural gas."
+  - "A NorthWestern Energy gas pipeline bisects the southwest corner of the property."
+- Missoula County Commissioners and Planning Board, 2024-07-30, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet July 30, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12435,plainText=false)
+  - Leads named: NorthWestern peaking
+  - "Local Services Utilities provided to the park are Northwestern Energy for natural gas, Missoula Electric Cooperative for power, Access Montana for phone/ internet, CenturyLink for cable, Republic Services for solid waste disposal and Grizzly Disposal for recycling."
+  - "To maintain the peaceful enjoyment of the resort by all, use of outdoor speakers or amplification systems is not permitted at any time."
+  - "Generally speaking, Missoula is a low-crime area."
+- Missoula County Commissioners and Planning Board, 2024-06-04, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet June 4, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12196,plainText=false)
+  - Leads named: NorthWestern peaking
+  - Also mentions: subdivision
+  - "This subdivision is proposed to be served by NorthWestern Energy for electricity and gas within appropriate easements and by various wireless and cable providers for internet, telephone, and cable service."
+  - "NorthWestern Energy will provide electricity and natural gas to the subdivision, numerous wireless providers will provide telephone service, Direct TV and Dish Network will provide Cable TV, and Republic Services will provide solid waste collection and disposal."
+- Missoula County Commissioners and Planning Board, 2024-05-21, packet: Planning Board Board of Adjustment Agenda Packet May 21, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12141,plainText=false)
+  - Leads named: NorthWestern peaking
+  - Also mentions: subdivision
+  - "This subdivision will be served by NorthWestern Energy for electricity and gas within appropriate easements and by various wireless and cable providers for internet, telephone, and cable service."
+  - "NorthWestern Energy will provide electricity and natural gas to the subdivision, please see the NorthWestern Energy Inquiry in Section D."
+  - "Please let me know if NorthWestern Energy has any concerns regarding electricity and natural gas to the proposed subdivision."
+- Missoula County Commissioners and Planning Board, 2024-05-02, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet May 2, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12036,plainText=false)
+  - Leads named: Data center
+  - Also mentions: power purchase
+  - "(i) controls designed to secure facilities, infrastructure, data centers, servers, hard copy files, systems, equipment, applications, and devices used to Access Protected Data, including controls to monitor, prevent, detect, and respond to Security Incidents;"
+  - "Solar and Battery Storage - Power Purchase Agreements and Direct Ownership, activities limited to: a."
+- Missoula County Commissioners and Planning Board, 2024-04-25, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet April 25, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12009,plainText=false)
+  - Leads named: Data center
+  - "Controls that provide reasonable assurance that access to physical servers at the data centers housing Covered Data is limited to properly authorized individuals and that environmental controls are established to detect, prevent and control destruction due to environmental extremes. 4."
+  - "Storage of Personal Data in secure data centers 3."
+- Missoula County Commissioners and Planning Board, 2024-02-08, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting Agenda Packet February 08, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11590,plainText=false)
+  - Leads named: Dave Gates
+  - Also mentions: subdivision
+  - "The subdivision is located south of Mullan Road, with a portion of the subdivision sharing the same grade as the road, and the rest of the property dropping down to the Mill Creek/Clark Fork River floodplain."
+
+## Other power or data center mentions (check whether they are a new project)
+
+- Butte-Silver Bow Council of Commissioners and boards, 2026-05-18, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_05182026-5066
+  - Also mentions: well
+  - "Managing municipal operations and finances requires a strong administrative background and dedicated oversight and should not be given to (as another speaker said) a teacher, welder or so forth."
+  - "Lastly, I would encourage all members of the Commission to remain fully attentive and engaged during public comment, regardless of which side of an issue is speaking as noticed with Mr."
+  - "Dennehy who were fully engaged when the professional members of fire services were speaking but had more important issues to be attentive to when volunteer Karen Sergeant was speaking on behalf of the volunteer departments."
+  - "If the two paid department firefighters that came from the volunteer side were still volunteers, committee members know as well as I that they would not be speaking in favor of the paid department."
+  - GEM plants in the same county: Basin Creek Plant
+- Butte-Silver Bow Council of Commissioners and boards, 2025-07-22, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_07222025-4726
+  - "Mike added that this is his 2nd project with Pauline and the 1st one took a little longer than expected and he was speaking to the comment made earlier Pauline is working hard on getting these projects paid out in the URA Minutes of June 17, 2025 pg. 3 right year and he apologizes for his slowness a"
+  - GEM plants in the same county: Basin Creek Plant
+- Butte-Silver Bow Council of Commissioners and boards, 2025-04-15, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_04152025-4611
+  - "Draft Goals were tabled due to time constraints, for 2025:  Invest up to $2,000 on Rowe Road Planting.  Increase Youth Outreach for greater community involvement.  Ask Garden Club to pursue Mill Levy.  Connect with BID for funding our projects.  Participate in five Farmer Markets.  Increase pu"
+  - GEM plants in the same county: Basin Creek Plant
+- Butte-Silver Bow Council of Commissioners and boards, 2025-03-18, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_03182025-4574
+  - "Draft Goals for 2025:  Invest up to $2,000 on Rowe Road Planting.  Increase Youth Outreach for greater community involvement.  Ask Garden Club to pursue Mill Levy.  Connect with BID for funding our projects.  Participate in five Farmer Markets.  Increase publicity with media and speaking event"
+  - GEM plants in the same county: Basin Creek Plant
+- Butte-Silver Bow Council of Commissioners and boards, 2025-02-25, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_02252025-4541
+  - "Speaking of projects, the Mother Lode Theatre requests for proposals, they are reviewing those this afternoon they received 5 from interested firms to look at the next steps with the theatre and what needs to be done and what kind of projects can be taken on from different perspectives in terms of m"
+  - GEM plants in the same county: Basin Creek Plant
+- Butte-Silver Bow Council of Commissioners and boards, 2025-02-04, agenda: agenda, https://www.bsbmt.gov/AgendaCenter/ViewFile/Agenda/_02042025-4517
+  - "BUTTE CIVIC CENTER BOARD OF DIRECTORS MEETING February 4, 2024 Noon Approval of January 9, 2024 Minutes NEW BUSINESS • Sound System • New backup Generator online • Community Center • Meeting January 29, 2025 wit MHSA • Advantage Butte Requests • .Marketing Report OLD BUSINESS • Welcome BSB Fair Boar"
+  - GEM plants in the same county: Basin Creek Plant
+- Butte-Silver Bow Council of Commissioners and boards, 2024-04-12, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_04122024-4248
+  - "The board will need new bylaws that will have to be approved by the Council of Commissioners. 4.2 XGEN Holdings- Christan Barlow is the gentleman that presented to Council regarding the nuclear power plant."
+  - GEM plants in the same county: Basin Creek Plant
+- Butte-Silver Bow Council of Commissioners and boards, 2024-02-09, minutes: minutes, https://www.bsbmt.gov/AgendaCenter/ViewFile/Minutes/_02092024-4185
+  - "The board told Mick that he has the right to speak as a citizen and to make sure he states that he’s not speaking as a member of the board. 7.0 Adjourned Meeting was adjourned at 1:50 pm by Todd Johnson, Mick Ringsak seconded motion."
+  - GEM plants in the same county: Basin Creek Plant
+- Cascade County Commission, 2026-12-08, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_12082026-1039?packet=true
+  - "Nancy reported on Ken Robinson as speaker for National Library Week. 1Z attended."
+- Cascade County Commission, 2026-11-10, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_11102026-1031?packet=true
+  - "Speaking with a staff member; ."
+- Cascade County Commission, 2026-09-22, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_09222026-1013?packet=true
+  - "Montana Highway Patrot citation activity showed variation in DUl, drug, and seat belt enforcement, with DUI citations peaking in 2022 and drug-retated citations dectining overatt."
+- Cascade County Commission, 2026-09-08, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_09082026-1008?packet=true
+  - "The Cascade County Election Administrator ("Election Administrator") is, generally speaking, charged under state law to administer and conduct local, state and federal elections in Cascade County ("County")."
+- Cascade County Commission, 2026-09-03, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_09032026-1005?packet=true
+  - "Beyond the many facets of animat husbandry, they learn record keeping, pubtic speaking, working as a team, service to community, and how to operate as a productive citizen in the agriculturaI wortd and the greater community."
+- Cascade County Commission, 2026-08-03, minutes: minutes, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Minutes/_08032026-993
+  - "Kristy shared that Alliance for Youth has secured an in-person event speaker on September 29, 2026 on Suicide Prevention and On-Line Safety."
+- Cascade County Commission, 2026-07-14, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_07142026-986?packet=true
+  - Also mentions: well
+  - "(1) Vox AC30 2x12 pare) we use all kempers that we carry Ql ax12 Matching Cabin (Dummy cabs) (2) 3' Speaker Cable *lf you do not have th ese spe fic amplifiers, please send a list of what you do hav Guitars:"
+  - "BARRICADE Existing venue production in place a) PURCHASER to provide a barricade to secure the front of the stage area inclusive of pa wings, and any sound speaker stacks built on the floor, left and right of the stage."
+  - "Lighting: 1 x 400 AMP 1201208 volts at Three Phase within 1 50 feet of upstage right for 1s. pRoDUcIoN RUNNERS: [Y,:ffi:1"':#"jii""?:f,j#;:iffi11,""-1":?,*frsf,:,.ffs13:inrwithjntwentv(20) ARTIST requires one ('l)dedicated Production Runners - must be of legal age to purchase alcohol: sobel English-"
+  - "Existing venue production in place Discreet stereo sound system, including: - Large format stereo line anay PA adequate for the room. prefened speaker manufactures are L'Acoustics, JBL, d&b, or Meyer. - Ground stacked 2x18 subs, with the count depending on the venue's needs. - The Main [-/R clusters"
+  - "Any specific artist requests to be MOJO BARRICADE: mutually atreed upon during advance Purchaser will provide sufficlent MOJO or "blow through" type barricade to secure the front of the stage, PA wings, and any speaker stacks on the ground."
+- Cascade County Commission, 2026-07-06, minutes: minutes, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Minutes/_07062026-997
+  - "Continued Business Briefly covered three (3) topics: 1) Kristy shared that Alliance for Youth has secured an in-person event speaker on September 29th, 2026 on Suicide Prevention and On-Line Safety."
+- Cascade County Commission, 2026-06-01, minutes: minutes, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Minutes/_06012026-995
+  - "Also led into a discussion around youth suicide completion and social media impacts and the potential of bringing back a guest speaker to our community that had a large impact still being discussed currently."
+- Cascade County Commission, 2026-03-02, minutes: minutes, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Minutes/_03022026-951
+  - "Jennifer will invite Isaac Coy to a future meeting. 6) Inquiry for a speaker on self-harm, especially for youth."
+  - "Julie and Jennifer will do some research to see if they can find a speaker."
+- Cascade County Commission, 2026-02-04, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_02042026-927?packet=true
+  - "Flu RSV Noro Pertussis Legionellosis Chlamydia Gonorrhea Syphilis 2024 TOTAL 1936 922 70 232 23 3 0 311 66 46 2025 TOTAL 808 1653 135 236 35 12 3 366 41 39 Difference -1128 731 65 4 12 9 3 55 -25 -7 Hep C Hep C Acute Chronic HIV Crypto Campy Giardia STEC Samonella Coccidio Cyclo Hep."
+- Cascade County Commission, 2026-01-07, packet: packet, https://www.cascadecountymt.gov/AgendaCenter/ViewFile/Agenda/_01072026-919?packet=true
+  - "Incinerating toilets may be electric or gas-fired."
+  - "All gas-fired incinerating toilets must be plumbed and installed as per the manufachre's recommendation and local requirements."
+- Lewis and Clark County Commission (minutes), 2026-04-21, document: 4-21-26 (PDF, 2MB), https://www.lccountymt.gov/files/assets/county/v/1/government/commission-bocc/documents/bocc-minutes/2026/4-21-26.pdf
+  - "(Sarah Sandau) [10:36] Sarah Sandau, Public Health Grants Specialist, presented a contract with Florence Crittenton in the amount of $1,500 to be the keynote speaker at the Coordinating Hope Summit on June 17, 2026 with a contract period through June 30, 2026."
+- Lewis and Clark County Commission (minutes), 2025-06-10, minutes: 6-10-25 (PDF, 2MB), https://www.lccountymt.gov/files/assets/county/v/1/government/commission-bocc/documents/bocc-minutes/2025/6-10-25-minutes.pdf
+  - "She is concerned about fire hazards. [1 :05:16] Tom Rygg, neighbor, appreciates the time speaking about this matter."
+- Lewis and Clark County Commission (minutes), 2025-02-27, minutes: 2-27-25 (PDF, 2MB), https://www.lccountymt.gov/files/assets/county/v/1/government/commission-bocc/documents/bocc-minutes/2025/2-27-25-minutes.pdf
+  - "He is not speaking with intent of action of the board, he just wanted to provide his thoughts on the letter the Commission received. [1: 15:42] John Keller, Marsh Creek Road in Canyon Creek is wondering if the redress is under the County Commissioners purview."
+- City of Laurel Council, workshops and Planning Board, 2026-11-24, agenda: City Council Meeting - 4th Tuesday City Council Agenda 11.24.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7585,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-11-18, agenda: City/County Planning Board City County Planning Board Agenda, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6565,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-11-18, packet: City/County Planning Board CCPB Agenda packet, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6566,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-11-18, minutes: City/County Planning Board City/County Planning Board Minutes 11.18.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8619,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-11-17, agenda: City Council Workshop - 3rd Tuesday Council Workshop Agenda 11.17.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7566,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-10-27, agenda: City Council Meeting - 4th Tuesday City Council Agenda 10.27.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6530,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-10-21, agenda: City/County Planning Board City/County Planning Board, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6504,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-10-20, agenda: City Council Workshop - 3rd Tuesday Council Workshop Agenda 10.20.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6516,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-10-13, agenda: City Council Meeting City Council Agenda 10.13.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6492,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-10-06, agenda: City Council Workshop Council Workshop Agenda, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6480,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-09-24, agenda: Special City Council Special City Council Agenda, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6469,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-09-24, agenda: Special City Council Special City Council Agenda, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6467,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-09-24, packet: Special City Council Special City Council Packet, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6468,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-09-22, agenda: City Council Meeting - 4th Tuesday City Council Agenda, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6463,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-09-16, agenda: City/County Planning Board City/County Planning Board, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6445,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-09-16, packet: City/County Planning Board City/County Planning Board Packet, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6446,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-09-16, minutes: City/County Planning Board City/County Planning Board Minutes 9.16.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6499,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-09-15, agenda: City Council Workshop - 3rd Tuesday Council Workshop Agenda 9.15.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6452,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-09-14, agenda: Special City Council Special City Council Agenda, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6451,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-09-08, agenda: City Council Meeting City Council Agenda 9.8.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6437,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-09-01, agenda: Special City Council Special City Council Agenda, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6412,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-09-01, packet: Special City Council Special City Council Packet, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6413,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-09-01, agenda: City Council Workshop Council Workshop Agenda, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6408,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-08-25, agenda: City Council Meeting - 4th Tuesday City Council Agenda 8.25.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6401,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-08-19, agenda: City/County Planning Board 08.19.26 City County Planning Board, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5379,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-08-19, packet: City/County Planning Board 08.19.26 City County Planning Board, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5380,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-08-11, agenda: City Council Meeting City Council Agenda 8.11.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5377,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-08-04, agenda: City Council Workshop Council Workshop Agenda 8.4.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5365,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-07-28, agenda: City Council Meeting - 4th Tuesday City Council Agenda 7.28.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5359,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-07-21, agenda: City Council Workshop - 3rd Tuesday Council Workshop Agenda 7.21.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5343,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-07-21, packet: City Council Workshop - 3rd Tuesday Council Workshop Packet 7.21.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5344,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-07-07, agenda: City Council Workshop MEET-Agenda-fb08c26f059549018ec01c1170b96b06, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1917,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-06-18, agenda: Special City Council Meeting MEET-Agenda-eeb9592db889492da63bff9c89c5e0ff, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1855,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-06-18, packet: Special City Council Meeting MEET-Packet-eeb9592db889492da63bff9c89c5e0ff, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1856,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-06-17, agenda: City/County Planning Board MEET-Agenda-2589cc2c3a044862851cfbad19a762d8, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2585,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-06-07, agenda: Special City Council Meeting MEET-Agenda-0e91bdbaa0c14587a3629054905068d8, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1603,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-06-07, packet: Special City Council Meeting MEET-Packet-0e91bdbaa0c14587a3629054905068d8, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1604,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-05-26, agenda: City Council Meeting MEET-Agenda-be48fd7155c14b22bea42ad6790a2a7b, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1398,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-05-20, agenda: City/County Planning Board MEET-Agenda-62322d93028a4e29ac275b45aba959ab, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2476,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-05-19, agenda: City Council Workshop MEET-Agenda-09364a1e087e4d308b60748bef1466d1, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2119,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-05-12, agenda: City Council Meeting MEET-Agenda-4bfd4dbfacc24efea1e1599ad24dce2c, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1477,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-05-05, agenda: City Council Workshop MEET-Agenda-7bc14fc3ae6147629c69c5b3cb689abb, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2300,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-04-28, agenda: City Council Meeting MEET-Agenda-79aed3a16dac418590f64eeda136782d, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1448,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-04-21, agenda: City Council Workshop MEET-Agenda-8e62501f342b42e59f4176fc194c94db, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2130,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-04-15, agenda: City/County Planning Board MEET-Agenda-950b4d7b10304a0f8c49ff5a0ece92e7, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2586,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-04-14, agenda: City Council Meeting MEET-Agenda-780fafce1c94485bab4bc12d8afc68bf, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1736,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-04-07, agenda: City Council Workshop MEET-Agenda-b60df34de680481eb377807628ce02cc, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2157,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-03-24, agenda: City Council Meeting MEET-Agenda-82724f7a36e54eb6bb57d4fe7e530442, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1794,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-03-19, agenda: Special City Council Meeting MEET-Agenda-9d4ce460cef64db18546280403c13800, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1384,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-03-19, packet: Special City Council Meeting MEET-Packet-9d4ce460cef64db18546280403c13800, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1385,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-03-17, agenda: City Council Workshop MEET-Agenda-b2a252972e49447dbe5974143c151787, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2114,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-03-17, packet: City Council Workshop MEET-Packet-b2a252972e49447dbe5974143c151787, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2115,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-03-10, agenda: City Council Meeting MEET-Agenda-3cf9c8aaca9a46c5956cb92625106571, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1713,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-03-03, agenda: City Council Workshop MEET-Agenda-dbeadc4ef7b6497ba50c7aa426836ad9, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2143,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-02-24, agenda: City Council Meeting MEET-Agenda-03de3999b5074f94ba6baf6937b6c7a3, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1686,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-02-24, packet: City Council Meeting MEET-Packet-03de3999b5074f94ba6baf6937b6c7a3, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1687,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-02-17, agenda: Special City Council Meeting MEET-Agenda-0ac1b752e0a941ceb1128f56423ce849, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1601,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-02-17, agenda: City Council Workshop MEET-Agenda-05bf4d0109d9400e9ebf63a294d6312d, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2097,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-02-17, packet: City Council Workshop MEET-Packet-05bf4d0109d9400e9ebf63a294d6312d, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2098,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-02-17, minutes: City Council Workshop Council Workshop Minutes 2.17.2026, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5370,plainText=false)
+  - "He read the guidelines for public participation, reminding those in attendance that public comment is limited to three minutes per speaker, that Council cannot take action or debate matters not listed on the agenda, and that comments regarding agenda items should be made when those items are present"
+  - "She further explained that if members of the public had anticipated speaking during both meetings, the presiding officer could allow additional speaking time at their discretion."
+  - "Council President Canape agreed to allow speakers up to six minutes during the public comment portion of the regular City Council meeting in lieu of separate comment periods for each meeting."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-02-10, agenda: City Council Meeting MEET-Agenda-21850c611db146678903f77578e554ea, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1844,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-02-03, agenda: City Council Workshop MEET-Agenda-e5073586af0b4d8195774bfff0b6dff8, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2036,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-01-27, agenda: City Council Meeting MEET-Agenda-5d2f4bffd51b48369e587fd889e7a1bd, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1565,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-01-27, packet: City Council Meeting MEET-Packet-5d2f4bffd51b48369e587fd889e7a1bd, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1566,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-01-21, agenda: City/County Planning Board MEET-Agenda-b534c0b7b78343a7861f8cb19ca6ac1c, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2511,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-01-21, minutes: City/County Planning Board MEET-Minutes-b534c0b7b78343a7861f8cb19ca6ac1c, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2513,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-01-20, agenda: City Council Workshop MEET-Agenda-592b3ad4f910434d8e1c443007341a40, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2012,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-01-20, packet: City Council Workshop MEET-Packet-592b3ad4f910434d8e1c443007341a40, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2013,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-01-06, agenda: Special City Council Meeting MEET-Agenda-d7b57f29554246a080852a81b69ad11c, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1392,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2026-01-06, packet: Special City Council Meeting MEET-Packet-d7b57f29554246a080852a81b69ad11c, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1393,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-12-22, agenda: City Council Meeting MEET-Agenda-ff3777cbeb2543408fcfcddd04f3ed33, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1765,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-12-18, agenda: City/County Planning Board MEET-Agenda-28c12923117d4e3b842cf7125ac90a5f, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2578,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-12-18, minutes: City/County Planning Board MEET-Minutes-28c12923117d4e3b842cf7125ac90a5f, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2580,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-12-16, agenda: City Council Workshop MEET-Agenda-8e22d9515d424819964f37cc013c9880, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1970,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-12-16, minutes: City Council Workshop MEET-Minutes-8e22d9515d424819964f37cc013c9880, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1972,plainText=false)
+  - "Speaker of the House Signed this day of , 2025."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-12-09, agenda: City Council Meeting MEET-Agenda-f458c903b7d64d91be8ba266dd97dbde, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1650,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-12-02, agenda: City Council Workshop MEET-Agenda-68bf6cf2bd6644c49d66b4e25ab120e1, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2276,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-11-25, agenda: City Council Meeting MEET-Agenda-7ab61d010bfa46abac9d4efd35527ae6, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1450,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-11-19, agenda: City/County Planning Board MEET-Agenda-d0ec4f40faa846b692c4fa585134427a, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2581,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-11-18, agenda: City Council Workshop MEET-Agenda-5317864c79044d5aa98ad8790a4d5286, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2323,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-11-10, agenda: City Council Meeting MEET-Agenda-a66b53fd29a6483ca641153e57efc186, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1336,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-11-04, agenda: City Council Workshop MEET-Agenda-7fbf17b5bd7f46cf95ea9b7ceb1a773e, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2198,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-10-28, agenda: City Council Meeting MEET-Agenda-71f94bece22241a09b9214290bc13a99, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1333,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-10-28, packet: City Council Meeting MEET-Packet-71f94bece22241a09b9214290bc13a99, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1334,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-10-21, agenda: City Council Workshop MEET-Agenda-44675779a6b84bbda826ad6a3f8fc22b, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2258,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-10-21, packet: City Council Workshop MEET-Packet-44675779a6b84bbda826ad6a3f8fc22b, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2259,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-10-15, agenda: City/County Planning Board MEET-Agenda-4247c23ec15541fdaa54bae58e707ec5, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2537,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-10-15, minutes: City/County Planning Board MEET-Minutes-4247c23ec15541fdaa54bae58e707ec5, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2539,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-10-14, agenda: City Council Meeting MEET-Agenda-b9bbc1ecf6aa49e699831caf757d74cf, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1354,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-10-07, agenda: City Council Workshop MEET-Agenda-e17e45f0d4034e28866e49de1798acf4, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2033,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-10-07, packet: City Council Workshop MEET-Packet-e17e45f0d4034e28866e49de1798acf4, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2034,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - "Certified. speakers as needed TOTAL AMOUNT TO for Title and $5790.00 Delivery PAY ------------ We do offer Trade ins. $343,426.00 Payment and wire transfer account information:"
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-09-25, agenda: Special City Council Meeting MEET-Agenda-95c2d363640c4fbd8fa9e39026a85313, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1817,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-09-25, packet: Special City Council Meeting MEET-Packet-95c2d363640c4fbd8fa9e39026a85313, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1818,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-09-09, minutes: City Council Meeting MEET-Minutes-b6ddd160ad9b47298784a831caf05c4d, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1670,plainText=false)
+  - "Pa: 加 = oO mw Dag a = oa Nm og as a EB Fe © § fF a aoa sD s § = & BEES @aep as “oS EBB 3 2 =] 므 요 an 名 SS so B&B 8 ° S FADS Gee 호 eBeghe 2 fa & 3 = g@ 0 (와 = i= 5 esa hs iS) 号 o “ go PF prea Go a5 8a 2s 는 ㅇ 85 a a a ^ a. fo) 요 ： “oe 다. 1 g = ”8S 对 ooe8.0 加 들 ~ . 으론 8&8 g 2 8 FRRe 28 5 5 3 8 Bo aaa R"
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-08-26, agenda: City Council Meeting MEET-Agenda-ca2d0749fec6458aa5542e9e7b8fff26, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1409,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-08-20, agenda: City/County Planning Board MEET-Agenda-7fe805f970d94cdc9f5a07b73e19343b, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2416,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-08-19, agenda: City Council Workshop MEET-Agenda-7cc8c74043cd498c9d58051fa35a6d04, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1869,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-07-22, agenda: City Council Meeting MEET-Agenda-cf71b57ad7034f32a2649efd73eb8153, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1647,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-07-16, agenda: City/County Planning Board MEET-Agenda-4c2aa8ee35fd427098957570ddb73161, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2496,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-07-15, agenda: City Council Workshop MEET-Agenda-ffa58c70d5fc45dbaee0f6caa3ec9138, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2386,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-07-15, packet: City Council Workshop MEET-Packet-ffa58c70d5fc45dbaee0f6caa3ec9138, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2387,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-07-08, minutes: City Council Meeting MEET-Minutes-0735cbe616a34ab0b196c851acb829b6, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1752,plainText=false)
+  - "Gs \e2 eal 1 5 g8 z Pee 3S BZ "8s 30 25" 남도 은 = 은 by 로 보우 三 29 人 > a EAS “Ss 글 「 2. 요 =o s 2 io} SoG Bor 6 > 를 주 을 커 320 ㄷ 0 g = BB: 0 <3 2 @8 = ase 68S a a “an STANK yw 8 BIS) 호 o 은 = gBE ㅋㅋ 2 받 “MW 人 @ 名 a 回 Ze az = 全 加 en ^ 8Sa, = BP Bdat 개 문루 所 aoe 上 a 르 一 fo} - 0 5 29 号 a 란 . 8s @é& 더 203 = ~ ="
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-05-27, agenda: City Council Meeting MEET-Agenda-d7bb6b89082a433e8225b2036246c003, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1692,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-05-20, agenda: City Council Workshop MEET-Agenda-e1a07db119614282a1ddc04058c7bd43, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2285,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-05-13, agenda: City Council Meeting MEET-Agenda-e1f14486506a4766a585c7aca29320f6, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1741,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-05-06, agenda: City Council Workshop MEET-Agenda-1043553723664e7ca77416c9cc505e61, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1908,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-02-25, agenda: City Council Meeting MEET-Agenda-cd545e491fde44c7ae5f86c2d23c5569, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1583,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-02-25, packet: City Council Meeting MEET-Packet-cd545e491fde44c7ae5f86c2d23c5569, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1584,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-02-25, minutes: City Council Meeting MEET-Minutes-cd545e491fde44c7ae5f86c2d23c5569, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1585,plainText=false)
+  - "Bags § 8 re Po Z aoe g s 28 2 OBS 를 6 로 조용한 sz o Oa 四 BB ㅇ 二 8 Bo mre” 2.2 PROS os fe) eg : pes 3 8 38 : eo 0 GSE EE & & ; otf s ㅎ ss g > > S BR gz “Ai 和 860 은 86 86 a “Ge 26 re S 을 23g g 8 28 23 3 8 > Z Ge : 号 EE 를 보트 呈 6&5 z G sf > Nae 名 대 S25 tol ao} a 5 a, ak <4 = a ct oa a 2°28 20 0 ~ GeQ ot 이 "
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-02-18, agenda: City Council Workshop MEET-Agenda-d2d074c129df46b89a60b7a0f39130be, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2279,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-02-18, packet: City Council Workshop MEET-Packet-d2d074c129df46b89a60b7a0f39130be, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2280,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-02-18, minutes: City Council Workshop MEET-Minutes-d2d074c129df46b89a60b7a0f39130be, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2281,plainText=false)
+  - "The 2" speakers closing remark is, quote, “I am also in favor of tabling”."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-02-11, agenda: City Council Meeting MEET-Agenda-61c84269329b4703b1d01b284783315a, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1342,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-02-04, agenda: City Council Workshop MEET-Agenda-0f508d840dd342f2ac3e31f557f1e5bb, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1955,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-01-28, agenda: City Council Meeting MEET-Agenda-bf0fbb00ef68421591c0dcbfd733b9b3, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1796,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-01-21, agenda: City Council Workshop MEET-Agenda-fcbe245a26c94f45ba5e4da9e6b7616f, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2044,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2025-01-15, agenda: City/County Planning Board MEET-Agenda-e0b781a9ee904b5c80f72d60bbdfb5a8, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2442,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-12-23, agenda: City Council Meeting MEET-Agenda-5b144b61717b4048b23c0e17be054f49, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1315,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-12-23, packet: City Council Meeting MEET-Packet-5b144b61717b4048b23c0e17be054f49, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1316,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-12-18, agenda: City/County Planning Board MEET-Agenda-f827c58d7f5c4cca8fa74c6633df7d82, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2462,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-12-17, agenda: Special City Council Meeting MEET-Agenda-a49f5ac97059488ca824bc8d0b849b20, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1724,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-12-17, packet: Special City Council Meeting MEET-Packet-a49f5ac97059488ca824bc8d0b849b20, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1725,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-12-17, agenda: City Council Workshop MEET-Agenda-eca00948ce4d4f9a9a84d50039a9c3fd, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2320,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-12-17, packet: City Council Workshop MEET-Packet-eca00948ce4d4f9a9a84d50039a9c3fd, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2321,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-12-10, agenda: City Council Meeting MEET-Agenda-e04d8ca6565340faa3bfb767760ff59f, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1707,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-12-03, agenda: City Council Workshop MEET-Agenda-fed703b633fa4dc69aa10efe13a4f40b, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1896,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-11-26, agenda: City Council Meeting MEET-Agenda-7d2af2e9d84a45b4ac815d62b219d6fe, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1479,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-11-26, minutes: City Council Meeting MEET-Minutes-7d2af2e9d84a45b4ac815d62b219d6fe, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1481,plainText=false)
+  - "Sees aS Gs Sie Oe 1 Ms “5 A 也 2 lS. 인 월 号 o 号 & & 4 = 全 3 5 Sag = se S set & a ed ^ 호 을 든 s > mals gS > 요 에요 <« oe 오브 这 eg is 5 > a fox eg ES) ook 到 aM mw?"
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-11-19, agenda: City Council Workshop MEET-Agenda-868f6a85187b4b7ab4688437b713a1e8, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2159,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-11-12, agenda: City Council Meeting MEET-Agenda-3074634b24d144639ce39a9ab92d8f0e, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1629,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-11-04, agenda: City Council Workshop MEET-Agenda-d4307202bd164b46a0d3c57986179be8, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2297,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-11-04, packet: City Council Workshop MEET-Packet-d4307202bd164b46a0d3c57986179be8, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2298,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-10-22, agenda: City Council Meeting MEET-Agenda-67b47d6d14a34879bf179878c55a6cd9, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1620,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-10-15, agenda: City Council Workshop MEET-Agenda-5f10eb00099840d8807858797288f72d, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2068,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-10-08, agenda: City Council Meeting MEET-Agenda-661335951bfd4f24a4f4ef722f1710eb, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1835,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-10-01, agenda: City Council Workshop MEET-Agenda-5ac98d1de6844a42aba139ee1b60d93d, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1982,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-09-24, agenda: City Council Meeting MEET-Agenda-db5c0ec347214a168d31bdd4c6e89add, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1727,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-09-18, agenda: City/County Planning Board MEET-Agenda-cc51fe3005b14bf8a6b3bce5ad8c6ec5, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2540,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-09-18, packet: City/County Planning Board MEET-Packet-cc51fe3005b14bf8a6b3bce5ad8c6ec5, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2541,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-09-17, agenda: City Council Workshop MEET-Agenda-9e16887e8e4d46869f264126011e25c9, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2003,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-09-10, agenda: City Council Meeting MEET-Agenda-d0e73c38f33643fbb439bf53bacf26c0, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1730,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-09-03, agenda: City Council Workshop MEET-Agenda-acedb20e33b64262b13317a1a698feda, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1911,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-08-27, agenda: City Council Meeting MEET-Agenda-de0a865eb4e74b4882d2b32b346807ba, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1698,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-08-20, agenda: City Council Workshop MEET-Agenda-2b8fa0a57a584e9b809ea1b1fcf8f529, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2228,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-08-13, agenda: City Council Meeting MEET-Agenda-385f38b8718b4f2da7031a5731607335, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1339,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-08-06, agenda: City Council Workshop MEET-Agenda-84336a8587574517aecbeeccb92c554a, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2371,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-07-23, agenda: City Council Meeting MEET-Agenda-bd15f2b431974746b677905a40519355, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1605,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-07-16, agenda: City Council Workshop MEET-Agenda-c086f0ffb0544c9fbf33393f10abbbd1, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1976,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-07-09, agenda: City Council Meeting MEET-Agenda-9b5c4942d052437a97a4e387f44ce1e0, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1814,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-07-09, minutes: City Council Meeting MEET-Minutes-9b5c4942d052437a97a4e387f44ce1e0, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1816,plainText=false)
+  - "SS 농 조 요 므 등 올 묵 8 e223 385 | 고 ga < = RZ os Q 外 ere o 8 S08es258 $3am 2 | Oe ! 오봉 ae = 「 오호 0 (Ae 00} aS Par reas s RFR B - 흉 (人 CE 이) ao 고 의 헌 크 ㅇ 효 mw 器 @ 二 VS 机 号 목 #3 Sasoe Be % a OC | S a 28 mga ae 호 2 수 a | ag 39 &265¢0 22 5 Ss 요우 2 ages 3 0 ® = ao a 示 o 3 aS os 3 3 Qe » § oe 2m a G 4 a xo 3 "
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-07-02, agenda: City Council Workshop MEET-Agenda-c66fb1fd179f492ebb325e09178e8c8f, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2085,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-06-25, agenda: City Council Meeting MEET-Agenda-7ffe3b8656d24d0bb28bde69727615b3, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1802,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-06-19, agenda: City/County Planning Board MEET-Agenda-eebf193a77874490b04440c91a7d9197, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2452,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-06-18, agenda: City Council Workshop MEET-Agenda-5371e7ac9e4949868d175118d3ed50c7, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2053,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-06-11, minutes: City Council Meeting MEET-Minutes-54e23ede9b254e3aa87fe8700c583a6c, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1825,plainText=false)
+  - "Zz 요 를 8 aS 35 e538 Besar se Sais 2 SBS Se ㅇ BENG 3 @ a a = a & Bee x» BARRE SSE 가의 으 =O. < ~~ AS 8 ° tt a 38 全 号 8 o g oS 으으으 풀로 조오 SERS» mw 8883 OQ 有 三 ea ”对 和 =a 00 에 들 mae td BG 和 ma."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-04-17, agenda: City/County Planning Board MEET-Agenda-b567867602dd4a0da1c9879ec9aaac9b, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2506,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-04-09, agenda: City Council Meeting MEET-Agenda-2f6f7e072c064724a17ab7245ba5c1b5, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1704,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-04-02, agenda: City Council Workshop MEET-Agenda-ddeccfa59e7a4b759768fd4c053fd0b6, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2395,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-03-20, agenda: City/County Planning Board MEET-Agenda-263a960f901043338491603ac1986525, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2478,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-03-12, agenda: City Council Meeting MEET-Agenda-a405fb20a673423082617a3038121517, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1550,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-03-05, agenda: City Council Workshop MEET-Agenda-96bdc4f3d72e4b4bbc1cafa40fdbc657, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2267,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-03-05, packet: City Council Workshop MEET-Packet-96bdc4f3d72e4b4bbc1cafa40fdbc657, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2268,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-02-27, agenda: City Council Meeting MEET-Agenda-ee86b4cf387b498fb636bfb0871f21cb, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1733,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-02-21, agenda: City/County Planning Board MEET-Agenda-34bf1d1c663e45f5a4d5648323a1092a, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2480,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-02-20, agenda: City Council Workshop MEET-Agenda-c2b88da874054eaebaa9a73c73893a1c, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2243,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-01-23, agenda: City Council Meeting MEET-Agenda-5a22d6c607654c12a25677d40bff66b1, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1547,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-01-16, agenda: City Council Workshop MEET-Agenda-c537b5b70e0146cc922e1a13e073f287, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1914,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-01-09, agenda: City Council Meeting MEET-Agenda-db1529363ad5413182c971a63d64196d, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1520,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-01-09, packet: City Council Meeting MEET-Packet-db1529363ad5413182c971a63d64196d, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1521,plainText=false)
+  - "To encourage that participation, the City Council has specified times for citizen comments on its agenda -- once following the Consent Agenda, at which time citizens may address the Council concerning any brief community announcement not to exceed one minute in duration for any speaker; and again fo"
+  - "Each speaker will be limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "Citizens may also comment on any item removed from the consent agenda prior to council action, with each speaker limited to three minutes, unless the time limit is extended by the Mayor with the consent of the Council."
+  - "The duration for an individual speaking under Audience 1 Participation is limited to three minutes."
+  - "The duration for an individual speaking under Community Announcements is limited to one minute."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- City of Laurel Council, workshops and Planning Board, 2024-01-02, agenda: City Council Workshop MEET-Agenda-cb4312704ab943c6967ccb822c2e98a6, https://laurelmt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2308,plainText=false)
+  - "The duration for an individual speaking under Public Input is limited to three minutes."
+  - GEM plants in the same county: Yellowstone County Generating Station, Yellowstone Energy LP power station
+- Missoula County Commissioners and Planning Board, 2026-11-05, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes November 05, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18772,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-10-08, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes October 08, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18616,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-10-07, packet: Consolidated Land Use Board Consolidated Land Use Board Agenda Packet October 7, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18560,plainText=false)
+  - "I'll be observing the three a speaking limit of three minutes so we can hear from everyone."
+- Missoula County Commissioners and Planning Board, 2026-10-06, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet October 6, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18574,plainText=false)
+  - Also mentions: power purchase
+  - "In conjunction with NorthWestern Energy, this program is slated to go before the PSC in the future, as part of the work to secure subscribers for the new power generation and rate structure."
+  - "Track and report engagement Maintain a tracking log/dashboard of contacts engaged and their respective 6 outcomes expressed demand (kWh), and estimated progress toward the 50–65 MW target."
+  - "Within 180 days from PSC approval, secure non-binding Notices of Interest (NOI) from NWE customers (GSEDS-1 / GSEDS-2) totaling 50–65 MW of demand, expressed as annual kWh load commitments."
+  - "Track and report NOI Maintain a tracking log/dashboard of NOI submissions, cumulative expressed 4 submissions demand per account (annual kWh), and progress toward the 50–65 MW target."
+  - "Phase 2 Deliverables • NOI tracking log showing customer name, load commitment (annual kWh), and NOI submission date Missoula Economic Partnership Green Power Purchase Outreach PSA Amendment 4 of 6 143 • Periodic (e.g., monthly) progress reports to Local Government Partners and subscribers • Summary"
+- Missoula County Commissioners and Planning Board, 2026-10-01, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes October 01, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18600,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-09-24, packet: Commissioners' Public Meeting BCC Public Meeting Agenda Packet September 24, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18539,plainText=false)
+  - "I'll be observing the three a speaking limit of three minutes so we can hear from everyone."
+- Missoula County Commissioners and Planning Board, 2026-09-24, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes September 24, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18552,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-09-22, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet September 22, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18531,plainText=false)
+  - "Also includes construction, utility, power generation facilities and telecommunications buildings."
+- Missoula County Commissioners and Planning Board, 2026-09-10, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes September 10, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18545,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-09-03, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes September 03, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18511,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-09-02, minutes: Consolidated Land Use Board Missoula Consolidated Planning Board Minutes September 2, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18585,plainText=false)
+  - "I'll be observing the three a speaking limit of three minutes so we can hear from everyone."
+- Missoula County Commissioners and Planning Board, 2026-08-27, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes August 27, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18508,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-08-20, agenda: Clinton Community Council- Special Administrative Meeting Clinton Community Council Special Administrative Meeting Augus, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18379,plainText=false)
+  - "September meeting speakers and agenda items – i."
+  - "October meeting speakers – move Jason Mitchell to October?"
+- Missoula County Commissioners and Planning Board, 2026-08-20, packet: Clinton Community Council- Special Administrative Meeting Clinton Community Council Special Administrative Meeting Augus, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18380,plainText=false)
+  - "September meeting speakers and agenda items – i."
+  - "October meeting speakers – move Jason Mitchell to October?"
+- Missoula County Commissioners and Planning Board, 2026-08-20, minutes: Clinton Community Council- Special Administrative Meeting Clinton Community Council Meeting Minutes August 20, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18577,plainText=false)
+  - "She will contact him and see if speaking at the October meeting will work for him."
+- Missoula County Commissioners and Planning Board, 2026-08-13, packet: Commissioners' Public Meeting BCC Public Meeting Agenda Packet August 13, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18366,plainText=false)
+  - "By way of example, Industrial includes manufacturing plants, distribution warehouses, trucking companies, utility substations, power generation facilities, and telecommunications buildings."
+- Missoula County Commissioners and Planning Board, 2026-08-13, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes August 13, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18401,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-08-06, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes August 06, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18368,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-08-04, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet August 4, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18325,plainText=false)
+  - "The budget addresses the following expenses: • Need-based stipends for participation and travel expenses • Food and drink for 60-100 people • Expert speakers • Print and other materials • Extra time for staff • Participant incentives such as stay cool branded water bottles • Evaluation of exercise i"
+- Missoula County Commissioners and Planning Board, 2026-07-30, minutes: Commissioners' Public Meeting BCC Public Meeting Agenda July 30, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18342,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-07-27, packet: Joint Meeting: Board of County Commissioners and the Missoula City Council Green Power Program City of Missoula an d BCC, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18286,plainText=false)
+  - "This initial program will be capped at 50 MW, which shall be no more than the maximum rated generating output of any generating facility under specific conditions designated by the original equipment manufacturer plus the maximum rated discharge power capability of any battery storage system equipme"
+  - "One megawatt hour of renewable energy generation gives rise to one REC, and this REC embodies all environmental attributes of that renewable energy generation."
+  - "Future program phases may be in addition to the initial 50 MW cap and may include caps associated with incremental projects."
+  - "This initial Green Power Program will be capped at 50 megawatts, which shall be no more than the maximum rated generating output of any generating facility under specific conditions designated by the original equipment manufacturer plus the maximum rated discharge power capability of any battery sto"
+  - "Green Power A new renewable energy supply resource (e.g., wind or solar generator, Resource potentially paired with a battery storage system) located in Montana, and procured to fulfill the Green Power Program."
+- Missoula County Commissioners and Planning Board, 2026-07-27, minutes: Joint Meeting: Board of County Commissioners and the Missoula City Council Green Power Program BCC Public Joint Meeting , https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18369,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-07-23, packet: Commissioners' Public Meeting BCC Public Meeting Agenda July 23, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18288,plainText=false)
+  - "Broadly speaking the deed restrictions require formal approval from MDEQ and the U.S."
+- Missoula County Commissioners and Planning Board, 2026-07-23, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes July 23, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18341,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-07-09, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes July 09, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18290,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-06-11, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes June 11, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17207,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-06-04, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes June 04, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17200,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-06-03, packet: Consolidated Land Use Board Consolidated Land Use Board Agenda Packet June 3, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17195,plainText=false)
+  - "Are you related to the woman that was just speaking?"
+  - "Say that one, are you related to the woman that was just speaking?"
+- Missoula County Commissioners and Planning Board, 2026-05-28, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes May 28, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17187,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-05-12, minutes: Commissioners' Special Public Meeting BCC Public Meeting Minutes May 12, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17105,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-05-06, packet: Consolidated Land Use Board Consolidated Land Use Board Agenda Packet May 6, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16916,plainText=false)
+  - "I'll be observing a speaking limit of three minutes so we can hear from everyone and we'll give some people time if there's anyone online."
+  - "My children and my body didn't get the memo that I'd be speaking tonight, so I'm going to be taking some breaks and sipping some tea as I'm able."
+  - "He will be speaking briefly once my presentation wraps up."
+  - "Missoula County Consolidated Land Use Board Meeting Transcript April 1, 2026 65 | P a g e 79 Technically speaking, I'll kind of come down to the eventualities of the property and kind of what Nate has been thinking."
+  - "I'm not gonna lie, but the the concept was that with DQ generally speaking, we kind of wanted to have uses that had less full time people."
+- Missoula County Commissioners and Planning Board, 2026-05-06, minutes: Consolidated Land Use Board Consolidated Land Use Board Minutes May 6, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17108,plainText=false)
+  - "Are you related to the woman that was just speaking?"
+  - "Say that one, are you related to the woman that was just speaking?"
+- Missoula County Commissioners and Planning Board, 2026-04-30, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes April 30, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17005,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-04-23, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting Agenda Packet April 23, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16841,plainText=false)
+  - "Broadly speaking the deed restrictions require formal approval from MDEQ and the U.S."
+- Missoula County Commissioners and Planning Board, 2026-04-23, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes April 23, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17097,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-04-09, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes April 09, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16930,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-04-02, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes April 02, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16900,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-04-01, packet: Consolidated Land Use Board Consolidated Land Use Board Agenda Packet April 1, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16716,plainText=false)
+  - "I'll be observing a speaking limit of three minutes so that we can hear from anyone."
+  - "And so broadly speaking, some studies find increased crash risk."
+  - "Speaking of billboards."
+  - "Broadly speaking, yes."
+  - "And Speaking of the microphone, Earl Charles, with branded science solutions, we reduce the."
+- Missoula County Commissioners and Planning Board, 2026-04-01, minutes: Consolidated Land Use Board Consolidated Land Use Board Minutes April 1, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16940,plainText=false)
+  - "I'll be observing a speaking limit of three minutes so we can hear from everyone and we'll give some people time if there's anyone online."
+  - "My children and my body didn't get the memo that I'd be speaking tonight, so I'm going to be taking some breaks and sipping some tea as I'm able."
+  - "He will be speaking briefly once my presentation wraps up."
+  - "Missoula County Consolidated Land Use Board Meeting Transcript April 1, 2026 65 | P a g e Technically speaking, I'll kind of come down to the eventualities of the property and kind of what Nate has been thinking."
+  - "I'm not gonna lie, but the the concept was that with DQ generally speaking, we kind of wanted to have uses that had less full time people."
+- Missoula County Commissioners and Planning Board, 2026-03-26, minutes: BCC Commissioners' Public Meeting BCC Public Meeting Minutes March 26, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16856,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-03-12, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes March 12, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16760,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-03-05, minutes: Commissioners' Public Meeting BCC Commissioners' Public Meeting Minutes March 05, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16759,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-03-05, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet March 5, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16570,plainText=false)
+  - "English for Speakers of equivalency certificate or diploma Other Languages) SRV 2n."
+  - "The number of individuals receiving referrals 4500 clients will be connected with referrals based on their need by calling 2-1- 4000/4500 or 88% of callers will be connected to a referral or N/A The number of individuals who received the iCarol, HRC files 1 and speaking with an information and refer"
+- Missoula County Commissioners and Planning Board, 2026-03-03, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet March 3, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16555,plainText=false)
+  - "Also includes construction, utility, power generation facilities and telecommunications buildings."
+  - "For purposes of this study, an EDU is defined as 2.3 people and 73 gallons per person per day with a peaking factor of 3.36."
+  - "English for Speakers of equivalency certificate or diploma Other Languages) SRV 2n."
+  - "The number of individuals receiving referrals 4500 clients will be connected with referrals based on their need by calling 2-1- 4000/4500 or 88% of callers will be connected to a referral or N/A The number of individuals who received the iCarol, HRC files 1 and speaking with an information and refer"
+- Missoula County Commissioners and Planning Board, 2026-02-18, packet: Consolidated Land Use Board Consolidated Land Use Board Agenda Packet February 18, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14522,plainText=false)
+  - "As speaking on behalf of the board, say at a Commissioner meeting or another Community meeting, yeah."
+- Missoula County Commissioners and Planning Board, 2026-02-18, minutes: Consolidated Land Use Board Missoula Consolidated Land Use Board Minutes February 18, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16576,plainText=false)
+  - "We'll be observing a speaking limit of three minutes so we can hear from anyone in the room or on."
+- Missoula County Commissioners and Planning Board, 2026-02-12, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting Agenda Packet February 12, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14501,plainText=false)
+  - Also mentions: zoning
+  - "Re-do all public bodies work that was based on this highlighted illegal meetings. 01/14/26 EK First and foremost ''I am speaking for myself in my personal capacity on this The statistics for the plan reflect the Swan matter" I believe we should look at the 2018 plan and why it failed."
+  - "We have looked (via speaker phone), Len Kobylinski, Grace Siloti, Gary Lazarowski, Christine into this, and on September 25th, there was not Straube, Jon Simon were at the meeting."
+  - "Ian Varley, Helene Michael (via speaker phone), Len Kobylinski, Grace Siloti."
+  - "The County does have a handful of county-wide zoning regulations regarding things like fireworks stands, corridor advertising, cryptocurrency mining operations, etc."
+  - "Cryptocurrency Mining:"
+- Missoula County Commissioners and Planning Board, 2026-02-12, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes February 12, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16660,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-02-05, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes February 05, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16571,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-02-04, packet: Consolidated Land Use Board Consolidated Land Use Board Agenda Packet February 4, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14440,plainText=false)
+  - "Announce that all questions and comments shall be directed through the Chair only after the speaker has been properly recognized."
+  - "Direct each speaker recognized to give their name and address, the spelling of their last name, and if appropriate, the name of the person, ﬁrm or organization which the speaker represents. h."
+- Missoula County Commissioners and Planning Board, 2026-02-04, minutes: Consolidated Land Use Board Consolidated Land Use Board Minutes February 4, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16537,plainText=false)
+  - "As speaking on behalf of the board, say at a Commissioner meeting or another Community meeting, yeah."
+- Missoula County Commissioners and Planning Board, 2026-01-29, packet: Commissioners' Public Meeting BCC Public Meeting Agenda January 29, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14414,plainText=false)
+  - Also mentions: zoning
+  - "Some speakers opposed any zoning and raised concerns about public notice and process, while others expressed strong support for the plan, the Planning Committee’s work, and the Community Council’s recommendation."
+  - "Many speakers emphasized protecting rural character, water resources, wildlife, and limiting large-scale commercial or resort 178 development."
+  - "Re-do all public bodies work that was based on this highlighted illegal meetings. 01/14/26 EK First and foremost ''I am speaking for myself in my personal capacity on this The statistics for the plan reflect the Swan matter" I believe we should look at the 2018 plan and why it failed."
+  - "We have looked (via speaker phone), Len Kobylinski, Grace Siloti, Gary Lazarowski, Christine into this, and on September 25th, there was not Straube, Jon Simon were at the meeting."
+  - "Ian Varley, Helene Michael (via speaker phone), Len Kobylinski, Grace Siloti."
+- Missoula County Commissioners and Planning Board, 2026-01-29, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes January 29, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14523,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2026-01-21, packet: Board of Adjustment - Virtual Meeting Zoning Board of Adjustment Agenda Packet January 21, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14369,plainText=false)
+  - "Speaking about members and so forth, there are there are three of us here tonight."
+  - "I think it might have been on our end having the speaker volume low at at this point."
+  - "We initially looked at a home on 110 acres that was for Sale by Doctor Ryan Huckabee and his wife Elisa, and in speaking to Julie Gardner, I was blown away by how pristine it was there, how quiet it was there."
+  - "Isbell, the gentleman who's speaking before I I did cut you off."
+  - "Speaking something about a a conservation easement from 1999 and then you also mentioned it 2016 Blue Heron Conservation Easement, I think."
+- Missoula County Commissioners and Planning Board, 2026-01-20, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet January 20, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14380,plainText=false)
+  - "The speaker shoutd step to the front of the room and, for the record, give their name and, if appticabte, the person or organization they represent. 3. written statements are welcomed and shoutd be given to the administrative staff or chair for distribution to the entire Board. written statements ma"
+  - "No person shatt detay or interrupt the proceedings or the peace of the Board nor disturb any member of the pubtic or Board white speaking or refuse to obey the orders of the chair of the Board. 5."
+- Missoula County Commissioners and Planning Board, 2026-01-08, minutes: Commissioners' Public Meeting BCC Public Meeting Agenda January 08, 2026, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14360,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-12-18, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet December 18, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14283,plainText=false)
+  - "Also includes construction, utility, power generation facilities and telecommunications buildings."
+- Missoula County Commissioners and Planning Board, 2025-12-17, packet: Board of Adjustment Zoning Board of Adjustment Agenda Packet December 17, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14288,plainText=false)
+  - "No ongoing use of machinery, equipment, or loud speakers are involved in this proposed land use."
+  - "I am speaking as both a parent and a Scout leader who has personally used the Isbell/KEE Holdings properties in the Deep Creek and Gilman Creek drainages for many years."
+- Missoula County Commissioners and Planning Board, 2025-12-17, minutes: Board of Adjustment Zoning Board of Adjustment Minutes December 17, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14389,plainText=false)
+  - "Speaking about members and so forth, there are there are three of us here tonight."
+  - "I think it might have been on our end having the speaker volume low at at this point."
+  - "We initially looked at a home on 110 acres that was for Sale by Doctor Ryan Huckabee and his wife Elisa, and in speaking to Julie Gardner, I was blown away by how pristine it was there, how quiet it was there."
+  - "Isbell, the gentleman who's speaking before I I did cut you off."
+  - "Speaking something about a a conservation easement from 1999 and then you also mentioned it 2016 Blue Heron Conservation Easement, I think."
+- Missoula County Commissioners and Planning Board, 2025-12-16, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet December 16, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14289,plainText=false)
+  - Also mentions: zoning
+  - "To get it just a few specifics about our project and I'd say we've through consultants at MMW and WGM, we've provided many details to the city and I want to say that that generally speaking those have been received and I think responded to in a in a POS."
+  - "A little speaker with an X you might need to undo that."
+  - "I think the city has has broadly speaking done a good job."
+  - "So let's see procedurally speaking."
+  - "We have speaker phone), Len Kobylinski, Grace Siloti, Gary Lazarowski, Christine Straube, Jon looked into this, and on September 25th, Simon were at the meeting."
+- Missoula County Commissioners and Planning Board, 2025-12-16, minutes: Planning Board Missoula Consolidated Planning Board Minutes December 16, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14388,plainText=false)
+  - "Speaking as a resident, she highlighted the area’s strong culture of volunteerism, community support, and rural identity and the importance of protecting the area’s natural resources and wildlife."
+  - "Can, but being out in the middle of where we are sometimes is hard 'cause I have speakers that I've lined up cancel, so then I'm scrambling trying to get somebody else lined up."
+  - "I'll be brief because the two previous speakers voiced my opinion."
+  - "Missoula Consolidated Planning Board Meeting Transcript December 16, 2025 43 | P a g e So I really I support number one, but I really would like to have #2 and so as our former previous speaker said, let's keep that option open for the future so that we can protect that beautiful place."
+- Missoula County Commissioners and Planning Board, 2025-12-04, minutes: Planning Board Missoula Consolidated Planning Board Minutes December 4, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14385,plainText=false)
+  - Also mentions: zoning
+  - "The way zoning has traditionally been done is that we have decided what we like and we set that as the top bar and generally speaking that has been dictated by wealthier neighborhoods and the the poorer neighborhoods have been the place where."
+  - "You might gently think that certain developments can happen over years, as one speaker addressed that think."
+  - "As a fall back 'cause, I think generally speaking it's these are really good amendments and they are."
+  - "I'd I'd have just a quick couple color points to exactly what you're speaking to."
+  - "So you you're speaking to like a progressive or like the 1st 30 do not apply and then your activity area begins counting towards 3132."
+- Missoula County Commissioners and Planning Board, 2025-12-04, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes December 04, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14306,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-12-02, minutes: Planning Board Missoula Consolidated Planning Board Minutes December 2, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14382,plainText=false)
+  - Also mentions: zoning
+  - "The way zoning has traditionally been done is that we have decided what we like and we set that as the top bar and generally speaking that has been dictated by wealthier neighborhoods and the the poorer neighborhoods have been the place where."
+  - "You might gently think that certain developments can happen over years, as one speaker addressed that think."
+  - "As a fall back 'cause, I think generally speaking it's these are really good amendments and they are."
+  - "I'd I'd have just a quick couple color points to exactly what you're speaking to."
+  - "So you you're speaking to like a progressive or like the 1st 30 do not apply and then your activity area begins counting towards 3132."
+- Missoula County Commissioners and Planning Board, 2025-12-02, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Packet December 02, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14189,plainText=false)
+  - "LOCATION OF EXPOSED WORK SUCH AS LIGHTS, DIFFUSERS, SPEAKERS, SPRINKLER HEADS TAKE PRECEDENCE OVER CONCEALED ELBOWS SHALL HAVE TURNING VANES."
+  - "Serve as a speaker and program representative on outside committees, attending conferences and providing training to individuals and organizations, in areas related to SUD prevention."
+  - "Engages in outreach to shape public opinion through public speaking, community meetings, and use of the media."
+  - "School-Based Youth Prevention Timeline Status NS-not started/IP-in progress/D-done NS/IP/ Objective Actions + Who D Other/Note: briefly describe Reach out to MCPS High School health teachers to schedule guest September speaking dates for the fall semester."
+  - "Provide guest-speaking to MCPS High Schools on healthy September- Provide Healthy relationships and consent for the fall semester. early January Relationship and Reach out to MCPS High School health teachers to schedule January/Febr Consent Education to guest speaking dates for the spring semester. "
+- Missoula County Commissioners and Planning Board, 2025-11-19, packet: Board of Adjustment Zoning Board of Adjustment Agenda Packet November 19, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14100,plainText=false)
+  - "She clarified that she was not only speaking on behalf of Lamar Advertising, but also as a resident of Missoula County."
+  - "Yes, I'm speaking as an employee of Lamar, but I'm also speaking as a Missoula resident and an advocate for my advertisers."
+  - "So those are the six criteria we have been speaking about tonight."
+- Missoula County Commissioners and Planning Board, 2025-11-18, minutes: Planning Board Missoula Consolidated Planning Board Minutes November 18, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14290,plainText=false)
+  - "To get it just a few specifics about our project and I'd say we've through consultants at MMW and WGM, we've provided many details to the city and I want to say that that generally speaking those have been received and I think responded to in a in a POS."
+  - "A little speaker with an X you might need to undo that."
+  - "I think the city has has broadly speaking done a good job."
+  - "So let's see procedurally speaking."
+- Missoula County Commissioners and Planning Board, 2025-11-13, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes November 13, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14254,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-11-12, minutes: Planning Board Missoula Consolidated Planning Board Minutes November 12, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14223,plainText=false)
+  - Also mentions: zoning
+  - "Nice to be speaking in this group."
+  - "I should have clarified it was mainly speaking on Ellie adjacent where you know, I often think."
+  - "I think there's areas of the code that don't quite hit that and I'm mainly Speaking of the zoning code."
+- Missoula County Commissioners and Planning Board, 2025-11-06, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes November 06, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14162,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-11-04, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet November 4, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14038,plainText=false)
+  - "It seems like not all the mics are coming through the speakers."
+  - "We weren't getting our in House speakers."
+  - "I can start speaking to that, but I want to give her the opportunity to jump in."
+- Missoula County Commissioners and Planning Board, 2025-10-23, minutes: BCC Commissioners' Public Meeting BCC Public Meeting Minutes October 23, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14115,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-10-21, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet October 21, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13975,plainText=false)
+  - "Missoula Consolidated Planning Board Meeting Transcript October 7, 2025 47 | P a g e 56 I got the impression that limited urban residential is where like my place would fall under as far as agricultural speaking goes, is that is that an accurate assumption?"
+  - "I apologize for speaking three times."
+- Missoula County Commissioners and Planning Board, 2025-10-21, minutes: Planning Board Missoula Consolidated Planning Board Minutes October 21, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14055,plainText=false)
+  - "It seems like not all the mics are coming through the speakers."
+  - "We weren't getting our in House speakers."
+  - "I can start speaking to that, but I want to give her the opportunity to jump in."
+- Missoula County Commissioners and Planning Board, 2025-10-07, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet October 7, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13953,plainText=false)
+  - "Misso u la Co n so lid a t e d Pla n n in g Bo a rd Me e t in g Tra n scrip t Se p t e m b e r 2 , 2 0 2 5 40 | P a g e 47 Technically speaking, I have closed public comment but I am going to check in with the board here and see how everybody feels about opening it back up."
+  - "Speaking for myself, I can't."
+  - "Legally speaking, I don't know the length."
+- Missoula County Commissioners and Planning Board, 2025-10-07, minutes: Planning Board Missoula Consolidated Planning Board Minutes October 7, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13995,plainText=false)
+  - "Missoula Consolidated Planning Board Meeting Transcript October 7, 2025 47 | P a g e I got the impression that limited urban residential is where like my place would fall under as far as agricultural speaking goes, is that is that an accurate assumption?"
+  - "I apologize for speaking three times."
+- Missoula County Commissioners and Planning Board, 2025-10-02, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes October 02, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14021,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-09-30, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet September 30, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13930,plainText=false)
+  - "Also includes construction, utility, power generation facilities and telecommunications buildings."
+- Missoula County Commissioners and Planning Board, 2025-09-17, packet: Board of Adjustment Missoula County Zoning Board of Adjustment Agenda Packet September 17, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13890,plainText=false)
+  - Also mentions: variance
+  - "If you want to try speaking. +16*******97 1:07:45 Yeah, I apologize."
+  - "I will be reviewing the location and variance maps today and speaking with our Legal team to provide a response back to both of you."
+- Missoula County Commissioners and Planning Board, 2025-09-17, minutes: Board of Adjustment Missoula County Zoning Board of Adjustment Minutes September 17, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14141,plainText=false)
+  - "She clarified that she was not only speaking on behalf of Lamar Advertising, but also as a resident of Missoula County."
+  - "Yes, I'm speaking as an employee of Lamar, but I'm also speaking as a Missoula resident and an advocate for my advertisers."
+  - "So those are the six criteria we have been speaking about tonight."
+- Missoula County Commissioners and Planning Board, 2025-09-11, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes September 11, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13947,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-09-04, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes September 04, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13924,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-09-02, minutes: Planning Board Missoula Consolidated Planning Board Minutes September 2, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13962,plainText=false)
+  - "Misso u la Co n so lid a t e d Pla n n in g Bo a rd Me e t in g Tra n scrip t Se p t e m b e r 2 , 2 0 2 5 40 | P a g e Technically speaking, I have closed public comment but I am going to check in with the board here and see how everybody feels about opening it back up."
+  - "Speaking for myself, I can't."
+  - "Legally speaking, I don't know the length."
+- Missoula County Commissioners and Planning Board, 2025-09-02, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting September 2, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13840,plainText=false)
+  - "The cadre will be on-site the entire duration of each session. • Instructional materials, classroom and simulation/exercise support materials and equipment, including maps, posters, and ICS position vests. • Transportation/shipping of all program materials and MCS equipment to the training site. • M"
+- Missoula County Commissioners and Planning Board, 2025-08-28, minutes: BCC Commissioners' Public Meeting BCC Public Meeting Minutes August 28, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13914,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-08-20, minutes: Board of Adjustment Missoula County Zoning Board of Adjustment Minutes August 20, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13905,plainText=false)
+  - "If you want to try speaking. +16*******97 1:07:45 Yeah, I apologize."
+- Missoula County Commissioners and Planning Board, 2025-08-19, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet August 19, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13767,plainText=false)
+  - "I'm not speaking for the Forest Service anymore, which is really nice after 30 years, but."
+  - "And I think I read that in a number of comments and a lot of the people speaking here today."
+- Missoula County Commissioners and Planning Board, 2025-08-14, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes August 14, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13906,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-08-07, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes August 07, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13833,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-08-05, minutes: Planning Board Missoula Consolidated Planning Board Minutes August 5, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13795,plainText=false)
+  - "I'm not speaking for the Forest Service anymore, which is really nice after 30 years, but."
+  - "And I think I read that in a number of comments and a lot of the people speaking here today."
+- Missoula County Commissioners and Planning Board, 2025-07-31, minutes: BCC Commissioners' Public Meeting BCC Commissioners' Public Meeting Minutes July 31, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13778,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-07-24, minutes: BCC Commissioners' Public Meeting BCC Commissioners' Public Meeting Minutes July 24, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13725,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-07-22, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet July 22, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13645,plainText=false)
+  - "The cadre will be on-site the entire duration of each session. • Instructional materials, classroom and simulation/exercise support materials and equipment, including maps, posters, and ICS position vests. • Transportation/shipping of all program materials and MCS equipment to the training site. • M"
+- Missoula County Commissioners and Planning Board, 2025-06-26, minutes: BCC Commissioners' Public Meeting BCC Public Meeting Minutes June 26, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13728,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-06-17, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet June 17, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13548,plainText=false)
+  - "And in speaking about the open space plan, it's it's kind of interesting to go through and and think about how our open space trail and urban Green space network all connect."
+  - "I mean, I can speaking for myself."
+  - "And it's something that that a lot of community members have been speaking out about."
+- Missoula County Commissioners and Planning Board, 2025-06-12, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes June 12, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13666,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-06-05, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes June 05, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13595,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-05-29, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes May 29, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13507,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-05-22, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes May 22, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13532,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-05-22, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet May 22, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13443,plainText=false)
+  - "Provide training opportunities for members via guest speakers and encourage attendance at state/national conferences (e.g., Montana’s Annual Transportation Safety Planning Meeting, Lifesavers Conference). 11 14 DUI Task Force Coordinator Responsibilities: 1."
+- Missoula County Commissioners and Planning Board, 2025-05-20, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet May 20, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13416,plainText=false)
+  - "For tonight on non agenda items for anybody that may be here to speakers online, if you have something."
+- Missoula County Commissioners and Planning Board, 2025-05-20, minutes: Planning Board Missoula Consolidated Planning Board Minutes May 20, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13564,plainText=false)
+  - "And in speaking about the open space plan, it's it's kind of interesting to go through and and think about how our open space trail and urban Green space network all connect."
+  - "I mean, I can speaking for myself."
+  - "And it's something that that a lot of community members have been speaking out about."
+- Missoula County Commissioners and Planning Board, 2025-05-13, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting May 13, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13396,plainText=false)
+  - "Individual Council Members when speaking on behalf of a Community Council shall promote the perspective and recommendation of the Community Council and be careful to distinguish when a position is their own personal opinion and not that of the Community Council."
+  - "Please keep in mind the following:  The purpose of a public comment period is to provide members of the community with an opportunity to inform the Community Council about their views on an issue.  During the public comment period, it is best for Council Members to refrain from speaking or engagin"
+  - "POINT OF PRIVILEGE This term refers to the right of the person speaking to have the floor and not be interrupted by others."
+  - "POINT OF INFORMATION This term refers to the method used to ask the speaker a question."
+  - "When writing or speaking about people with disabilities, it is important to put the person first."
+- Missoula County Commissioners and Planning Board, 2025-05-08, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet May 8, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13381,plainText=false)
+  - "Individual Council Members when speaking on behalf of a Community Council shall promote the perspective and recommendation of the Community Council and be careful to distinguish when a position is their own personal opinion and not that of the Community Council."
+  - "Please keep in mind the following:  The purpose of a public comment period is to provide members of the community with an opportunity to inform the Community Council about their views on an issue.  During the public comment period, it is best for Council Members to refrain from speaking or engagin"
+  - "POINT OF PRIVILEGE This term refers to the right of the person speaking to have the floor and not be interrupted by others."
+  - "POINT OF INFORMATION This term refers to the method used to ask the speaker a question."
+  - "When writing or speaking about people with disabilities, it is important to put the person first."
+- Missoula County Commissioners and Planning Board, 2025-05-06, minutes: Planning Board Missoula Consolidated Planning Board Minutes May 6, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13446,plainText=false)
+  - "For tonight on non agenda items for anybody that may be here to speakers online, if you have something."
+- Missoula County Commissioners and Planning Board, 2025-05-01, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes May 01, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13427,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-04-24, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes April 24, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13400,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-04-10, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes April 10, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13370,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-04-03, minutes: Commissioners' Public Meeting BCC Commissioners' Public Meeting Minutes April 03, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13339,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-03-27, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes March 27, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13294,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-03-13, minutes: Commissioners' Public Meeting BCC Commissioners' Public Meeting Minutes March 13, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13250,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-03-11, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet March 11, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13148,plainText=false)
+  - "Energy storage will consist of 4MW battery energy storage system (BESS)."
+  - "They provide a lot of great information." We believe that's true whether we're here in person, our staff is providing testimony or our lobbyist is speaking on our behalf."
+- Missoula County Commissioners and Planning Board, 2025-02-13, minutes: Commissioners' Public Meeting BCC Commissioners' Public Meeting Minutes February 13, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13143,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-02-06, minutes: Commissioners' Public Meeting BCC Commissioners' Public Meeting Minutes February 06, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13103,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-01-09, minutes: Commissioners' Public Meeting BCC Commissioners' Public Meeting Minutes January 09, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13020,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2025-01-02, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes January 02, 2025, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13080,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-12-12, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes December 12, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12915,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-12-05, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting Agenda Packet December 05, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12846,plainText=false)
+  - "TAX DIVISION $ 28.78 ADDTL FIRE ALARM SPEAKER DEPT OF REVENUE--MISC."
+- Missoula County Commissioners and Planning Board, 2024-12-05, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes December 05, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12891,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-12-05, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting December 5, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12860,plainText=false)
+  - "Learn why this is important Hey Joe, Thanks for speaking with me, below is the quotes we discussed, If you could please confirm these are accurate."
+- Missoula County Commissioners and Planning Board, 2024-11-14, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes November 14, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12842,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-11-12, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet November 12, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12786,plainText=false)
+  - "There's a reason that this particular property or these properties is actually 3 total, but the reason they were left unzoned and undeveloped was because, as I understand, after speaking with a few folks."
+  - "Speaking about me on Clearview."
+  - "So technically speaking, we can't use that as a criteria."
+- Missoula County Commissioners and Planning Board, 2024-11-07, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes November 07, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12831,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-11-06, minutes: Missoula Board of County Commissioners' and City of Missoula Council Joint Special Meeting BCC Public Meeting Minutes No, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12825,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-10-24, packet: Commissioners' Public Meeting BCC Public Meeting Agenda Packet October 24, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12745,plainText=false)
+  - "Speaking on behalf of the Water Quality District, we agree with Tetra Tech’s review and conclusions."
+  - "The peak hourly flow is calculated by multiplying the average daily flow by a peaking factor (PF)."
+  - "The peaking factor is calculated using the equation obtained from Equation (10-1), DEQ 2."
+  - "We encourage your input and look forward to speaking with you."
+- Missoula County Commissioners and Planning Board, 2024-10-24, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes October 24, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12810,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-10-15, minutes: Planning Board Missoula Consolidated Planning Board Minutes October 15, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12809,plainText=false)
+  - "There's a reason that this particular property or these properties is actually 3 total, but the reason they were left unzoned and undeveloped was because, as I understand, after speaking with a few folks."
+  - "Speaking about me on Clearview."
+  - "So technically speaking, we can't use that as a criteria."
+- Missoula County Commissioners and Planning Board, 2024-10-10, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes October 10, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12819,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-10-03, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes October 03, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12764,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-10-01, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet October 1, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12650,plainText=false)
+  - Also mentions: rezon
+  - "So, umm, generally speaking I don't have any more info for you."
+  - "Missoula Consolidated Planning Board Meeting Transcript September 3, 2024 17 | P a g e 28 I'm sorry, but I I agree with who was speaking before me, that my property is zoned as RM 2.7 and so as much of the neighborhood on my side of 7th St and I guess I just don't really understand why there wasn't "
+  - "In my experience, I have had boards where representatives, either speaking on behalf of the board with the board's acknowledgement that they would go and represent them at the meeting, usually just to listen, but be available if someone wants to answer a question or to speak for themselves."
+  - "Umm, so you can always represent yourself and be like I'm not speaking on behalf of the board, but I am a member of the board."
+- Missoula County Commissioners and Planning Board, 2024-10-01, minutes: Planning Board Missoula Consolidated Planning Board Minutes October 1, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12709,plainText=false)
+  - "I'm just trying to identify the gentleman that was just speaking."
+- Missoula County Commissioners and Planning Board, 2024-09-12, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting Packet September 12, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12633,plainText=false)
+  - "Speaking on behalf of the Water Quality District, we agree with Tetra Tech’s review and conclusions."
+  - "The peak hourly flow is calculated by multiplying the average daily flow by a peaking factor (PF)."
+  - "The peaking factor is calculated using the equation obtained from Equation (10-1), DEQ 2."
+  - "We encourage your input and look forward to speaking with you."
+- Missoula County Commissioners and Planning Board, 2024-09-12, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes September 12, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12640,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-09-05, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes September 05, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12675,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-09-03, minutes: Planning Board Missoula Consolidated Planning Board Minutes September 3, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12680,plainText=false)
+  - Also mentions: rezon
+  - "So, umm, generally speaking I don't have any more info for you."
+  - "Missoula Consolidated Planning Board Meeting Transcript September 3, 2024 17 | P a g e I'm sorry, but I I agree with who was speaking before me, that my property is zoned as RM 2.7 and so as much of the neighborhood on my side of 7th St and I guess I just don't really understand why there wasn't a p"
+  - "In my experience, I have had boards where representatives, either speaking on behalf of the board with the board's acknowledgement that they would go and represent them at the meeting, usually just to listen, but be available if someone wants to answer a question or to speak for themselves."
+  - "Umm, so you can always represent yourself and be like I'm not speaking on behalf of the board, but I am a member of the board."
+- Missoula County Commissioners and Planning Board, 2024-08-22, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes August 22, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12681,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-08-08, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes August 08, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12641,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-08-06, minutes: BCC Commissioners' Special Public Meeting BCC Public Meeting Minutes August 06, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13449,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-08-01, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes August 01, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12476,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-07-30, minutes: Planning Board Missoula Consolidated Planning Board Minutes July 30, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12547,plainText=false)
+  - "I we I have to turn off my volume when she's speaking, otherwise we get feedback."
+- Missoula County Commissioners and Planning Board, 2024-07-25, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting July 25, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12390,plainText=false)
+  - "A peaking factor was applied per DEQ-2 equation 10-1 based on population (in thousands)."
+  - "A peaking factor will be used to establish the sewer flow peaking rate."
+- Missoula County Commissioners and Planning Board, 2024-07-25, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes July 25, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12564,plainText=false)
+  - Also mentions: well
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+  - "Virtually we ask that all speakers today speak slowly and clearly."
+  - "Don Mellott 24:21 Internal speaker."
+  - "Well, in that case then and I'm I'm I'm not even reading these, I'm just speaking."
+  - "Today I think that was the context that he was speaking to and I'm not sure necessarily applies to Ranger, but."
+- Missoula County Commissioners and Planning Board, 2024-07-11, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes July 11, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12486,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-07-02, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet July 2, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12313,plainText=false)
+  - "Missoula Consolidated Planning Board Meeting Transcript June 4, 2024 28 | P a g e 38 1:7:50.740 --> 1:8:0.450 Analeshia Rodriguez And that was David McQueen could when you guys switch back, will you say your name just for the record, so that the right it's clear who's speaking please. 1:8:2.130 --> "
+  - "Missoula Consolidated Planning Board Meeting Transcript June 4, 2024 196 | P a g e 206 3:33:4.100 --> 3:33:5.820 Analeshia Rodriguez Screen we can get going here. 3:33:7.380 --> 3:33:7.590 Analeshia Rodriguez Yeah. 3:33:7.600 --> 3:33:12.130 Analeshia Rodriguez Do we want to do like a quick break an"
+- Missoula County Commissioners and Planning Board, 2024-06-27, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes June 27, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12358,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-06-20, minutes: Commissioners' Special Public Meeting BCC Public Meeting Minutes June 20, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12297,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-06-18, packet: CANCELED-Planning Board Missoula Consolidated Planning Board Agenda Packet June 18, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12267,plainText=false)
+  - "Missoula Consolidated Planning Board Meeting Transcript June 5, 2024 28 | P a g e 38 1:7:50.740 --> 1:8:0.450 Analeshia Rodriguez And that was David McQueen could when you guys switch back, will you say your name just for the record, so that the right it's clear who's speaking please. 1:8:2.130 --> "
+  - "Missoula Consolidated Planning Board Meeting Transcript June 5, 2024 196 | P a g e 206 3:33:4.100 --> 3:33:5.820 Analeshia Rodriguez Screen we can get going here. 3:33:7.380 --> 3:33:7.590 Analeshia Rodriguez Yeah. 3:33:7.600 --> 3:33:12.130 Analeshia Rodriguez Do we want to do like a quick break an"
+- Missoula County Commissioners and Planning Board, 2024-06-06, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes June 06, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12255,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-06-04, minutes: Planning Board Missoula Consolidated Planning Board Minutes June 4, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12320,plainText=false)
+  - "Missoula Consolidated Planning Board Meeting Transcript June 4, 2024 28 | P a g e 1:7:50.740 --> 1:8:0.450 Analeshia Rodriguez And that was David McQueen could when you guys switch back, will you say your name just for the record, so that the right it's clear who's speaking please. 1:8:2.130 --> 1:8"
+  - "Missoula Consolidated Planning Board Meeting Transcript June 4, 2024 196 | P a g e 3:33:4.100 --> 3:33:5.820 Analeshia Rodriguez Screen we can get going here. 3:33:7.380 --> 3:33:7.590 Analeshia Rodriguez Yeah. 3:33:7.600 --> 3:33:12.130 Analeshia Rodriguez Do we want to do like a quick break and do"
+- Missoula County Commissioners and Planning Board, 2024-05-23, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes May 23, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12292,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-05-09, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes May 09, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12175,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-05-02, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes May 02, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12237,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-04-25, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes April 25, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12061,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-04-11, packet: Commissioners' Public Meeting BCC Commissioners' Public Meeting Agenda Packet April 11, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11832,plainText=false)
+  - "Dialogue in the transcript attributed to “Rachel Manning” is for all speakers that attended the meeting in person."
+  - "Manning Yeah, just Speaking of the community engagement forums, I think one of the one of the takeaways from the people who are present in commenting is people really love their homes. 1:58:5.760 --> 1:58:31.850 Rachel C."
+  - "Manning Quality development, equitable development, and that's really Speaking of the the development review process and and the ability to to provide that that service for the Community and so and and then along with that that, that we want to adequately implement, you know, these visions and polic"
+- Missoula County Commissioners and Planning Board, 2024-04-11, minutes: Commissioners' Public Meeting BCC Commissioners' Public Meeting Minutes April 11, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12134,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-04-04, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes April 04, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12449,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-04-02, packet: Planning Board Missoula Consolidated Planning Board Agenda Packet April 2, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11783,plainText=false)
+  - "Dialogue in the transcript attributed to “Rachel Manning” is for all speakers that attended the meeting in person."
+  - "Manning Yeah, just Speaking of the community engagement forums, I think one of the one of the takeaways from the people who are present in commenting is people really love their homes. 1:58:5.760 --> 1:58:31.850 Rachel C."
+  - "Manning Quality development, equitable development, and that's really Speaking of the the development review process and and the ability to to provide that that service for the Community and so and and then along with that that, that we want to adequately implement, you know, these visions and polic"
+- Missoula County Commissioners and Planning Board, 2024-03-28, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes March 28, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11989,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-03-19, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet March 19, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11716,plainText=false)
+  - "Nonfactory installed radios, tape players, compact disc players, graphic equalizcrs, speakers, cellular telephones, theft deterrent systenn, and radar detectors. • Repairsbeyond those required to correct the covered failure."
+- Missoula County Commissioners and Planning Board, 2024-03-14, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes March 14, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11988,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-03-14, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet March 14, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11710,plainText=false)
+  - "Examples include manufacturing plants, distribution warehouses, trucking companies, utility substations, power generation facilities and telecommunications buildings. 13."
+  - "Also includes construction, utility, power generation facilities and telecommunications buildings."
+- Missoula County Commissioners and Planning Board, 2024-03-07, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes March 07, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11986,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-02-22, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes Cover Sheet February 22, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11985,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-02-20, minutes: Planning Board Missoula Consolidated Planning Board Minutes February 20, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11811,plainText=false)
+  - "Dialogue in the transcript attributed to “Rachel Manning” is for all speakers that attended the meeting in person."
+  - "Manning Yeah, just Speaking of the community engagement forums, I think one of the one of the takeaways from the people who are present in commenting is people really love their homes. 1:58:5.760 --> 1:58:31.850 Rachel C."
+  - "Manning Quality development, equitable development, and that's really Speaking of the the development review process and and the ability to to provide that that service for the Community and so and and then along with that that, that we want to adequately implement, you know, these visions and polic"
+- Missoula County Commissioners and Planning Board, 2024-02-08, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes February 08, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11984,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-02-01, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes February 01, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11983,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-01-16, packet: Commissioners' Administrative Meeting BCC Administrative Public Meeting Agenda Packet January 16, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11515,plainText=false)
+  - "Employees should refer to the State Code of Ethics when speaking as an individual citizen outside their employment or professional capacity with Missoula County to ensure their rights and responsibilities are clear."
+  - "All non-elected Missoula County employees represent Missoula County when speaking to the media in their professional capacity."
+- Missoula County Commissioners and Planning Board, 2024-01-11, minutes: Commissioners' Public Meeting BCC Public Meeting Agenda January 11, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11982,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-01-04, minutes: Commissioners' Public Meeting BCC Public Meeting Minutes January 04, 2024, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11981,plainText=false)
+  - "Dialogue in the transcription attributed to “Sophie Moiese Room” is for all speakers that attended the meeting in person."
+- Missoula County Commissioners and Planning Board, 2024-01-02, packet: Planning Board MCPB 2024-01-02 Agenda Packet, https://missoulacomt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=11464,plainText=false)
+  - Also mentions: subdivision
+  - "There are no projected impacts to any historic features associated with this subdivision as determined by evaluating the HRA report, Architectural Engineering Record Report, SHPO report, assessing the properties history, and speaking with the landowners."
+
+## Bodies a script did not read (a person opens them)
+
+- City of Billings council and the Yellowstone County planning board (Yellowstone): billingsmt.gov runs CivicPlus but its AgendaCenter answers no files (0 rows for 2024 to 2026) and billingsmt.legistar.com answers 'Invalid parameters!' (checked 2026-12-10); Yellowstone Energy and the Par Montana refinery power plant are in Billings, and the Quantica Big Sky Campus near Broadview is in Yellowstone County planning jurisdiction. Who to ask: Billings city clerk and Yellowstone County Planning, Billings, Montana; ask for agendas, packets and minutes since 2025 naming Quantica, Broadview, Big Sky Campus or a data center. GEM plants in the county: Yellowstone County Generating Station, Yellowstone Energy LP power station.
+- Big Horn County Commission (Big Horn): bighorncountymt.gov lists meetings as calendar entries with no agenda files, and its AgendaCenter holds none (checked 2026-12-10). Who to ask: Big Horn County clerk and recorder, Hardin, Montana.
+- Lewis and Clark County commission agendas and planning board, and the City of Helena (Lewis and Clark): lccountymt.gov answers 403 to plain curl but opens through the fetch ladder (read here for minutes); its agendas are Outlook calendar entries and its planning board has no files a script reads; helenamt.gov was not read. Who to ask: Lewis and Clark County clerk and Helena city clerk, Helena, Montana.
+- Richland County Commission (Richland): the county site did not connect at richlandcountymt.gov or www.richlandcountymt.gov (checked 2026-12-10); NYDIG's field gas engine data center permits (MAQP 5357) are in Richland County. Who to ask: Richland County clerk, Sidney, Montana.
+- Golden Valley, Musselshell and Wheatland counties (Broadview area, Roundup, Harlowton) (Golden Valley): no county site with agendas was found; the Quantica campus may sit across a county line and a Broadview area water and sewer district is named in DEQ's well notice. Who to ask: the county clerks of Yellowstone, Golden Valley and Musselshell counties.
+- City of Great Falls commission (Cascade): greatfallsmt.gov was not probed beyond its home page (200); Great Falls is the largest city in Cascade County and NorthWestern's Great Falls area projects are possible. Who to ask: Great Falls city clerk, Great Falls, Montana.

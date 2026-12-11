@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "plant_id": "L100001045978",
+  "plant_name": "Boling Generation power plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:08:41-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001051844",
+   "unit_name": "1",
+   "findings": {
+    "Start year": {
+     "value": "2028",
+     "refs": [
+      "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/24INR0576/boling-generation-tef-due-diligience"
+     ],
+     "verifications": [
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/24INR0576/boling-generation-tef-due-diligience",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The start year 2028 stays.\n\nWhere to find it:\n- Open https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/24INR0576/boling-generation-tef-due-diligience. The page says 'Expected commercial operation: December 2028' for ERCOT request 24INR0576, Boling Generation, Wharton, 400 MW.\n- The Environmental Integrity Project page for this plant expects 2027, but its page is built by scripts and could not be read, so the two could not be compared.\n- Add a scheduled event with Event Year 2028 and Source Year 2026. A person adds it, never changes an old one."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Status Detail",
+    "Capacity (MW)",
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "City",
+    "Location accuracy"
+   ],
+   "notes": "The existing capacity, turbine model, permit and name links in the database describe a different project. They are Motiva's Port Arthur cogeneration unit in Jefferson County. See the question on this unit. The queue says Boling Generation is 400 MW, December 2028. No date for the pre-construction step was found because no permit application or study agreement for Boling Generation was found. City could not be filled because no document gives a town for the site beyond Wharton County."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001051844",
+   "concern_type": "identity",
+   "question": "Are the 552 MW and GE 7F.04 values from Motiva Port Arthur, not Boling Generation?",
+   "finding": "The air permit staff review at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_03_25_Motiva_Port_Arthur_Cogen_175017__PSDTX1_1612b65a.pdf is for Motiva Enterprises LLC in Port Arthur, Jefferson County, regulated entity RN100209451. Page 1 says the 'Cogeneration Unit will consist of two GE model 7F.04 gas turbines' with '552 gross MW'. The ERCOT queue and Cleanview page at https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/24INR0576/boling-generation-tef-due-diligience show Boling Generation as 400 MW in Wharton County, expected December 2028.",
+   "recommendation": "Ask the project manager to check where the 552 MW, GE Vernova 7F.04, the Motiva other name and Notes line RN100209451 came from. If they belong to Motiva, remove them from this plant and set capacity to 400 MW, using the queue entry 24INR0576.",
+   "note": "I did not stage any change. The Texas Central Registry at https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100209451 lists RN100209451 as Port Arthur Refinery in Jefferson County, owned by Motiva Chemicals LLC. No Boling Generation air permit or regulated entity was found in the registry. Fuel and technology in GEM may also be wrong. A second queue entry 24INR0605 for 16.1 MW at the same Gulftie 138 kV point is under the size limit and was not added.",
+   "refs": [
+    "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_03_25_Motiva_Port_Arthur_Cogen_175017__PSDTX1_1612b65a.pdf",
+    "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/24INR0576/boling-generation-tef-due-diligience"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "400"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/24INR0576/boling-generation-tef-due-diligience",
+   "used_for": [
+    "Start year",
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Cleanview page for ERCOT request 24INR0576, 400 MW, December 2028."
+  },
+  {
+   "url": "https://www.infrasure.ai/project/ercot-24inr0576-boling-generation-tef-due-diligience",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Page lists the same project as 400 MW gas in Wharton."
+  },
+  {
+   "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_03_25_Motiva_Port_Arthur_Cogen_175017__PSDTX1_1612b65a.pdf",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Motiva Port Arthur permit review, 552 MW, 7F.04, Jefferson County."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53b20",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "failed",
+   "note": "Page is drawn by scripts and the fetch shows no facility text. Not called dead."
+  },
+  {
+   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1082533066",
+   "used_for": [
+    "Fuel",
+    "Capacity (MW)"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing source not opened again in this run."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "meta": {
+  "plant_id": "L100000401849",
+  "plant_name": "Hagood power station",
+  "state": "South Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T14:05:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402678",
+   "unit_name": "4",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx , sheet 'Operating'. Plant ID 3285, generator 4, 122.0 MW natural gas combustion turbine, operating since June 1991. The status is '(OP) Operating', so the unit is still operating.\n- The 2026 plan table also still lists it as an existing resource."
+    },
+    "Planned retire": {
+     "value": 2041,
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Planned retirement:\n- The same Table 7 gives a probable retirement date of 2041 for Hagood 4 at Charleston, SC. That matches GEM's 2041.\n- It is a planning date, not an announced retirement. I found no 2026 report of a retirement, mothballing or owner change."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power:\n- The 2026 Dominion Energy South Carolina integrated resource plan at https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb , PDF page 33, Table 7 'DESC's Existing Supply-Side Resources', lists Hagood 4 at Charleston, SC as part of the utility's own system fleet, in service 1991, with a probable retirement date of 2041.\n- It is a system resource that serves customers, so Backup Power stays no. Footnote 4 on PDF page 33 says all simple cycle and combined cycle turbines can run on gas or ultra low sulfur fuel oil."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Operator(s)",
+    "Latest Activity"
+   ],
+   "notes": "The unit is still operating at 122 MW in the EIA table. The 2026 plan table shows 80 MW summer capacity, which is a lower operating figure. We keep the nameplate. The 2041 planned retirement matches."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file loads. Plant ID 3285, generator 4, 122.0 MW natural gas combustion turbine, operating since June 1991"
+  },
+  {
+   "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+   "used_for": [
+    "Planned retire",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "2026 Dominion plan Table 7, PDF page 33"
+  }
+ ]
+}

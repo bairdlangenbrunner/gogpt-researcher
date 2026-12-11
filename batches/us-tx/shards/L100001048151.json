@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "plant_id": "L100001048151",
+  "plant_name": "Hale County Power Plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:10:44-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001055181",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Capacity (MW)",
+    "Fuel",
+    "Turbine/Engine Technology",
+    "Start year",
+    "Owner(s)",
+    "Location accuracy",
+    "Status Detail",
+    "Backup Power"
+   ],
+   "notes": "No Hale County document could be opened. The only linked permit record that loaded is for a different site in Carson County."
+  },
+  {
+   "gem_unit_id": "G100001055182",
+   "unit_name": "2",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Capacity (MW)",
+    "Fuel",
+    "Turbine/Engine Technology",
+    "Start year",
+    "Owner(s)",
+    "Location accuracy",
+    "Status Detail",
+    "Backup Power"
+   ],
+   "notes": "No Hale County document could be opened. The only linked permit record that loaded is for a different site in Carson County."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001055181",
+   "concern_type": "source",
+   "question": "Is the Status link for Hale County Power Plant the wrong plant?",
+   "finding": "The saved copy of the Status link with record 8905623 is a Fort Worth Power Core permit technical review for Panhandle in Carson County, registration 179979. It is not Hale County.",
+   "recommendation": "Keep the link but find a Hale County document for the status. Ask whoever added it whether 179978 was meant.",
+   "note": "Open the saved copy at http://web.archive.org/web/20260316225157/https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8905623&Rendition=Web. Page 1 says 'City Panhandle' and 'Registration Number 179979'. It describes two combined cycle blocks of about 223 MW each, 446 MW in all. That matches GEM's 223 MW per unit, so the Hale figures may have been copied from this Carson County document.",
+   "refs": [
+    "http://web.archive.org/web/20260316225157/https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8905623&Rendition=Web"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001055181",
+   "concern_type": "existence",
+   "question": "Is the Hale County plant the same as the 990.6 MW ERCOT request 29INR0175?",
+   "finding": "ERCOT request 29INR0175 is a 990.6 MW gas combined cycle project in Hale County with Fort Worth Power Core as developer and a 2030 date. GEM shows 446 MW starting 2026.",
+   "recommendation": "Ask the project manager to confirm which project the 2026 Hale permit covers. Do not change capacity or start year until a Hale County permit is read.",
+   "note": "Open https://www.interconnection.fyi/project/ercot-29inr0175. It lists 29INR0175, Hale, and 990.6 MW. I could not open Texas Commission on Environmental Quality records for permit 179978 on December 10, 2026 because the agency was down and no saved copy exists.",
+   "refs": [
+    "https://www.interconnection.fyi/project/ercot-29inr0175"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001055181",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a dated pre-construction step for Hale County Power Plant?",
+   "finding": "I searched for a permit application date and found none for Hale County.",
+   "recommendation": "Retry after the agency site returns; look for permit 179978 with registration RN112202940. Leave Status Detail alone for now.",
+   "note": "I searched the web for permit 179978, Fort Worth Power Core and Abernathy, and tried the registry entry for RN112202940 (fetch failed, no saved copy). Nothing dated was found.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "http://web.archive.org/web/20260316225157/https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8905623&Rendition=Web",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy loads but is the Carson County registration 179979, not Hale."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/ercot-29inr0175",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Queue lead only."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN112202940",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "blocked",
+   "note": "HTTP 000, agency site down, no Wayback copy."
+  },
+  {
+   "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8911879&Rendition=Web",
+   "used_for": [
+    "Capacity (MW)",
+    "Fuel",
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "Wayback availability lookup returned no snapshot; site down December 10, 2026."
+  }
+ ]
+}

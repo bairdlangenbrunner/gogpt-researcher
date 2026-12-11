@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "plant_id": "L100001047326",
+  "plant_name": "Colossus 1 power station",
+  "state": "Tennessee",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:32:37-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001053822",
+   "unit_name": "1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://media.512pixels.net/wp-content/uploads/2025/07/01156-01PC-070225Permit.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://media.512pixels.net/wp-content/uploads/2025/07/01156-01PC-070225Permit.pdf",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "low",
+     "independent": false,
+     "note": "Open the Shelby County construction permit 01156-01PC at https://media.512pixels.net/wp-content/uploads/2025/07/01156-01PC-070225Permit.pdf. It is a scanned file, so read page 3 and page 4. Page 3 has Table 1, which lists 'Fifteen Natural Gas Fired Turbine Generators (Solar SMT-130)', units EU-1 through EU-15. Page 4 has Section II, Condition 1, which says the permit authorizes operation 'for electricity production'. The permit was issued July 2, 2025 to CTC Property LLC and expires January 2, 2027. It never says the turbines are backup or emergency only. So the permit fits no. A Data Center Dynamics article at https://www.datacenterdynamics.com/en/news/elon-musk-xai-gas-turbines-memphis/ says the company describes the turbines as a backup power source. The two sources differ, so the value is left at no and a question is raised."
+    }
+   },
+   "not_found": [
+    "Backup Power: the permit does not call the turbines backup; only a news report quoting the company does"
+   ],
+   "notes": "The permit of July 2, 2025 still authorizes 15 Solar SMT-130 turbines, matching 15 engines and 247.5 MW in GEM. I found no newer Shelby County permit, retirement, mothballing or sale. The owner stays X.AI Corp, though the permit names CTC Property LLC as the holder."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001053822",
+   "concern_type": "Backup Power",
+   "question": "Should Backup Power for the Colossus 1 turbines be yes instead of no?",
+   "finding": "The Shelby County permit from July 2, 2025 authorizes the 15 turbines 'for electricity production' and does not call them backup. A Data Center Dynamics article says the company describes them as a backup power source once the grid connection is ready.",
+   "recommendation": "Leave Backup Power as no while the turbines supply routine power. Change it to yes only if a TVA or company document shows the grid supply now carries the site and the turbines are standby.",
+   "note": "Permit: https://media.512pixels.net/wp-content/uploads/2025/07/01156-01PC-070225Permit.pdf, Table 1 and Condition 1. News: https://www.datacenterdynamics.com/en/news/elon-musk-xai-gas-turbines-memphis/, second paragraph. The Fox 13 Memphis story at https://www.fox13memphis.com/health/shelby-county-permits-15-turbines-at-xai-supercomputer-environmentalists-to-conduct-air-testing/article_01244e83-03fc-41f3-979c-abc3a944cf1b.html did not contain the word backup. The permit holder is CTC Property LLC, while GEM lists X.AI Corp as owner. The permit does not say who owns the turbines, so the owner is left alone.",
+   "refs": [
+    "https://media.512pixels.net/wp-content/uploads/2025/07/01156-01PC-070225Permit.pdf",
+    "https://www.datacenterdynamics.com/en/news/elon-musk-xai-gas-turbines-memphis/"
+   ],
+   "proposed_value": {
+    "Backup Power": "yes"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://media.512pixels.net/wp-content/uploads/2025/07/01156-01PC-070225Permit.pdf",
+   "used_for": [
+    "Backup Power",
+    "Number Of Engines"
+   ],
+   "outcome": "verified",
+   "note": "Scanned permit read with OCR."
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/elon-musk-xai-gas-turbines-memphis/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Company says backup."
+  },
+  {
+   "url": "https://www.fox13memphis.com/health/shelby-county-permits-15-turbines-at-xai-supercomputer-environmentalists-to-conduct-air-testing/article_01244e83-03fc-41f3-979c-abc3a944cf1b.html",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "failed",
+   "note": "Loaded but lacks the word backup."
+  }
+ ]
+}

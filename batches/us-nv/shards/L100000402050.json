@@ -1,0 +1,142 @@
+{
+ "meta": {
+  "plant_id": "L100000402050",
+  "plant_name": "Apex generating station",
+  "state": "Nevada",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T08:51:25-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401950",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "EIA-860M table for October 2026 (released November 24, 2026), Operating sheet.\n\nStatus:\n- Plant 55514, generators CTG1, CTG2 and STG1, status OP, nameplate 174.0, 174.0 and 252.6 MW, operating May 2003, no planned retirement year or month.\n- That sums to 600.6 MW, which matches the 601 MW in GEM.\n- The permit renewed in January 2024 also shows the plant is running. I found no retirement notice, mothballing or sale.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2003,
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table gives May 2003 as the operating month for all three generators."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:55212029-a8ba-4eab-9c47-3d42b2c78010/original/as/01520-20240122-per.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:55212029-a8ba-4eab-9c47-3d42b2c78010/original/as/01520-20240122-per.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Open the Clark County air quality Title V permit for Apex, number 01520, issued January 22, 2024, at https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:55212029-a8ba-4eab-9c47-3d42b2c78010/original/as/01520-20240122-per.pdf and go to the list of emission units, Table 1-1. It lists two General Electric 7FA gas turbines with duct burners, one 800 kilowatt diesel emergency generator (unit A06) and one diesel fire pump (unit A07).\n- The permit describes no engines that supply power to a data center or serve as a backup fleet. The emergency generator and fire pump only serve the plant itself, so the value no stands."
+    },
+    "Owner(s)": {
+     "value": "Southern California Public Power Authority [100%]",
+     "refs": [
+      "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:55212029-a8ba-4eab-9c47-3d42b2c78010/original/as/01520-20240122-per.pdf",
+      "https://www.ladwp.com/sites/default/files/2026-06/LA100%20Planr.pdf",
+      "https://scppa.org/projects-programs/apex-power/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:55212029-a8ba-4eab-9c47-3d42b2c78010/original/as/01520-20240122-per.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Clark County Part 70 permit of January 2024 for Apex. The statement of basis paragraph that starts 'The source, which is owned by the Southern California Public Power Authority' names the owner. Verifier passed on Southern California Public Power Authority."
+      },
+      {
+       "url": "https://www.ladwp.com/sites/default/files/2026-06/LA100%20Planr.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Los Angeles Department of Water and Power LA100 Plan of 2026, Appendix E, PDF page 543: the Southern California Public Power Authority bought Apex on March 26, 2014 and the department is the sole participant and buyer of its power."
+      },
+      {
+       "url": "https://scppa.org/projects-programs/apex-power/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Southern California Public Power Authority project page for Apex Power. The participants line lists Los Angeles at 100 percent. Verifier passed on Apex and Los Angeles."
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Owner:\n- GEM shows Los Angeles Department of Water & Power [100%].\n- The Clark County permit of January 2024 at https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:55212029-a8ba-4eab-9c47-3d42b2c78010/original/as/01520-20240122-per.pdf says, in the statement of basis paragraph that starts 'The source, which is owned by the Southern California Public Power Authority', that the Authority owns the plant.\n- The department's own 2026 LA100 Plan at https://www.ladwp.com/sites/default/files/2026-06/LA100%20Planr.pdf, Appendix E, PDF page 543, says the Authority bought Apex on March 26, 2014 and the department is the sole participant and buyer of the power.\n- The Authority's project page at https://scppa.org/projects-programs/apex-power/ lists Los Angeles at 100 percent as participant.\n- So the Authority holds title and the department takes all of the output. Southern California Public Power Authority is an existing GEM entity."
+    }
+   },
+   "not_found": [
+    "Operator(s)"
+   ],
+   "notes": "Still operating per the EIA table for October 2026. No retirement, mothballing or owner change found. The Clark County permit names the Southern California Public Power Authority as owner; no document naming a separate operator was found in the permit or the federal file."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet for plant 55514."
+  },
+  {
+   "url": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:55212029-a8ba-4eab-9c47-3d42b2c78010/original/as/01520-20240122-per.pdf",
+   "used_for": [
+    "Backup Power",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Clark County Title V permit 01520."
+  },
+  {
+   "url": "https://scppa.org/projects-programs/apex-power/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Authority project page."
+  },
+  {
+   "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Queue entries read from the brief only."
+  }
+ ]
+}

@@ -25,3 +25,12 @@ Scope: 61 unit rows across 32 plants in the pull of 2026-10-23 14:09. By status 
 - Coal-to-gas conversions are separate units named "<name>, timepoint 2", with the coal unit as timepoint 1. Belle River follows this.
 - The J C Weadock site in Bay County (EIA plant 1720) sits 0.2 km from GEM's point for Bay County power station. That is a retired 18.6 MW turbine, not the new plant; it only shows the new plant's approximate point is on the old Karn and Weadock site.
 - freep.com and livingstondaily.com answer 402 and mlive.com 403 to scripts. Run them through `fetch.py`'s full ladder and the Wayback Machine before calling any of them blocked.
+
+## Stage A additions (2026-12-10)
+
+- Consumers' 2026 plan (case U-22127, filed September 3, 2026) names a 456 MW simple-cycle gas plant at the Karn site in Bay County and a 919 MW one at Thetford in Genesee County, in service 2031. DTE's 2026 plan (case U-22168, filed September 24, 2026) names the Livingston County Project (1,400 MW combined cycle, Handy Township, end of 2031) and the Monroe County Project (700 MW, Milan Township, end of 2032). These are the four new GEM plants. Cite the plan filings and the township records, not the queue.
+- Data center contracts: the Oracle and Related Digital campus in Saline Township (U-21990) and the Google campus in Van Buren Township (U-22058). The commission records say neither campus names its own gas plant. Backup generator fleets still count when their summed nameplate reaches 50 MW.
+- MISO J3922, 1,445 MW gas in Branch County at the HIPLE point of interconnection, matches no GEM plant. Settle it.
+- Meeting records: most counties and cities are on CivicClerk (`<tenant>.api.civicclerk.com`), Livingston County is on eScribe, Genesee County is on Legistar. Township sites are WordPress or Revize pages with PDF links. `scopes/us-mi/harvest_local.py` reads them.
+- The Michigan Public Power Agency's site is mpower.org, not mppa.com.
+- Lansing BWL published its 2026 plan in September 2026 and says it will add a 110 MW gas unit at Delta Energy Park.

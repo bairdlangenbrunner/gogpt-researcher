@@ -1,0 +1,153 @@
+{
+ "meta": {
+  "plant_id": "L100001045979",
+  "plant_name": "Bulldog Power Plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:06:47-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001051845",
+   "unit_name": "1",
+   "findings": {
+    "Start year": {
+     "value": "2027",
+     "refs": [
+      "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0095/bulldog-power-tef---due-diligence-"
+     ],
+     "verifications": [
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0095/bulldog-power-tef---due-diligence-",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the Cleanview page at https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0095/bulldog-power-tef---due-diligence-. It lists the plant as a planned 311 MW natural gas plant with expected commercial operation in December 2027. That matches the Electric Reliability Council of Texas queue entry 27INR0095 in the brief, which shows in service on 2027-12-18. The developer's own page says 'targeted to begin operation in 2028 or earlier', so 2027 is still consistent. GEM's 2027 is kept. Cleanview is a lead site, so this stays medium."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Latest Activity not needed because the project is active",
+    "Status Detail date for pre-construction"
+   ],
+   "notes": "Status stays pre-construction. The developer says the project is in development. I could not find a document that states Backup Power, and I could not open the Texas environmental agency's permit file because its sites were down."
+  },
+  {
+   "gem_unit_id": "G100001096209",
+   "unit_name": "2",
+   "findings": {},
+   "not_found": [
+    "Backup Power",
+    "Latest Activity not needed because the project is active",
+    "Status Detail date for pre-construction",
+    "Start year"
+   ],
+   "notes": "Status stays pre-construction. The developer says the project is in development. I could not find a document that states Backup Power, and I could not open the Texas environmental agency's permit file because its sites were down."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001051845",
+   "concern_type": "Start year",
+   "question": "Should the Bulldog start years stay at 2027 and 2030, or move to 2028?",
+   "finding": "The queue entries in the brief show 311 MW in service on December 18, 2027 (27INR0095) and 311 MW on September 30, 2030 (30INR0073). The developer's page at https://nightpeak.energy/project/bulldog-power/ says the 620 MW project is targeted to begin operation 'in 2028 or earlier'. The Environmental Integrity Project data expects 2030.",
+   "recommendation": "Leave unit 1 at 2027 and unit 2 at 2030, which follow the two queue entries. Ask the project manager whether the 2028 target on the developer's page should replace them.",
+   "note": "I read the developer's page and a March 2026 Real Deal article at https://therealdeal.com/texas/2026/03/13/brazoria-county-rejects-tax-break-for-3-5b-data-center, which says the Bulldog turbines target operation in 2028 or earlier. Neither names units. The queue list is at https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933.",
+   "refs": [
+    "https://nightpeak.energy/project/bulldog-power/",
+    "https://therealdeal.com/texas/2026/03/13/brazoria-county-rejects-tax-break-for-3-5b-data-center"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001051845",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a dated pre-construction step for Bulldog unit 1?",
+   "finding": "I looked for the date the air permit application was filed. I checked the developer's page, a Cleanview page, a March 2026 Real Deal article and a web search. None gives an application date. The harvest shows air permit 176384 linked to the site since May 17, 2024, but the Texas Commission on Environmental Quality sites were down on December 10, 2026 and no saved copy exists.",
+   "recommendation": "When the agency's records site returns, open permit 176384 for regulated entity RN111976080 and enter its application date as the pre-construction date. Nothing was found for now.",
+   "note": "The registry address I tried is https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN111976080 and it did not open.",
+   "refs": [
+    "https://nightpeak.energy/project/bulldog-power/",
+    "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0095/bulldog-power-tef---due-diligence-",
+    "https://therealdeal.com/texas/2026/03/13/brazoria-county-rejects-tax-break-for-3-5b-data-center"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001096209",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a dated pre-construction step for Bulldog unit 2?",
+   "finding": "The same search as for unit 1 found no application date for this unit. The 30INR0073 queue entry in the brief was filed December 16, 2025, but a queue entry marks an announced project, not a permit application.",
+   "recommendation": "When the agency's records site returns, check permit 176384 for the application date, and if unit 2 was added later, use that date. Nothing was found for now.",
+   "note": "Sources opened: https://nightpeak.energy/project/bulldog-power/ and https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0095/bulldog-power-tef---due-diligence-.",
+   "refs": [
+    "https://nightpeak.energy/project/bulldog-power/",
+    "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0095/bulldog-power-tef---due-diligence-"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Bulldog Power LLC",
+   "role": "owner",
+   "lookup_result": "Already the owner in the database, so no new entity was created."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://nightpeak.energy/project/bulldog-power/",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Passed for 620 MW, 2028 and Sweeny."
+  },
+  {
+   "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0095/bulldog-power-tef---due-diligence-",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Passed for Bulldog and 2027."
+  },
+  {
+   "url": "https://therealdeal.com/texas/2026/03/13/brazoria-county-rejects-tax-break-for-3-5b-data-center",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Passed for Bulldog and 2028."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN111976080",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "No response (HTTP 000) and no saved copy. The agency's sites were down."
+  },
+  {
+   "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=7922453&Rendition=Web&SearchID=15358040&searchType=External",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "No response from the live site, and the web archive had no snapshot of the address."
+  }
+ ]
+}

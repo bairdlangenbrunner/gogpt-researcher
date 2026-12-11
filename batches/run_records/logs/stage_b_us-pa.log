@@ -1,0 +1,103 @@
+### 09:46:04 python worklist.py --state Pennsylvania --all
+worklist for united states / pennsylvania: 117 rows -> work/worklist_us-pa.csv
+  priority 1: 39
+  priority 2: 1
+  priority 3: 2
+  priority 5: 70
+  priority 9: 5
+### exit 0 09:46:04
+### 09:46:04 python validation_report.py --state Pennsylvania
+state: Pennsylvania  plants: 63  with errors: 28
+fix: 49  person: 0  exception (ignored, coal-only): 85
+wrote work/validation_us-pennsylvania.json
+wrote work/validation_us-pennsylvania.md
+### exit 0 09:46:09
+### 09:46:09 python no_tracker.py --state Pennsylvania
+Pennsylvania: 0 unit(s) with no tracker. Wrote no_tracker_us-pennsylvania.json and no_tracker_us-pennsylvania.md in work/.
+### exit 0 09:46:11
+### 09:46:11 python assigned_comments.py --state Pennsylvania
+state: Pennsylvania  threads: 5  open: 3
+wrote work/comments_us-pennsylvania.json
+wrote work/comments_us-pennsylvania.md
+### exit 0 09:46:12
+### 09:46:12 python match_ids.py --state Pennsylvania
+state: Pennsylvania  plants: 61  EIA file: october_generator2026.xlsx  EIP tab: EIP 07/28/26 data filtered
+tasks: 39  ids to add: 1  sheet fills: 1 SC / 0 EIP  leads: 13  problems: 1
+wrote work/ids_us-pennsylvania.json
+wrote work/ids_us-pennsylvania.md
+### exit 0 09:46:32
+### 09:46:32 python irp_sheet.py --state Pennsylvania --save-json ../work/irp_tab.json
+Pennsylvania: step skipped, no rows for Pennsylvania on the US IRPs tab (0 unit(s) in the export already carry the IRP box). Wrote work/irp_us-pennsylvania.json
+### exit 0 09:46:36
+### 09:46:36 python captive_lng.py --state Pennsylvania
+~/miniconda3/lib/python3.11/site-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+WARNING: 2 sheet Terminal ID(s) not in the LNG tracker download: T100001084182, T100001083032; their country and state come from the sheet alone
+Pennsylvania: 0 sheet row(s) in scope (0 qualifying at 50 MW, 0 excluded); 0 plant task(s) on 0 GEM plant(s); 0 qualifying terminal(s) GEM lacks; 0 GEM LNG-looking plant(s) with no sheet row; 14 data-center plant(s) already in GEM. Wrote work/captive_us-pennsylvania.json and work/captive_us-pennsylvania.md
+### exit 0 09:46:43
+### 09:46:44 python location_candidates.py --state Pennsylvania
+61 plants checked, 7 candidates; wrote work/location_us-pa.json and .md
+### exit 0 09:47:08
+### 09:47:08 python pull_queues.py --state PA
+[queues]   Warren Generating power station: 6
+[queues]   Wyalusing Energy Center: 18
+[queues]   York Generation Company power station: 25
+[queues]   York I Energy Center: 25
+[queues]   York II Energy Center: 25
+[queues]   Zediker Station Data Center power station: 14
+### exit 0 09:47:41
+### 09:47:41 python irp_plans.py --state PA
+PJM Interconnection (load forecast): 1 of 1 documents read, 1 gas lines, 0 named sites not in GEM
+PJM Interconnection (transmission expansion plan): 2 of 2 documents read, 170 gas lines, 0 named sites not in GEM
+Pennsylvania Public Utility Commission (Electric Power Outlook): 1 of 1 documents read, 65 gas lines, 5 named sites not in GEM
+owners_unlisted: 59 (fix scopes/us-pa/irp_plans.json)
+Wrote batches/us-pa/harvest/irp_plans.json and .md
+### exit 0 09:47:58
+### 09:47:58 python check_existing_links.py --state Pennsylvania
+  checked 100/132
+  checked 125/132
+distinct URLs: 132  live: 128  blocked: 0  unclear: 1  dead: 3 (verified snapshot: 2, without: 1)
+staged 6 saved-copy record(s) (0 already there) in batches/us-pa/staging/staged_updates.json
+wrote batches/us-pa/existing_links.json
+wrote batches/us-pa/existing_links.md
+### exit 0 09:53:24
+eFACTS facility search: 215 records
+Allegheny County notices: 21 records
+Philadelphia notices: 1 records
+ECHO: 136 records
+eFACTS authorizations by permit number: 38 records
+DEP issued permit documents: 49 documents added
+wrote batches/us-pa/harvest/facilities.json: 439 facilities, 35 plants matched, 106 unmatched
+### 09:59:27 harvest_permits exit 0
+[harvest-pa-psc] 14 dockets matched to plants; 15 key dockets unmatched
+[harvest-pa-psc]   Brunner Island power station: A-2026-3062942, A-2026-3064464, A-2016-2542100
+[harvest-pa-psc]   Dickson City Power Plant: M-2026-3059557, A-2025-3054532
+[harvest-pa-psc]   Hickory Run Energy Station: A-2026-3066905, A-2026-3062006, A-2025-3052783
+[harvest-pa-psc]   Homer City Generating Station: M-2025-3054271, A-2026-3065500
+[harvest-pa-psc]   New Castle Plant: M-2026-3059557, M-2026-3059580, M-2025-3052787, A-2025-3056694
+[harvest-pa-psc]   York Generation Company power station: R-2025-3053573
+### 09:51:51 harvest_psc exit 0
+[harvest-pa-local] luzerne: 0 documents listed since 2025-01-01, 0 read; no dated documents found on the index, check the address; 0 with findings
+[harvest-pa-local] lancaster: 0 documents listed since 2025-01-01, 0 read; no dated documents found on the index, check the address; 0 with findings
+[harvest-pa-local] westmoreland: 0 documents listed since 2025-01-01, 0 read; no dated documents found on the index, check the address; 0 with findings
+[harvest-pa-local] lackawanna: 2 documents listed since 2025-01-01, 2 read; 2 with findings
+[harvest-pa-local] allegheny: 145 documents listed since 2025-01-01, 145 read; 10 with findings
+[harvest-pa-local] falls-township: 142 documents listed since 2025-01-01, 142 read (12 by OCR); 107 with findings
+[harvest-pa-local] 164 records with findings; outputs in batches/us-pa/harvest
+### 10:34:57 harvest_local exit 0
+### 10:34:57 python data_center_fleets.py --state Pennsylvania
+reading Amazon Data Services, Inc. (1 documents)
+reading AMAZON DATA SERVICES INC/PHL100/SALEM TWP (0 documents)
+Pennsylvania: 16 sites, threshold 50 MW: in_gem 15, unknown_capacity 1
+wrote scopes/us-pa/work/permits/_data_centers.json
+wrote scopes/us-pa/work/permits/_data_centers.md
+### exit 0 10:34:59
+### 10:34:59 python access_check.py --scope us-pa
+| puc-filed-pdf | yes | curl | 200 | pdf | 828273 |  |
+| puc-large-load | yes | curl | 200 | html | 92653 |  |
+| queues-pjm | yes | curl | 200 | html | 42143 |  |
+
+Samples are under the scope's work folder (`access/`), never committed. A NO with no PERSON line blocks the batch: fix the route (fetch.py --render, a harvester, the real document's address) and run the check again.
+
+### exit 0 10:35:20
+### STAGE B DONE 10:35:20

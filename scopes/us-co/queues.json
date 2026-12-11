@@ -1,0 +1,133 @@
+{
+  "_about": "Queue settings for pull_queues.py --state CO. name is the State/Province value in the GEM export. Colorado has no ISO market of its own. Xcel Energy's Public Service Company of Colorado (PSCo), Tri-State Generation and Transmission (TSGT), Platte River Power Authority (PRPA), Black Hills Colorado Electric (BHCT) and Colorado Springs Utilities (CSU) each run their own interconnection queue on an OATI OASIS site (oasis.oati.com/PSCO and the like), and none answered a script on 2026-12-10 (the host gave no reply on every route: plain request, browser fingerprint, host variants). pull_queues.py has no reader for those, so the requests are read from the Berkeley Lab Queued Up file through lbnl_entities (market name to the file's entity code: PSCo has 394 Colorado rows, TSGT 87, PRPA 54, BHCT 51, CSU 6). The file ends in 2025, so each utility's own posted queue is read by hand for newer requests and answered in coverage.json under queues, key market PSCo, TSGT, PRPA, BHCT or CSU. How to download them by hand: open oasis.oati.com/PSCO in a browser, choose the Generator Interconnection queue under the Interconnection menu (public, no sign-in), and export the table; the same menu exists at oasis.oati.com for TSGT (Tri-State), PRPA and BHCT; CSU posts its queue on csu.org. SPP is a market here because Tri-State, Basin Electric and Western Area Power Administration Rocky Mountain are moving into the SPP RTO West expansion (PUC docket 25A-0266E for Tri-State, 25A-0548E for Black Hills, 25A-0075E for Xcel's SPP Markets+ question) and the Berkeley Lab file already has Colorado rows in the SPP queue (Kiowa, Lincoln and Prowers counties); pull_queues.py reads SPP's active queue file in full and keeps the Colorado rows. The WAPA Rocky Mountain queue is read from the Berkeley Lab file as entity WAPA-RM. Whether any Colorado utility's own queue has moved into SPP is read from the first run. The third-party list at interconnection.fyi (Colorado) is a lead only. Context for the reader: Xcel's Colorado transmission cluster studies batch every request in a window, so a PSCo row without a project name is common; the Western Transmission Expansion Coalition study lists transmission, not generation requests. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer; every match still says check. A county-only match is never a known match. The patterns were set 2026-12-10 from the GEM plant names and the PUC dockets before the first run, so correct them from the first run's points of interconnection.",
+  "state": "CO",
+  "name": "Colorado",
+  "markets": [
+    "SPP",
+    "PSCo",
+    "TSGT",
+    "PRPA",
+    "BHCT",
+    "CSU",
+    "WAPA"
+  ],
+  "lbnl_entities": {
+    "PSCo": "PSCo",
+    "TSGT": "TSGT",
+    "PRPA": "PRPA",
+    "BHCT": "BHCT",
+    "CSU": "CSU",
+    "WAPA": "WAPA-RM"
+  },
+  "owner": "public service (company )?of colorado|^psco\\b|xcel|tri-state|^tsgt|platte river|^prpa|black hills colorado|^bhct|colorado springs utilities|^csu\\b|holy cross|united power|core electric|intermountain rural|mountain view electric|western area power|^wapa|basin electric",
+  "shared_owner": "pacificorp|salt river|arizona public service|nebraska public power|public service company of new mexico|el paso electric",
+  "pjm_states": [],
+  "known": {
+    "L100001080899": [
+      "fort lupton",
+      "ft\\.? lupton"
+    ],
+    "L100000402224": [
+      "fort lupton",
+      "ft\\.? lupton"
+    ],
+    "L100000402225": [
+      "fort st\\.? vrain",
+      "ft\\.? st\\.? vrain",
+      "\\bfsv\\b"
+    ],
+    "L100000402226": [
+      "rocky mountain energy",
+      "\\brmec\\b",
+      "keenesburg"
+    ],
+    "L100000402329": [
+      "shafer",
+      "thermo cogeneration"
+    ],
+    "L100000103813": [
+      "rawhide"
+    ],
+    "L100000103812": [
+      "pawnee"
+    ],
+    "L100000103806": [
+      "cherokee"
+    ],
+    "L100000103815": [
+      "valmont"
+    ],
+    "L100000103804": [
+      "arapahoe"
+    ],
+    "L100001048229": [
+      "williams creek",
+      "\\bwcgs\\b"
+    ],
+    "L100000401783": [
+      "front range"
+    ],
+    "L100000401529": [
+      "pueblo airport",
+      "comanche"
+    ],
+    "L100001048228": [
+      "canyon peak"
+    ],
+    "L100001025813": [
+      "mountain peak"
+    ],
+    "L100000402076": [
+      "manchief"
+    ],
+    "L100000401524": [
+      "brush",
+      "biv gen"
+    ],
+    "L100000402025": [
+      "spindle hill"
+    ],
+    "L100000402222": [
+      "blue spruce"
+    ],
+    "L100000402328": [
+      "knutson"
+    ],
+    "L100000402330": [
+      "limon"
+    ],
+    "L100000409242": [
+      "burlington"
+    ],
+    "L100000407696": [
+      "coyote clean",
+      "southern ute",
+      "8 rivers"
+    ],
+    "L100001047680": [
+      "moffat",
+      "craig"
+    ],
+    "L100001080902": [
+      "alamosa"
+    ],
+    "L100001088558": [
+      "qts",
+      "aurora"
+    ],
+    "L100000409262": [
+      "plains end"
+    ],
+    "L100000409263": [
+      "plains end"
+    ]
+  },
+  "known_names": {
+    "L100001080899": "Fort Lupton 2 power station",
+    "L100000402225": "Fort St Vrain power station",
+    "L100000103813": "Rawhide Energy Station",
+    "L100001048229": "Williams Creek Generating Station",
+    "L100000402329": "JM Shafer generating station",
+    "L100001088558": "QTS Aurora Denver 1 Data Center power station"
+  }
+}

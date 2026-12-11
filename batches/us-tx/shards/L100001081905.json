@@ -1,0 +1,102 @@
+{
+ "meta": {
+  "plant_id": "L100001081905",
+  "plant_name": "CPS Energy IRP 2023 power station 2",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:06:51-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001092225",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Status Detail": {
+     "value": "January 2023: the CPS Energy Board of Trustees approved the Vision 2027 generation portfolio, which includes new gas generation. Source: https://www.cpsenergy.com/en/about-us/energizing-progress-together.html",
+     "refs": [
+      "https://www.cpsenergy.com/en/about-us/energizing-progress-together.html",
+      "https://www.cpsenergy.com/content/dam/corporate/en/Documents/CAC-Meetings/CIC_Generation_Plan_Refresh_Presentation_10625_ADA.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.cpsenergy.com/en/about-us/energizing-progress-together.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.cpsenergy.com/content/dam/corporate/en/Documents/CAC-Meetings/CIC_Generation_Plan_Refresh_Presentation_10625_ADA.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Status Detail:\n- Open the CPS Energy page at https://www.cpsenergy.com/en/about-us/energizing-progress-together.html . It says 'On January 23, 2023, the CPS Energy Board of Trustees approved a generation portfolio as part of our Vision 2027 plan'. The portfolio is 'a blend of gas, solar, wind and energy storage'.\n- The January 2023 approval is the date the gas additions reached the announced step. The page does not name this unit or a site, so the link to this unit rests on the database note that the 2023 gas additions were split into two units.\n- The CPS Energy board presentation at https://www.cpsenergy.com/content/dam/corporate/en/Documents/CAC-Meetings/CIC_Generation_Plan_Refresh_Presentation_10625_ADA.pdf , slide 3, says the plan was 'approved by the Board of Trustees in January 2023'. Its slide 9 shows natural gas at 3,921 MW online or under contract, which is 83 percent of the 2030 target.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2023,
+       "period": "January",
+       "sources": [
+        "https://www.cpsenergy.com/en/about-us/energizing-progress-together.html"
+       ],
+       "note": "The board approved the generation portfolio on January 23, 2023."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "City",
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "Start year",
+    "Latest Activity"
+   ],
+   "notes": "I read the CPS Energy plan page and the board presentation of January 2026. Neither names a site, a turbine type, an equipment maker or a unit year for this unit. The database note says it is a peaking unit that might be bought rather than built. Technology stays unknown because no document states the design. City stays blank because no document places the unit. The start year 2030 is left as it is because no source confirms it."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001092225",
+   "concern_type": "location",
+   "question": "Can this placeholder gas unit be placed at a real site?",
+   "finding": "The CPS Energy plan page and the January 2026 board presentation do not name a site for the unplanned gas units. The database point 29.32623, -98.61593 is a placeholder.",
+   "recommendation": "Leave the point approximate and City blank until CPS Energy names a site or buys a plant. Recheck the next CPS Energy generation plan update.",
+   "note": "Searched: the plan page https://www.cpsenergy.com/en/about-us/energizing-progress-together.html and the board presentation https://www.cpsenergy.com/content/dam/corporate/en/Documents/CAC-Meetings/CIC_Generation_Plan_Refresh_Presentation_10625_ADA.pdf . Neither gives an address, county or city for the gas additions. No air permit or ERCOT queue entry for CPS Energy was found for these units, so no other place to read a point.",
+   "refs": [],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.cpsenergy.com/en/about-us/energizing-progress-together.html",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Page states the January 23, 2023 board approval."
+  },
+  {
+   "url": "https://www.cpsenergy.com/content/dam/corporate/en/Documents/CAC-Meetings/CIC_Generation_Plan_Refresh_Presentation_10625_ADA.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Board presentation, January 26, 2026 meeting."
+  }
+ ]
+}

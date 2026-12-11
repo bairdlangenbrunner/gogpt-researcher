@@ -1,0 +1,209 @@
+{
+ "meta": {
+  "plant_id": "L100001083433",
+  "plant_name": "Prairie Energy Center",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:20:22-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094326",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "cancelled",
+     "refs": [
+      "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+      "https://data.texas.gov/resource/msah-s2rv.json?$q=RN112421490"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?$q=RN112421490",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "This unit appears to be cancelled.\n\nERCOT withdrawal:\n- Download the ERCOT Generator Interconnection Status report for November 2026 (file GIS_Report_November2026.xlsx, listed at https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933, direct link in the sources). Open the sheet named 'Cancellation Update'. Row 17 reads: 29INR0158, Large, NRG Prairie Energy Center, Gas, Hill, 2026-11-20, 1253. So the 1,253 MW request was withdrawn on November 20, 2026.\n\nState air permit records:\n- Open the Texas Central Registry data at the data.texas.gov link in the sources. The three rows for RN112421490 (NRG Prairie Energy Center, Hill County) list the permits 183570, PSDTX1706 and GHGPSDTX272 each with the status 'CANCELLED'.\n\nTwo separate bodies, the grid operator and the state environmental agency, both show the project as ended. The electric grid page of a third-party tracker still shows it as active, but that page is out of date.",
+     "milestones": [
+      {
+       "status": "cancelled",
+       "year": 2026,
+       "period": "November",
+       "sources": [
+        "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+       ],
+       "note": "ERCOT lists the interconnection request as cancelled on November 20, 2026."
+      }
+     ]
+    },
+    "Cancellation year": {
+     "value": "2026",
+     "refs": [
+      "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The ERCOT report for November 2026 at the direct link in the sources, sheet 'Cancellation Update', row 17, shows the request 29INR0158 withdrawn on 2026-11-20."
+    },
+    "Status Detail": {
+     "value": "The ERCOT interconnection request 29INR0158 for 1,253 MW was withdrawn on November 20, 2026. The three air permit records for this site (183570, PSDTX1706 and GHGPSDTX272) are now marked cancelled in the state registry.",
+     "refs": [
+      "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+      "https://data.texas.gov/resource/msah-s2rv.json?$q=RN112421490"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?$q=RN112421490",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "New text for the top of Status Detail. The old text 'don aug'26- air permits should be pre-con' stays below it. Sources are the ERCOT November 2026 report, sheet 'Cancellation Update', row 17, and the Texas Central Registry rows for RN112421490."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Operator(s)",
+    "Captive industry use",
+    "Conversion/replacement?",
+    "Backup Power"
+   ],
+   "notes": "The plant is cancelled. ERCOT withdrew the interconnection request on November 20, 2026, and the state registry shows all three air permits as cancelled. I did not look for a turbine model or backup power because the project has ended. GEM still shows a start year of 2030. A cancelled unit does not keep a start year, so a person should clear it."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094326",
+   "concern_type": "Start year",
+   "question": "Should the start year 2030 be cleared now the unit is cancelled?",
+   "finding": "The unit shows start year 2030. ERCOT withdrew the request on November 20, 2026 and the state air permits are cancelled.",
+   "recommendation": "Clear the start year once the status is changed to cancelled, since cancelled units carry no start year. Leave the old scheduled event as it is.",
+   "note": "The ERCOT report is at https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207 and the sheet is 'Cancellation Update'.",
+   "refs": [
+    "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+   ],
+   "proposed_value": {
+    "Start year": ""
+   }
+  },
+  {
+   "gem_unit_id": "G100001094326",
+   "concern_type": "location",
+   "question": "Is GEM's point for Prairie Energy Center about 7 kilometers from where the state placed it?",
+   "finding": "GEM's point is 32.22578, -97.15469. The old state map link in the Location Data Source box carries a marker at 32.251225, -97.082333, about 7.4 kilometers to the east northeast. The state registry at https://data.texas.gov/resource/msah-s2rv.json?$q=RN112421490 describes the site as the intersection of County Road 4419 and Farm Road 66, southeast of Grandview.",
+   "recommendation": "Leave the point alone because the project is cancelled. If it is ever reopened, use the state marker.",
+   "note": "I could not read the old state map page because the state site was down on December 10, 2026, and the geocoder found no match for the road names. So I did not move the point.",
+   "refs": [],
+   "proposed_value": {
+    "Latitude": "32.25123",
+    "Longitude": "-97.08233"
+   }
+  },
+  {
+   "gem_unit_id": "G100001094326",
+   "concern_type": "existence",
+   "question": "Are the 1,400 MW Bullock Gas and Liberty Thermal Energy Center requests in Hill County related to this plant?",
+   "finding": "The same ERCOT report, sheet 'Project Details - Large Gen', rows 1780 and 1781, lists 33INR0005 Bullock Gas and 33INR0006 Liberty Thermal Energy Center, each 1,400 MW gas combined cycle in Hill County. The owners are Bullock Data Center, LLC and Liberty Data Center I, LLC, not NRG.",
+   "recommendation": "Treat them as separate data center projects and handle them as possible new plants. Do not merge them with this plant.",
+   "note": "The queue harvest matched them to this plant only because they are in the same county.",
+   "refs": [
+    "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "NRG Prairie Energy Center LLC",
+   "role": "owner",
+   "lookup_result": "The lookup found nothing. GEM's owner is NRG Energy Inc [100%] and I made no owner change."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=000000000&doclookupId=1305373207",
+   "used_for": [
+    "Status",
+    "Cancellation year"
+   ],
+   "outcome": "verified",
+   "note": "ERCOT GIS report November 2026, Excel file loaded."
+  },
+  {
+   "url": "https://data.texas.gov/resource/msah-s2rv.json?$q=RN112421490",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Texas Central Registry open data."
+  },
+  {
+   "url": "https://www.noticeregistry.com/texas/notice/public-hearing-grandview-875073",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Public notice summary from April 29, 2026 for the air permit application; not used as a value source."
+  },
+  {
+   "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/407249-ac.pdf",
+   "used_for": [
+    "Capacity (MW)",
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "Commission site down on December 10, 2026 after a cyber incident. The old link is kept. The state registry data is used in its place. A person can request the record."
+  },
+  {
+   "url": "https://gisweb.tceq.texas.gov/LocationMapper/?marker=-97.082333,32.251225&level=13",
+   "used_for": [
+    "Location"
+   ],
+   "outcome": "blocked",
+   "note": "Commission site down on December 10, 2026."
+  },
+  {
+   "url": "https://www.infrasure.ai/project/ercot-29inr0158-nrg-prairie-energy-center",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "A tracker page that still shows the request as active, so it is out of date."
+  }
+ ]
+}

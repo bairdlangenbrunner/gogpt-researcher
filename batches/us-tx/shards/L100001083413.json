@@ -1,0 +1,205 @@
+{
+ "meta": {
+  "plant_id": "L100001083413",
+  "plant_name": "Poolside Generating Station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:27:23-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094288",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Capacity (MW)",
+    "Fuel",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Start year",
+    "Latest Activity",
+    "Status Detail",
+    "Owner(s)",
+    "Operator(s)",
+    "Backup Power",
+    "Captive industry use"
+   ],
+   "notes": "I could not confirm any value for this unit. The old Commission record that GEM cites could not be opened, the Poolside permits in the state registry are held by Poolside entities and not by Pecos Power Generation Company LLC, and I found no document that gives a capacity, turbine or status for the owner GEM names. The search tool hit a usage limit during this plant's research, so the news search was short."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "30.60689",
+   "refs": [
+    "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112570122"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112570122",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Open the Texas Central Registry data at the data.texas.gov link in the sources for RN112570122. The row is named 'POOLSIDE INFRASTRUCTURE', company 'POOLSIDE LF PHASE 1 DC OPS LLC', wastewater permit WQ0005548000, and its location field reads 'LATITUDE 30.606886 / LONGITUDE -102.562900'. That point is about 1,050 meters east southeast of GEM's point. It is a state-published point for the Poolside campus, but it belongs to the campus water permit and not to the power station, so I treat it as approximate."
+  },
+  "Longitude": {
+   "value": "-102.56290",
+   "refs": [
+    "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112570122"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112570122",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Same registry row as the latitude. Longitude -102.562900 for RN112570122."
+  },
+  "Location accuracy": {
+   "value": "approximate",
+   "refs": [
+    "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112570122"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112570122",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The point is the Poolside campus infrastructure permit location and not the generating units. A satellite picture at that point (imagery date unknown) shows open desert with dirt tracks and no buildings, so nothing confirms a footprint. The accuracy stays approximate."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001094288",
+   "concern_type": "identity",
+   "question": "Is the 332 MW Pecos Power Generation unit really part of the Poolside campus?",
+   "finding": "GEM names Pecos Power Generation Company LLC as owner. The state registry lists that company only for RN112163985, 'PECOS POWER GENERATION', air permit 179308 active since March 3, 2025, at the Interstate 20 and County Road 409 junction north of the highway. The Poolside entries are held by Poolside LF Phase 1 and Phase 2 DC Ops LLC, and are on Puckett Road south of Fort Stockton.",
+   "recommendation": "Ask the project manager to check what the permit behind the old Commission link says. If it is permit 179308, move the plant to the Interstate 20 location and rename it. If not, keep the plant at the Poolside site and change the owner.",
+   "note": "Open the registry data for the company at https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112163985 and for the Poolside permit at https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112406533. The first has the site directions 'FROM THE INTERSECTION OF INTERSTATE 20 AND COUNTY ROAD 409, HEAD NORTH FOR 1.13 MILES'. The second has 'FROM FORT STOCKTON, HEAD SOUTH ON N ALAMO ST/US HWY 285 S FOR 26.7MI. TURN LEFT ONTO PUCKETT RD'. Another registry entry, RN112466677 at https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112466677, is named 'POOLSIDE PROJECT HORIZON' and sits 2.6 miles northeast of US 285 and Puckett Road. The Commission's records site was down on December 10, 2026, so I could not open the old link dID=8293136.",
+   "refs": [
+    "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112163985",
+    "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112406533",
+    "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112466677"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001094288",
+   "concern_type": "Notes",
+   "question": "Should Notes keep the number RN112406533 for this plant?",
+   "finding": "RN112406533 in the registry is 'POOLSIDE DATA CENTER PECOS COUNTY II', air permit 183235, held by Poolside LF Phase 2 DC Ops LLC. That is a Poolside permit and does not name Pecos Power Generation Company LLC.",
+   "recommendation": "Keep the number only if the plant is confirmed as the Poolside campus. If it is the Pecos Power Generation plant, replace it with RN112163985 and add the line above the old one.",
+   "note": "Registry rows are at https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112406533 and https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112163985. Notes is a running log, so the old line stays.",
+   "refs": [
+    "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112406533",
+    "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112163985"
+   ],
+   "proposed_value": {
+    "Notes": "RN112163985"
+   }
+  },
+  {
+   "gem_unit_id": "G100001094288",
+   "concern_type": "existence",
+   "question": "Do the ERCOT requests 30INR0105 and 30INR0113 belong to a Poolside gas plant?",
+   "finding": "The queue harvest lists five gas requests near the Solstice and Lynx substations: 29INR0287 at 162.3 MW, 30INR0084 at 1,247 MW, 30INR0105 and 30INR0113 at 1,300 MW each, and 31INR0019 at 1,247 MW. I could not tie any of them to Poolside or to Pecos Power Generation Company LLC.",
+   "recommendation": "Leave them to the scope-wide discovery review. Do not change this unit.",
+   "note": "The queue page is a report list at https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933. The matches were by county only.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Pecos Power Generation Company LLC",
+   "role": "owner",
+   "lookup_result": "I did not run a new lookup because I changed no owner. The value stays as in GEM."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112570122",
+   "used_for": [
+    "Latitude",
+    "Longitude"
+   ],
+   "outcome": "verified",
+   "note": "Registry row for the Poolside infrastructure water permit."
+  },
+  {
+   "url": "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112406533",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Registry row for the Poolside Phase 2 air permit."
+  },
+  {
+   "url": "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112163985",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Registry row for the Pecos Power Generation Company air permit."
+  },
+  {
+   "url": "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN112466677",
+   "used_for": [
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Registry row for Poolside Project Horizon construction."
+  },
+  {
+   "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_GET_FILE&dID=8293136",
+   "used_for": [
+    "Fuel",
+    "Capacity (MW)",
+    "Status",
+    "Turbine/Engine Technology",
+    "Start year",
+    "Owner(s)",
+    "Captive industry use"
+   ],
+   "outcome": "blocked",
+   "note": "The Commission's records site was down on December 10, 2026 after a cyber incident. The link is kept. No saved copy exists in the Wayback Machine for this address, checked through the availability index. A person can request the record from the Commission."
+  },
+  {
+   "url": "https://bigbendsentinel.com/2026/02/04/massive-ai-data-center-coming-to-pecos-county/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "About the separate GW Ranch project north of Fort Stockton, not Poolside."
+  }
+ ],
+ "location": {
+  "method": "published",
+  "location_route": "The Texas Central Registry lists a state-published latitude and longitude for the Poolside infrastructure water permit on the same campus.",
+  "moved_m": 1052,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_TX/maps/L100001083413_1.png",
+  "needs_review": true,
+  "review_note": "The point comes from a campus water permit and not from the power station. The picture shows bare desert, so a person should confirm the generating site."
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "_about": "Queue settings for pull_queues.py --state ME. All of Maine is in ISO New England (CMP and Versant Power, which includes the former Maine Public Service district, also reach Aroostook and Washington counties through ISO-NE), and pull_queues.py has no reader for it, so the run prints NO READER and the queue is read by hand with scopes/us-me/read_isone_queue.py and answered in coverage.json under 'market ISO-NE'. The public file is https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx (sheet Public Queue, header on row 3, no sign-in); the older requests are in the IRTT report at https://irtt.iso-ne.com/reports/external. On 2026-12-10 the file listed 16 Maine requests, all solar, wind or battery, and none gas or oil. Leads from it: a 150 MW solar request at the Androscoggin Energy Center 115 kV substation (C2026-L-004, Oxford County), and 800 MW and 400 MW wind requests at a proposed Haynesville 345 kV substation (Aroostook County). Batteries are never staged.",
+ "state": "ME",
+ "name": "Maine",
+ "markets": [
+  "ISO-NE"
+ ],
+ "owner": "",
+ "shared_owner": "",
+ "pjm_states": [],
+ "known": {}
+}

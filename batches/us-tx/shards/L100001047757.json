@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "plant_id": "L100001047757",
+  "plant_name": "Wheeler County Power Plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:28:53-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 0
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054468",
+   "unit_name": "Unit 1",
+   "findings": {},
+   "not_found": [
+    "Status Detail date",
+    "Backup Power source",
+    "Capacity (MW) replacement source",
+    "Fuel replacement source",
+    "Turbine/Engine Technology replacement source",
+    "Start year replacement source",
+    "Owner(s) replacement source",
+    "Location accuracy replacement source"
+   ],
+   "notes": "The only source GEM cites is a Texas Commission on Environmental Quality record that no longer opens, because the agency's sites were down after its cyber incident on December 10, 2026, and no saved copy exists. The harvest lists air permit 179977 for Fort Worth Power Core LLC, pending since April 28, 2025, but I could not open the permit documents or a saved copy of its public notices."
+  },
+  {
+   "gem_unit_id": "G100001054493",
+   "unit_name": "Unit 2",
+   "findings": {},
+   "not_found": [
+    "Status Detail date",
+    "Backup Power source",
+    "Capacity (MW) replacement source",
+    "Fuel replacement source",
+    "Turbine/Engine Technology replacement source",
+    "Start year replacement source",
+    "Owner(s) replacement source",
+    "Location accuracy replacement source"
+   ],
+   "notes": "The only source GEM cites is a Texas Commission on Environmental Quality record that no longer opens, because the agency's sites were down after its cyber incident on December 10, 2026, and no saved copy exists. The harvest lists air permit 179977 for Fort Worth Power Core LLC, pending since April 28, 2025, but I could not open the permit documents or a saved copy of its public notices."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001054468",
+   "concern_type": "source",
+   "question": "Can a person open the permit 179977 file for Wheeler County Power Plant?",
+   "finding": "The cited record at records.tceq.texas.gov (document 8853535) is offline and has no saved copy. Saved copies of the permit's public notices for 179977 do not exist at the Internet Archive either. Central Registry data lists permit 179977 for Fort Worth Power Core LLC at RN112202932, pending since April 28, 2025.",
+   "recommendation": "Once the agency sites are back, open permit 179977 in Records Online to confirm 223 MW per unit, combined cycle, the owner and the application date, then add the dated pre-construction step to Status Detail.",
+   "note": "The Moon Hammer 1,300 MW queue entry 30INR0077 in Wheeler County is a different, larger project and is left to the state-wide lead check. I was out of search budget and did not find news coverage of this plant.",
+   "refs": [],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8853535&Rendition=Web",
+   "used_for": [
+    "all"
+   ],
+   "outcome": "blocked",
+   "note": "agency offline; Wayback lookup returned no snapshot; verifier run did not finish"
+  },
+  {
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/179977-nori-english.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "404 and no Wayback snapshot"
+  }
+ ]
+}

@@ -1,0 +1,659 @@
+# Florida local records, 2026-12-10
+
+Records filed since 2024-01-01. Every file address below is citable as it stands. A record is a lead: open it and cite it there.
+
+## Bodies read
+
+- Jacksonville City Council and committees (JEA: Northside, Kennedy, Brandy Branch, Greenland, Power Island): 30 meetings with files since 2024-01-01, 30 files read
+- Miami-Dade County Commission (Turkey Point): 0 meetings with files since 2024-01-01, 0 files read
+- Broward County Commission (Lauderdale, Port Everglades): 30 meetings with files since 2024-01-01, 30 files read
+- Polk County Commission (Bartow, Hines, Polk, Osprey, Tiger Bay, Mulberry, McIntosh): 30 meetings with files since 2024-01-01, 30 files read
+- Alachua County Commission (Deerhaven, Kelly, University of Florida): 0 meetings with files since 2024-01-01, 0 files read
+- Palm Beach County Commission (Riviera, West County): 4 meetings with files since 2024-01-01, 6 files read
+- City of Fort Lauderdale Commission: 30 meetings with files since 2024-01-01, 30 files read
+- Martin County Commission (Martin Point, Indiantown): 30 meetings with files since 2024-01-01, 30 files read
+- Seminole County Commission (Sanford is a Volusia plant; Seminole County data center leads): 30 meetings with files since 2024-01-01, 30 files read
+- Lake County Commission (data center leads): 30 meetings with files since 2024-01-01, 30 files read
+- Okeechobee County Commission (Okeechobee Clean Energy Center): 0 meetings with files since 2024-01-01, 0 files read
+- DeSoto County Commission (DCIP data center on the former Arcadia plant site): 2 file links listed since 2024-01-01, 2 files read
+- Santa Rosa County Commission (Santa Rosa energy center): 12 file links listed since 2024-01-01, 11 files read
+- Sumter County Commission (data center leads): 226 file links listed since 2024-01-01, 30 files read
+- Pinellas County Commission (Bayboro, P L Bartow): 2 file links listed since 2024-01-01, 2 files read
+- Manatee County Commission (Manatee power station): 24 file links listed since 2024-01-01, 20 files read
+- City of Tampa Council and Clerk (South Tampa Resilience, Bayside): 4 file links listed since 2024-01-01, 3 files read
+- Citrus County Commission (Crystal River, Duke Energy): 0 file links listed since 2024-01-01, 0 files read
+- Hernando County Commission (data center leads): 1 file links listed since 2024-01-01, 1 files read
+- Okaloosa County Commission: 4 file links listed since 2024-01-01, 4 files read
+- Hardee County Commission (Hardee, Midulla, Vandolah): 0 file links listed since 2024-01-01, 0 files read
+- Highlands County Commission (Duke Avon Park to Vandolah line, data center leads): 2 file links listed since 2024-01-01, 1 files read
+- Bay County Commission (Lansing Smith): 6 file links listed since 2024-01-01, 5 files read
+- Pasco County Commission (Anclote, Shady Hills): 0 file links listed since 2024-01-01, 0 files read
+- Marion County Commission: 0 file links listed since 2024-01-01, 0 files read
+- Charlotte County Commission: 0 file links listed since 2024-01-01, 0 files read
+- Hillsborough County Commission and Planning Commission (Big Bend, Bayside, Polk-adjacent): 0 file links listed since 2024-01-01, 0 files read
+- Leon County Commission (Hopkins): 0 file links listed since 2024-01-01, 0 files read
+- Lee County Commission (Fort Myers): 0 file links listed since 2024-01-01, 0 files read
+- Collier County Commission: 0 file links listed since 2024-01-01, 0 files read
+- Brevard County Commission (Cape Canaveral, Indian River, Oleander): 0 file links listed since 2024-01-01, 0 files read
+- Volusia County Council (DeBary, Sanford): 0 file links listed since 2024-01-01, 0 files read
+- Osceola County Commission (Cane Island, Intercession City, Osceola): 0 file links listed since 2024-01-01, 0 files read
+- Orange County Commission (Stanton, Sand Lake, Central Energy Plant): 0 file links listed since 2024-01-01, 0 files read
+- JEA Board (Power Island, Northside): 0 file links listed since 2024-01-01, 0 files read
+- Florida Municipal Power Agency Executive Committee and Board: 0 file links listed since 2024-01-01, 0 files read
+- Putnam County Commission (Seminole Generating Station): 4 file links listed since 2024-01-01, 2 files read
+- Escambia County Commission (Gulf Clean Energy Center, Pensacola): 1 file links listed since 2024-01-01, 0 files read
+- St. Lucie County Commission (Treasure Coast): 0 file links listed since 2024-01-01, 0 files read
+- Suwannee County Commission (Suwannee River): 0 file links listed since 2024-01-01, 0 files read
+
+## Records that name a GEM plant
+
+### Crystal River Energy Complex (L100000103825)
+
+- Lake County Commission (data center leads), 2026-09-08, packet: BCC - Regular Board Meeting - 2nd Tuesday Agenda Packet 09.08.26_revised, https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7759,plainText=false)
+  - Leads named: peaker
+  - "Tab 28 Recommend adoption and execution of an Ordinance suspending acceptance of development applications for data centers within the unincorporated areas of Lake County."
+  - "Rick Carlins, a resident of the City of Fruitland Park, indicated concerns about artificial 19 intelligence (AI) data centers, surveillance, Flock Safety cameras, and other cameras, opining that 20 they collected data by taking photographs of vehicle license plates, locating cell phones, using 21 fa"
+  - "Smith and carried unanimously by 21 a vote of 4-0, the Board approved to establish maximum millage rates to be included in the Truth 22 in Millage (TRIM) notifications, to hold public hearings at 5:05 p.m. on Tuesday, September 8, 23 2026, and Tuesday, September 22, 2026, and to advertise these publ"
+  - "Kathleen Dial, Executive Director for Development Services, recalled that at the June 26 23, 2026 BCC meeting, the Board discussed a temporary pause on data centers within 27 unincorporated areas of Lake County and asked staff to bring back information on data centers as 28 well as an ordinance for "
+  - "She opined that this was an important 30 topic and a very complex issue for local governments to engage in, and that there was much public 31 concern about data centers; additionally, data centers were evolving quickly as was all technology 32 these days."
+
+### Fort Myers power station (L100000401948)
+
+- Lake County Commission (data center leads), 2026-10-27, packet: BCC - Regular Board Meeting Agenda Packet 10.27.26, https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7831,plainText=false)
+  - Leads named: Data Center building, exterior 3 generat, Data Center buildings, exterior 27 generat, hyperscale, on-site generation, peaker
+  - "To advertise an Ordinance amending Section 3.01.02, entitled Classification of Uses, Section 3.01.03, entitled Schedule of Permitted and Conditional Uses, Section 3.01.04, entitled Key to Conditions in Table of Permitted and Conditional Uses, and Section 3.14.00, to be entitled Data Centers; and 2."
+  - "Molly Coletti, a resident of Lake County, agreed with previous speakers. 28 Commr."
+  - "He recalled discussion about hyperscale data centers, and said that the Board had indicated 7 that they were considering using the CUP process to protect everyone from the dangers these 8 installations presented; however, he no longer had any confidence in the CUP process."
+  - "He opined 9 that the industrial part of the Comprehensive Plan (Comp Plan) possibly did not protect them since 10 a hyperscale data center would immediately be approved or not need to be approved, and he 11 expressed concerns for any installation which used the quantities of water which seemed to be"
+  - "ORDINANCE 2026-43 SUSPENDING ACCEPTANCE 31 OF DEVELOPMENT APPLICATIONS FOR DATA CENTERS 32 Ms."
+
+### Lauderdale power station (L100000401949)
+
+- Broward County Commission (Lauderdale, Port Everglades), 2026-08-20, agenda: County Commission agenda, https://broward.legistar1.com/broward/meetings/2026/8/1200_A_County_Commission_26-08-20_Regular_Meeting_Agenda.pdf
+  - "MOTION TO APPROVE Interlocal Agreement with the Municipalities of Coconut Creek, Cooper City, Coral Springs, Dania Beach, Davie, Deerfield Beach, Hallandale Beach, Lauderdale-By-The-Sea, Lauderdale Lakes, Lauderhill, Lighthouse Point, Margate, Miramar, North Lauderdale, Oakland Park, Parkland, Pembr"
+- Broward County Commission (Lauderdale, Port Everglades), 2026-08-20, minutes: County Commission minutes, https://broward.legistar1.com/broward/meetings/2026/8/1200_M_County_Commission_26-08-20_Action_Agenda.pdf
+  - "MOTION TO APPROVE Interlocal Agreement with the Municipalities of Coconut Creek, Cooper City, Coral Springs, Dania Beach, Davie, Deerfield Beach, Hallandale Beach, Lauderdale-By-The-Sea, Lauderdale Lakes, Lauderhill, Lighthouse Point, Margate, Miramar, North Lauderdale, Oakland Park, Parkland, Pembr"
+- Broward County Commission (Lauderdale, Port Everglades), 2026-04-14, agenda: County Commission agenda, https://broward.legistar1.com/broward/meetings/2026/4/1195_A_County_Commission_26-04-14_Regular_Meeting_Agenda.pdf
+  - "MOTION TO APPROVE Easement granting Florida Power & Light Company (“FP&L”) a perpetual, nonexclusive underground utility easement on a portion of Broward County-owned property located at 1850-1950 Eisenhower Boulevard in the City of Fort Lauderdale, Florida, consisting of 628 square feet, for the pu"
+- Broward County Commission (Lauderdale, Port Everglades), 2026-04-14, minutes: County Commission minutes, https://broward.legistar1.com/broward/meetings/2026/4/1195_M_County_Commission_26-04-14_Action_Agenda.pdf
+  - "MOTION TO APPROVE Easement granting Florida Power & Light Company (“FP&L”) a perpetual, nonexclusive underground utility easement on a portion of Broward County-owned property located at 1850-1950 Eisenhower Boulevard in the City of Fort Lauderdale, Florida, consisting of 628 square feet, for the pu"
+- City of Fort Lauderdale Commission, 2026-12-02, agenda: City Commission Regular Meeting agenda, https://legistar.granicus.com/FortLauderdale/meetings/2026/12/2161_A_City_Commission_Regular_Meeting_26-12-02_Regular_Agenda.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+  - "Commission Agenda Memo 26-1072 Exhibit 1 – Amendment to Agreement CM-21 26-1139 Motion Approving a Modification of Easement Agreements Between the City of Fort Lauderdale and Florida Power & Light Company for City-Owned Property Located at NE 10 Street and Taylor Road, Dania Beach, Florida 33004 - ("
+- City of Fort Lauderdale Commission, 2026-10-06, agenda: City Commission Regular Meeting agenda, https://legistar.granicus.com/FortLauderdale/meetings/2026/10/2153_A_City_Commission_Regular_Meeting_26-10-06_Regular_Agenda.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+  - "Alridge Station Post Office, in the Northwest-Progresso-Flagler Heights Community Redevelopment Area to the Fort Lauderdale Community Redevelopment Agency, Pursuant to Section 8.02 of the City Charter - (Commission District 2) Attachments:"
+- City of Fort Lauderdale Commission, 2026-10-06, agenda: COMMUNITY REDEVELOPMENT AGENCY BOARD agenda, https://legistar.granicus.com/FortLauderdale/meetings/2026/10/2208_A_COMMUNITY_REDEVELOPMENT_AGENCY_BOARD_26-10-06_CRA_Agenda.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Chair."
+  - "After being recognized by the Chair, the speaker should identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Chair, the speaker should identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+  - "Alridge Station Post Office, in the Northwest-Progresso-Flagler Heights Community Redevelopment Area from the City of Fort Lauderdale, Subject to the City Authorizing the Conveyance, Execution, and Delivery of the Deed;"
+- City of Fort Lauderdale Commission, 2026-10-06, minutes: COMMUNITY REDEVELOPMENT AGENCY BOARD minutes, https://legistar.granicus.com/FortLauderdale/meetings/2026/10/2208_M_COMMUNITY_REDEVELOPMENT_AGENCY_BOARD_26-10-06_Action_Summary.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Chair."
+  - "After being recognized by the Chair, the speaker should identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Chair, the speaker should identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+  - "Alridge Station Post Office, in the Northwest-Progresso-Flagler Heights Community Redevelopment Area from the City of Fort Lauderdale, Subject to the City Authorizing the Conveyance, Execution, and Delivery of the Deed;"
+- City of Fort Lauderdale Commission, 2026-09-14, agenda: CITY COMMISSION - SPECIAL MEETING agenda, https://legistar.granicus.com/FortLauderdale/meetings/2026/9/2193_A_CITY_COMMISSION_-_SPECIAL_MEETING_26-09-14_Regular_Agenda.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+  - "Commission Agenda Memo 26-0824 Exhibit 1 - FY27 Stormwater Program Assessment Roll Exhibit 2 - Resolution BGT-4 26-0671 Public Hearing - Resolution Adopting the Lauderdale Isles Water Management District’s Fiscal Year 2027 Budget and Non-Ad Valorem Assessment of $15 Per Parcel Abutting on the Canals"
+
+### Port Everglades power station (L100000401953)
+
+- Broward County Commission (Lauderdale, Port Everglades), 2026-12-08, agenda: County Commission agenda, https://broward.legistar1.com/broward/meetings/2026/12/1240_A_County_Commission_26-12-08_Regular_Meeting_Agenda.pdf
+  - "MOTION TO ADOPT Resolution directing the County Administrator to publish a Notice of Public Hearing to be held on January 26, 2027, at 10:00 a.m., in Room 422 of Governmental Center East, to consider the application of LNG Holdings (Florida) LLC d/b/a Sawgrass LNG & Power, for the granting of a rene"
+  - "AN ORDINANCE OF THE BOARD OF COUNTY COMMISSIONERS OF BROWARD COUNTY, FLORIDA, ESTABLISHING A TEMPORARY MORATORIUM ON THE DEVELOPMENT OF LARGE-SCALE DATA CENTERS WITHIN THE UNINCORPORATED AREAS OF BROWARD COUNTY;"
+- Broward County Commission (Lauderdale, Port Everglades), 2026-10-20, agenda: County Commission agenda, https://broward.legistar1.com/broward/meetings/2026/10/1205_A_County_Commission_26-10-20_Regular_Meeting_Agenda.pdf
+  - "MOTION TO APPROVE License Agreement between Broward County and Florida Power & Light Company for Bulk Petroleum Product Pipelines at Port Everglades for a ten-year term commencing upon full execution by the parties, replacing and terminating the existing license agreement, as amended."
+  - "MOTION TO DIRECT County Attorney's Office to draft an Ordinance establishing a temporary, one-year moratorium on the development of large-scale data centers, as defined in Section 373.203(4), Florida Statutes, within unincorporated Broward County."
+- Broward County Commission (Lauderdale, Port Everglades), 2026-10-20, minutes: County Commission minutes, https://broward.legistar1.com/broward/meetings/2026/10/1205_M_County_Commission_26-10-20_Action_Agenda.pdf
+  - "MOTION TO APPROVE License Agreement between Broward County and Florida Power & Light Company for Bulk Petroleum Product Pipelines at Port Everglades for a ten -year term commencing upon full execution by the parties, replacing and terminating the existing license agreement, as amended."
+  - "MOTION TO DIRECT County Attorney's Office to draft an Ordinance establishing a temporary, one-year moratorium on the development of large-scale data centers, as defined in Section 373.203(4), Florida Statutes, within unincorporated Broward County."
+- Broward County Commission (Lauderdale, Port Everglades), 2026-06-09, agenda: County Commission agenda, https://broward.legistar1.com/broward/meetings/2026/6/1199_A_County_Commission_26-06-09_Regular_Meeting_Agenda.pdf
+  - "MOTION TO APPROVE deliberately-phased Agreement between Broward County and AECOM Technical Services, Inc., for Consultant Services for Engineering Design Services for Shore Power Electrification for Port Everglades, Request for Proposals (RFP) No."
+- Broward County Commission (Lauderdale, Port Everglades), 2026-06-09, minutes: County Commission minutes, https://broward.legistar1.com/broward/meetings/2026/6/1199_M_County_Commission_26-06-09_Action_Agenda.pdf
+  - "MOTION TO APPROVE deliberately-phased Agreement between Broward County and AECOM Technical Services, Inc., for Consultant Services for Engineering Design Services for Shore Power Electrification for Port Everglades, Request for Proposals (RFP) No."
+- Broward County Commission (Lauderdale, Port Everglades), 2026-03-26, agenda: County Commission agenda, https://broward.legistar1.com/broward/meetings/2026/3/1192_A_County_Commission_26-03-26_Regular_Meeting_Agenda.pdf
+  - "MOTION TO AUTHORIZE Port Everglades Chief Executive Officer to approve and execute a First Amendment to the License Agreement between Broward County and Florida Power & Light Company for Bulk Petroleum Product Pipelines at Port Everglades, extending the term by one year to April 7, 2027, subject to "
+
+### Treasure Coast energy center (L100000401558)
+
+- Okaloosa County Commission, date not shown, record: Attainable Workforce Housing Strategic Plan, https://www.myokaloosa.com/sites/default/files/Okaloosa%20County%20Attainable%20Housing%20Strategic%20Plan%20-%20RFS.pdf
+  - "CLTs often PALM BEACH COUNTY, FL utilize publicly owned or donated land to develop homes that retain their affordability for generations of low- The Community Land Trust of Palm Beach County income homebuyers. and the Treasure Coast was formed in 2006 as a way Through the CLT model, the land remains"
+
+### University of Florida power station (L100000401874)
+
+- Lake County Commission (data center leads), 2026-12-01, packet: BCC - Regular Board Meeting and Zoning Agenda Packet 12.01.26_addendum, https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7871,plainText=false)
+  - Leads named: data centers would run backup generat, hyperscale, peaker
+  - "PUBLIC HEARINGS Tab 7 Recommend adoption and execution of an Ordinance extending the suspension of the acceptance of Development Application for Data Centers from December 13, 2026, until June 11, 2027."
+  - "Campione asked that for Tab 20, with regard to the data center discussion, she 29 was under the impression that the Board would be considering the moratorium extension as well 30 for advertising."
+  - "Sabatini said that he would be better with moving it because he believed that more 32 people were in attendance for the data center conversation or one of the earlier topics. 33 Commr."
+  - "Parks and carried unanimously by 13 a vote of 4-0, the Board approved to file a verified complaint, along with the bond as may be 14 required by the Court for injunctive relief. 15 ADVERTISE ORDINANCE REGARDING DATA CENTERS 16 Commr."
+  - "He remarked that the proposed ordinance was significantly stricter than 25 the Volusia County ordinance, and that there was a 30 megawatt limit being proposed as an 26 amendment to this CUP."
+- Lake County Commission (data center leads), 2026-10-13, packet: BCC - Regular Board Meeting - 2nd Tuesday Agenda Packet 10.13.26 (Public)_addendum, https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7816,plainText=false)
+  - Leads named: Okeechobee, peaker
+  - "To advertise an Ordinance amending Section 3.01.02, entitled Classification of Uses, Section 3.01.03, entitled Schedule of Permitted and Conditional Uses, Section 3.01.04, entitled Key to Conditions in Table of Permitted and Conditional Uses, and Section 3.14.00, to be entitled Data Centers; and 2."
+  - "He indicated that Speaker Daniel Perez, Florida Speaker of the House, had Regular Meeting – Page 1 – August 11, 2026 1 priorities including the following: raising the caps on sovereign immunity, which had passed but 2 was vetoed by the Florida Governor; a medical malpractice bill which died; an item"
+  - "Carmody stated that the incoming Speaker of the House, Representative Sam Garrison, 39 was out of Clay County, and opined that from what he had seen, they would see better treatment 40 of local Counties and Cities in the next two years, especially in the rural areas, because Regular Meeting – Page 3"
+  - "He opined that there would be economic opportunities with this trail, 40 and that about a year prior, a group who was looking to put in a trail from the City of Sanford to Regular Meeting – Page 9 – August 11, 2026 1 Lake Okeechobee shared some information from FDOT."
+  - "She added that this was why she 22 had asked speakers if they wanted to not speak on the current day so that they could speak at a 23 time when the Board was making a decision. 24 Ms."
+
+## Records that name a lead
+
+- Jacksonville City Council and committees (JEA: Northside, Kennedy, Brandy Branch, Greenland, Power Island), 2026-12-08, agenda: City Council agenda, https://jaxcityc.legistar1.com/jaxcityc/meetings/2026/12/3733_A_City_Council_26-12-08_Agenda.pdf
+  - Leads named: peaker
+  - "The deadline for filling out and submitting a speaker’s card for public comment is 60 minutes after the published start time of the Council meeting."
+  - "When there are multiple speakers, the time allocated per person shall be divided so as to allow as many speakers as possible a turn to speak."
+  - "R, NCSPHS, LUZ 11/16/26 R Read 2nd & Rerefer 11/16/26 NCSPHS Read 2nd & Rerefer 11/17/26 LUZ Read 2nd & Rerefer Page 15 of 51 City Council Agenda - Marked December 8, 2026 11/24/26 CO Read 2nd & Rerefer LUZ PH - 1/5/27 Public Hearing Pursuant to Ch 166, F.S. & C.R. 3.601 - 12/8/26 & 1/12/27 27. 2026"
+  - "Estab of Temporary Moratorium on Data Centers;"
+  - "Prov Exemption for Existing Data Centers;"
+- Jacksonville City Council and committees (JEA: Northside, Kennedy, Brandy Branch, Greenland, Power Island), 2026-12-08, minutes: City Council minutes, https://jaxcityc.legistar1.com/jaxcityc/meetings/2026/12/3733_M_City_Council_26-12-08_Meeting_Minutes.pdf
+  - Leads named: peaker
+  - "The deadline for filling out and submitting a speaker’s card for public comment is 60 minutes after the published start time of the Council meeting."
+  - "When there are multiple speakers, the time allocated per person shall be divided so as to allow as many speakers as possible a turn to speak."
+  - "Estab of Temporary Moratorium on Data Centers;"
+  - "Prov Exemption for Existing Data Centers;"
+  - "Prov a Working Definition of “Data Centers” for the Purpose of This Legislation;"
+- Jacksonville City Council and committees (JEA: Northside, Kennedy, Brandy Branch, Greenland, Power Island), 2026-12-01, minutes: Land Use & Zoning Committee minutes, https://jaxcityc.legistar1.com/jaxcityc/meetings/2026/12/3812_M_Land_Use___Zoning_Committee_26-12-01_Meeting_Minutes.pdf
+  - Leads named: peaker
+  - "LUZ 6/2/26 LUZ Read 2nd & Rerefer 6/9/26 CO Read 2nd & Rerefer 6/23/26 CO PH Only LUZ PH: 7/21/26, 8/19/26, 9/1/26, 9/15/26, 10/20/26, 11/17/26, 12/1/26, 1/5/27 Public Hearing Pursuant to Ch 166, F.S. & C.R. 3.601 - 6/23/26 PH OPEN/CONTINUE 1/5/27 Speakers:"
+  - "Gaffney, Jr./Diamond Speakers:"
+  - "Diamond/Johnson Speakers:"
+  - "CMs Gaffney, Jr. and Carrico Speakers:"
+  - "Gaffney, Jr./Johnson Speakers:"
+- Jacksonville City Council and committees (JEA: Northside, Kennedy, Brandy Branch, Greenland, Power Island), 2026-11-24, agenda: City Council agenda, https://jaxcityc.legistar1.com/jaxcityc/meetings/2026/11/3737_A_City_Council_26-11-24_Agenda.pdf
+  - Leads named: peaker
+  - "The deadline for filling out and submitting a speaker’s card for public comment is 60 minutes after the published start time of the Council meeting."
+  - "When there are multiple speakers, the time allocated per person shall be divided so as to allow as many speakers as possible a turn to speak."
+  - "LUZ LUZ PH: 1/20/27 Public Hearing Pursuant to Sec 163.3187, F.S. & Ch 650, Pt 4, Ord Code - 1/12/27 129. 2026-0936 ORD Estab a Temporary Moratorium on the Acceptance, Review or Appvl of Applications for Dev Permits, Dev Order, Rezoning, or Site Plans Related to Data Center Facilities;"
+  - "Estab of Temporary Moratorium on Data Centers;"
+  - "Prov Exemption for Existing Data Centers;"
+- Jacksonville City Council and committees (JEA: Northside, Kennedy, Brandy Branch, Greenland, Power Island), 2026-11-24, minutes: City Council minutes, https://jaxcityc.legistar1.com/jaxcityc/meetings/2026/11/3737_M_City_Council_26-11-24_Meeting_Minutes.pdf
+  - Leads named: peaker
+  - "The deadline for filling out and submitting a speaker’s card for public comment is 60 minutes after the published start time of the Council meeting."
+  - "When there are multiple speakers, the time allocated per person shall be divided so as to allow as many speakers as possible a turn to speak."
+  - "LUZ LUZ PH: 1/20/27 Public Hearing Pursuant to Sec 163.3187, F.S. & Ch 650, Pt 4, Ord Code - 1/12/27 This Ordinance was Introduced to City Council and assigned. 129. 2026-0936 ORD Estab a Temporary Moratorium on the Acceptance, Review or Appvl of Applications for Dev Permits, Dev Order, Rezoning, or"
+  - "Estab of Temporary Moratorium on Data Centers;"
+  - "Prov Exemption for Existing Data Centers;"
+- Jacksonville City Council and committees (JEA: Northside, Kennedy, Brandy Branch, Greenland, Power Island), 2026-11-17, minutes: Land Use & Zoning Committee minutes, https://jaxcityc.legistar1.com/jaxcityc/meetings/2026/11/3808_M_Land_Use___Zoning_Committee_26-11-17_Meeting_Minutes.pdf
+  - Leads named: peaker
+  - "CMs Gaffney, Jr., Johnson, White Speakers:"
+  - "Carlucci, Gaffney, Jr., White, Arias, Carrico, Johnson Speakers:"
+  - "CMs Gaffney, Jr., Arias, Carrico Speakers:"
+  - "CMs Arias and Carrico Speakers:"
+  - "CMs Arias, Gaffney, Jr., Carrico Speaker:"
+- Polk County Commission (Bartow, Hines, Polk, Osprey, Tiger Bay, Mulberry, McIntosh), 2026-12-01, agenda: Board of County Commissioners agenda, https://polkcountyfl.legistar1.com/polkcountyfl/meetings/2026/12/1831_A_Board_of_County_Commissioners_26-12-01_Meeting_Agenda.pdf
+  - Leads named: peaker
+  - "The views or beliefs expressed by the invocation speaker have not been previously reviewed or approved by the Commission, and the Commission is not allowed by law to endorse the religious beliefs or views of this, or any other speaker."
+  - "SET HEARING (LDCU-2026-17 Innovation Environmental Park Site Plan Modification) (Adoption Public Hearing) to consider a conditional use approval for the expansion of an approved Solid Waste Management Facility to improve the location of the re-use, re-manufacturing, and recycling facilities, additio"
+- Polk County Commission (Bartow, Hines, Polk, Osprey, Tiger Bay, Mulberry, McIntosh), 2026-11-17, agenda: Board of County Commissioners (Organizational) agenda, https://polkcountyfl.legistar1.com/polkcountyfl/meetings/2026/11/1830_A_Board_of_County_Commissioners_%28Organizational%29_26-11-17_Meeting_Agenda.pdf
+  - Leads named: peaker
+  - "The views or beliefs expressed by the invocation speaker have not been previously reviewed or approved by the Commission, and the Commission is not allowed by law to endorse the religious beliefs or views of this, or any other speaker."
+- Polk County Commission (Bartow, Hines, Polk, Osprey, Tiger Bay, Mulberry, McIntosh), 2026-11-17, minutes: Board of County Commissioners (Organizational) minutes, https://polkcountyfl.legistar1.com/polkcountyfl/meetings/2026/11/1830_M_Board_of_County_Commissioners_%28Organizational%29_26-11-17_Meeting_Minutes.pdf
+  - Leads named: peaker
+  - "The views or beliefs expressed by the invocation speaker have not been previously reviewed or approved by the Commission, and the Commission is not allowed by law to endorse the religious beliefs or views of this, or any other speaker."
+- Polk County Commission (Bartow, Hines, Polk, Osprey, Tiger Bay, Mulberry, McIntosh), 2026-11-03, agenda: Board of County Commissioners agenda, https://polkcountyfl.legistar1.com/polkcountyfl/meetings/2026/11/1829_A_Board_of_County_Commissioners_26-11-03_Meeting_Agenda.pdf
+  - Leads named: peaker
+  - "The views or beliefs expressed by the invocation speaker have not been previously reviewed or approved by the Commission, and the Commission is not allowed by law to endorse the religious beliefs or views of this, or any other speaker."
+- Polk County Commission (Bartow, Hines, Polk, Osprey, Tiger Bay, Mulberry, McIntosh), 2026-11-03, minutes: Board of County Commissioners minutes, https://polkcountyfl.legistar1.com/polkcountyfl/meetings/2026/11/1829_M_Board_of_County_Commissioners_26-11-03_Meeting_Minutes.pdf
+  - Leads named: DeSoto, peaker
+  - "The views or beliefs expressed by the invocation speaker have not been previously reviewed or approved by the Commission, and the Commission is not allowed by law to endorse the religious beliefs or views of this, or any other speaker."
+  - "He said people in Brevard, DeSoto and Highland counties cannot get to the polls because of flooding."
+- Polk County Commission (Bartow, Hines, Polk, Osprey, Tiger Bay, Mulberry, McIntosh), 2026-10-20, agenda: Board of County Commissioners agenda, https://polkcountyfl.legistar1.com/polkcountyfl/meetings/2026/10/1828_A_Board_of_County_Commissioners_26-10-20_Meeting_Agenda.pdf
+  - Leads named: peaker
+  - "The views or beliefs expressed by the invocation speaker have not been previously reviewed or approved by the Commission, and the Commission is not allowed by law to endorse the religious beliefs or views of this, or any other speaker."
+- Polk County Commission (Bartow, Hines, Polk, Osprey, Tiger Bay, Mulberry, McIntosh), 2026-10-20, minutes: Board of County Commissioners minutes, https://polkcountyfl.legistar1.com/polkcountyfl/meetings/2026/10/1828_M_Board_of_County_Commissioners_26-10-20_Meeting_Minutes.pdf
+  - Leads named: peaker
+  - "The views or beliefs expressed by the invocation speaker have not been previously reviewed or approved by the Commission, and the Commission is not allowed by law to endorse the religious beliefs or views of this, or any other speaker."
+- Polk County Commission (Bartow, Hines, Polk, Osprey, Tiger Bay, Mulberry, McIntosh), 2026-10-06, agenda: Board of County Commissioners agenda, https://polkcountyfl.legistar1.com/polkcountyfl/meetings/2026/10/1827_A_Board_of_County_Commissioners_26-10-06_Meeting_Agenda.pdf
+  - Leads named: peaker
+  - "The views or beliefs expressed by the invocation speaker have not been previously reviewed or approved by the Commission, and the Commission is not allowed by law to endorse the religious beliefs or views of this, or any other speaker."
+- Polk County Commission (Bartow, Hines, Polk, Osprey, Tiger Bay, Mulberry, McIntosh), 2026-10-06, minutes: Board of County Commissioners minutes, https://polkcountyfl.legistar1.com/polkcountyfl/meetings/2026/10/1827_M_Board_of_County_Commissioners_26-10-06_Meeting_Minutes.pdf
+  - Leads named: peaker
+  - "The views or beliefs expressed by the invocation speaker have not been previously reviewed or approved by the Commission, and the Commission is not allowed by law to endorse the religious beliefs or views of this, or any other speaker."
+- Polk County Commission (Bartow, Hines, Polk, Osprey, Tiger Bay, Mulberry, McIntosh), 2026-09-21, agenda: Board of County Commissioners (Final Budget) agenda, https://polkcountyfl.legistar1.com/polkcountyfl/meetings/2026/9/1834_A_Board_of_County_Commissioners_%28Final_Budget%29_26-09-21_Meeting_Agenda.pdf
+  - Leads named: peaker
+  - "The views or beliefs expressed by the invocation speaker have not been previously reviewed or approved by the Commission, and the Commission is not allowed by law to endorse the religious beliefs or views of this, or any other speaker."
+- Polk County Commission (Bartow, Hines, Polk, Osprey, Tiger Bay, Mulberry, McIntosh), 2026-09-21, minutes: Board of County Commissioners (Final Budget) minutes, https://polkcountyfl.legistar1.com/polkcountyfl/meetings/2026/9/1834_M_Board_of_County_Commissioners_%28Final_Budget%29_26-09-21_Meeting_Minutes.pdf
+  - Leads named: peaker
+  - "The views or beliefs expressed by the invocation speaker have not been previously reviewed or approved by the Commission, and the Commission is not allowed by law to endorse the religious beliefs or views of this, or any other speaker."
+  - "Melissa Miller said she is here for the same thing as the previous speaker."
+  - "Lydia Marston said she is here for the same concerns as the previous speakers."
+- Polk County Commission (Bartow, Hines, Polk, Osprey, Tiger Bay, Mulberry, McIntosh), 2026-09-21, agenda: Board of County Commissioners (Final Budget) agenda, https://polkcountyfl.legistar1.com/polkcountyfl/meetings/2026/9/1898_A_Board_of_County_Commissioners_%28Final_Budget%29_26-09-21_Meeting_Agenda.pdf
+  - Leads named: peaker
+  - "The views or beliefs expressed by the invocation speaker have not been previously reviewed or approved by the Commission, and the Commission is not allowed by law to endorse the religious beliefs or views of this, or any other speaker."
+- Polk County Commission (Bartow, Hines, Polk, Osprey, Tiger Bay, Mulberry, McIntosh), 2026-09-15, agenda: Board of County Commissioners agenda, https://polkcountyfl.legistar1.com/polkcountyfl/meetings/2026/9/1826_A_Board_of_County_Commissioners_26-09-15_Meeting_Agenda.pdf
+  - Leads named: peaker
+  - "The views or beliefs expressed by the invocation speaker have not been previously reviewed or approved by the Commission, and the Commission is not allowed by law to endorse the religious beliefs or views of this, or any other speaker."
+- Polk County Commission (Bartow, Hines, Polk, Osprey, Tiger Bay, Mulberry, McIntosh), 2026-09-15, minutes: Board of County Commissioners minutes, https://polkcountyfl.legistar1.com/polkcountyfl/meetings/2026/9/1826_M_Board_of_County_Commissioners_26-09-15_Meeting_Minutes.pdf
+  - Leads named: peaker
+  - "The views or beliefs expressed by the invocation speaker have not been previously reviewed or approved by the Commission, and the Commission is not allowed by law to endorse the religious beliefs or views of this, or any other speaker."
+- Polk County Commission (Bartow, Hines, Polk, Osprey, Tiger Bay, Mulberry, McIntosh), 2026-09-14, agenda: Board of County Commissioners (Budget) agenda, https://polkcountyfl.legistar1.com/polkcountyfl/meetings/2026/9/1833_A_Board_of_County_Commissioners_%28Budget%29_26-09-14_Meeting_Agenda.pdf
+  - Leads named: peaker
+  - "The views or beliefs expressed by the invocation speaker have not been previously reviewed or approved by the Commission, and the Commission is not allowed by law to endorse the religious beliefs or views of this, or any other speaker."
+- Polk County Commission (Bartow, Hines, Polk, Osprey, Tiger Bay, Mulberry, McIntosh), 2026-09-14, minutes: Board of County Commissioners (Budget) minutes, https://polkcountyfl.legistar1.com/polkcountyfl/meetings/2026/9/1833_M_Board_of_County_Commissioners_%28Budget%29_26-09-14_Meeting_Minutes.pdf
+  - Leads named: peaker
+  - "The views or beliefs expressed by the invocation speaker have not been previously reviewed or approved by the Commission, and the Commission is not allowed by law to endorse the religious beliefs or views of this, or any other speaker."
+  - "He said he would also like to express his disapproval of data centers."
+- City of Fort Lauderdale Commission, 2026-12-02, agenda: City Commission Conference Meeting agenda, https://legistar.granicus.com/FortLauderdale/meetings/2026/12/2160_A_City_Commission_Conference_Meeting_26-12-02_Conference_Meeting.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-12-02, minutes: City Commission Regular Meeting minutes, https://legistar.granicus.com/FortLauderdale/meetings/2026/12/2161_M_City_Commission_Regular_Meeting_26-12-02_Action_Summary.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-12-02, agenda: COMMUNITY REDEVELOPMENT AGENCY BOARD agenda, https://legistar.granicus.com/FortLauderdale/meetings/2026/12/2278_A_COMMUNITY_REDEVELOPMENT_AGENCY_BOARD_26-12-02_CRA_Agenda.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Chair."
+  - "After being recognized by the Chair, the speaker should identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Chair, the speaker should identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-12-02, minutes: COMMUNITY REDEVELOPMENT AGENCY BOARD minutes, https://legistar.granicus.com/FortLauderdale/meetings/2026/12/2278_M_COMMUNITY_REDEVELOPMENT_AGENCY_BOARD_26-12-02_Action_Summary.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Chair."
+  - "After being recognized by the Chair, the speaker should identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Chair, the speaker should identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-11-17, agenda: City Commission Regular Meeting agenda, https://legistar.granicus.com/FortLauderdale/meetings/2026/11/2159_A_City_Commission_Regular_Meeting_26-11-17_Regular_Agenda.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-11-17, agenda: COMMUNITY REDEVELOPMENT AGENCY BOARD agenda, https://legistar.granicus.com/FortLauderdale/meetings/2026/11/2272_A_COMMUNITY_REDEVELOPMENT_AGENCY_BOARD_26-11-17_CRA_Agenda.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Chair."
+  - "After being recognized by the Chair, the speaker should identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Chair, the speaker should identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-11-17, minutes: COMMUNITY REDEVELOPMENT AGENCY BOARD minutes, https://legistar.granicus.com/FortLauderdale/meetings/2026/11/2272_M_COMMUNITY_REDEVELOPMENT_AGENCY_BOARD_26-11-17_Action_Summary.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Chair."
+  - "After being recognized by the Chair, the speaker should identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Chair, the speaker should identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-11-17, agenda: City Commission Conference Meeting agenda, https://legistar.granicus.com/FortLauderdale/meetings/2026/11/2273_A_City_Commission_Conference_Meeting_26-11-17_Conference_Meeting.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-11-06, agenda: City Commission Regular Meeting agenda, https://legistar.granicus.com/FortLauderdale/meetings/2026/11/2157_A_City_Commission_Regular_Meeting_26-11-06_Regular_Agenda.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-11-06, minutes: City Commission Regular Meeting minutes, https://legistar.granicus.com/FortLauderdale/meetings/2026/11/2157_M_City_Commission_Regular_Meeting_26-11-06_Action_Summary.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-10-20, agenda: City Commission Conference Meeting agenda, https://legistar.granicus.com/FortLauderdale/meetings/2026/10/2154_A_City_Commission_Conference_Meeting_26-10-20_Conference_Meeting.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-10-20, agenda: City Commission Regular Meeting agenda, https://legistar.granicus.com/FortLauderdale/meetings/2026/10/2155_A_City_Commission_Regular_Meeting_26-10-20_Regular_Agenda.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-10-20, minutes: City Commission Regular Meeting minutes, https://legistar.granicus.com/FortLauderdale/meetings/2026/10/2155_M_City_Commission_Regular_Meeting_26-10-20_Action_Summary.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-10-06, agenda: City Commission Conference Meeting agenda, https://legistar.granicus.com/FortLauderdale/meetings/2026/10/2152_A_City_Commission_Conference_Meeting_26-10-06_Conference_Meeting.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-10-06, minutes: City Commission Regular Meeting minutes, https://legistar.granicus.com/FortLauderdale/meetings/2026/10/2153_M_City_Commission_Regular_Meeting_26-10-06_Action_Summary.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-09-15, agenda: City Commission Regular Meeting agenda, https://legistar.granicus.com/FortLauderdale/meetings/2026/9/2151_A_City_Commission_Regular_Meeting_26-09-15_Regular_Agenda.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-09-15, minutes: City Commission Regular Meeting minutes, https://legistar.granicus.com/FortLauderdale/meetings/2026/9/2151_M_City_Commission_Regular_Meeting_26-09-15_Action_Summary.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-09-15, agenda: COMMUNITY REDEVELOPMENT AGENCY BOARD agenda, https://legistar.granicus.com/FortLauderdale/meetings/2026/9/2206_A_COMMUNITY_REDEVELOPMENT_AGENCY_BOARD_26-09-15_CRA_Agenda.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Chair."
+  - "After being recognized by the Chair, the speaker should identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Chair, the speaker should identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-09-15, minutes: COMMUNITY REDEVELOPMENT AGENCY BOARD minutes, https://legistar.granicus.com/FortLauderdale/meetings/2026/9/2206_M_COMMUNITY_REDEVELOPMENT_AGENCY_BOARD_26-09-15_Action_Summary.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Chair."
+  - "After being recognized by the Chair, the speaker should identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Chair, the speaker should identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-09-15, agenda: City Commission Conference Meeting agenda, https://legistar.granicus.com/FortLauderdale/meetings/2026/9/2207_A_City_Commission_Conference_Meeting_26-09-15_Conference_Meeting.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-09-14, minutes: CITY COMMISSION - SPECIAL MEETING minutes, https://legistar.granicus.com/FortLauderdale/meetings/2026/9/2193_M_CITY_COMMISSION_-_SPECIAL_MEETING_26-09-14_Action_Summary.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-09-09, agenda: CITY COMMISSION - SPECIAL MEETING agenda, https://legistar.granicus.com/FortLauderdale/meetings/2026/9/2192_A_CITY_COMMISSION_-_SPECIAL_MEETING_26-09-09_Regular_Agenda.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- City of Fort Lauderdale Commission, 2026-09-09, minutes: CITY COMMISSION - SPECIAL MEETING minutes, https://legistar.granicus.com/FortLauderdale/meetings/2026/9/2192_M_CITY_COMMISSION_-_SPECIAL_MEETING_26-09-09_Action_Summary.pdf
+  - Leads named: peaker
+  - "Speaker Cards are given to the Mayor."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the agenda item in question, indicate support, opposition, or neutrality on the agenda item, and then proceed to succinctly state the speaker’s position or present information."
+  - "After being recognized by the Mayor, the speaker should approach the podium, identify the client(s) being represented, and identify the agenda item in question."
+  - "The speaker shall then indicate the client’s support, opposition, or neutrality on the agenda item and then proceed to succinctly state the client’s position or present information on behalf of the client(s)."
+- Martin County Commission (Martin Point, Indiantown), 2026-12-10, agenda: Port Salerno Neighborhood Advisory Committee agenda, https://martin.legistar1.com/martin/meetings/2026/12/2799_A_Port_Salerno_Neighborhood_Advisory_Committee_26-12-10_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "Port Salerno Civic Center Martin County 4950 Anchor Avenue, Port Port Salerno Neighborhood Advisory Salerno Committee Agenda Ellen B."
+  - "All agendas and agenda items are available on the Martin County Website."
+- Martin County Commission (Martin Point, Indiantown), 2026-12-09, agenda: Tourist Development Council agenda, https://martin.legistar1.com/martin/meetings/2026/12/2930_A_Tourist_Development_Council_26-12-09_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "Martin County Stuart, Fl 34996 Tourist Development Council Agenda Doug Smith Frank Fender Christopher Collins Tammy Calabria Nimesh Patel Dan Brady Ed Griffith Robert Steele Wednesday, December 9, 2026 3:00 PM Commission Chambers CALL TO ORDER Agenda Item: 26-1137 MINU APPROVAL OF MINUTES UNFI UNFIN"
+  - "Arts Council of Martin County - Nancy Turrell Agenda Item: 26-1137 C."
+- Martin County Commission (Martin Point, Indiantown), 2026-12-09, agenda: Drug and Alcohol Abuse Awareness Committee agenda, https://martin.legistar1.com/martin/meetings/2026/12/2961_A_Drug_and_Alcohol_Abuse_Awareness_Committee_26-12-09_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "2401 SE Monterey Road Martin County Stuart, Florida 34996 Drug and Alcohol Abuse Awareness Committee Agenda Michelle Miller Robert Bruton Matthew Potsko Heather Rothe Steven Levin Maureen Kielian Jon Bly Mykel McMurren John Reddick Layla Ford David Lustgarten Ross McDonald Tucker II Tina Ciechanowsk"
+  - "Updated Martin County Overdose and Narcan Statistics D."
+- Martin County Commission (Martin Point, Indiantown), 2026-12-07, agenda: Golden Gate Neighborhood Advisory Committee agenda, https://martin.legistar1.com/martin/meetings/2026/12/2963_A_Golden_Gate_Neighborhood_Advisory_Committee_26-12-07_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "Cassidy Community Center Martin County 2895 SE Fairmont Street, Golden Gate Neighborhood Advisory Stuart Committee Agenda Monday, December 7, 2026 6:00 PM Cassidy Community Center CALL TO ORDER PLEDGE OF ALLEGIANCE MINU APPROVAL OF MINUTES GOLDEN GATE APPROVAL OF MINUTES - AUGUST 3, 2026 Agenda Item"
+  - "STAFF ADJOURN NOTE All agendas and agenda items are available on the Martin County Website."
+- Martin County Commission (Martin Point, Indiantown), 2026-12-03, agenda: Local Planning Agency agenda, https://martin.legistar1.com/martin/meetings/2026/12/2937_A_Local_Planning_Agency_26-12-03_Boards_or_Committees_Other.pdf
+  - Leads named: MARTIN COUNTY, Martin County
+  - "Administrative Center Martin County 2401 SE Monterey Road Local Planning Agency Stuart, FL 34996 Agenda - FINAL AGENDA Jo Neeson, District 1, 11/2028 Frank McChrystal, District 2, 11/2030 Howard L."
+  - "Agenda Item: 27-0238 NEW NEW BUSINESS NPH-1 CPA 26-02 PRATT WHITNEY CONSERVATION PARCEL This is a request for a small-scale Future Land Use Map (FLUM) amendment to change the future land use designation from Agricultural to Institutional Public Conservation on a ±40-acre parcel owned by Martin Count"
+  - "The property is located along the east side of SW Pratt-Whitney Road approximately four (4) miles south of SW Bridge Road in unincorporated Martin County."
+  - "Martin County Public Works Department Presented by:"
+  - "Amy Offenbach Planner, Growth Management Department Agenda Item: 27-0193 NPH-2 PRATT-WHITNEY CONSERVATION PARCEL REZONING (QUASI-JUDICIAL) This request is to amend the Martin County Zoning Atlas to change the zoning district from A-2, Agricultural, to PC, Public Conservation on a ±40-acre parcel own"
+- Martin County Commission (Martin Point, Indiantown), 2026-12-01, agenda: Board of County Commissioners agenda, https://martin.legistar1.com/martin/meetings/2026/12/2920_A_Board_of_County_Commissioners_26-12-01_BOCC_Meeting_Agenda.pdf
+  - Leads named: Martin County
+  - "Bols’ extraordinary professionalism and wealth of local knowledge will be deeply missed. 12/1/26 BOCC FINAL AGENDA Page 1 of 7 Printed on 11/25/2026 Agenda Item: 27-0227 PROC-2 PRESENT A PROCLAMATION PREVIOUSLY APPROVED VIA THE CONSENT AGENDA The Board is asked to present a proclamation recognizing "
+  - "Additional details related to these disbursements may be viewed in the office of the Martin County Clerk of Court and Comptroller or on the Clerk’s website."
+- Martin County Commission (Martin Point, Indiantown), 2026-11-23, agenda: Community Redevelopment Agency agenda, https://martin.legistar1.com/martin/meetings/2026/11/2761_A_Community_Redevelopment_Agency_26-11-23_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "The presentation will highlight a unified performance measurement framework for all six Martin County Community Redevelopment Areas (CRAs), integrating real estate market intelligence, consumer and foot traffic analytics, fiscal performance metrics, and redevelopment activity."
+  - "All agendas and agenda items are available on the Martin County Website."
+- Martin County Commission (Martin Point, Indiantown), 2026-11-23, agenda: Public Art Advisory Committee agenda, https://martin.legistar1.com/martin/meetings/2026/11/2768_A_Public_Art_Advisory_Committee_26-11-23_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "Commission Chambers Martin County 2401 SE Monterrey Rd."
+  - "All agendas and agenda items are available on the Martin County Website."
+- Martin County Commission (Martin Point, Indiantown), 2026-11-19, agenda: Rio Neighborhood Advisory Committee agenda, https://martin.legistar1.com/martin/meetings/2026/11/2805_A_Rio_Neighborhood_Advisory_Committee_26-11-19_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "Vince Bocchino Community Martin County Center Rio Neighborhood Advisory Committee 2369 NE Dixie Highway Jensen Beach Agenda - FINAL AGENDA Michael Readling Adam Guzi Jamie Newhart Rich Kennedy Hannah Martel Travis Waddell Douglas Schramm Thursday, November 19, 2026 6:00 PM Vince Bocchino Community C"
+  - "All agendas and agenda items are available on the Martin County Website."
+- Martin County Commission (Martin Point, Indiantown), 2026-11-18, agenda: Hobe Sound Neighborhood Advisory Committee agenda, https://martin.legistar1.com/martin/meetings/2026/11/2781_A_Hobe_Sound_Neighborhood_Advisory_Committee_26-11-18_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "8980 South East Olympus Martin County Street Hobe Sound Neighborhood Advisory Hobe Sound, FL 33455 Committee Agenda Mike Banas, Chair Emily Thorsen, Vice-Chair Mitchell Miller Mary Gavin Susan Butler Wednesday, November 18, 2026 6:00 PM HOBE SOUND COMMUNITY CENTER CALL TO ORDER PLEDGE OF ALLEGIANCE "
+  - "All agendas and agenda items are available on the Martin County Website."
+- Martin County Commission (Martin Point, Indiantown), 2026-11-18, agenda: Library Board of Trustees agenda, https://martin.legistar1.com/martin/meetings/2026/11/2938_A_Library_Board_of_Trustees_26-11-18_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "2351 SE Monterey Road Martin County Stuart, FL 34996 Library Board of Trustees Agenda Joy Banks - Susan Hauer Paula Hundt - Roxanne Johnson Katharine Spurgeon - Samantha Suffich Diane Tomasik - Teena White Amanda Zeigler Wednesday, November 18, 2026 4:00 PM Blake Library CALL TO ORDER APPROVAL OF MI"
+- Martin County Commission (Martin Point, Indiantown), 2026-11-17, agenda: Board of County Commissioners agenda, https://martin.legistar1.com/martin/meetings/2026/11/2919_A_Board_of_County_Commissioners_26-11-17_BOCC_Meeting_Agenda.pdf
+  - Leads named: MARTIN COUNTY, Martin County
+  - "Additional details related to these disbursements may be viewed in the office of the Martin County Clerk of Court and Comptroller or on the Clerk’s website."
+  - "Warrant List CNST-3 NOTED ITEMS Noted items are documents for the Board’s information that must be a part of the record but do not require any action. 11/17/26 BOCC FINAL AGENDA Page 2 of 5 Printed on 11/12/2026 Agenda Item: 27-0029 CNST-4 ADOPT A PROCLAMATION RECOGNIZING FARM-CITY WEEK IN MARTIN CO"
+  - "Farm-City Week INFORMATION TECHNOLOGY CNST-5 FIBER OPTIC (DARK FIBER) LICENSE USE AGREEMENT This is a request for the Board to approve the Fiber Optic (Dark Fiber) License Use Agreement between Martin County and Cleveland Clinic Florida d/b/a Martin Memorial Health Systems, Inc."
+  - "Agenda Item: 27-0242 Additional Item GROWTH MANAGEMENT DEPT-5 2026 POPULATION TECHNICAL BULLETIN This is a request for the Board of County Commissioners to approve the updated Population Technical Bulletin containing the population estimates and projections for Martin County and its municipalities."
+- Martin County Commission (Martin Point, Indiantown), 2026-11-16, agenda: Historic Preservation Board agenda, https://martin.legistar1.com/martin/meetings/2026/11/2842_A_Historic_Preservation_Board_26-11-16_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "2401 SE Monterey Road, Martin County Stuart, FL 34996 Historic Preservation Board Agenda Robert Steele, Chair Evan Anderson Sherry Lee Douette Pryce Joette Lorion Rice Terry Dooley William Weiss Jacqui May Monday, November 16, 2026 4:00 PM BOCC Commission Chambers 2401 SE Monterey Rd."
+- Martin County Commission (Martin Point, Indiantown), 2026-11-10, agenda: Board of County Commissioners agenda, https://martin.legistar1.com/martin/meetings/2026/11/2918_A_Board_of_County_Commissioners_26-11-10_BOCC_Meeting_Agenda.pdf
+  - Leads named: MARTIN COUNTY, Martin County
+  - "Additional details related to these disbursements may be viewed in the office of the Martin County Clerk of Court and Comptroller or on the Clerk’s website."
+  - "AIRPORT VOLUNTARY CORRECTIVE ACTION PLAN (12-31-2025).pdf Exhibit A .docx GROWTH MANAGEMENT DEPT-5 2026 POPULATION TECHNICAL BULLETIN This is a request for the Board of County Commissioners to approve the updated Population Technical Bulletin containing the population estimates and projections for M"
+  - "The presentation will review the risks, benefits, and requirements of Quiet Zones and how they apply within Martin County."
+  - "BOCC Ins.pdf DEPT-10 REQUEST APPROVAL OF A FOURTH AMENDMENT TO LEASE BETWEEN MARTIN COUNTY AND THE PORT SALERNO COMMERCIAL FISHING DOCK AUTHORITY FOR THE USE OF THE HISTORIC COMMERCIAL DOCKING FACILITY IN PORT SALERNO This request is for the approval of a Fourth Amendment to Lease with the Port Sale"
+- Martin County Commission (Martin Point, Indiantown), 2026-11-05, agenda: Animal Care and Control Oversight Board  agenda, https://martin.legistar1.com/martin/meetings/2026/11/2723_A_Animal_Care_and_Control_Oversight_Board__26-11-05_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "2401 SE Monterey Road, Martin County Stuart, FL 34996 Animal Care and Control Oversight Board Agenda Dr."
+  - "STAFF PRES PRESENTATIONS NEW NEW BUSINESS TNVR Update A TNVR update will be provided by the Martin County Sheriff’s Office Agenda Item: 26-0269 ADOPTION OF 2027 MEETING DATES Staff is recommending Thursday, April 8, 2027 at 3:00 pm and Thursday, November 4, 2027 at 3:00 pm."
+- Martin County Commission (Martin Point, Indiantown), 2026-11-05, agenda: Local Planning Agency agenda, https://martin.legistar1.com/martin/meetings/2026/11/2928_A_Local_Planning_Agency_26-11-05_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "Administrative Center Martin County 2401 SE Monterey Road Local Planning Agency Stuart, FL 34996 Agenda - FINAL AGENDA Jo Neeson, District 1, 11/2028 Thomas Campenni, Chairman, District 2, 11/2026 Howard L."
+- Martin County Commission (Martin Point, Indiantown), 2026-11-04, agenda: Jensen Beach Neighborhood Advisory Committee agenda, https://martin.legistar1.com/martin/meetings/2026/11/2787_A_Jensen_Beach_Neighborhood_Advisory_Committee_26-11-04_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "Jensen Beach Community Martin County Center Jensen Beach Neighborhood Advisory 1912 NE Jensen Beach Boulevard, Jensen Beach Committee Agenda Wednesday, November 4, 2026 5:00 PM Jensen Beach Community Center CALL TO ORDER PLEDGE OF ALLEGIANCE APPROVAL OF MINUTES JENSEN BEACH NAC - APPROVAL OF MINUTES"
+- Martin County Commission (Martin Point, Indiantown), 2026-10-27, agenda: Board of County Commissioners agenda, https://martin.legistar1.com/martin/meetings/2026/10/2916_A_Board_of_County_Commissioners_26-10-27_BOCC_Meeting_Agenda.pdf
+  - Leads named: MARTIN COUNTY, Martin County
+  - "Agenda Item: 27-0036 PROC-2 PRESENTATION OF MARTIN COUNTY FIRE RESCUE’S HEROIC HEART AWARD The Board is asked to hear the presentation of Martin County Fire Rescue’s Heroic Heart Award which recognizes 20-year-old Madison Isler for bravely rescuing a 3-year-old child from drowning in her apartment p"
+  - "Additional details related to these disbursements may be viewed in the office of the Martin County Clerk of Court and Comptroller or on the Clerk’s website."
+  - "Agenda Item: 27-0028 10/27/26 BOCC FINAL AGENDA Page 2 of 12 Printed on 10/22/2026 CNST-4 ADOPT A PROCLAMATION DECLARING VETERANS DAY IN MARTIN COUNTY, FLORIDA The Board is asked to adopt a proclamation declaring Veterans Day in Martin County, Florida that will be presented at the November 10, 2026 "
+  - "UNIVERSE’S WOMEN IN LEADERSHIP AND SERVICE MONTH IN MARTIN COUNTY, FLORIDA The Board is asked to adopt a proclamation recognizing Mrs."
+  - "Universe’s Women in Leadership and Service Month in Martin County, Florida that will be presented at the November 10, 2026 meeting."
+- Martin County Commission (Martin Point, Indiantown), 2026-10-27, minutes: Board of County Commissioners minutes, https://martin.legistar1.com/martin/meetings/2026/10/2916_M_Board_of_County_Commissioners_26-10-27_MINUTES.pdf
+  - Leads named: MARTIN COUNTY, Martin County, hyperscale, peaker
+  - "PROC-2 PRESENTATION OF MARTIN COUNTY FIRE RESCUE’S HEROIC HEART AWARD Agenda Item: 27-0152 Martin County Fire Rescue Chief Chad Cianciulli presented the Martin County Fire Rescue's Heroic Heart Award to Madison Isler for bravely rescuing a 3-year old child from drowning."
+  - "Martin County Tax Collector Ruth Pietruszewski presented the Board with a check for $8 million."
+  - "Steven Adams spoke in opposition to data centers and asked the Board to approve the moratorium."
+  - "He stated he lives a mile from the proposed data center, expressed concerns regarding environmental impacts, and requested the Board to prioritize people over machines."
+  - "Yvonne Burns, a Palm City resident who lives one mile from the proposed data center, spoke in opposition to the project."
+- Martin County Commission (Martin Point, Indiantown), 2026-10-26, agenda: Community Redevelopment Agency agenda, https://martin.legistar1.com/martin/meetings/2026/10/2760_A_Community_Redevelopment_Agency_26-10-26_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "All agendas and agenda items are available on the Martin County Website."
+- Martin County Commission (Martin Point, Indiantown), 2026-10-21, agenda: Library Board of Trustees agenda, https://martin.legistar1.com/martin/meetings/2026/10/2931_A_Library_Board_of_Trustees_26-10-21_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "2351 SE Monterey Road Martin County Stuart, FL 34996 Library Board of Trustees Agenda Joy Banks - Susan Hauer Paula Hundt - Roxanne Johnson Katharine Spurgeon - Samantha Suffich Diane Tomasik - Teena White Amanda Zeigler Wednesday, October 21, 2026 4:00 PM Blake Library CALL TO ORDER APPROVAL OF MIN"
+- Martin County Commission (Martin Point, Indiantown), 2026-10-19, agenda: Historic Preservation Board agenda, https://martin.legistar1.com/martin/meetings/2026/10/2841_A_Historic_Preservation_Board_26-10-19_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "2401 SE Monterey Road, Martin County Stuart, FL 34996 Historic Preservation Board Agenda Robert Steele, Chair Evan Anderson Sherry Lee Douette Pryce Joette Lorion Rice Terry Dooley William Weiss Jacqui May Monday, October 19, 2026 4:00 PM BOCC Commission Chambers 2401 SE Monterey Rd."
+- Martin County Commission (Martin Point, Indiantown), 2026-10-15, agenda: Local Planning Agency agenda, https://martin.legistar1.com/martin/meetings/2026/10/2926_A_Local_Planning_Agency_26-10-15_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "Administrative Center Martin County 2401 SE Monterey Road Local Planning Agency Stuart, FL 34996 Agenda - FINAL AGENDA Jo Neeson, District 1, 11/2028 Thomas Campenni, Chairman, District 2, 11/2026 Howard L."
+- Martin County Commission (Martin Point, Indiantown), 2026-10-14, agenda: Hobe Sound Neighborhood Advisory Committee agenda, https://martin.legistar1.com/martin/meetings/2026/10/2927_A_Hobe_Sound_Neighborhood_Advisory_Committee_26-10-14_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "8980 South East Olympus Martin County Street Hobe Sound Neighborhood Advisory Hobe Sound, FL 33455 Committee Agenda Mike Banas, Chair Emily Thorsen, Vice-Chair Mitchell Miller Mary Gavin Susan Butler Wednesday, October 14, 2026 6:00 PM Hobe Sound Community Center CALL TO ORDER PLEDGE OF ALLEGIANCE A"
+  - "All agendas and agenda items are available on the Martin County Website."
+- Martin County Commission (Martin Point, Indiantown), 2026-10-13, agenda: Board of County Commissioners agenda, https://martin.legistar1.com/martin/meetings/2026/10/2915_A_Board_of_County_Commissioners_26-10-13_BOCC_Meeting_Agenda.pdf
+  - Leads named: MARTIN COUNTY, Martin County
+  - "Air Force Veteran & Veterans Services Officer APPROVAL OF AGENDA Additional Items Approval of Agenda PROCLAMATIONS AND SPECIAL PRESENTATIONS PROC-1 PRESENT PROCLAMATIONS PREVIOUSLY APPROVED VIA THE CONSENT AGENDA The Board is asked to present proclamations declaring Dyslexia Awareness Month and 4-H "
+  - "Additional details related to these disbursements may be viewed in the office of the Martin County Clerk of Court and Comptroller or on the Clerk’s website."
+  - "Aug25.2026 BCC Minutes.pdf Sep15.2026 BCC Minutes.pdf Sep29.2026 BCC Minutes.pdf CNST-4 ADOPT A PROCLAMATION RECOGNIZING E-WASTE DAY IN MARTIN COUNTY, FLORIDA The Board is asked to adopt a proclamation recognizing E-Waste Day in Martin County, Florida."
+  - "E-Waste Day 10/13/26 BOCC FINAL AGENDA Page 2 of 6 Printed on 10/8/2026 CNST-5 ADOPT A PROCLAMATION RECOGNIZING DOMESTIC VIOLENCE AWARENESS MONTH IN MARTIN COUNTY, FLORIDA The Board is asked to adopt a proclamation recognizing Domestic Violence Awareness Month in Martin County, Florida."
+  - "Eagle Scout_Sophia CNST-7 ADOPT A PROCLAMATION DECLARING CAREERS IN CONSTRUCTION MONTH IN MARTIN COUNTY, FLORIDA The Board is asked to adopt a proclamation declaring Careers in Construction Month in Martin County, Florida."
+- Martin County Commission (Martin Point, Indiantown), 2026-10-06, agenda: Board of County Commissioners agenda, https://martin.legistar1.com/martin/meetings/2026/10/2917_A_Board_of_County_Commissioners_26-10-06_BOCC_Meeting_Agenda.pdf
+  - Leads named: MARTIN COUNTY, Martin County
+  - "Blake Capps Joint Meeting with the City of Stuart, School Board & Village of Indiantown CALL TO ORDER Pledge of Allegiance INTRODUCTIONS AND OPENING COMMENTS PUBLIC COMMENTS WORKSHOP WORK-1 JOINT MEETING AGENDA - COUNTY COMMISSIONERS, CITY OF STUART COMMISSIONERS, MARTIN COUNTY SCHOOL BOARD, AND VIL"
+- Martin County Commission (Martin Point, Indiantown), 2026-10-06, minutes: Board of County Commissioners minutes, https://martin.legistar1.com/martin/meetings/2026/10/2917_M_Board_of_County_Commissioners_26-10-06_MINUTES.pdf
+  - Leads named: MARTIN COUNTY, Martin County
+  - "Gary Ehrler addressed the September 25th Martin County BOCC meeting and the public comment policy regarding an Article 10 appeal."
+  - "WORKSHOP WORK-1 JOINT MEETING AGENDA - COUNTY COMMISSIONERS, CITY OF STUART COMMISSIONERS, MARTIN COUNTY SCHOOL BOARD, AND VILLAGE OF INDIANTOWN COUNCIL Agenda Item: 27-0040 10/6/26 FINAL MINUTES Page 2 of 5 IV."
+  - "County Public Works Projects Martin County Capital Projects Administrator Keith Baker presented updates on the Dixie Multi-modal Pathway, Countyline Road Bridge replacement, Port Salerno Resurfacing, Kanner Highway and Lox Road turn lane, and Dixie Highway."
+  - "Public Works Environmental Resource Administrator John Maehl presented updates on Martin County Forever acquisitions, dredge spoil site donation, CERP IRL South Estuary restoration, and seagrass restoration."
+  - "School District Facilities Capital Projects Update Martin County School District Director of Facilities and Planning Mark Sechrist presented the School District's project updates for Murray Middle School's building replacement."
+- Martin County Commission (Martin Point, Indiantown), 2026-10-01, agenda: Port Salerno Neighborhood Advisory Committee agenda, https://martin.legistar1.com/martin/meetings/2026/10/2798_A_Port_Salerno_Neighborhood_Advisory_Committee_26-10-01_Boards_or_Committees_Other.pdf
+  - Leads named: Martin County
+  - "Port Salerno Civic Center Martin County 4950 Anchor Avenue, Port Port Salerno Neighborhood Advisory Salerno Committee Agenda Ellen B."
+  - "All agendas and agenda items are available on the Martin County Website."
+- Martin County Commission (Martin Point, Indiantown), 2026-09-29, agenda: Board of County Commissioners agenda, https://martin.legistar1.com/martin/meetings/2026/9/2880_A_Board_of_County_Commissioners_26-09-29_BOCC_Meeting_Agenda.pdf
+  - Leads named: MARTIN COUNTY, Martin County
+  - "Army Veteran & Human Services/Veterans Services Coordinator APPROVAL OF AGENDA Additional Items Approval of Agenda PROCLAMATIONS AND SPECIAL PRESENTATIONS PROC-1 PRESENT PROCLAMATIONS PREVIOUSLY APPROVED VIA THE CONSENT AGENDA The Board is asked to present proclamations declaring Fire Prevention Wee"
+  - "Agenda Item: 26-1112 PROC-2 FLORIDA INLAND NAVIGATION DISTRICT (FIND) SMALL SCALE DERELICT VESSEL REMOVAL GRANT REIMBURSEMENT CHECK PRESENTATION FOR FISCAL YEAR 2026 Michael Kennedy, FIND Commissioner representing Martin County, will present the Board of County Commissioners with a grant reimburseme"
+  - "Additional details 9/29/26 BOCC FINAL AGENDA Page 2 of 12 Printed on 9/24/2026 related to these disbursements may be viewed in the office of the Martin County Clerk of Court and Comptroller or on the Clerk’s website."
+  - "Status Report CNST-5 ADOPT A PROCLAMATION DECLARING DYSLEXIA AWARENESS MONTH IN MARTIN COUNTY, FLORIDA The Board is asked to adopt a proclamation declaring Dyslexia Awareness Month in Martin County, Florida."
+  - "Dyslexia Awareness Month CNST-6 ADOPT A PROCLAMATION DECLARING 4-H WEEK IN MARTIN COUNTY, FLORIDA The Board is asked to adopt a proclamation declaring 4-H Week in Martin County, Florida."
+- Seminole County Commission (Sanford is a Volusia plant; Seminole County data center leads), 2026-10-13, minutes: City Council Meeting Business Meeting Minutes 10/13/2026, https://seminolefl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=738,plainText=false)
+  - Leads named: peaker
+  - "OLD BUSINESS Councilor Beliveau announced that the October 16, 2026, Suncoast League of Cities meeting will have the swearing in of the new Officers, and Senator Jeff Brandes will be the guest speaker."
+- Lake County Commission (data center leads), 2026-11-17, packet: BCC - Regular Board Meeting Agenda Packet 11.17.26 (Public)_updated, https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7855,plainText=false)
+  - Leads named: hyperscale, peaker
+  - "Of the First Public Hearing on an Ordinance extending the suspension of the acceptance of Development Application for Data Centers; and 2."
+  - "Parks stated that he listened to the speakers and could understand how things Mr. 33 Kirk had said and done could be offensive; however, he opined that this was very different because 34 he was murdered."
+  - "Parks and carried unanimously by 19 a vote of 5-0, the Board approved to advertise an Ordinance creating Section 14.00.14, Lake 20 County Code, Appendix E, Land Development Regulations, entitled Historical and Archaeological 21 Resources. 22 RECESS AND REASSEMBLY 23 The Chairman called a recess at 1"
+  - "She relayed that it was the physical and digital infrastructure behind 37 artificial intelligence (AI), cloud computing, banking, healthcare, government services and 38 streaming media, and that it operated 24/7 with high reliability; additionally, AI data centers 39 consumed vastly more power than "
+  - "She remarked that staff was proposing that data centers be conditional uses within the 21 Employment Center (C-3), Light Industrial (LM), Heavy Industrial (HM) and Planned Industrial 22 (MP) zoning districts, and that part of the ordinance would require a mandatory pre-submittal 23 application."
+- Lake County Commission (data center leads), 2026-11-03, packet: BCC - Regular Board Meeting and Zoning Agenda Packet 11.03.26, https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7836,plainText=false)
+  - Leads named: peaker
+  - "A law enforcement or code enforcement officer must have a direct 42 line of site to the location of the noise (i.e., the event venue, barn, 43 or the speaker), so that the officer can readily identify the distance 44 involved."
+  - "A law enforcement or code enforcement officer must have a direct line of 19 site to the location of the noise (i.e., the event venue, barn, or the speaker), 20 so that the officer can readily identify the distance involved. 21 b."
+- Lake County Commission (data center leads), 2026-10-15, minutes: Public Lands and Trails Acquisition Advisory Committee Meeting Minutes, https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7818,plainText=false)
+  - Leads named: peaker
+  - "Harrold commented that since it had been a few weeks since the prior meeting, they 13 wanted to review the previous properties that were presented, and that since people had reached 14 out to them asking to speak on the property submissions, there would be some speakers listed on 15 the agenda that "
+  - "She mentioned 24 that there were several speakers in attendance for the Wilson Island property, and that this property 25 was about 177 acres and would cost about $18 million. 26 WILSON ISLAND 27 Mr."
+  - "He 23 asked the PLTAAC to listen carefully to the speakers and residents, and to vote for Wilson Island 24 to receive appraisals and be considered for acquisition alongside the other properties that had 25 advanced to the BCC. 26 Ms."
+  - "Bosold mentioned that many speakers relayed the mantra “Real Florida, Real Close,” 17 and that over 80 percent of voters approved a tax and trusted the Committee to make good 18 decisions for future generations."
+- Lake County Commission (data center leads), 2026-10-06, packet: BCC - Regular Board Meeting and Zoning - 1st Tuesday Agenda Packet 10.6.26, https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7798,plainText=false)
+  - Leads named: peaker
+  - "A law enforcement or code enforcement officer must have a direct line of site 9 to the location of the noise (i.e., the event venue, barn, or the speaker), so that 10 the officer can readily identify the distance involved. 11 b."
+- Lake County Commission (data center leads), 2026-09-22, packet: BCC - Regular Board Meeting - 4th Tuesday Agenda Packet 9.22.26_(Public), https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7772,plainText=false)
+  - Leads named: Okeechobee, peaker
+  - "He indicated that Speaker Daniel Perez, Florida Speaker of the House, had Regular Meeting – Page 1 – August 11, 2026 1 priorities including the following: raising the caps on sovereign immunity, which had passed but 2 was vetoed by the Florida Governor; a medical malpractice bill which died; an item"
+  - "Carmody stated that the incoming Speaker of the House, Representative Sam Garrison, 39 was out of Clay County, and opined that from what he had seen, they would see better treatment 40 of local Counties and Cities in the next two years, especially in the rural areas, because Regular Meeting – Page 3"
+  - "He opined that there would be economic opportunities with this trail, 40 and that about a year prior, a group who was looking to put in a trail from the City of Sanford to Regular Meeting – Page 9 – August 11, 2026 1 Lake Okeechobee shared some information from FDOT."
+  - "She added that this was why she 22 had asked speakers if they wanted to not speak on the current day so that they could speak at a 23 time when the Board was making a decision. 24 Ms."
+  - "Sincerely, Jennifer Barker County Manager JB/mw Enclosure cc:"
+- DeSoto County Commission (DCIP data center on the former Arcadia plant site), date not shown, agenda: Notify Me®, https://www.desotobocc.com/list.aspx#agendaCenter
+  - Leads named: DeSoto
+  - "Notify Me • DeSoto County."
+- Sumter County Commission (data center leads), 2026-07-14, packet: Packet, https://www.sumtercountyfl.gov/AgendaCenter/ViewFile/Agenda/_07142026-1051?packet=true
+  - Leads named: peaker
+  - "Service Center 4900 OTHER CURRENT CHARGES 225 230 234 239 243 5200 OPERATING SUPPLIES Operating Supplies 99 101 103 105 107 5220 GAS & OIL Facilities Vehicles 66,234 67,559 68,910 70,288 71,694 5230 PROPANE/NATURAL GAS Emergency Generator Fuel 1,000 1,020 1,040 1,061 1,082 Notes:"
+  - "Generators 1 and 2 5220 GAS & OIL 6,936 7,075 7,216 7,360 7,508 5230 PROPANE/NATURAL GAS Propane 825 842 858 875 893 Notes:"
+  - "Wildwood Health Dept - Propane for generator Health Dept Rutland Street 500 510 520 531 541 5230 PROPANE/NATURAL GAS 16,388 16,716 17,050 17,391 17,738 001-100-562 Facilities & Parks Services 287,527 247,378 252,324 257,373 262,516 001-100-571 Facilities & Parks Services 3400 OTHER SERVICES Addition"
+  - "Unleaded Gasoline for Equipment and Assets @ $4.15 Per Gallon (Annual Average 20,000 Gallons) 5220 GAS & OIL 200,000 200,000 200,000 200,000 200,000 5230 PROPANE/NATURAL GAS Fuel for Emergency Generator 1,000 1,000 1,000 1,000 1,000 Notes:"
+  - "SMALL EQUIPMENT - DRONE This account is budgeted for the renewal of the dro ne warranties, general liability insurance coverage and 001 -521-5200-20 EQUIPMENT SUPPLY 3364 10000 3009 12.000 2.000 20% the purchase of speakers and lights for DRONES. 94 | P a g e DETAILED BUDGET (byaccounf) Constitut io"
+- Manatee County Commission (Manatee power station), 2025-01-21, agenda: About Agenda Management, https://www.mymanatee.org/connect/news-and-information/news-and-information/article-detail/agenda-management-division-posts/2025/01/21/about-agenda-management
+  - Leads named: peaker
+  - "To sign in to speak prior to the meeting, go to Public Speaker Sign-Up Form (signing in is optional, not required to speak)."
+- Manatee County Commission (Manatee power station), date not shown, agenda: Agenda Management Division, https://www.mymanatee.org/departments/development-services-department/agenda-management-division
+  - Leads named: peaker
+  - "To sign in to speak prior to the meeting, go to Public Speaker Sign-Up Form (signing in is optional, not required to speak)."
+- Manatee County Commission (Manatee power station), date not shown, agenda: Find Past Board of County Commissioners Previous Agendas, https://www.mymanatee.org/services-and-amenities/service-listing/service-details/find-past-board-of-county-commissioners-previous-agendas
+  - Leads named: peaker
+  - "To sign in to speak prior to the meeting, go to Public Speaker Sign-Up Form (signing in is optional, not required to speak)."
+- Manatee County Commission (Manatee power station), date not shown, agenda: View Board of County Commissioners Current & Upcoming Meeting Agendas, https://www.mymanatee.org/services-and-amenities/service-listing/service-details/view-current-and-upcoming-meeting-agendas
+  - Leads named: peaker
+  - "To sign in to speak prior to the meeting, go to Public Speaker Sign-Up Form (signing in is optional, not required to speak)."
+- Manatee County Commission (Manatee power station), date not shown, minutes: View Board of County Commissioners Past Meeting Minutes, https://www.mymanatee.org/services-and-amenities/service-listing/service-details/past-meeting-minutes
+  - Leads named: peaker
+  - "To sign in to speak prior to the meeting, go to Public Speaker Sign-Up Form (signing in is optional, not required to speak)."
+- Manatee County Commission (Manatee power station), date not shown, resolution: Resolution R-25-013, https://www.mymanatee.org/media/docs/default-source/development-services-department-documents/resolution-r-25-013.pdf
+  - Leads named: peaker
+  - "Examples are the need to deal with disruptive noise, inadequate ventilation, or introduction of a legally confidential subject in the presence of those not entitled to knowledge thereof. 5.3 Addressing the Board A member of County staff who addresses the Board shall first be identified for the recor"
+  - "Each other person who addresses the Board shall speak from the speaker's lectern, or when appropriate, use a portable microphone."
+  - "The Chair shall close the public comment portion of the public hearing upon the conclusion of the comments of the last appropriate speaker or the expiration of the speaking times allowed under the procedures."
+- Hernando County Commission (data center leads), date not shown, record: 2026 Surtax Audit, https://www.hernandocounty.us/media/meyfs0r0/op2510-2026-surtax-performance-audit-final-report-hernando-county.pdf
+  - Leads named: backup generat
+  - "Report for Hernando County Mauldin & Jenkins | 30 Jail Generator Replacement In 2021, the County replaced the backup generator located at the Detention Center on the Sheri ’s O ice’s behalf."
+
+## Other power or data center mentions
+
+- Jacksonville City Council and committees (JEA: Northside, Kennedy, Brandy Branch, Greenland, Power Island), 2026-12-01, agenda: Land Use & Zoning Committee agenda, https://jaxcityc.legistar1.com/jaxcityc/meetings/2026/12/3812_A_Land_Use___Zoning_Committee_26-12-01_Agenda.pdf
+  - "LUZ LUZ PH: 1/20/27 Public Hearing Pursuant to Sec 163.3187, F.S. & Ch 650, Pt 4, Ord Code - 1/12/27 Page 21 of 24 Land Use & Zoning Committee Agenda - Twice Amended December 1, 2026 41. 2026-0936 ORD Estab a Temporary Moratorium on the Acceptance, Review or Appvl of 2ND READING Applications for Dev"
+  - "Estab of Temporary Moratorium on Data Centers;"
+  - "Prov Exemption for Existing Data Centers;"
+  - "Prov a Working Definition of “Data Centers” for the Purpose of This Legislation;"
+  - "Creation of a Task Force to Prov for the Study & Dev of Approp Land Regulations Addressing Such Data Center Uses;"
+- Jacksonville City Council and committees (JEA: Northside, Kennedy, Brandy Branch, Greenland, Power Island), 2026-12-01, agenda: Transportation, Energy & Utilities Committee agenda, https://jaxcityc.legistar1.com/jaxcityc/meetings/2026/12/3873_A_Transportation%2C_Energy___Utilities_Committee_26-12-01_Agenda.pdf
+  - "Estab of Temporary Moratorium on Data Centers;"
+  - "Prov Exemption for Existing Data Centers;"
+  - "Prov a Working Definition of “Data Centers” for the Purpose of This Legislation;"
+  - "Creation of a Task Force to Prov for the Study & Dev of Approp Land Regulations Addressing Such Data Center Uses;"
+- Jacksonville City Council and committees (JEA: Northside, Kennedy, Brandy Branch, Greenland, Power Island), 2026-11-30, agenda: Rules Committee agenda, https://jaxcityc.legistar1.com/jaxcityc/meetings/2026/11/3727_A_Rules_Committee_26-11-30_Agenda.pdf
+  - "Pg. 2, line 27 and pg. 3, line 8: strike ellipses Page 15 of 19 Rules Committee Agenda - Marked November 30, 2026 23. 2026-0936 ORD Estab a Temporary Moratorium on the Acceptance, Review or Appvl of 2nd Applications for Dev Permits, Dev Order, Rezoning, or Site Plans Related to Data Center Facilitie"
+  - "Estab of Temporary Moratorium on Data Centers;"
+  - "Prov Exemption for Existing Data Centers;"
+  - "Prov a Working Definition of “Data Centers” for the Purpose of This Legislation;"
+  - "Creation of a Task Force to Prov for the Study & Dev of Approp Land Regulations Addressing Such Data Center Uses;"
+- Jacksonville City Council and committees (JEA: Northside, Kennedy, Brandy Branch, Greenland, Power Island), 2026-11-30, minutes: Rules Committee minutes, https://jaxcityc.legistar1.com/jaxcityc/meetings/2026/11/3727_M_Rules_Committee_26-11-30_Meeting_Minutes.pdf
+  - "Attach revised qualifying documents as a new exhibit Page 17 of 22 Rules Committee Meeting Minutes November 30, 2026 23. 2026-0936 ORD Estab a Temporary Moratorium on the Acceptance, Review or Appvl of Applications for Dev Permits, Dev Order, Rezoning, or Site Plans Related to Data Center Facilities"
+  - "Estab of Temporary Moratorium on Data Centers;"
+  - "Prov Exemption for Existing Data Centers;"
+  - "Prov a Working Definition of “Data Centers” for the Purpose of This Legislation;"
+  - "Creation of a Task Force to Prov for the Study & Dev of Approp Land Regulations Addressing Such Data Center Uses;"
+- Jacksonville City Council and committees (JEA: Northside, Kennedy, Brandy Branch, Greenland, Power Island), 2026-11-30, agenda: Neighborhoods, Community Services, Public Health and Safety Committee agenda, https://jaxcityc.legistar1.com/jaxcityc/meetings/2026/11/3784_A_Neighborhoods%2C_Community_Services%2C_Public_Health_and_Safety_Committee_26-11-30_Agenda.pdf
+  - "Attach revised qualifying documents as a new exhibit 27. 2026-0936 ORD Estab a Temporary Moratorium on the Acceptance, Review or Appvl of 2nd Applications for Dev Permits, Dev Order, Rezoning, or Site Plans Related to Data Center Facilities;"
+  - "Estab of Temporary Moratorium on Data Centers;"
+  - "Prov Exemption for Existing Data Centers;"
+  - "Prov a Working Definition of “Data Centers” for the Purpose of This Legislation;"
+  - "Creation of a Task Force to Prov for the Study & Dev of Approp Land Regulations Addressing Such Data Center Uses;"
+- Jacksonville City Council and committees (JEA: Northside, Kennedy, Brandy Branch, Greenland, Power Island), 2026-11-30, minutes: Neighborhoods, Community Services, Public Health and Safety Committee minutes, https://jaxcityc.legistar1.com/jaxcityc/meetings/2026/11/3784_M_Neighborhoods%2C_Community_Services%2C_Public_Health_and_Safety_Committee_26-11-30_Meeting_Minutes.pdf
+  - "Place the candidate oath documents on file, which may be amended from time to time by the Supervisor of Elections 27. 2026-0936 ORD Estab a Temporary Moratorium on the Acceptance, Review or Appvl of Applications for Dev Permits, Dev Order, Rezoning, or Site Plans Related to Data Center Facilities;"
+  - "Estab of Temporary Moratorium on Data Centers;"
+  - "Prov Exemption for Existing Data Centers;"
+  - "Prov a Working Definition of “Data Centers” for the Purpose of This Legislation;"
+  - "Creation of a Task Force to Prov for the Study & Dev of Approp Land Regulations Addressing Such Data Center Uses;"
+- Broward County Commission (Lauderdale, Port Everglades), 2026-11-10, agenda: County Commission agenda, https://broward.legistar1.com/broward/meetings/2026/11/1211_A_County_Commission_26-11-10_Regular_Meeting_Agenda.pdf
+  - "AN ORDINANCE OF THE BOARD OF COUNTY COMMISSIONERS OF BROWARD COUNTY, FLORIDA, ESTABLISHING A TEMPORARY MORATORIUM ON THE DEVELOPMENT OF LARGE-SCALE DATA CENTERS WITHIN THE UNINCORPORATED AREAS OF BROWARD COUNTY;"
+- Broward County Commission (Lauderdale, Port Everglades), 2026-11-10, minutes: County Commission minutes, https://broward.legistar1.com/broward/meetings/2026/11/1211_M_County_Commission_26-11-10_Action_Agenda.pdf
+  - "AN ORDINANCE OF THE BOARD OF COUNTY COMMISSIONERS OF BROWARD COUNTY, FLORIDA, ESTABLISHING A TEMPORARY MORATORIUM ON THE DEVELOPMENT OF LARGE-SCALE DATA CENTERS WITHIN THE UNINCORPORATED AREAS OF BROWARD COUNTY;"
+- Lake County Commission (data center leads), 2026-12-01, agenda: BCC - Regular Board Meeting and Zoning Agenda 12.01.26_addendum, https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7868,plainText=false)
+  - "PUBLIC HEARINGS Tab 7 Recommend adoption and execution of an Ordinance extending the suspension of the acceptance of Development Application for Data Centers from December 13, 2026, until June 11, 2027."
+- Lake County Commission (data center leads), 2026-11-17, agenda: BCC - Regular Board Meeting Agenda 11.17.26, https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7850,plainText=false)
+  - "Of the First Public Hearing on an Ordinance extending the suspension of the acceptance of Development Application for Data Centers; and 2."
+- Lake County Commission (data center leads), 2026-10-27, agenda: BCC - Regular Board Meeting Agenda 10.27.26, https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7830,plainText=false)
+  - "To advertise an Ordinance amending Section 3.01.02, entitled Classification of Uses, Section 3.01.03, entitled Schedule of Permitted and Conditional Uses, Section 3.01.04, entitled Key to Conditions in Table of Permitted and Conditional Uses, and Section 3.14.00, to be entitled Data Centers; and 2."
+- Lake County Commission (data center leads), 2026-10-13, agenda: BCC - Regular Board Meeting - 2nd Tuesday Agenda 10.13.26_addendum, https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7814,plainText=false)
+  - "To advertise an Ordinance amending Section 3.01.02, entitled Classification of Uses, Section 3.01.03, entitled Schedule of Permitted and Conditional Uses, Section 3.01.04, entitled Key to Conditions in Table of Permitted and Conditional Uses, and Section 3.14.00, to be entitled Data Centers; and 2."
+- Lake County Commission (data center leads), 2026-09-08, agenda: BCC - Regular Board Meeting - 2nd Tuesday Agenda 09.08.26, https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7757,plainText=false)
+  - "Tab 28 Recommend adoption and execution of an Ordinance suspending acceptance of development applications for data centers within the unincorporated areas of Lake County."
+- Okaloosa County Commission, date not shown, record: Building Code Changes, https://www.myokaloosa.com/sites/default/files/Users/piouser/Analysis_of_changes_9th_Edition-2026-FBC-Building.pdf
+  - "A new definition of data center has been added and is defined as a room or building, or portions thereof, used primarily to house - - 202 Definitions:"
+  - "Data center information technology equipment (ITE) and serving a total ITE load greater than 10 kW and 20 W/ft2 of conditioned floor area."
+  - "Information technology - - 202 defined as data centers and computer equipment facilities (ITEF) rooms used primarily to house information technology equipment."
+  - "Risk Category III power-generating stations have been revised to apply to power- generating stations with individual power units rated 75MWAC (megawatts, alternating current) or greater."
+
+## Not read by a script
+
+- Pasco County Commission (Anclote, Shady Hills): index page https://www.pascocountyfl.net/AgendaCenter not read (status 404)
+- Marion County Commission: index page https://www.marioncountyfl.org/AgendaCenter not read (status 404)
+- Charlotte County Commission: index page https://www.charlottecountyfl.gov/AgendaCenter not read (status 404)
+- Hillsborough County Commission and Planning Commission (Big Bend, Bayside, Polk-adjacent): index page https://www.hillsboroughcounty.org/en/government/board-of-county-commissioners/meetings not read (status 404)
+- Leon County Commission (Hopkins): index page https://cms.leoncountyfl.gov/Home/Government/Board-of-County-Commissioners not read (status 404)
+- Lee County Commission (Fort Myers): index page https://www.leegov.com/bocc/Pages/Agendas.aspx not read (status 404)
+- Collier County Commission: index page https://www.colliercountyfl.gov/government/board-of-county-commissioners/agendas not read (status 404)
+- Brevard County Commission (Cape Canaveral, Indian River, Oleander): index page https://www.brevardfl.gov/BoardOfCountyCommissioners not read (status 404)
+- Volusia County Council (DeBary, Sanford): index page https://www.volusia.gov/county-council/ not read (status 404)
+- Osceola County Commission (Cane Island, Intercession City, Osceola): index page https://www.osceola.org/agencies-departments/board-of-county-commissioners/ not read (status 404)
+- Orange County Commission (Stanton, Sand Lake, Central Energy Plant): index page https://www.ocfl.net/AgendaCenter not read (status 404)
+- Florida Municipal Power Agency Executive Committee and Board: index page https://www.fmpa.com/about-fmpa/board-meetings/ not read (status 404)
+- Suwannee County Commission (Suwannee River): index page https://www.suwanneeco.org/ not read (status 000)
+- Orange County, Osceola, Brevard, Volusia, Hillsborough, Lee, Collier, Leon and Marion county commissions: their index pages answer a 403 or 404 to curl, or build the file list by script; the fetch ladder is tried at harvest time, and the sweep name-searches the county's own agenda site for the plants and leads in that county
+- Lakeland, Gainesville, Tallahassee, Kissimmee, Orlando and Reedy Creek (Central Florida Tourism Oversight District) governing boards: city commission and utility board agendas, read by name search; ask the clerk for any agenda that names a generator, turbine, engine or data center load
+- Development authorities (county economic development councils, DeSoto, Hardee, Highlands, Polk, Lake, Sumter): no common platform; the sweep searches each lead's county for rezonings, special exceptions, development agreements and tax abatements
+- Local air programs: Miami-Dade, Broward, Hillsborough EPC, Pinellas, Duval (Jacksonville Environmental Quality Division) and Orange: each keeps its own permit records for minor sources; the sweep searches them by plant name for backup engine fleets and small plants that the DEP search does not hold

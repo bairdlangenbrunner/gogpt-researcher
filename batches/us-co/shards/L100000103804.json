@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "plant_id": "L100000103804",
+  "plant_name": "Arapahoe Station",
+  "state": "Colorado",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:55:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401840",
+   "unit_name": "A567",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/ATnN990wP%C3%89MM%C3%81MVF%C3%81m%C3%81NvKZYic%C3%81CVqMje6aNCv3CZbi%C3%81R%C3%816NLMZAi%C3%81H5woFOnpdPLCGKjy7G3Amgpe1vgT%C3%81jArA%3D/\n"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/ATnN990wP%C3%89MM%C3%81MVF%C3%81m%C3%81NvKZYic%C3%81CVqMje6aNCv3CZbi%C3%81R%C3%816NLMZAi%C3%81H5woFOnpdPLCGKjy7G3Amgpe1vgT%C3%81jArA%3D/\n",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Is the unit still operating?\n\nYes.\n\n- The EIA-860M table for October 2026, sheet Operating, plant 55200 Arapahoe Combustion Turbine Project, generators UN5, UN6 and UN7, shows status OP for all three. Nameplates are 71.1, 71.1 and 51.8 MW, which sum to 194.0 MW, the value in GEM.\n- The Colorado air permit technical review dated September 1, 2026 at the permit link for 01OPDE237 describes the Arapahoe Combustion Turbine Facility with two turbines at 38 MW each in simple cycle and up to 130 MW in combined cycle, and the operating permit was renewed that month.\n- No retirement, mothballing or change of owner was found."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/ATnN990wP%C3%89MM%C3%81MVF%C3%81m%C3%81NvKZYic%C3%81CVqMje6aNCv3CZbi%C3%81R%C3%816NLMZAi%C3%81H5woFOnpdPLCGKjy7G3Amgpe1vgT%C3%81jArA%3D/\n",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/ATnN990wP%C3%89MM%C3%81MVF%C3%81m%C3%81NvKZYic%C3%81CVqMje6aNCv3CZbi%C3%81R%C3%816NLMZAi%C3%81H5woFOnpdPLCGKjy7G3Amgpe1vgT%C3%81jArA%3D/\n",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power data source for the value no.\n\n- The air permit technical review at https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/ATnN990wP%C3%89MM%C3%81MVF%C3%81m%C3%81NvKZYic%C3%81CVqMje6aNCv3CZbi%C3%81R%C3%816NLMZAi%C3%81H5woFOnpdPLCGKjy7G3Amgpe1vgT%C3%81jArA%3D/\n describes a facility of combustion turbines with heat recovery steam generators that can run in simple cycle or combined cycle and make up to 130 MW. No part of it describes backup or standby duty.\n- The EIA-860M table lists the three units as combined cycle generators of an electric utility sector entity, SWG Arapahoe LLC.\n- I found no document that states the duty in words such as peaking or baseload, so this is read from the descriptions, and confidence is medium."
+    }
+   },
+   "not_found": [
+    "Latest Activity"
+   ],
+   "notes": "Operating combined cycle block, nothing found that changes its status. The brief asked only for the status check and Backup Power."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401840",
+   "concern_type": "identity",
+   "question": "Should the EIA plant code on Arapahoe Station be 55200 instead of 465?",
+   "finding": "GEM lists EIA plant 465. In the EIA-860M October 2026 file, plant 465 Arapahoe holds only retired coal units. The gas units UN5, UN6 and UN7 that GEM already lists are under plant 55200, Arapahoe Combustion Turbine Project.",
+   "recommendation": "Change Other IDs location to EIA: 55200 for this plant, or add it next to 465 if the coal plant is tracked in GEM as well.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Retired, plant ID 465, generators 1 to 4 are coal, retired 2002 and 2013. In sheet Operating, plant ID 55200, generators UN5, UN6 and UN7 are natural gas combined cycle owned by SWG Arapahoe LLC, at latitude 39.6692 and longitude -105.0018. Plant identifiers are not proposed, so a person types this into the web form.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power",
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, plant 55200 units UN5 to UN7 operating."
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/ATnN990wP%C3%89MM%C3%81MVF%C3%81m%C3%81NvKZYic%C3%81CVqMje6aNCv3CZbi%C3%81R%C3%816NLMZAi%C3%81H5woFOnpdPLCGKjy7G3Amgpe1vgT%C3%81jArA%3D/\n",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Technical review for Title V permit 01OPDE237, September 1, 2026."
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AfV9Ey1QRU%C3%815DrmjrdB6GfNF6imMaGAaFEHNs1TQFZLx3X8SvKt90xRnbZ1Koe2yPIpgZzogU2kcDbhqR1B0h3c%3D/\n",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Operating permit 01OPDE237."
+  }
+ ]
+}

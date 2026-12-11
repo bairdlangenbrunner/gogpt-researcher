@@ -1,0 +1,218 @@
+{
+ "meta": {
+  "plant_id": "L100000104207",
+  "plant_name": "Oklaunion power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:23:54-05:00",
+  "done": true,
+  "urls_attempted": 7,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001052925",
+   "unit_name": "Unit 1, timepoint 2",
+   "findings": {
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.texomashomepage.com/news/local-news/frontier-energy-buys-oklaunion-aep-power-plant-plans-to-convert-to-natural-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.texomashomepage.com/news/local-news/frontier-energy-buys-oklaunion-aep-power-plant-plans-to-convert-to-natural-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a local television news story from Texoma Homepage, at https://www.texomashomepage.com/news/local-news/frontier-energy-buys-oklaunion-aep-power-plant-plans-to-convert-to-natural-gas/.\n\nWhat it says:\n- The headline reads 'Frontier Energy buys Oklaunion AEP power plant, plans to convert to natural gas'. The story says the plan is to convert the retired coal plant to burn natural gas.\n- That supports the label conversion for the gas unit. The story is from about 2020, so it shows the plan and not the current state of the project."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Status Detail date for pre-construction",
+    "Latest Activity"
+   ],
+   "notes": "The conversion label is supported by a 2020 news story. I found no document for Backup Power and no date for the pre-construction step."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "34.08259",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "This is the EIA-860M monthly generator file for October 2026, at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. I downloaded it and read it with a script.\n\nWhere to find it:\n- Open the sheet named Retired, plant ID 127, generator 1, Oklaunion Power Station, Wilbarger County. The Latitude column reads 34.0825.\n- The point in the database is 34.08259, a difference of about 10 meters. So the database point matches the federal table and stays as it is."
+  },
+  "Longitude": {
+   "value": "-99.17583",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Same row of the EIA-860M October 2026 file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Retired, plant ID 127. The Longitude column reads -99.1753. The database value is -99.17583, about 25 meters away, so it stays."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "A federal government table, the EIA-860M October 2026 file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, publishes coordinates for this plant, plant ID 127 on the Retired sheet. They agree with the database point within about 30 meters. A government-published coordinate is an accepted route to an exact point, so exact stands."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001052925",
+   "concern_type": "Status",
+   "question": "Is pre-construction right when EIA shows Oklaunion unit 1 retired?",
+   "finding": "The EIA-860M October 2026 table shows plant 127, generator 1, as a 720 MW steam coal unit that began operating in December 1986 and retired in September 2020. The database unit is the later gas conversion, named timepoint 2, so it is a different record from that coal unit. The ERCOT queue entry 22INR0497, named TEXPO, is a 680 MW gas steam turbine project owned by Oklaunion Power Station LLC and is still active.",
+   "recommendation": "Leave the status as pre-construction. The EIA row describes the old coal unit, which the database should hold as a separate retired timepoint 1 unit. Check that the retired coal unit exists in the database.",
+   "note": "EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Retired, plant ID 127, generator 1, nameplate 720.0, operating 12/1986, retirement 9/2020. ERCOT row read from the harvest of https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933: 22INR0497, TEXPO, gas, steam turbine type, 680 MW, active, queued 2021-03-16, in service 2029-10-31, Riley 345 kV. A queue page at https://www.interconnection.fyi/project/ercot-22inr0497 also shows it active. That page is a lead site and not independent proof. I found no second independent publisher, so I am not proposing a status change.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.interconnection.fyi/project/ercot-22inr0497"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001052925",
+   "concern_type": "Start year",
+   "question": "Should the Oklaunion start year move from 2027 to 2029?",
+   "finding": "The ERCOT report lists entry 22INR0497 with an in-service date of October 31, 2029. The database shows 2027.",
+   "recommendation": "Add a scheduled event with Event Year 2029 and Source Year 2026, and keep 2027 as the older event.",
+   "note": "Source is the November 2026 ERCOT report list at https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933, read through the harvest. A copy on https://www.interconnection.fyi/project/ercot-22inr0497 was dated earlier and showed 2027. The existing Status Detail says the air permit application expired and the deadline to begin construction was July 17, 2024. The unit has stayed in the queue, so I did not infer a shelved status.",
+   "refs": [
+    "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
+    "https://www.interconnection.fyi/project/ercot-22inr0497"
+   ],
+   "proposed_value": {
+    "Start year": "2029"
+   }
+  },
+  {
+   "gem_unit_id": "G100001052925",
+   "concern_type": "validation",
+   "question": "When did Oklaunion unit 1 timepoint 2 reach pre-construction?",
+   "finding": "I looked for the date the gas conversion air permit was applied for or granted. I found no document that states it.",
+   "recommendation": "Ask a person with state records access to look up the Oklaunion air permits, such as PSDTX325M3 and permit 75016, for the application date and add it to Status Detail. Until then leave the step undated.",
+   "note": "I looked at the EIA-860M table, the ERCOT queue rows, the Texoma Homepage story at https://www.texomashomepage.com/news/local-news/frontier-energy-buys-oklaunion-aep-power-plant-plans-to-convert-to-natural-gas/, news searches for Frontier Energy and the conversion, and the harvest's list of state permits for regulated entity RN101062255. That list shows permit affiliation dates but not application dates. The state's own permit system was down on December 10, 2026. A records request to the state can supply the application.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.texomashomepage.com/news/local-news/frontier-energy-buys-oklaunion-aep-power-plant-plans-to-convert-to-natural-gas/"
+   ],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100001052925",
+   "concern_type": "Backup Power",
+   "question": "Is there a document that states the Oklaunion Backup Power value?",
+   "finding": "I found no document that mentions backup power for this unit. It is a gas steam turbine conversion and not a data center engine fleet.",
+   "recommendation": "Leave Backup Power as no.",
+   "note": "I searched the news, the ERCOT queue rows and the EIA table. None says anything about backup power.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loads. Plant 127 row read from the Retired sheet."
+  },
+  {
+   "url": "https://www.texomashomepage.com/news/local-news/frontier-energy-buys-oklaunion-aep-power-plant-plans-to-convert-to-natural-gas/",
+   "used_for": [
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Passes for convert and Oklaunion."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/ercot-22inr0497",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Lead site. Passes for Oklaunion and 680."
+  },
+  {
+   "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
+   "used_for": [
+    "Start year",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "List page loads. Fails the name check because the report is a download. I used the harvest's reading."
+  },
+  {
+   "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/22INR0497/texpo",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Loaded but did not show the name Oklaunion."
+  },
+  {
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=44636",
+   "used_for": [
+    "Conversion/replacement?"
+   ],
+   "outcome": "failed",
+   "note": "Loads but does not name Oklaunion."
+  }
+ ],
+ "location": {
+  "method": "published",
+  "location_route": "The federal EIA-860M table publishes coordinates for the plant that match the database point within about 30 meters.",
+  "moved_m": 30,
+  "control_points": [],
+  "fit_m": null,
+  "image": "",
+  "needs_review": false,
+  "review_note": ""
+ }
+}

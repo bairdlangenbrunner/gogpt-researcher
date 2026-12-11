@@ -1,0 +1,302 @@
+[
+ {
+  "id": "ecology-facilitysite",
+  "role": "permit_record",
+  "name": "Ecology Facility/Site register (every air permit Ecology issues: Quincy and Wenatchee data centers, Centralia, eastern Washington)",
+  "url": "https://apps.ecology.wa.gov/facilitysite/",
+  "what": "Searched by name for every GEM plant and every lead by scopes/us-wa/harvest_permits.py: the register search by facility name and city for air quality permit interactions (AQPS, AQOPS, AQPSD, AQSYNMNR, AQRS), then each facility's report page lists its permits and documents. Writes batches/us-wa/harvest/facilities.json and air_permits.md. Ecology permits eastern Washington outside the local agencies, every Quincy and Wenatchee data center, and TransAlta Centralia.",
+  "proof": {
+   "kind": "html",
+   "expect": "Facility/Site"
+  },
+  "gap": "The register lists facilities and permit numbers with some documents, but the permit text and the application for older permits are often not posted; the Ecology data center page and the public comment notices cover the new engine fleets, and a records request covers the rest."
+ },
+ {
+  "id": "ecology-datacenters",
+  "role": "permit_record",
+  "name": "Ecology data center air permit page (permit numbers and documents for every Quincy, Wenatchee and other data center)",
+  "url": "https://ecology.wa.gov/Air-Climate/Air-quality/Data-Centers",
+  "what": "Read by scopes/us-wa/harvest_permits.py (parse_dc_page): city, facility and permit number such as 22AQ-E035, with the approval order and application links. Every site at the threshold is answered under data_centers.",
+  "proof": {
+   "kind": "html",
+   "expect": "Quincy"
+  }
+ },
+ {
+  "id": "swcaa-adp",
+  "role": "permit_record",
+  "name": "Southwest Clean Air Agency permit search (Clark, Cowlitz, Lewis, Skamania and Wahkiakum counties: River Road, Mint Farm, Chehalis)",
+  "url": "https://www.swcleanair.gov/permits/permitADPsearch.asp",
+  "what": "Searched by plant for every GEM plant by scopes/us-wa/harvest_permits.py: the plant list select, then a POST to permitADPlist.asp with the plant id lists every permit and order with its PDF. Hand-checked plant ids are in PLANTS.",
+  "proof": {
+   "kind": "html",
+   "expect": "Plant",
+   "warm": "https://www.swcleanair.gov/permits/permitADPsearch.asp"
+  }
+ },
+ {
+  "id": "pscaa-new-projects",
+  "role": "permit_record",
+  "name": "Puget Sound Clean Air Agency list of new construction projects (King, Kitsap, Pierce and Snohomish counties: Frederickson, Tukwila and Seattle data centers)",
+  "url": "https://pscleanair.gov/176/List-of-New-Construction-Projects",
+  "what": "Read by scopes/us-wa/harvest_permits.py with the open-for-comment page, recent permitting projects and Title V list, and searched by name for every GEM plant and lead.",
+  "proof": {
+   "kind": "html",
+   "expect": "Construction"
+  },
+  "gap": "These pages list recent and open projects only; the agency's older permit files are on request through the public records page, and Frederickson and Tukwila leads are searched there by name."
+ },
+ {
+  "id": "pscaa-title-v",
+  "role": "permit_record",
+  "name": "Puget Sound Clean Air Agency Title V operating permits",
+  "url": "https://pscleanair.gov/181/Title-V-Operating-Permits",
+  "what": "Read by scopes/us-wa/harvest_permits.py; every Title V source in the four counties.",
+  "proof": {
+   "kind": "html",
+   "expect": "Title V"
+  }
+ },
+ {
+  "id": "spokane-permits",
+  "role": "permit_record",
+  "name": "Spokane Regional Clean Air Agency permits under review and notices of construction (Northeast turbine, Spokane waste plant)",
+  "url": "https://spokanecleanair.org/about/permits-under-review/",
+  "what": "Read by scopes/us-wa/harvest_permits.py, searched by name for every GEM plant and lead.",
+  "proof": {
+   "kind": "html",
+   "expect": "permit"
+  }
+ },
+ {
+  "id": "benton-noc",
+  "role": "permit_record",
+  "name": "Benton Clean Air Agency notices of construction and operating permits (Tri-Cities, Hanford area, Pasco data center leads)",
+  "url": "https://bentoncleanair.org/for-business/notice-of-construction/",
+  "what": "Read by scopes/us-wa/harvest_permits.py, searched by name for every lead.",
+  "proof": {
+   "kind": "html",
+   "expect": "onstruction"
+  }
+ },
+ {
+  "id": "nwcaa-permits",
+  "role": "permit_record",
+  "name": "Northwest Clean Air Agency construction and new source review permits (Whatcom, Skagit and Island counties: Encogen, Ferndale, Sumas, Whitehorn, Fredonia, Anacortes refinery)",
+  "url": "https://nwcleanairwa.gov/resources/construction-new-source-review-permits/",
+  "what": "Read by scopes/us-wa/harvest_permits.py, searched by name for every GEM plant in the three counties.",
+  "proof": {
+   "kind": "html",
+   "expect": "ermit"
+  }
+ },
+ {
+  "id": "orcaa-notices",
+  "role": "permit_record",
+  "name": "Olympic Region Clean Air Agency notices (Grays Harbor, Clallam, Jefferson, Mason, Pacific and Thurston counties)",
+  "url": "https://www.orcaa.org/for-business/notices-registered-businesses/",
+  "what": "Read by scopes/us-wa/harvest_permits.py, searched by name for the Grays Harbor plant and every lead.",
+  "proof": {
+   "kind": "html",
+   "expect": "otice"
+  }
+ },
+ {
+  "id": "yakima-notices",
+  "role": "permit_record",
+  "name": "Yakima Regional Clean Air Agency notices",
+  "url": "https://www.yakimacleanair.org/notices/",
+  "what": "Read by scopes/us-wa/harvest_permits.py, searched by name for every lead in Yakima County.",
+  "proof": {
+   "kind": "html",
+   "expect": "otice"
+  }
+ },
+ {
+  "id": "ecology-comment-notices",
+  "role": "permit_notices",
+  "name": "Ecology public comment notices (every air permit that goes to comment, including the VoltaGrid notice of construction for the Vantage Quincy campus)",
+  "url": "https://ecology.wa.gov/events/search/search-all?fa=2&searchtext=air",
+  "what": "Read by scopes/us-wa/harvest_permits.py (events search for air quality): each notice with its application page. It lists permits that went to public notice, so the permit_record entries stay the complete record.",
+  "proof": {
+   "kind": "html",
+   "expect": "ecology"
+  }
+ },
+ {
+  "id": "pscaa-open-comment",
+  "role": "permit_notices",
+  "name": "Puget Sound Clean Air Agency permits open for comment",
+  "url": "https://pscleanair.gov/175/Permits-Open-for-Comment",
+  "what": "Read by scopes/us-wa/harvest_permits.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "omment"
+  }
+ },
+ {
+  "id": "nwcaa-public-notices",
+  "role": "permit_notices",
+  "name": "Northwest Clean Air Agency public notices",
+  "url": "https://nwcleanairwa.gov/public-notices/",
+  "what": "Read by scopes/us-wa/harvest_permits.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "ublic"
+  }
+ },
+ {
+  "id": "swcaa-comments",
+  "role": "permit_notices",
+  "name": "Southwest Clean Air Agency public comment periods and hearings",
+  "url": "https://www.swcleanair.gov/permits/publiccomments.asp",
+  "what": "Read by scopes/us-wa/harvest_permits.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "omment"
+  }
+ },
+ {
+  "id": "efsec-documents",
+  "role": "permit_record",
+  "name": "Energy Facility Site Evaluation Council facility pages and document search (Chehalis generation facility Title V renewal, any thermal plant of 350 MW or more)",
+  "url": "https://efsec.wa.gov/facilities",
+  "what": "Read by scopes/us-wa/harvest_psc.py: the facility list, then every document of each thermal plant through /document-search?nid=<n> (Chehalis is node 111, 47 documents). The Council sites large thermal plants and takes applications from smaller ones that opt in, so any gas plant of 350 MW or more would appear here first.",
+  "proof": {
+   "kind": "html",
+   "expect": "Facilities"
+  },
+  "gap": "The Council posts application, comment and order documents but not the separate air permit files of the host agency; the agency pages above cover those."
+ },
+ {
+  "id": "utc-dockets",
+  "name": "Utilities and Transportation Commission docket search (UE electric dockets: resource plans, requests for proposals, certificates)",
+  "url": "https://www.utc.wa.gov/documents-and-proceedings/dockets?combine=gas",
+  "what": "Read by scopes/us-wa/harvest_psc.py: the docket list by search term and seed docket (260073, 230806, 230812, 230793, 250746, 250155, 250150, 260069, 240532, 240734), then each docket's filing list. Investor-owned utilities only: Puget Sound Energy, Avista and PacifiCorp. Consumer-owned utilities and public utility districts do not file here.",
+  "proof": {
+   "kind": "html",
+   "expect": "Docket"
+  }
+ },
+ {
+  "id": "utc-filings",
+  "name": "UTC filed documents for a docket (PDF)",
+  "url": "https://www.utc.wa.gov/casedocket/2026/260073/docsets",
+  "what": "Each filing in a docket's list is a PDF on the Commission's document service; harvest_psc.py downloads and reads them with pdftotext.",
+  "proof": {
+   "kind": "html",
+   "expect": "Docket"
+  }
+ },
+ {
+  "id": "local-planning-records",
+  "role": "local_records",
+  "name": "City and county planning records (agendas, packets, minutes, SEPA determinations, conditional and special use permits, rezonings, building permits, tax and development agreements)",
+  "url": "https://quincy.civicweb.net/filepro/documents/91",
+  "what": "Use batches/us-wa/harvest/local_records.md from scopes/us-wa/harvest_local.py, which reads every agenda, packet and minutes file since 2024-01-01 posted by the City of Quincy (CivicWeb council and planning folders), Pasco (CivicWeb), Grant, Douglas, Yakima, Klickitat, Chelan and Benton counties and the cities of Centralia, Richland and Wenatchee, and searches each for every GEM plant and lead and the power and data center terms. Opened for every lead and every in-development plant.",
+  "proof": {
+   "kind": "html",
+   "expect": "Council"
+  },
+  "human_wall": "Moses Lake, East Wenatchee, Franklin County, Douglas County (answered 522), Whatcom, Skagit, Pierce, Grays Harbor, Cowlitz, Clark and Spokane bodies, and the PUD commission packets, are named under not_scripted in local_records.json with what was tried. A person opens each body's agenda archive in a browser and searches it for the lead or plant in that town, Moses Lake and East Wenatchee data center sites first. No script signs in."
+ },
+ {
+  "id": "bpa-queue",
+  "name": "Bonneville Power Administration interconnection queue workbook (every Washington gas, oil and large load request)",
+  "url": "https://www.bpa.gov/-/media/Aep/transmission-media-documents/InterconnectionQueueOutput.xlsx",
+  "what": "Read by scopes/us-wa/harvest_bpa_queue.py (anonymous xlsx, current to the day): Washington generators with gas, oil, other or no fuel shown, and line and load requests of 100 MW or more. Answer each under queues market BPA.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "queues-lbnl",
+  "name": "Berkeley Lab interconnection queue file (BPA, Puget Sound Energy, Avista, PacifiCorp, Grant PUD, Chelan PUD, Tacoma and Portland General rows for Washington)",
+  "url": "https://emp.lbl.gov/queues",
+  "what": "Use batches/us-wa/harvest/queues.json from pull_queues.py --state WA (the file ends 2025-12-24). Answer every live gas, oil or fuel-blank request at 50 MW or of unknown size under queues. Requests after the file's end are read on the OASIS sites below.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "queues-pse-oasis",
+  "name": "Puget Sound Energy generator interconnection queue (OATI OASIS)",
+  "url": "https://www.pse.com/pages/transmission/generator-interconnection",
+  "what": "Read by hand: the page names the OASIS site (oasis.oati.com/psei) where the generator interconnection queue table is posted. Answer each live gas, oil or fuel-blank request under queues market PSE. The OASIS pages are script shells with no reader.",
+  "proof": {
+   "kind": "html",
+   "expect": "nterconnection"
+  },
+  "human_wall": "The OASIS queue table loads only in a browser (the address returned a 444 character frame on 2026-12-10 through the fetch ladder). A person opens oasis.oati.com/psei in a browser, chooses the generator interconnection queue and exports the table. PSE-152 (188 MW gas, Whatcom County) and queue 113 (218.78 MW gas, Lewis County) are the first rows to check. No script signs in."
+ },
+ {
+  "id": "queues-avista-pacificorp-oasis",
+  "name": "Avista and PacifiCorp generator interconnection queues (OATI OASIS)",
+  "url": "https://www.oasis.oati.com/AVAT/",
+  "what": "Read by hand like the Puget queue: oasis.oati.com/AVAT and oasis.oati.com/ppw. Answer each live gas, oil or fuel-blank request under queues market AVA and PACE.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "Both OASIS sites are script shells that load their queue tables only in a browser. A person opens each in a browser and exports the queue table. The Berkeley Lab file covers both through 2025-12-24 (Avista 143 Washington rows, PacifiCorp 96). No script signs in."
+ },
+ {
+  "id": "queues-scl",
+  "name": "Seattle City Light generator interconnection queue (PDF)",
+  "url": "https://www.seattle.gov/documents/Departments/CityLight/About/GeneratorInterconnectionQueue.pdf",
+  "what": "One page PDF listing the utility's generator interconnection requests; read in full and answer each under queues market SCL.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "irp-plans",
+  "name": "Washington utility, public utility district and regional resource plans",
+  "url": "https://www.commerce.wa.gov/growing-the-economy/energy/utility-resource-plans/",
+  "what": "Use scopes/us-wa/irp_plans.json: every planner's newest plan (Puget Sound Energy, Avista, PacifiCorp, Seattle City Light, Tacoma Power, Snohomish, Grant, Chelan, Clark, Benton and the other districts) downloaded by irp_plans.py and read from start to end including every alternative portfolio. Commerce's Electric Utility Reporting List (October 14, 2026) says who files what. Answer each plan under irp_plans.",
+  "proof": {
+   "kind": "html",
+   "expect": "esource"
+  },
+  "human_wall": "Chelan PUD's site (chelanpud.org) answered 522 on every route tried on 2026-12-10, so its 2025 plan could not be opened; a person opens it in a browser or the sweep retries. Douglas, Cowlitz, Franklin, Grays Harbor, Lewis and Klickitat PUD plans were not found by search. Commerce's own collection of plan files is a Box folder that renders only in a browser. A person looks at each district's planning page or board packet. No script signs in."
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO air facility list for Washington (SIC 4911 electric services)",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=WA&p_sic=4911",
+  "what": "Read by scopes/us-wa/harvest_permits.py (26 rows): the federal list of Washington power facilities with their air program ids, matched by name to the GEM plants.",
+  "proof": {
+   "kind": "json",
+   "expect": "Results"
+  }
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA-860M newest monthly generator file",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "Read the Operating, Planned, Retired and Canceled or Postponed sheets for Washington in the newest file (work/eia/) and account for every gas or oil plant of 50 MW or more that GEM does not list, every planned unit at a plant it does, and every retirement since 2020.",
+  "proof": {
+   "kind": "html",
+   "expect": "860"
+  }
+ },
+ {
+  "id": "data-centers",
+  "name": "Washington data center gas generation and backup fleets (Quincy, Wenatchee, East Wenatchee, Moses Lake, Pasco, Tukwila, Seattle, Cle Elum, Olympia)",
+  "url": "https://ecology.wa.gov/Air-Climate/Air-quality/Data-Centers",
+  "what": "Use batches/us-wa/harvest/work/permits/_data_centers.md from data_center_fleets.py --state Washington, then the filings and news for every lead in plan.md (VoltaGrid at Vantage Quincy, the cancelled 14 generator Grant PUD site, Sabey Intergate Quincy building E, Vantage, CyrusOne, H5, Microsoft, NTT, Oath, the East Wenatchee and Wenatchee campuses, Moses Lake). Every site at the threshold is answered under data_centers.",
+  "proof": {
+   "kind": "html",
+   "expect": "Quincy"
+  }
+ },
+ {
+  "id": "state-news",
+  "name": "Washington news for power plant and data center announcements (Seattle Times, KUOW, Wenatchee World, Columbia Basin Herald, Tri-City Herald, Washington State Standard, Utility Dive)",
+  "url": "https://www.kuow.org/climate/2026-07-30/controversial-central-wa-gas-power-plant-for-data-centers-canceled-amid-activist-backlash",
+  "what": "Search each for gas plant, power plant, combustion turbine, generators and data center since 2024-01-01, and chase every story to the primary document.",
+  "proof": {
+   "kind": "html",
+   "expect": "VoltaGrid"
+  }
+ }
+]

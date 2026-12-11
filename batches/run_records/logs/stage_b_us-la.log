@@ -1,0 +1,109 @@
+### 10:55:21 python worklist.py --state Louisiana --all
+worklist for united states / louisiana: 122 rows -> work/worklist_us-la.csv
+  priority 1: 37
+  priority 4: 8
+  priority 5: 71
+  priority 9: 6
+### exit 0 10:55:22
+### 10:55:22 python validation_report.py --state Louisiana
+state: Louisiana  plants: 64  with errors: 24
+fix: 29  person: 0  exception (ignored, coal-only): 26
+wrote work/validation_us-louisiana.json
+wrote work/validation_us-louisiana.md
+### exit 0 10:55:23
+### 10:55:23 python no_tracker.py --state Louisiana
+Louisiana: 0 unit(s) with no tracker. Wrote no_tracker_us-louisiana.json and no_tracker_us-louisiana.md in work/.
+### exit 0 10:55:24
+### 10:55:24 python assigned_comments.py --state Louisiana
+state: Louisiana  threads: 4  open: 0
+wrote work/comments_us-louisiana.json
+wrote work/comments_us-louisiana.md
+### exit 0 10:55:25
+### 10:55:25 python match_ids.py --state Louisiana
+state: Louisiana  plants: 65  EIA file: october_generator2026.xlsx  EIP tab: EIP 07/28/26 data filtered
+tasks: 20  ids to add: 8  sheet fills: 0 SC / 0 EIP  leads: 9  problems: 11
+wrote work/ids_us-louisiana.json
+wrote work/ids_us-louisiana.md
+### exit 0 10:55:45
+### 10:55:45 python irp_sheet.py --state Louisiana --save-json ../work/irp_tab.json
+Louisiana: 3 utility row(s), 31 GEM plant(s) matched, 14 plant task(s), 9 unit(s) with the IRP box ticked. Wrote work/irp_us-louisiana.json and work/irp_us-louisiana.md
+  Southwestern Electric Power Company (SWEPCO) (2024 IRP): Arsenal Hill power station, J Lamar Stall Unit power station, Lieberman power station, SWEPCO 2024 IRP power station 4, SWEPCO 2024 IRP power station 5, SWEPCO 2024 IRP power station 6
+  Entergy Louisiana (2023 IRP): Bayou power station, Calcasieu power station, Franklin Farms power station, Lake Charles power station, Little Gypsy power station, Louisiana 1 power station, Louisiana 2 power station, Nine Mile Point power station, Perryville power station, Pointe Coupee power station, Richland Parish power station, Roy S. Nelson Generating Plant, St. Charles power station (LA), Sterlington power station, Washington Parish energy center, Waterford 1 & 2 power station, Westlake Advanced Power Station
+  Cleco Power (2025 Interim Integrated Resource Plan, draft): Acadia energy center, Brame Energy power station, Cleco Power 2025 IRP power station 1, Cleco Power 2025 IRP power station 2, Cleco Power 2025 IRP power station 3, Cleco Power 2025 IRP power station 4, Coughlin power station, Teche power station
+### exit 0 10:55:47
+### 10:55:47 python captive_lng.py --state Louisiana
+  X Delfin FLNG Terminal (T100000130218): no GEM plant matched
+  X Delta LNG Terminal (T100000130985): no GEM plant matched
+  X G2 LNG Terminal (T100000130226): G2 LNG Terminal power station (L100000408059, the plant name)
+  X Grand Isle Deepwater Port Terminal (T100000131129): no GEM plant matched
+  X Lake Charles LNG Terminal (T100000130232): no GEM plant matched
+  X Main Pass Energy Hub FLNG Terminal (T100000130636): no GEM plant matched
+### exit 0 10:55:53
+### 10:55:53 python location_candidates.py --state Louisiana
+65 plants checked, 21 candidates; wrote work/location_us-la.json and .md
+### exit 0 10:56:14
+### 10:56:14 python pull_queues.py --state LA
+[queues]   Taft cogeneration Facility: 0
+[queues]   Teche power station: 0
+[queues]   Washington Parish energy center: 0
+[queues]   Waterford 1 & 2 power station: 1
+[queues]   Westlake Advanced Power Station: 0
+[queues]   Woodside Louisiana LNG Terminal power station: 0
+### exit 0 10:56:17
+### 10:56:17 python irp_plans.py --state LA
+Jefferson Davis Electric Cooperative, Inc.: 0 of 0 documents read, 0 gas lines, 0 named sites not in GEM
+Pointe Coupee Electric Membership Corporation: 0 of 0 documents read, 0 gas lines, 0 named sites not in GEM
+Lafayette Utilities System: 2 of 2 documents read, 228 gas lines, 1 named sites not in GEM, NEWER PLAN HINT
+unlisted_cases: 1 (fix scopes/us-la/irp_plans.json)
+owners_unlisted: 20 (fix scopes/us-la/irp_plans.json)
+Wrote batches/us-la/harvest/irp_plans.json and .md
+### exit 0 10:57:09
+### 10:57:09 python check_existing_links.py --state Louisiana
+  checked 125/157
+  checked 150/157
+distinct URLs: 157  live: 150  blocked: 0  unclear: 0  dead: 7 (verified snapshot: 4, without: 3)
+staged 7 saved-copy record(s) (1 already there) in batches/us-la/staging/staged_updates.json
+wrote batches/us-la/existing_links.json
+wrote batches/us-la/existing_links.md
+### exit 0 11:03:38
+read 15368372 (Application, 2026-09-30): read (saved text)
+read 15426613 (Application, 2026-11-11): read (saved text)
+read 15438255 (Application, 2026-11-30): read (saved text)
+read 15431004 (Application, 2026-11-11): read (saved text)
+read 15438041 (Application, 2026-11-26): read (saved text)
+read 15407560 (Application, 2026-10-28): read (saved text)
+done: 58 plants, 241 facilities outside the plants
+### 11:21:19 harvest_permits exit 0
+term backup generation: 708 dockets so far
+term fuel cell: 708 dockets so far
+term acquisition of: 733 dockets so far
+term repower: 733 dockets so far
+term retire: 737 dockets so far
+254 dockets read
+262 dockets, 8 plants matched, 62 generation dockets unmatched
+### 11:09:35 harvest_psc exit 0
+st-james: 126 file links, 12 read
+jefferson: 531 file links, 30 read
+cameron-pj: 73 file links, 30 read
+bossier-pj: 459 file links, 30 read
+terrebonne: 415 file links, 28 read
+caddo: 3 file links, 3 read
+done
+### 11:01:25 harvest_local exit 0
+### 11:21:19 python data_center_fleets.py --state Louisiana
+reading Plaquemines Generation LLC - Plaquemines Campus Data Center No. 1 (3 documents)
+reading RDIV Renewables Resource Development LLC - West Richland Data Center Development (2 documents)
+reading Richland Parish Data Center (2 documents)
+Louisiana: 18 sites, threshold 50 MW: in_gem 7, no_documents 2, no_generators 9
+wrote scopes/us-la/work/permits/_data_centers.json
+wrote scopes/us-la/work/permits/_data_centers.md
+### exit 0 11:21:36
+### 11:21:36 python access_check.py --scope us-la
+| nola-council-utility | yes | curl | 200 | html | 138361 |  |
+| queues-miso | yes | curl | 200 | json | 2399767 |  |
+| queues-spp | yes | curl | 200 | html | 772992 |  |
+
+Samples are under the scope's work folder (`access/`), never committed. A NO with no PERSON line blocks the batch: fix the route (fetch.py --render, a harvester, the real document's address) and run the check again.
+
+### exit 0 11:21:53
+### STAGE B DONE 11:21:53

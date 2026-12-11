@@ -6,8 +6,8 @@ Scope: 76 unit rows across 30 plants in the pull of 2026-10-09 (12 announced pla
 
 - No independent system operator. Alabama Power (a Southern Company subsidiary) runs its own balancing area and does its own resource planning every three years, reviewed with the Alabama Public Service Commission. PowerSouth Energy Cooperative owns its own plants (Lowman, McIntosh, McWilliams) and its load is folded into Alabama Power's dispatch. The Tennessee Valley Authority serves north Alabama and is federally owned, so its plants (Colbert) have no Alabama commission orders.
 - Alabama Power resource plans: the 2022 plan (alabamapower.com, IRP.pdf) proposed 780 MW of combustion turbines to cover retiring Gaston units 1 to 4 by the end of 2028, Barry unit 4 repowered to gas only, Barry unit 5 off coal by the end of 2028, and Gaston unit 5 to gas only by the end of 2028. The 2025 plan (2025-irp.pdf) names no new gas plant; it says near-term needs are covered by resources already certified and keeps the Barry 5 and Gaston 5 dates. Southern Company said in 2026 that Alabama Power has requests for proposals out, mostly for company-owned gas, with selections expected by the end of 2026.
-- The commission's filings are in its public access portal (pscpublicaccess.alabama.gov). Docket 32953 is the 2020 certificate case for Barry unit 8, the Central Alabama purchase and the Hog Bayou power purchase agreement. Docket 33513 covers Gaston (subject not confirmed). New plants and purchases need a certificate of convenience and necessity.
-- Air permits: the Alabama Department of Environmental Management's eFile system (app.adem.alabama.gov/eFile), searchable by facility name and county. Draft permits get a 30 day comment period and are posted under adem.alabama.gov/sites/default/files/.
+- The commission's filings are in its public access portal (www.pscpublicaccess.alabama.gov/pscpublicaccess/, with an RSS feed that returns every filing for a company in one request). Docket 32953 is the 2019 certificate case for Barry unit 8, the Central Alabama purchase and the Hog Bayou power purchase agreement. Docket 33513 holds Alabama Power's 2025 certificate petitions (the subject is confirmed from the filings in the run). Docket 33709 is the 2025 proceeding on contracts with data center customers of 150 MW or more (Act 610). New plants and purchases need a certificate of convenience and necessity.
+- Air permits come from three agencies. The Alabama Department of Environmental Management's eFile system (app.adem.alabama.gov/eFile) covers the whole state except Jefferson County and the City of Huntsville, which issue their own permits (the Jefferson County Department of Health, and the Huntsville Natural Resources air program with an open map layer). eFile is searchable by facility name, county, permit number and by a fragment of the file name, which holds the document type (PSDP, PSDA, T5PERM, SMOP, ENGA). Draft permits get a 30 day comment period and are posted under adem.alabama.gov/sites/default/files/.
 - Alabama Power's own SEC filings are under CIK 3153; quarterly reports carry plant milestones (the third quarter 2025 report gives the Lindsay Hill approval and closing dates). Fetch them through the repo's fetch script so the declared-identity header is sent.
 - TVA's 2025 draft plan was never finalized (the board lost its quorum in 2025). The preliminary final 2026 plan, released June 2026, considers 4 to 13 GW of new combined cycle and 3 to 13 GW of combustion turbines through 2040, with no named Alabama site.
 - Data center load: Southern Company reported about 17 GW of contracted large load across Alabama, Georgia and Mississippi by mid-2026.
@@ -23,7 +23,15 @@ Scope: 76 unit rows across 30 plants in the pull of 2026-10-09 (12 announced pla
 
 ## Still open after the 2026-10-09 run
 
-- Filled in from the batch evidence file after the run.
+- Filled in from the batch evidence file after the second run. Until then, the second pass reads Amalia Llano's 17 units edited on 2026-10-21 as the baseline (see `scopes/us-al/plan.md`).
+- Lindsay Hill still shows Tenaska Alabama Partners LP as owner in the export although the sale to Alabama Power closed on 2025-09-30.
+- The Alabama Power 2022 IRP placeholder block (12 units) has not been resolved to real projects.
+
+## Names and sources that changed
+
+- The Alabama Municipal Electric Authority was renamed Energy Southeast on 2025-01-01 and its old address redirects to energysoutheast.com.
+- PowerSouth's website was down on 2026-12-10 (Cloudflare error 526). A Wayback copy of 2026-10-20 loads. Its June 2026 Lowman announcement and a USDA Rural Development environmental assessment dated 2026-01-31 are the readable sources.
+- Alabama has no siting board for a power plant and most counties have no zoning, so county and city agendas are the early record for a plant or a data center.
 
 ## Gotchas
 

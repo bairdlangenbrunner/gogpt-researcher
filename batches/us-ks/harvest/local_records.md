@@ -1,0 +1,3277 @@
+# Kansas local county and city records (2026-12-10)
+
+Agendas, packets and minutes posted since 2024-01-01 by the bodies around the GEM plants and the leads, searched for plant and developer names and for power and data center words. A record is a lead: open the document at its address and cite it there. Copies are in scopes/us-ks/work/local/ and are not committed.
+
+## Bodies read
+
+- Cowley County Commission and Planning and Zoning (Cowley County, agendacenter): 171 documents listed since 2024-01-01, 171 read (4 by OCR)
+- Pottawatomie County Commission and Planning and Zoning (Pottawatomie County, agendacenter): 140 documents listed since 2024-01-01, 140 read
+- City of Osawatomie (Miami County, agendacenter): 85 documents listed since 2024-01-01, 84 read (2 by OCR)
+- Ellis County Commission and Planning and Zoning (Ellis County, agendacenter): 166 documents listed since 2024-01-01, 166 read (3 by OCR)
+- City of Hays (Ellis County, agendacenter): 110 documents listed since 2024-01-01, 107 read
+- City of De Soto (Johnson County, agendacenter): 133 documents listed since 2024-01-01, 133 read (8 by OCR)
+- City of Edgerton council and planning commission (Johnson County, linkpage): 412 documents listed since 2024-01-01, 412 read (13 by OCR)
+
+## Records that name a GEM plant
+
+### Chanute 2 power station (L100000401782), neosho County
+
+- City of Osawatomie, 2026-05-14, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_05142026-67
+  - Also mentions: zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA May 14, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "XVI, Article 1 of City Code pertaining to Meetings of the Osawatomie Planning Commission 11."
+  - "Adjourn NEXT REGULAR MEETING – May 28, 2026 OSAWATOMIE CITY COUNCIL AGENDA May 28, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – June 11, 2026 Osawatomie, Kansas."
+  - "Chris Bowles (30750 Osawatomie Road) ~ Was the City represented by an independent counsel through negotiations with Alcove and GW Weld?"
+
+### Emporia energy center (L100000401930), lyon County
+
+- City of Osawatomie, 2026-09-24, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_09242026-95
+  - Leads named: Sherlock
+  - Also mentions: annex, development agreement, rezon, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA September 24, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – October 8, 2026 OSAWATOMIE CITY COUNCIL AGENDA October 8, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – October 22, 2026 Osawatomie, Kansas."
+  - "Barnett, Darlene Jenisch, Hyun Ju Gil Snow, Tilden Snow, Frank Henderson, Polly Plain, Andrew Baumann, Laury Dean, Henry Johns, David Ash, Woody McDougal, Ian Day, Clayton Sherlock, Sarah Markwell, Natalia Cortez-Barb, Elizabeth Holmes, Chastity Hendrickson, Jay Vehige, Jeff Hartl, Kim Schwinn, Kier"
+  - "INVOCATION. – Pastor Hyun Ju Gil Snow – Osawatomie First United Methodist Church CONSENT AGENDA."
+- City of Osawatomie, 2026-09-10, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_09102026-91
+  - "OSAWATOMIE CITY COUNCIL AGENDA September 10, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Appointments – Gabrielle Martin – Osawatomie Public Library Board of Trustees 10."
+  - "Adjourn NEXT REGULAR MEETING – September 24, 2026 OSAWATOMIE CITY COUNCIL AGENDA September 24, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – October 8, 2026 Osawatomie, Kansas."
+  - "Jeff Dorsett (109 Shady Lane) ~ Osawatomie Ambassadors is about six months old."
+- City of Osawatomie, 2026-09-10, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_09102026-91
+  - Leads named: Sherlock
+  - Also mentions: zoning
+  - "Osawatomie, Kansas."
+  - "Barnett, Darlene Jenisch, Hyun Ju Gil Snow, Tilden Snow, Frank Henderson, Polly Plain, Andrew Baumann, Laury Dean, Henry Johns, David Ash, Woody McDougal, Ian Day, Clayton Sherlock, Sarah Markwell, Natalia Cortez-Barb, Elizabeth Holmes, Chastity Hendrickson, Jay Vehige, Jeff Hartl, Kim Schwinn, Kier"
+  - "INVOCATION. – Pastor Hyun Ju Gil Snow – Osawatomie First United Methodist Church CONSENT AGENDA."
+  - "Pastor Hyun Ju Gil Snow – The Osawatomie Ministerial Association is sponsoring a big tent revival in honor of the Freedom Festival on Sunday, September 20th at the John Brown Park from 10:30 a.m. to 4 p.m."
+  - "We will have no recourse to protect our families and land from corporations including data centers."
+- City of Osawatomie, 2026-08-27, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_08272026-88
+  - "Osawatomie, Kansas."
+  - "Jeff Dorsett (109 Shady Lane) ~ Osawatomie Ambassadors is about six months old."
+  - "They share the important history of Osawatomie and what Osawatomie has to offer to visitors and locals."
+  - "Troy Harp (33301 Osawatomie Rd) ~ The citizens of Osawatomie has submitted a petition that has been certified by the county clerk."
+  - "Let the people of Osawatomie have their say in the legal process."
+- City of Osawatomie, 2026-02-26, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_02262026-46
+  - "OSAWATOMIE CITY COUNCIL AGENDA February 26, 2026 6:00 p.m. | City Auditorium | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – March 12, 2026 OSAWATOMIE CITY COUNCIL AGENDA March 12, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Pacific (3) 1130 Walnut / Resolution ___ - Condemnation of 1130 Walnut (4) 510 18th Street #1 / Resolution ___ - Condemnation of 510 18th Street #1 (5) 510 18th Street #2 / Resolution ___ - Condemnation of 510 18th Street #2 (6) 610 18th Street #8 / Resolution ___ - Condemnation of 610 18th Street #"
+  - "Adjourn NEXT REGULAR MEETING – March 26, 2026 Osawatomie, Kansas."
+  - "We will have a pastor come over from Wichita and he will be speaking to the church and anyone who would like to attend from the community."
+- Ellis County Commission and Planning and Zoning, 2026-12-01, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_12012026-793
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "The areas that he reported on was Flint Hills Area Transportation, CityGO in Salina, RCAT with Hutchinson/Reno County and Lawrence Transit."
+  - "The four communities that were more focused on as “peer” communities were D-Tran in Dodge City, Finney County Transit in Garden City, City Bus in Liberal and LCAT in Emporia/Lyon County."
+  - "In speaking with building and grounds, most of the exterior outlets were removed during the 2015 remodel."
+  - "Local provision for regulation of solid waste management N/A Public education efforts related to waste management Tours of the facility, public speaking Assessed valuation, cost and ability to fund the solid waste system Assessed value is $764,140.00 and is funded by Tipping Fees E."
+- Ellis County Commission and Planning and Zoning, 2026-11-19, minutes: minutes, https://www.ellisco.net/AgendaCenter/ViewFile/Minutes/_11192026-789
+  - "The areas that he reported on was Flint Hills Area Transportation, CityGO in Salina, RCAT with Hutchinson/Reno County and Lawrence Transit."
+  - "The four communities that were more focused on as “peer” communities were D-Tran in Dodge City, Finney County Transit in Garden City, City Bus in Liberal and LCAT in Emporia/Lyon County."
+- Ellis County Commission and Planning and Zoning, 2026-09-15, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_09152026-773
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "BB (Baseball) Brookville Kansas Emporia Middle School FB (Football);"
+  - "TRK (Track) Emporia Kansas Genesis Sports Complex SB (Softball) Goddard Kansas Graham County USD 281 FB (Football) Hill City Kansas Hays USD 489 FB (Football) Hays Kansas Hays USD 489 BB (Baseball) Hays Kansas Hays USD 489 Hays High School FB (Football);"
+  - "SB (Softball) Junction City Kansas Lakin Rec-Loucks Park BB (Baseball) Lakin Kansas Little River USD 444 FB (Football) Little River Kansas McAdams Park BB (Baseball) Wichita Kansas McAdams Park-Robert Thurman Field BB (Baseball) Wichita Kansas McPherson High School FB (Football) McPherson Kansas Med"
+- Ellis County Commission and Planning and Zoning, 2026-05-12, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_05122026-748
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "Younger went to Washinton DC, attended the Options meeting, attended the KCCA meeting in Hutchinson and attended the ribbon cutting for the Crisis Intervention Center."
+  - "Study Location Map (Hays, Ellis County, Kansas) Manhattan  Lawrence  Emporia  Smithville www.bgcons.com Page 27 Roadway Characteristics A site visit was performed on Tuesday February 24, 2026 to make field observations and tabulate existing roadway signage."
+  - "Mostly rural/agriculture properties. o Roadway segment abuts Hays city limits and is used by local traffic as a northeast loop road Fig. 3: 41st Street, looking eastbound near 260th Avenue 48th Street (240th Avenue to US-183) Manhattan  Lawrence  Emporia  Smithville Page 2 Page 28 www.bgcons.com "
+  - "Partially located within the city limits of Hays, KS Fig. 4: 48th Street, looking westbound Manhattan  Lawrence  Emporia  Smithville Page 3 Page 29 www.bgcons.com Speed Data and Analysis Traffic speed data was collected by radar on Tuesday February 24, 2026."
+- Ellis County Commission and Planning and Zoning, 2026-01-20, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_01202026-724
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "Zillow.com Page 135 Mill levy Comparison ~ - - ~ -· Emporia , ·- 170.91l - . .... _ --- - - ."
+  - "Garden City .t168!?1 Dodge City Pittsburg - -- - Lawrence •• ~1'2B"Fi7 Hays i.121iBo - - -- 110.00 135.00 160.00 Page 136 Property Tax Comparison Garden City I t'$5;iQ~' -- - - - -- - - - - - - - - - - - -- -- Lawrence Dodge City Emporia Hays . ' - - 1 ,....... $3f436 .. . ."
+  - "Pittsburg . - - - - ..$3)061 $0 $2,000 $4,000 Page 137 Median Family Income Comparison Garden City Hays Lawrence Dodge City Emporia Pittsburg so $25,000 $50,000 $75,000 Source:"
+  - "American Community Survey Page 138 Property Tax/Home Price - --- - - Emporia - • ·n97% - . l ' - Garden City • . 11~9;4~ - - - - - - - - -- - - ~ Dodge City -- ffB6% - - Pittsburg - .-:._ 1~ 83~ - ------- --- - .."
+- Ellis County Commission and Planning and Zoning, 2025-09-16, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_09162025-698
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "Junction City, KS / Kansas City, MO / Lenexa, KS / Salina, KS / Emporia, KS / Wichita, KS / Garden City, KS Sewer Study Page 2 of 3 Pipe Size Calculation Per conversation with a Big Creek Sewer representative the estimated peak flow to the lift station is currently 16,870 gallons per day."
+  - "E/One versions of the UPC referred to this table as Appendix K. uses 4 hours for peak flow time, but may vary. • Base flows on occupancy, not fixture count • Confirm the number of pumps is suitable for • No peaking factor needs to be applied peak flow:"
+- Ellis County Commission and Planning and Zoning, 2025-08-12, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_08122025-692
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "Analysis Proposal, Consulting Agreement Page 30 Equitable Solutions, LLC 1525 Rural Street Emporia, Kansas 66801 620-386-0377 [email removed] Ellis County Appraiser’s Office 718 Main Street Hays, Kansas 67601 July 9, 2025 RE:"
+  - "Anderson, Atchison, Barton, Brown, Cowley, Jewell, Lyon, McPherson, Montgomery, Morris, Osage, Osbourne, Rooks, Russell, Smith, and Washington."
+  - "Ellis County Appraiser’s Office Equitable Solutions, LLC c/o Eugene Rupp, RMA c/o Ryan Janzen, CAE, RMA 718 Main Street 1525 Rural Street Hays, KS 67601 Emporia, KS 66801 V WORK SCHEDULE In the performance of the services provided for herein, such services and the hours Consultant is to work on any "
+- City of Hays, 2026-12-10, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_12102026-1653
+  - "Forbes Golf Course $16.00 $16.00 Emporia:"
+  - "Emporia Golf Course $9.50 McPherson:"
+  - "Turkey Creek Golf Course $16.00 $18.00 Garden City:"
+  - "Hesston Golf Course $10.00 Hutchinson:"
+  - "Salina Municipal Golf Course $15.00 Emporia:"
+- City of Hays, 2026-12-03, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_12032026-1652
+  - "Forbes Golf Course $16.00 $16.00 Emporia:"
+  - "Emporia Golf Course $9.50 McPherson:"
+  - "Turkey Creek Golf Course $16.00 $18.00 Garden City:"
+  - "Hesston Golf Course $10.00 Hutchinson:"
+  - "Salina Municipal Golf Course $15.00 Emporia:"
+- City of Hays, 2026-11-19, minutes: minutes, https://www.haysusa.com/AgendaCenter/ViewFile/Minutes/_11192026-1649
+  - "Reno County’s transit system in Hutchinson, funded by the County’s general fund and a dedicated mill levy totaling roughly $700,000 in local match; and Lawrence, where the City partners with the University of Kansas using a dedicated sales tax generating about $5 million per year, which voters recen"
+  - "City-operated fixed-route system funded through the City’s general fund at approximately $300,000 per year. • Garden City:"
+  - "City-operated fixed-route system funded through a 1% sales tax generating approximately $209,000 annually. • Emporia (LCAT):"
+  - "Kruse added that Garden City had been providing dispatch services for Dodge City, though Dodge City is transitioning to its own dispatch software."
+- City of Hays, 2026-05-14, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_05142026-1611
+  - "Since that time, we have grown to 4 office locations in Manhattan, Hays, Topeka, and Emporia, Kansas."
+- City of Hays, 2026-05-07, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_05072026-1610
+  - "Since that time, we have grown to 4 office locations in Manhattan, Hays, Topeka, and Emporia, Kansas."
+- City of Edgerton council and planning commission, 2026-07-16, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Special-City-Council-Meeting-Packet-07.16.2026.pdf
+  - Leads named: Edgerton data center
+  - Also mentions: conditional use, rezon, site plan, variance, zoning
+  - "LEGAL POSITION STATEMENT—CITY PLANNING COMMISSION On June 9th, Edgerton Planning Commission approved a motion to deny Application FSP2026-0002, Final Site Plan for Edgerton Project located at 31800 W. 196th Street, finding that the submitted plan does not represent an overall development pattern tha"
+  - "McPherson Landfill, Inc. v."
+  - "FINAL SITE PLAN FOR EDGERTON PROJECT LOCATED AT 31800 W. 196TH STREET On June 9, 2026, Edgerton Planning Commission approved a motion to deny Application FSP2026-0002, Final Site Plan for Edgerton Project located at 31800 W. 196th Street, finding that the submitted plan does not represent an overall"
+  - "Typically for those items the applicant seeks a deviation from city code, applicant would provide detailed documentation and support of that request, like DAMAC Digital did related to proposed use of gravel for the surface at the transfer yard and substation."
+  - "During the standard plan review, Staff noted a code deficiency related to the proposed use of gravel as the surface at the proposed transfer yard and substation."
+- City of Edgerton council and planning commission, 2024-12-12, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-12.12.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Agenda-PACKET-9.8.22.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Council-Packet-6-27-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "Catholic Charities has 12 offices throughout the Kansas City metro ranging from Emporia to Atchison , and we partner with them to provide managed services, help desk support, and to implement any required IT solutions."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/12-13-18-Packet.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "BEST CHC FOR SVR T-STORMS IS W/ AREA NEAR EMPORIA MOVING NE."
+  - "We are seeing confirmed wind gusts of 60-70 mph with this line, which is near emporia."
+
+### Garden City power station (L100000402306), finney County
+
+- Cowley County Commission and Planning and Zoning, 2025-10-21, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_10212025-327?packet=true
+  - "KS-Q-22-156 for Winfield Municipal Power Plant. • There being no further business, Chairman Wilt moved, Vice Chairman Maxwell seconded to adjourn at 9:26 am."
+  - "There are three other large tributaries, the Walnut River, Beaver Creek, and Grouse Creek all running in a southerly direction."
+  - "There are five types of trees primarily found on the river: cottonwood, sycamore, walnut, oak, and hackberry."
+  - "Walnut Dexter, KS 67038 Parkerfield Community Center Comments:"
+  - "Warnings may be either audible or visual, depending on the medium, and different systems have the ability to accommodate those with visual and hearing impairments, as well as the County's non-English speaking population."
+- Ellis County Commission and Planning and Zoning, 2026-12-01, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_12012026-793
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "The areas that he reported on was Flint Hills Area Transportation, CityGO in Salina, RCAT with Hutchinson/Reno County and Lawrence Transit."
+  - "The four communities that were more focused on as “peer” communities were D-Tran in Dodge City, Finney County Transit in Garden City, City Bus in Liberal and LCAT in Emporia/Lyon County."
+  - "In speaking with building and grounds, most of the exterior outlets were removed during the 2015 remodel."
+  - "Local provision for regulation of solid waste management N/A Public education efforts related to waste management Tours of the facility, public speaking Assessed valuation, cost and ability to fund the solid waste system Assessed value is $764,140.00 and is funded by Tipping Fees E."
+- Ellis County Commission and Planning and Zoning, 2026-11-19, minutes: minutes, https://www.ellisco.net/AgendaCenter/ViewFile/Minutes/_11192026-789
+  - "The areas that he reported on was Flint Hills Area Transportation, CityGO in Salina, RCAT with Hutchinson/Reno County and Lawrence Transit."
+  - "The four communities that were more focused on as “peer” communities were D-Tran in Dodge City, Finney County Transit in Garden City, City Bus in Liberal and LCAT in Emporia/Lyon County."
+- Ellis County Commission and Planning and Zoning, 2026-06-02, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_06022026-751
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "However, if approved, and upon commencement date, Ellis County would receive approximately $6,285 per megawatt, or $1,100,000 the first year."
+  - "The proposed construction of the solar facility includes solar panels, racking equipment, inverter stations (convert the power from direct current to alternating current), gravel access roads, a collector substation (convert the power from medium voltage to high voltage), operations and maintenance "
+  - "No overhead lines are allowed or permitted pursuant to this CUP, including within road right-of-way, except within that portion of the Property to be linked or used for the collector substation. e."
+  - "Additionally, a security fence will be provided around the collector substation in compliance with National Electric Code (NEC)."
+- Ellis County Commission and Planning and Zoning, 2026-05-19, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_05192026-749
+  - Also mentions: conditional use
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "There would be a loss in fees collected for the waste being delivered to the transfer station which will not cover the cost of the trash being delivered to Garden City."
+  - "However, if approved, and upon commencement date, Ellis County would receive approximately $6,285 per megawatt, or $1,100,000 the first year."
+  - "The proposed construction of the solar facility includes solar panels, racking equipment, inverter stations (convert the power from direct current to alternating current), gravel access roads, a collector substation (convert the power from medium voltage to high voltage), operations and maintenance "
+  - "No overhead lines are allowed or permitted pursuant to this CUP, including within road right-of-way, except within that portion of the Property to be linked or used for the collector substation. e."
+- Ellis County Commission and Planning and Zoning, 2026-01-20, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_01202026-724
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "Zillow.com Page 135 Mill levy Comparison ~ - - ~ -· Emporia , ·- 170.91l - . .... _ --- - - ."
+  - "Garden City .t168!?1 Dodge City Pittsburg - -- - Lawrence •• ~1'2B"Fi7 Hays i.121iBo - - -- 110.00 135.00 160.00 Page 136 Property Tax Comparison Garden City I t'$5;iQ~' -- - - - -- - - - - - - - - - - - -- -- Lawrence Dodge City Emporia Hays . ' - - 1 ,....... $3f436 .. . ."
+  - "Pittsburg . - - - - ..$3)061 $0 $2,000 $4,000 Page 137 Median Family Income Comparison Garden City Hays Lawrence Dodge City Emporia Pittsburg so $25,000 $50,000 $75,000 Source:"
+  - "American Community Survey Page 138 Property Tax/Home Price - --- - - Emporia - • ·n97% - . l ' - Garden City • . 11~9;4~ - - - - - - - - -- - - ~ Dodge City -- ffB6% - - Pittsburg - .-:._ 1~ 83~ - ------- --- - .."
+- Ellis County Commission and Planning and Zoning, 2026-01-06, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_01062026-720
+  - Also mentions: conditional use
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "It is understood there are no plans for installation of battery storage for this project."
+  - "Tallgrass Development, LLC (“Tallgrass” and “The Project”) is a utility-scale photovoltaic generator with a planned nameplate capacity of 175 megawatts alternating current (“MWac”) and a service life of 35+ years."
+  - "The proposed construction of the solar facility includes solar panels, single-axis trackers (racking), inverter stations (convert the power from direct current to alternating current), gravel access roads, a collector substation (convert the power from medium voltage to high voltage), an operations "
+  - "Tallgrass is a 175 MWac project that plans to connect at the point of interconnect (POI), Midwest Energy, Inc (also known as the “Transmission Owner” or “TO”) 345kV overhead transmission line connecting 4 Page 85 Tallgrass Development, LLC Conditional Use Permit Application November 19, 2025 Spearvi"
+- Ellis County Commission and Planning and Zoning, 2025-09-16, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_09162025-698
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "Junction City, KS / Kansas City, MO / Lenexa, KS / Salina, KS / Emporia, KS / Wichita, KS / Garden City, KS Sewer Study Page 2 of 3 Pipe Size Calculation Per conversation with a Big Creek Sewer representative the estimated peak flow to the lift station is currently 16,870 gallons per day."
+  - "E/One versions of the UPC referred to this table as Appendix K. uses 4 hours for peak flow time, but may vary. • Base flows on occupancy, not fixture count • Confirm the number of pumps is suitable for • No peaking factor needs to be applied peak flow:"
+- City of Hays, 2026-12-10, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_12102026-1653
+  - "Forbes Golf Course $16.00 $16.00 Emporia:"
+  - "Emporia Golf Course $9.50 McPherson:"
+  - "Turkey Creek Golf Course $16.00 $18.00 Garden City:"
+  - "Hesston Golf Course $10.00 Hutchinson:"
+  - "Salina Municipal Golf Course $15.00 Emporia:"
+- City of Hays, 2026-12-03, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_12032026-1652
+  - "Forbes Golf Course $16.00 $16.00 Emporia:"
+  - "Emporia Golf Course $9.50 McPherson:"
+  - "Turkey Creek Golf Course $16.00 $18.00 Garden City:"
+  - "Hesston Golf Course $10.00 Hutchinson:"
+  - "Salina Municipal Golf Course $15.00 Emporia:"
+- City of Hays, 2026-11-19, minutes: minutes, https://www.haysusa.com/AgendaCenter/ViewFile/Minutes/_11192026-1649
+  - "Reno County’s transit system in Hutchinson, funded by the County’s general fund and a dedicated mill levy totaling roughly $700,000 in local match; and Lawrence, where the City partners with the University of Kansas using a dedicated sales tax generating about $5 million per year, which voters recen"
+  - "City-operated fixed-route system funded through the City’s general fund at approximately $300,000 per year. • Garden City:"
+  - "City-operated fixed-route system funded through a 1% sales tax generating approximately $209,000 annually. • Emporia (LCAT):"
+  - "Kruse added that Garden City had been providing dispatch services for Dodge City, though Dodge City is transitioning to its own dispatch software."
+- City of Edgerton council and planning commission, 2024-12-12, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-12.12.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+- City of Edgerton council and planning commission, 2024-04-25, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-04.25.2024.pdf
+  - "Heinz stated he started work with the City of Edgerton roughly 3 weeks ago in the utilities department and grew up in Garden city Kansas, went to University of Kansas and all paths had led him to Kansas City."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/00.COMBINEDPACKET.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Council-Packet-05-24-18-1.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "Phillips Company 816-241-9290 [email removed] Kansas City Wichita Joplin Topeka Garden City Springfield 4100 Gardner Avenue Kansas City, MO 64120 Phone:"
+  - "Phillips Company 816-241-9290 [email removed] Kansas City Wichita Joplin Topeka Garden City Springfield Trey Whitaker From:"
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Council-Packet-08-23-18.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "David Hamby, P.E., CFM Address: 1405 Wakarusa Drive Lawrence, KS 66049 Phone: 785-749-4474 2.2.2."
+  - "Johnson County Public Works 1405 Wakarusa Drive  Lawrence, Kansas 66049 T: 785.749.4474  F: 785.749.7340  Web: www.bgcons.com CARS Form A 2018--2022 Project Application for the County Assistance Road System (CARS) Program Submit one form for each project."
+  - "Commerce Drive, Garden City, KS 67846 (620) 272-0535 fax:"
+
+### Goodman Energy Center (L100000409209), ellis County
+
+- Pottawatomie County Commission and Planning and Zoning, 2026-11-23, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_11232026-841
+  - "Shanna Goodman Economic Development Present 8:35 a.m. 2.0 ROUTINE ITEMS: 2.1 Page moved to approve the agenda."
+  - "Shanna Goodman stated last Thursday night, the City of Wamego held a public hearing to consider local incentives for Solar Turbines multiphased project of expansion."
+- Pottawatomie County Commission and Planning and Zoning, 2026-08-20, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_08202026-826
+  - "Marys Dusty Schwandt Onaga Jeffrey Tapp Wamego Theresa Breymeyer Wamego Raelynn Miller Belvue Carrie Ross Blaine Nichelle Fortunado St."
+  - "Marys Michele Jacobs Wamego Jaclyn Mullins Topeka Chase Ebert Wamego Natalie Gordon Westmoreland Nicholas Ridder Olsburg Scott Carmichael Wamego Cindy Falk Onaga Alexium Wood Wamego Natha Manges Burns Westmoreland Lawrence Ubel Wheaton Bill Kilian?"
+  - "Marys Shanna Goodman Wamego Matt Ubel Wheaton Chad Kinsley Wamego Andy Robinson St."
+  - "Marys Kieryn McCann McPherson Marsha DeHart Olsburg There were twenty-four Zoom attendees – Listening option only Call to order McCormack called the meeting to order at 6:00 P.M."
+  - "He explained the sign-up card for speaking / making comments He explained the hearing procedure and stated those who wished to speak would be permitted 3 minutes."
+- Pottawatomie County Commission and Planning and Zoning, 2026-08-10, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_08102026-820
+  - Also mentions: pilot, zoning
+  - "Shanna Goodman Pott Co Eco Devo Present 9:13 a.m. 2.0 ROUTINE ITEMS: 2.1 McKee moved to approve the agenda."
+  - "Steve Minton shared President Trump stated data centers should provide for their own electricity and Beltline withdrew their request for a zoning change in Missouri. 4.0 DEPARTMENT UPDATES: 4.1 Register of Deeds:"
+  - "(Green Valley community meeting, KEMSA award ceremony on Saturday, Belvue township appointment, opposing data centers, Elm Slough, Onaga City Council, Olsburg City Council, Mental Health zoom call, Mike Matson’s radio show) 4.5 Administration Office:"
+  - "Shanna Goodman presented the quarterly update and shared data centers should not receive tax breaks but could possibly do a PILOT. 6.0 CONSENT ITEMS: 6.1 Tax Corrections:"
+- Pottawatomie County Commission and Planning and Zoning, 2026-05-21, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_05212026-814
+  - "(from sign-in sheet) Andy Robinson 27855 Jeffrey Rd."
+  - "Wamego Shanna Goodman 1004 Lincoln Wamego Doug & Della Brackenbury 19535 Indian Creek Rd."
+  - "The Chair explained the meeting procedure and stated the proposed data center regulations are a discussion item only for the Planning Commission."
+  - "Discussion – Data Center Regulations The Chair gave an update on discussion at previous meetings."
+  - "The definition of a data center and size was discussed."
+- Pottawatomie County Commission and Planning and Zoning, 2026-05-11, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_05112026-806
+  - "Shanna Goodman Pott Co ECODEVO Present 9:27 a.m."
+  - "(Green Valley Incorporation, Data centers town hall) 4.4 Administration Office:"
+  - "Chad Kinsley informed of a meeting discussing Data Centers and Alternate Access on May 21st at Iron Clad in Wamego."
+  - "Shanna Goodman presented proposed 2027 budget with no changes from last year."
+  - "Goodman discussed Data Centers in Pottawatomie County and potential impact. 5.2 2027 Budget Request – County Fair:"
+- Pottawatomie County Commission and Planning and Zoning, 2026-03-19, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_03192026-802
+  - Also mentions: development agreement, payment in lieu
+  - "Wamego Andy Robinson 27855 Jeffrey Rd."
+  - "Marys Shanna Goodman Pott."
+  - "Discussion – Data Center Regulations The Chair recapped previous discussions and reviewed material provided by the County Planner."
+  - "He stated there are currently no regulations regarding data centers."
+  - "Busby discussed his research and reviewed his proposed regulations. *Nathan Henry arrived at the meeting - 7:35 PM* Ross stated data centers can be huge water users."
+- Pottawatomie County Commission and Planning and Zoning, 2026-02-02, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_02022026-786
+  - "Shanna Goodman Economic Development Present 9:06 a.m."
+  - "Shanna Goodman stated the Quarter 4 report has been published and updated on End of Year information. 6.0 CONSENT ITEMS: 6.1 Tax Corrections GARL0012 96.40- GARL0012 136.44- MERR0017 283.92- LOPE0003 2444.84- 6.2 Ledger Transactions totaling $619,388.33 & $34.37 Motion:"
+- Pottawatomie County Commission and Planning and Zoning, 2025-08-25, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_08252025-755
+  - "Shanna Goodman Economic Development Present 9:25 a.m."
+  - "Lawrence Ubel Resident Present 10:00 a.m."
+  - "Shana Goodman provided an update: keep taxes low, meeting with Evergy, housing development, community growth calendar, and asked commissioners to write a letter of support for a housing development grant, located in Wamego. 5.3 KCAMP:"
+
+### Hutchinson energy center (L100000401931), reno County
+
+- Cowley County Commission and Planning and Zoning, 2026-07-07, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_07072026-369?packet=true
+  - "Assist members with obtaining medications at low  WRAP Network – First Health Network or no cost through Patient Assistance Programs, when available. | 5 Participating Public Entities & Local Companies  City of Winfield  City of Wellington  Winfield Schools USD 465  Pottawattamie County, Kansas"
+  - "We are asking for your awareness and support regarding a proposed telecommunications tower that raises serious concerns for our property, for the Walnut River corridor, and for Cowley County's heritage."
+  - "We have personally observed this field flood three times in the nine years we have lived here – making 101st road impassible, with the Walnut River cutting directly across the prospective tower site."
+  - "From our front porch, the tower and its lighting will be a permanent, unavoidable feature of our view across the Walnut River Basin south of Winfield."
+  - "The Walnut River corridor is active bald eagle habitat — a species we regularly observe at our property (just last week I videoed a Bald Eagle in a tree 150 yards from our home) and which is documented in Cornell Lab of Ornithology data for this area."
+- Cowley County Commission and Planning and Zoning, 2025-10-21, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_10212025-327?packet=true
+  - "KS-Q-22-156 for Winfield Municipal Power Plant. • There being no further business, Chairman Wilt moved, Vice Chairman Maxwell seconded to adjourn at 9:26 am."
+  - "There are three other large tributaries, the Walnut River, Beaver Creek, and Grouse Creek all running in a southerly direction."
+  - "There are five types of trees primarily found on the river: cottonwood, sycamore, walnut, oak, and hackberry."
+  - "Walnut Dexter, KS 67038 Parkerfield Community Center Comments:"
+  - "Warnings may be either audible or visual, depending on the medium, and different systems have the ability to accommodate those with visual and hearing impairments, as well as the County's non-English speaking population."
+- Cowley County Commission and Planning and Zoning, 2024-02-06, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_02062024-82?packet=true
+  - "There are three other large tributaries, the Walnut River, Beaver Creek, and Grouse Creek all running in a southerly direction."
+  - "There are five types of trees primarily found on the river: cottonwood, sycamore, walnut, oak, and hackberry."
+  - "Climate 10 The climate is described as humid continental with cold winters and hot summers (Walnut Basin Advisory Committee, Kansas Water Office)."
+  - "Based in Winfield, Bluegrass Festival in Winfield - 3rd week in Walnut Valley Festival this event draws in September."
+  - "Kansas Sterling House of Arkansas City KS Assisted living facility in Arkansas City, Arkansas City Kansas Medicalodges Arkansas Arkansas City KS Nursing home in Arkansas City, Kansas City Arkansas City Arkansas City KS Retirement community in Arkansas City, Presbyterian Manor Kansas Walnut Towers Wi"
+- Pottawatomie County Commission and Planning and Zoning, 2026-04-27, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_04272026-800
+  - "Dustin Hutchinson Flint Hills Christian School Present 10:17 a.m."
+- Ellis County Commission and Planning and Zoning, 2026-12-01, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_12012026-793
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "The areas that he reported on was Flint Hills Area Transportation, CityGO in Salina, RCAT with Hutchinson/Reno County and Lawrence Transit."
+  - "The four communities that were more focused on as “peer” communities were D-Tran in Dodge City, Finney County Transit in Garden City, City Bus in Liberal and LCAT in Emporia/Lyon County."
+  - "In speaking with building and grounds, most of the exterior outlets were removed during the 2015 remodel."
+  - "Local provision for regulation of solid waste management N/A Public education efforts related to waste management Tours of the facility, public speaking Assessed valuation, cost and ability to fund the solid waste system Assessed value is $764,140.00 and is funded by Tipping Fees E."
+- Ellis County Commission and Planning and Zoning, 2026-11-19, minutes: minutes, https://www.ellisco.net/AgendaCenter/ViewFile/Minutes/_11192026-789
+  - "The areas that he reported on was Flint Hills Area Transportation, CityGO in Salina, RCAT with Hutchinson/Reno County and Lawrence Transit."
+  - "The four communities that were more focused on as “peer” communities were D-Tran in Dodge City, Finney County Transit in Garden City, City Bus in Liberal and LCAT in Emporia/Lyon County."
+- Ellis County Commission and Planning and Zoning, 2026-05-19, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_05192026-749
+  - Also mentions: conditional use
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "There would be a loss in fees collected for the waste being delivered to the transfer station which will not cover the cost of the trash being delivered to Garden City."
+  - "However, if approved, and upon commencement date, Ellis County would receive approximately $6,285 per megawatt, or $1,100,000 the first year."
+  - "The proposed construction of the solar facility includes solar panels, racking equipment, inverter stations (convert the power from direct current to alternating current), gravel access roads, a collector substation (convert the power from medium voltage to high voltage), operations and maintenance "
+  - "No overhead lines are allowed or permitted pursuant to this CUP, including within road right-of-way, except within that portion of the Property to be linked or used for the collector substation. e."
+- Ellis County Commission and Planning and Zoning, 2026-05-12, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_05122026-748
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "Younger went to Washinton DC, attended the Options meeting, attended the KCCA meeting in Hutchinson and attended the ribbon cutting for the Crisis Intervention Center."
+  - "Study Location Map (Hays, Ellis County, Kansas) Manhattan  Lawrence  Emporia  Smithville www.bgcons.com Page 27 Roadway Characteristics A site visit was performed on Tuesday February 24, 2026 to make field observations and tabulate existing roadway signage."
+  - "Mostly rural/agriculture properties. o Roadway segment abuts Hays city limits and is used by local traffic as a northeast loop road Fig. 3: 41st Street, looking eastbound near 260th Avenue 48th Street (240th Avenue to US-183) Manhattan  Lawrence  Emporia  Smithville Page 2 Page 28 www.bgcons.com "
+  - "Partially located within the city limits of Hays, KS Fig. 4: 48th Street, looking westbound Manhattan  Lawrence  Emporia  Smithville Page 3 Page 29 www.bgcons.com Speed Data and Analysis Traffic speed data was collected by radar on Tuesday February 24, 2026."
+- Ellis County Commission and Planning and Zoning, 2026-05-05, minutes: minutes, https://www.ellisco.net/AgendaCenter/ViewFile/Minutes/_05052026-747
+  - "Younger went to Washinton DC, attended the Options meeting, attended the KCCA meeting in Hutchinson and attended the ribbon cutting for the Crisis Intervention Center."
+- City of Hays, 2026-12-10, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_12102026-1653
+  - "Forbes Golf Course $16.00 $16.00 Emporia:"
+  - "Emporia Golf Course $9.50 McPherson:"
+  - "Turkey Creek Golf Course $16.00 $18.00 Garden City:"
+  - "Hesston Golf Course $10.00 Hutchinson:"
+  - "Salina Municipal Golf Course $15.00 Emporia:"
+- City of Hays, 2026-12-03, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_12032026-1652
+  - "Forbes Golf Course $16.00 $16.00 Emporia:"
+  - "Emporia Golf Course $9.50 McPherson:"
+  - "Turkey Creek Golf Course $16.00 $18.00 Garden City:"
+  - "Hesston Golf Course $10.00 Hutchinson:"
+  - "Salina Municipal Golf Course $15.00 Emporia:"
+- City of Hays, 2026-11-19, minutes: minutes, https://www.haysusa.com/AgendaCenter/ViewFile/Minutes/_11192026-1649
+  - "Reno County’s transit system in Hutchinson, funded by the County’s general fund and a dedicated mill levy totaling roughly $700,000 in local match; and Lawrence, where the City partners with the University of Kansas using a dedicated sales tax generating about $5 million per year, which voters recen"
+  - "City-operated fixed-route system funded through the City’s general fund at approximately $300,000 per year. • Garden City:"
+  - "City-operated fixed-route system funded through a 1% sales tax generating approximately $209,000 annually. • Emporia (LCAT):"
+  - "Kruse added that Garden City had been providing dispatch services for Dodge City, though Dodge City is transitioning to its own dispatch software."
+- City of Edgerton council and planning commission, 2026-11-12, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/AMENDED-FINAL-PACKET-11.12.26.pdf
+  - Also mentions: site plan, zoning
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "CONSIDER COURT ORDER REGARDING PETITION FOR PROPOSED ORDINANCE TO PROHIBIT HIGH IMPACT DATA CENTERS IN EDGERTON Motion: ____ Second: ___ Vote: ______ 28."
+  - "CONSIDER PETITION FOR PROPOSED ORDINANCE TO PROHIBIT TIER 2 AND TIER 3 BATTERY ENERGY STORAGE SYSTEMS (BESS) IN EDGERTON Motion: ____ Second: ___ Vote: ______ 30."
+- City of Edgerton council and planning commission, 2025-05-08, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/CITY-COUNCIL-PACKET-05.08.25.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "Stokes  Turning speed is 15 mph (right-turn)  The values presented in this table represent minimum right-turn design hour volumes (vph) required to warrant right-turn treatments (lane or taper)  DDHV = directional design hourly volumes Two-lane highway example—A new development along US-50 (two-l"
+- City of Edgerton council and planning commission, 2024-12-12, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-12.12.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-8.11.22.pdf
+  - Leads named: Evergy generation
+  - Also mentions: rezon
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Council-Packet-01-09-20.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "Public Comments. 1 Doug Hutchinson, Representative for D & J Land And Development LLC, distributed to the City Council an update (documents attached to these minutes) regarding the proposed Project Lonestar located on the southwest corner of 199th and Homestead Lane that included status of acres sol"
+  - "Hutchinson stated that 70% of the lots were already sold (21 acres of Phase I) and highlighted types of uses in the proposed project."
+- City of Edgerton council and planning commission, date not shown, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-07-25-19.pdf
+  - Also mentions: variance
+  - "Doug Hutchinson, Representative from D & J Land Development, introduced himself to Council and spoke on future development at 199th and Homestead. 7."
+  - "Hutchinson addressed the updates in Article 12 and stated the importance of line of sight for signs near I-35."
+  - "Hutchinson also stated that for their specific property they would seek a variance from the code."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/08-08-19-Council-Packet-FINAL.pdf
+  - Also mentions: variance
+  - "Speakers are limited to three (3) minutes."
+  - "Doug Hutchinson, Representative from D & J Land Development, introduced himself to Council and spoke on future development at 199th and Homestead. 7."
+  - "Hutchinson addressed the updates in Article 12 and stated the importance of line of sight for signs near I-35."
+  - "Hutchinson also stated that for their specific property they would seek a variance from the code."
+  - "May contain an auditory speaker."
+- City of Edgerton council and planning commission, date not shown, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-12-12-19.pdf
+  - "Public Comments. 1 Doug Hutchinson, Representative for D & J Land And Development LLC, distributed to the City Council an update (documents attached to these minutes) regarding the proposed Project Lonestar located on the southwest corner of 199th and Homestead Lane that included status of acres sol"
+  - "Hutchinson stated that 70% of the lots were already sold (21 acres of Phase I) and highlighted types of uses in the proposed project."
+
+### Jeffrey Energy Center (L100000103922), pottawatomie County
+
+- Cowley County Commission and Planning and Zoning, 2024-02-06, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_02062024-82?packet=true
+  - "There are three other large tributaries, the Walnut River, Beaver Creek, and Grouse Creek all running in a southerly direction."
+  - "There are five types of trees primarily found on the river: cottonwood, sycamore, walnut, oak, and hackberry."
+  - "Climate 10 The climate is described as humid continental with cold winters and hot summers (Walnut Basin Advisory Committee, Kansas Water Office)."
+  - "Based in Winfield, Bluegrass Festival in Winfield - 3rd week in Walnut Valley Festival this event draws in September."
+  - "Kansas Sterling House of Arkansas City KS Assisted living facility in Arkansas City, Arkansas City Kansas Medicalodges Arkansas Arkansas City KS Nursing home in Arkansas City, Kansas City Arkansas City Arkansas City KS Retirement community in Arkansas City, Presbyterian Manor Kansas Walnut Towers Wi"
+- Pottawatomie County Commission and Planning and Zoning, 2026-08-20, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_08202026-826
+  - "Marys Dusty Schwandt Onaga Jeffrey Tapp Wamego Theresa Breymeyer Wamego Raelynn Miller Belvue Carrie Ross Blaine Nichelle Fortunado St."
+  - "Marys Michele Jacobs Wamego Jaclyn Mullins Topeka Chase Ebert Wamego Natalie Gordon Westmoreland Nicholas Ridder Olsburg Scott Carmichael Wamego Cindy Falk Onaga Alexium Wood Wamego Natha Manges Burns Westmoreland Lawrence Ubel Wheaton Bill Kilian?"
+  - "Marys Shanna Goodman Wamego Matt Ubel Wheaton Chad Kinsley Wamego Andy Robinson St."
+  - "Marys Kieryn McCann McPherson Marsha DeHart Olsburg There were twenty-four Zoom attendees – Listening option only Call to order McCormack called the meeting to order at 6:00 P.M."
+  - "He explained the sign-up card for speaking / making comments He explained the hearing procedure and stated those who wished to speak would be permitted 3 minutes."
+- Pottawatomie County Commission and Planning and Zoning, 2026-05-21, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_05212026-814
+  - "(from sign-in sheet) Andy Robinson 27855 Jeffrey Rd."
+  - "Wamego Shanna Goodman 1004 Lincoln Wamego Doug & Della Brackenbury 19535 Indian Creek Rd."
+  - "The Chair explained the meeting procedure and stated the proposed data center regulations are a discussion item only for the Planning Commission."
+  - "Discussion – Data Center Regulations The Chair gave an update on discussion at previous meetings."
+  - "The definition of a data center and size was discussed."
+- Pottawatomie County Commission and Planning and Zoning, 2026-04-30, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_04302026-813
+  - Also mentions: zoning
+  - "Gregg Webster – Zoning Administrator Others in Attendance (from the sign-in sheet) Maria Jackson 27435 Jeffrey Rd."
+  - "Discussion – Data Center Regulations The Chair updated the audience on past discussions and the process moving forward."
+  - "The Chair suggested only placing data centers only where the infrastructure exists."
+  - "Discussion on storm water, building codes, and data center size definition."
+  - "It was suggested to add to section 9.5.3, language from Busby’s proposed regulations Back-Up Generator Standards Section 13.9, stating that back-up generators can’t become the primary source of power generation."
+- Pottawatomie County Commission and Planning and Zoning, 2026-04-16, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_04162026-803
+  - "George Andy Robinson 27855 Jeffrey Rd."
+  - "Data Center Regulations - Discussion Snow showed a slide presentation and discussed the definition, sizing, electrical measurements, and authority to regulate impact issues."
+- Pottawatomie County Commission and Planning and Zoning, 2026-03-19, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_03192026-802
+  - Also mentions: development agreement, payment in lieu
+  - "Wamego Andy Robinson 27855 Jeffrey Rd."
+  - "Marys Shanna Goodman Pott."
+  - "Discussion – Data Center Regulations The Chair recapped previous discussions and reviewed material provided by the County Planner."
+  - "He stated there are currently no regulations regarding data centers."
+  - "Busby discussed his research and reviewed his proposed regulations. *Nathan Henry arrived at the meeting - 7:35 PM* Ross stated data centers can be huge water users."
+- Pottawatomie County Commission and Planning and Zoning, 2026-02-19, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_02192026-801
+  - "(from sign-in sheet) Andy Robinson 27855 Jeffrey Rd."
+  - "Data Center Regulations - Discussion There was discussion about what data centers are, locations, restrictions, sizes, moratorium and protecting agricultural land."
+- Pottawatomie County Commission and Planning and Zoning, 2026-01-21, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_01212026-791
+  - "Brandon Will, Evergy-Jeffrey Energy Center introduced Cody Hill, who will be taking over the Environmental Analyst role at Jeffrey Energy Center."
+  - "There was a small ammonia release at Jeffrey Energy Center in November that was reported to the EPA."
+- City of Osawatomie, 2026-08-13, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_08132026-85
+  - Also mentions: zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA August 13, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – August 27. 2026 OSAWATOMIE CITY COUNCIL AGENDA August 27, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Ordinance ___ - Adopting the 2027 Budget for the City of Osawatomie 11."
+  - "Adjourn NEXT REGULAR MEETING – September 10, 2026 Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+- City of Osawatomie, 2026-07-23, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_07232026-84
+  - Also mentions: development agreement, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA July 23, 2026 6:00 p.m. | OSAWATOMIE MIDDLE SCHOOL | 428 Pacific Avenue 1."
+  - "Adjourn NEXT REGULAR MEETING – August 13, 2026 OSAWATOMIE CITY COUNCIL AGENDA August 13, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – August 27. 2026 Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+  - "This administration is already deeming these hyperscale data centers as critical infrastructure."
+- City of Osawatomie, 2026-07-09, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_07092026-83
+  - "OSAWATOMIE CITY COUNCIL AGENDA July 9, 2026 6:00 p.m. | OSAWATOMIE MIDDLE SCHOOL | 428 Pacific Avenue 1."
+  - "Adjourn NEXT REGULAR MEETING – July 23, 2026 OSAWATOMIE CITY COUNCIL AGENDA July 23, 2026 6:00 p.m. | OSAWATOMIE MIDDLE SCHOOL | 428 Pacific Avenue 1."
+  - "Adjourn NEXT REGULAR MEETING – August 13, 2026 Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+  - "Polly Plain (330 Main Street) ~ I feel that the data center will not help the tax base."
+- Ellis County Commission and Planning and Zoning, 2026-11-16, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_11162026-788
+  - "Other 8 5 2 Write-In Totals 9 6 2 Not Assigned 1 1 0 0 Total Votes Cast 10,625 6,687 3,493 445 GOV I LT GOV Vote For 1 TOTAL Election Early Advance Day Voting Mail REPJyMasterson Jeffrey Klemp 6,792 4,602 1,991 199 DEM Cindy Holscher KC Ohaebosim 3,832 2,092 1,500 240 Write-In:"
+- Ellis County Commission and Planning and Zoning, 2026-05-19, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_05192026-749
+  - Also mentions: conditional use
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "There would be a loss in fees collected for the waste being delivered to the transfer station which will not cover the cost of the trash being delivered to Garden City."
+  - "However, if approved, and upon commencement date, Ellis County would receive approximately $6,285 per megawatt, or $1,100,000 the first year."
+  - "The proposed construction of the solar facility includes solar panels, racking equipment, inverter stations (convert the power from direct current to alternating current), gravel access roads, a collector substation (convert the power from medium voltage to high voltage), operations and maintenance "
+  - "No overhead lines are allowed or permitted pursuant to this CUP, including within road right-of-way, except within that portion of the Property to be linked or used for the collector substation. e."
+- City of Edgerton council and planning commission, 2026-03-26, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-03.26.2026.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "Jeffrey Grote of Emergency Services Consulting International (ESCI) presented findings from a study commissioned by the City of Edgerton regarding fire protection services governance options."
+  - "A draft of the new proposed regulations was presented to the Planning Commission at their March 10, 2026 meeting, where a public hearing was held with no speakers, though one individual provided written correspondence for the record, which is included within the attached draft minutes from that meet"
+- City of Edgerton council and planning commission, 2026-03-12, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-3.12.2026.pdf
+  - "Jeffrey Grote of Emergency Services Consulting International (ESCI) presented findings from a study commissioned by the City of Edgerton regarding fire protection services governance options."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Packet_11-12-20.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "As of the 2010 census, the city population was 1,671. + Population: 1671 ++ Part time Parks and Recreation + Miles to the Nearest Major Employees: 1 Metropolitan Area: 37 miles to ++ Acres of Park Land: 38 Kansas City ++ Acres of Athletics Land: 5 + City Budget: $3,520,000 ++ Community Facilities: 1"
+  - "Yes, pool with diving ++ Parks and Recreation Revenue: n/a board ++ Full time Parks and Recreation ++ Number of Parks: 1 Employees: 3 ++ Part time Parks and Recreation Employees: 46 22 Moundridge, Kansas Moundridge is a city in McPherson County, Kansas."
+  - "Ed Eilert Jeffrey O."
+  - "It also provides education and support to Spanish-speaking families."
+
+### Lawrence Energy Center (Kansas) (L100000103924), douglas County
+
+- Cowley County Commission and Planning and Zoning, 2026-02-17, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_02172026-355?packet=true
+  - "Vote 3-0 • Lucas Goff, County Administrator, presented Commissioners with a request from Scott Wheeler, Jr to write a letter of support for the 70th Anniversary of The Lawrence Welk Show national debut."
+  - "Commissioner Wilt moved, Chairman Maxwell seconded to approve the requested letter of support for the 70th Anniversary of The Lawrence Welk Show national debut as presented."
+  - "Vote 3-0 Regular County Commission Meeting Minutes Tuesday, February 3, 2026 3 • Karen Madison, County Clerk, presented township annual reports from Bolton, Liberty, Maple, Ninnescah, Pleasant Valley, Richland, Salem, Sheridan, Silver Creek, Tisdale, Vernon and Walnut townships."
+- Cowley County Commission and Planning and Zoning, 2026-02-03, minutes: minutes, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Minutes/_02032026-353
+  - "Vote 3-0 • Lucas Goff, County Administrator, presented Commissioners with a request from Scott Wheeler, Jr to write a letter of support for the 70th Anniversary of The Lawrence Welk Show national debut."
+  - "Commissioner Wilt moved, Chairman Maxwell seconded to approve the requested letter of support for the 70th Anniversary of The Lawrence Welk Show national debut as presented."
+  - "Vote 3-0 Regular County Commission Meeting Minutes Tuesday, February 3, 2026 3 • Karen Madison, County Clerk, presented township annual reports from Bolton, Liberty, Maple, Ninnescah, Pleasant Valley, Richland, Salem, Sheridan, Silver Creek, Tisdale, Vernon and Walnut townships."
+- Cowley County Commission and Planning and Zoning, 2026-02-03, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_02032026-353?packet=true
+  - "Consideration of a request for a letter of support for the 70th Anniversary of The Lawrence Welk Show national debut."
+  - ""The Lawrence Welk Show" played a variety of genres including Country, Jazz, Polka, and Patriotic, included tap and other dancing, and sought to be family friendly entertainment."
+  - "We respect Lawrence Welk and "The Lawrence Welk Show” and recognize its long-lasting contribution to American music and culture, hope it and his memory will continue to be treasured and handed down to future generations, and that he and the show will be a source of unity and inspiration for Kansans "
+  - "The Cuyahoga County Council in the State of Ohio is pleased to support your efforts, both state and nationwide, to raise awareness and celebrate the 70th Anniversary of The Lawrence Welk Show's national debut, as well as its positive contributions to music, television, and pop culture."
+  - "The stories of Lawrence Welk and Myron Floren are examples of what someone from anywhere in America can achieve, as they were both sons of Midwestern farmers who persevered."
+- Cowley County Commission and Planning and Zoning, 2024-02-06, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_02062024-82?packet=true
+  - "There are three other large tributaries, the Walnut River, Beaver Creek, and Grouse Creek all running in a southerly direction."
+  - "There are five types of trees primarily found on the river: cottonwood, sycamore, walnut, oak, and hackberry."
+  - "Climate 10 The climate is described as humid continental with cold winters and hot summers (Walnut Basin Advisory Committee, Kansas Water Office)."
+  - "Based in Winfield, Bluegrass Festival in Winfield - 3rd week in Walnut Valley Festival this event draws in September."
+  - "Kansas Sterling House of Arkansas City KS Assisted living facility in Arkansas City, Arkansas City Kansas Medicalodges Arkansas Arkansas City KS Nursing home in Arkansas City, Kansas City Arkansas City Arkansas City KS Retirement community in Arkansas City, Presbyterian Manor Kansas Walnut Towers Wi"
+- Pottawatomie County Commission and Planning and Zoning, 2026-09-17, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_09172026-837
+  - "(from sign-in sheet) Arturo Mauricio KMAN Radio Raelynn Michaelis Belvue Ruth Ridder Olsburg Tony Ridder Olsburg Mark Ebert Wamego Anne Fredrickson Wamego Dan Davies Onaga Lawrence Ubel Wheaton Matt Ubel Wheaton James Ross Wheaton Amber Starling Manhattan John Watt Junction City Susan Watt Wamego Zo"
+  - "Discussion – Data Center Regulations Vincent felt the public hearing on August 20 went well and the public provided good comments He suggested the Butler County, KS regulations should be reviewed as there are good sections on decommissioning, financial assurance and an annual compliance report."
+  - "Ross discussed the possibility of having a professional review of applications for data centers, battery energy storage systems, and solar farms, with the cost paid for by the applicant."
+  - "He suggested even there should be a required water usage report from the data center operator."
+  - "Schwandt suggested copying the existing items in the UDR into the data center regulations."
+- Pottawatomie County Commission and Planning and Zoning, 2026-09-14, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_09142026-830
+  - "Lawrence Ubel Resident Present 8:30 a.m."
+  - "Chad Kinsley informed commission that Thursday at 4:00PM, there was a City/County meeting and 24 corridor was being discussed, asked if any were interested in attending a pre-conference session on data centers at KAC, stated next week is the Green Valley hearing and will share results from ballots r"
+- Pottawatomie County Commission and Planning and Zoning, 2026-08-20, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_08202026-826
+  - "Marys Dusty Schwandt Onaga Jeffrey Tapp Wamego Theresa Breymeyer Wamego Raelynn Miller Belvue Carrie Ross Blaine Nichelle Fortunado St."
+  - "Marys Michele Jacobs Wamego Jaclyn Mullins Topeka Chase Ebert Wamego Natalie Gordon Westmoreland Nicholas Ridder Olsburg Scott Carmichael Wamego Cindy Falk Onaga Alexium Wood Wamego Natha Manges Burns Westmoreland Lawrence Ubel Wheaton Bill Kilian?"
+  - "Marys Shanna Goodman Wamego Matt Ubel Wheaton Chad Kinsley Wamego Andy Robinson St."
+  - "Marys Kieryn McCann McPherson Marsha DeHart Olsburg There were twenty-four Zoom attendees – Listening option only Call to order McCormack called the meeting to order at 6:00 P.M."
+  - "He explained the sign-up card for speaking / making comments He explained the hearing procedure and stated those who wished to speak would be permitted 3 minutes."
+- Pottawatomie County Commission and Planning and Zoning, 2026-08-18, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_08182026-836
+  - "(from sign-in sheet) Lawrence Ubel Wheaton Matt Ubel Wheaton Daniel Davies Havensville Derek Tollefson Soldier Patsy Tollefson Soldier Drake Tollefson Soldier There were three Zoom attendees – Listening option only Call to order McCormack called the meeting to order at 7:00 P.M."
+  - "Data Center Regulations - Discussion The Chair discussed the proposed procedure for the public hearing on August 20."
+- Pottawatomie County Commission and Planning and Zoning, 2026-07-16, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_07162026-827
+  - "(from sign-in sheet) Arturo Mauricio KMAN Radio Steve Kaiser St Marys Ben Kaiser St Marys Kirk Lowell Wamego Lawrence Ubel Wheaton Matt Ubel Wheaton John Watt Junction City Daniel Davies Havensville Susan Watt Wamego There were three Zoom attendees – Listening option only Call to order McCormack cal"
+  - "Discussion – Proposed Data Center Regulations Snow gave an update on the upcoming public hearing on the proposed regulations."
+- Pottawatomie County Commission and Planning and Zoning, 2025-08-25, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_08252025-755
+  - "Shanna Goodman Economic Development Present 9:25 a.m."
+  - "Lawrence Ubel Resident Present 10:00 a.m."
+  - "Shana Goodman provided an update: keep taxes low, meeting with Evergy, housing development, community growth calendar, and asked commissioners to write a letter of support for a housing development grant, located in Wamego. 5.3 KCAMP:"
+- City of Osawatomie, 2026-12-10, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_12102026-104
+  - "OSAWATOMIE CITY COUNCIL AGENDA December 10, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Pay Application(s) - BG Consultants – Osawatomie WTP Design - $14,415.00 - BG Consultants – Osawatomie WWTP Feasibility Assessment - $2,660.75 D. 2027 CMB Licenses - Casey’s – 6th Street - Casey’s – East Main Street - Whistlestop - Bogey’s (Osawatomie Golf Course) - Gas Mart E."
+  - "Resolution 1406 – Updating Osawatomie Intersection Control Map 11."
+  - "Adjourn NEXT REGULAR MEETING – January 14, 2027 OSAWATOMIE CITY COUNCIL AGENDA January 14, 2027 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – January 28, 2027 Osawatomie, Kansas."
+- City of Osawatomie, 2026-11-12, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_11122026-99
+  - "OSAWATOMIE CITY COUNCIL AGENDA November 12, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Discuss School Bus Unloading Zone at Osawatomie Middle School 12."
+  - "Adjourn NEXT REGULAR MEETING – December 10, 2026 OSAWATOMIE CITY COUNCIL AGENDA December 10, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – January 14, 2027 Osawatomie, Kansas."
+  - "Do you research the effects that data centers inflect on our communities?"
+- City of Osawatomie, 2026-10-22, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_10222026-98
+  - "OSAWATOMIE CITY COUNCIL AGENDA October 22, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – November 12, 2026 OSAWATOMIE CITY COUNCIL AGENDA November 12, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – December 10, 2026 Osawatomie, Kansas."
+  - "Sarah Dorsett ~ I am a member of the Osawatomie Arts Commission."
+  - "The Osawatomie High School Junior Trip Fundraiser will have hamburgers, hot dogs and chips."
+- City of Osawatomie, 2026-10-22, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_10222026-98
+  - "Osawatomie, Kansas."
+  - "Do you research the effects that data centers inflect on our communities?"
+  - "T Jennifer McMahon (320 Brown Ave.) ~ I want to take the opportunity to thank the Osawatomie city council and city manager for working on my behalf."
+  - "COUNCIL REPORTS Lawrence Dickinson ~ I had a good time at the League Conference."
+  - "MAYOR’S REPORT Nick Hampson ~ I would echo Lawrence’s comment on the conference."
+- City of Osawatomie, 2026-10-08, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_10082026-96
+  - Also mentions: annex, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA October 8, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – October 22, 2026 OSAWATOMIE CITY COUNCIL AGENDA October 22, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – November 12, 2026 Osawatomie, Kansas."
+  - "Does the city have a task force that goes out and finds information about a data center?"
+  - "Data centers take a lot of power."
+- City of Osawatomie, 2026-09-24, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_09242026-95
+  - Leads named: Sherlock
+  - Also mentions: annex, development agreement, rezon, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA September 24, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – October 8, 2026 OSAWATOMIE CITY COUNCIL AGENDA October 8, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – October 22, 2026 Osawatomie, Kansas."
+  - "Barnett, Darlene Jenisch, Hyun Ju Gil Snow, Tilden Snow, Frank Henderson, Polly Plain, Andrew Baumann, Laury Dean, Henry Johns, David Ash, Woody McDougal, Ian Day, Clayton Sherlock, Sarah Markwell, Natalia Cortez-Barb, Elizabeth Holmes, Chastity Hendrickson, Jay Vehige, Jeff Hartl, Kim Schwinn, Kier"
+  - "INVOCATION. – Pastor Hyun Ju Gil Snow – Osawatomie First United Methodist Church CONSENT AGENDA."
+- City of Osawatomie, 2026-09-24, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_09242026-95
+  - Also mentions: annex, zoning
+  - "Osawatomie, Kansas."
+  - "Does the city have a task force that goes out and finds information about a data center?"
+  - "Data centers take a lot of power."
+  - "Jeff Hartl (37765 Cresent Hill Road) ~ We are being told that the future is in data centers."
+  - "Once you build these monstrosities, it will be too late for the environment, Osawatomie, Miami County and the world."
+- City of Osawatomie, 2026-09-10, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_09102026-91
+  - "OSAWATOMIE CITY COUNCIL AGENDA September 10, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Appointments – Gabrielle Martin – Osawatomie Public Library Board of Trustees 10."
+  - "Adjourn NEXT REGULAR MEETING – September 24, 2026 OSAWATOMIE CITY COUNCIL AGENDA September 24, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – October 8, 2026 Osawatomie, Kansas."
+  - "Jeff Dorsett (109 Shady Lane) ~ Osawatomie Ambassadors is about six months old."
+- City of Osawatomie, 2026-09-10, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_09102026-91
+  - Leads named: Sherlock
+  - Also mentions: zoning
+  - "Osawatomie, Kansas."
+  - "Barnett, Darlene Jenisch, Hyun Ju Gil Snow, Tilden Snow, Frank Henderson, Polly Plain, Andrew Baumann, Laury Dean, Henry Johns, David Ash, Woody McDougal, Ian Day, Clayton Sherlock, Sarah Markwell, Natalia Cortez-Barb, Elizabeth Holmes, Chastity Hendrickson, Jay Vehige, Jeff Hartl, Kim Schwinn, Kier"
+  - "INVOCATION. – Pastor Hyun Ju Gil Snow – Osawatomie First United Methodist Church CONSENT AGENDA."
+  - "Pastor Hyun Ju Gil Snow – The Osawatomie Ministerial Association is sponsoring a big tent revival in honor of the Freedom Festival on Sunday, September 20th at the John Brown Park from 10:30 a.m. to 4 p.m."
+  - "We will have no recourse to protect our families and land from corporations including data centers."
+- City of Osawatomie, 2026-08-27, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_08272026-88
+  - "OSAWATOMIE CITY COUNCIL AGENDA August 27, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Ordinance 3883 – Adopting the 2027 Budget for the City of Osawatomie 11."
+  - "Adjourn NEXT REGULAR MEETING – September 10, 2026 OSAWATOMIE CITY COUNCIL AGENDA September 10, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – September 24, 2026 Osawatomie, Kansas."
+  - "Why are we being asked to sacrifice our drinking water to cool these data centers?"
+- City of Osawatomie, 2026-08-27, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_08272026-88
+  - "Osawatomie, Kansas."
+  - "Jeff Dorsett (109 Shady Lane) ~ Osawatomie Ambassadors is about six months old."
+  - "They share the important history of Osawatomie and what Osawatomie has to offer to visitors and locals."
+  - "Troy Harp (33301 Osawatomie Rd) ~ The citizens of Osawatomie has submitted a petition that has been certified by the county clerk."
+  - "Let the people of Osawatomie have their say in the legal process."
+- City of Osawatomie, 2026-08-13, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_08132026-85
+  - "Osawatomie, Kansas."
+  - "Why are we being asked to sacrifice our drinking water to cool these data centers?"
+  - "The strength of Osawatomie has never come from big industrial corporations."
+  - "We should not still be considering a data center."
+  - "Polly Plain (330 Main St.) ~ Polly read the seven deadly sins from Laura Carter of Virgina illustrating how they apply to the data center and leadership in Osawatomie."
+- City of Osawatomie, 2026-07-23, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_07232026-84
+  - Also mentions: development agreement, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA July 23, 2026 6:00 p.m. | OSAWATOMIE MIDDLE SCHOOL | 428 Pacific Avenue 1."
+  - "Adjourn NEXT REGULAR MEETING – August 13, 2026 OSAWATOMIE CITY COUNCIL AGENDA August 13, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – August 27. 2026 Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+  - "This administration is already deeming these hyperscale data centers as critical infrastructure."
+- City of Osawatomie, 2026-07-09, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_07092026-83
+  - "OSAWATOMIE CITY COUNCIL AGENDA July 9, 2026 6:00 p.m. | OSAWATOMIE MIDDLE SCHOOL | 428 Pacific Avenue 1."
+  - "Adjourn NEXT REGULAR MEETING – July 23, 2026 OSAWATOMIE CITY COUNCIL AGENDA July 23, 2026 6:00 p.m. | OSAWATOMIE MIDDLE SCHOOL | 428 Pacific Avenue 1."
+  - "Adjourn NEXT REGULAR MEETING – August 13, 2026 Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+  - "Polly Plain (330 Main Street) ~ I feel that the data center will not help the tax base."
+- City of Osawatomie, 2026-07-09, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_07092026-83
+  - Also mentions: development agreement, zoning
+  - "Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+  - "This administration is already deeming these hyperscale data centers as critical infrastructure."
+  - "Troy Harp (33301 Osawatomie Road) ~ The city entered a predevelopment agreement with Alcove promising to collaborate on securing the necessary approvals."
+  - "There is no definition of a hyperscale data center in the zoning code."
+- City of Osawatomie, 2026-06-25, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_06252026-82
+  - Also mentions: special use, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA June 25, 2026 6:00 p.m. | OSAWATOMIE MIDDLE SCHOOL | 428 Pacific Avenue 1."
+  - "Adjourn NEXT REGULAR MEETING – July 9, 2026 OSAWATOMIE CITY COUNCIL AGENDA July 9, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – July 23, 2026 Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+  - "Troy Harp (33301 Osawatomie Road) ~ The city’s zonings ordinances establish what uses are allowed, where they are allowed, and under what conditions they may operate."
+- City of Osawatomie, 2026-06-25, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_06252026-82
+  - "Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+  - "Polly Plain (330 Main Street) ~ I feel that the data center will not help the tax base."
+  - "The presence of a data center is going to scare people away."
+  - "Laury Dean (1110 Pacific Ave) ~ When will the Osawatomie City Council be releasing the results of an environmental impact study to show the implications that the expanding resource pool will affect only the residents and not non-residents?"
+- City of Osawatomie, 2026-06-11, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_06112026-69
+  - "OSAWATOMIE CITY COUNCIL AGENDA June 11, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – June 25, 2026 OSAWATOMIE CITY COUNCIL AGENDA June 25, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – July 9, 2026 Osawatomie, Kansas."
+  - "Troy Harp (33301 Osawatomie Road) ~ My property is 75 yards from where the proposed data center is going to be."
+  - "There are natural gas lines that run through my property and through these proposed data center buildings that they are talking about."
+- City of Osawatomie, 2026-06-11, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_06112026-69
+  - Also mentions: special use, zoning
+  - "Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+  - "Troy Harp (33301 Osawatomie Road) ~ The city’s zonings ordinances establish what uses are allowed, where they are allowed, and under what conditions they may operate."
+  - "A hyperscale data center or an AI factory is not defined anywhere in the zoning code."
+  - "The zoning ordinance never contemplated placing a hyperscale data center next to existing homes, businesses, properties or behavioral health facilities."
+- City of Osawatomie, 2026-05-28, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_05282026-68
+  - Also mentions: annex, tax abatement, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA May 28, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – June 11, 2026 OSAWATOMIE CITY COUNCIL AGENDA June 11, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – June 25, 2026 Osawatomie, Kansas."
+  - "Chris Bowles (30750 Osawatomie Road) ~ Across the United States, communities that have welcomed data centers have experienced $1 billion or more per year in tax loss subsidies."
+  - "The Joliete aquifer is projected to run dry by 2030 due to their industrial and data center water depletion."
+- City of Osawatomie, 2026-05-14, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_05142026-67
+  - Also mentions: zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA May 14, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "XVI, Article 1 of City Code pertaining to Meetings of the Osawatomie Planning Commission 11."
+  - "Adjourn NEXT REGULAR MEETING – May 28, 2026 OSAWATOMIE CITY COUNCIL AGENDA May 28, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – June 11, 2026 Osawatomie, Kansas."
+  - "Chris Bowles (30750 Osawatomie Road) ~ Was the City represented by an independent counsel through negotiations with Alcove and GW Weld?"
+- City of Osawatomie, 2026-05-14, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_05142026-67
+  - Also mentions: annex, tax abatement, zoning
+  - "Osawatomie, Kansas."
+  - "Chris Bowles (30750 Osawatomie Road) ~ Across the United States, communities that have welcomed data centers have experienced $1 billion or more per year in tax loss subsidies."
+  - "The Joliete aquifer is projected to run dry by 2030 due to their industrial and data center water depletion."
+  - "What are the benefits from this data center?"
+  - "Troy Harp (33301 Osawatomie Road) ~ The data center will be 75 – 80 years from my deck located behind my house."
+- City of Osawatomie, 2026-04-23, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_04232026-66
+  - "Osawatomie, Kansas."
+  - "Chris Bowles (30750 Osawatomie Road) ~ Was the City represented by an independent counsel through negotiations with Alcove and GW Weld?"
+  - "PRESENTATIONS, PROCLAMATIONS AND APPOINTMENTS ARBOR DAY 2026 – Lawrence Dickinson read the proclamation – Motion made by Schasteen, seconded by Bratton to approve the 2026 Arbor Day proclamation as presented."
+  - "RESOLUTION 1374 – ESTABLISHING ANNUAL MUNICIPAL EMPLOYEE APPRECIATION PROCLAMATION - The City of Osawatomie is served by a dedicated workforce across a wide range of professions, many of which are recognized each year through nationally established recognition days and weeks."
+  - "Lawrence Dickinson ~ I would like to second what Keven said."
+- City of Osawatomie, 2026-04-09, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_04092026-65
+  - "OSAWATOMIE CITY COUNCIL AGENDA April 9, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – April 23, 2026 OSAWATOMIE CITY COUNCIL AGENDA April 23, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – May 14, 2026 Osawatomie, Kansas."
+  - "INVOCATION. – Lawrence Dickinson – First Presbyterian Church CONSENT AGENDA."
+  - "Ian Day (36397 W. 367th Street) ~ Asked questions regarding the data center."
+- City of Osawatomie, 2026-03-26, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_03262026-64
+  - Also mentions: mou, power purchase, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA March 26, 2026 6:00 p.m. | City Auditorium | 411 11th Street 1."
+  - "Resolution 1368 – Updating City of Osawatomie Event Operating Procedures B."
+  - "Adjourn NEXT REGULAR MEETING – April 9, 2026 OSAWATOMIE CITY COUNCIL AGENDA April 9, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – April 23, 2026 Osawatomie, Kansas."
+  - "Ian Day (36397 W. 367th Street) ~ Expressed his concerns regarding light and noise pollution that would be produced by a data center."
+- City of Osawatomie, 2026-03-26, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_03262026-64
+  - "Osawatomie, Kansas."
+  - "INVOCATION. – Lawrence Dickinson – First Presbyterian Church CONSENT AGENDA."
+  - "Ian Day (36397 W. 367th Street) ~ Asked questions regarding the data center."
+  - "Who is Alcove building the data center for?"
+  - "When will the data center be placed on the agenda for discussion with the public."
+- City of Osawatomie, 2026-03-12, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_03122026-45
+  - Also mentions: zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA March 12, 2026 6:00 p.m. | City Auditorium | 411 11th Street 1."
+  - "Pacific (2) 715 Walnut / Resolution 1357 - Condemnation of 715 Walnut (3) 715 Pacific / Resolution 1358 - Condemnation of 715 Pacific (4) 1130 Walnut / Resolution 1359 - Condemnation of 1130 Walnut (5) 820 10th Street / Resolution 1360 - Condemnation of 820 10th Street (6) 510 18th Street #1 / Resol"
+  - "Adjourn NEXT REGULAR MEETING – March 26, 2026 OSAWATOMIE CITY COUNCIL AGENDA March 26, 2026 6:00 p.m. | City Auditorium | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – April 9, 2026 Osawatomie, Kansas."
+  - "Motion made by Schasteen, seconded by Macek to approve Resolution 1352 – Establishing the calendar for the adoption of the 2027 budget for the City of Osawatomie, Kansas as presented."
+- City of Osawatomie, 2026-02-26, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_02262026-46
+  - "OSAWATOMIE CITY COUNCIL AGENDA February 26, 2026 6:00 p.m. | City Auditorium | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – March 12, 2026 OSAWATOMIE CITY COUNCIL AGENDA March 12, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Pacific (3) 1130 Walnut / Resolution ___ - Condemnation of 1130 Walnut (4) 510 18th Street #1 / Resolution ___ - Condemnation of 510 18th Street #1 (5) 510 18th Street #2 / Resolution ___ - Condemnation of 510 18th Street #2 (6) 610 18th Street #8 / Resolution ___ - Condemnation of 610 18th Street #"
+  - "Adjourn NEXT REGULAR MEETING – March 26, 2026 Osawatomie, Kansas."
+  - "We will have a pastor come over from Wichita and he will be speaking to the church and anyone who would like to attend from the community."
+- City of Osawatomie, 2026-02-24, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_02242026-21
+  - Also mentions: annex, zoning
+  - "CITY OF OSAWATOMIE PLANNING AND ZONING COMMISSION MEETING AGENDA February 24, 2026 | 5:00pm | CITY AUDITORIUM | Osawatomie KS 66064 1."
+  - "Adjournment City of Osawatomie – Planning and Zoning Commission Minutes of the October 14, 2025 Meeting Osawatomie, Kansas."
+  - "The Planning Commission Meeting was held at Memorial Hall located at 411 11th Street, Osawatomie, KS 66064."
+  - "Scanlon said that he left a copy of the first 54 pages (or first four Articles) of the Revised Zoning Regulations for Osawatomie in the AF Commissioners places tonight."
+  - "Nick Hampson, Mayor Lawrence Dickinson, Council President Dale Bratton Cathy Caldwell Kenny Diehm Tammy Filipin Derek Henness Dan Macek Kevin Schasteen Special thanks to these individuals:"
+- City of Osawatomie, 2026-02-12, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_02122026-49
+  - "Osawatomie, Kansas."
+  - "We will have a pastor come over from Wichita and he will be speaking to the church and anyone who would like to attend from the community."
+  - "Herb Byer (29181 W. 335th St.) ~ I was wondering if there is any information that I could get about the data center?"
+  - "Kathy McElhinery (29209 Lone Star) ~ A data center worries me."
+  - "Shannon Bostick (32582 W. 379th St.) ~ When is the data center going to be placed on the agenda?"
+- City of Osawatomie, 2026-01-22, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_01222026-48
+  - Also mentions: development agreement
+  - "OSAWATOMIE CITY COUNCIL AGENDA January 22, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – February 12, 2026 OSAWATOMIE CITY COUNCIL AGENDA February 12, 2026 6:00 p.m. | City Auditorium | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – February 26, 2026 Osawatomie, Kansas."
+  - "RESOLUTION 1337 – PRE-DEVELOPMENT AGREEMENT – NORTHLAND DATA CENTERS – Main points of note on the development agreement as it currently stands are below: 1."
+  - "Parties – City of Osawatomie and Alcove Development 2."
+- City of Osawatomie, 2026-01-08, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_01082026-47
+  - Also mentions: development agreement, rezon, special use, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA January 8, 2026 6:00 p.m. | CITY AUDITORIUM | 439 MAIN STREET 1."
+  - "Resolution 1337 – Pre-Development Agreement – Northland Data Centers B."
+  - "Adjourn NEXT REGULAR MEETING – January 22, 2026 OSAWATOMIE CITY COUNCIL AGENDA January 22, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – February 12, 2026 Osawatomie, Kansas."
+  - "Polly Inscore ~ I am here tonight to address a serious issue that places the City of Osawatomie at legal and ethical risk."
+- Ellis County Commission and Planning and Zoning, 2026-12-01, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_12012026-793
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "The areas that he reported on was Flint Hills Area Transportation, CityGO in Salina, RCAT with Hutchinson/Reno County and Lawrence Transit."
+  - "The four communities that were more focused on as “peer” communities were D-Tran in Dodge City, Finney County Transit in Garden City, City Bus in Liberal and LCAT in Emporia/Lyon County."
+  - "In speaking with building and grounds, most of the exterior outlets were removed during the 2015 remodel."
+  - "Local provision for regulation of solid waste management N/A Public education efforts related to waste management Tours of the facility, public speaking Assessed valuation, cost and ability to fund the solid waste system Assessed value is $764,140.00 and is funded by Tipping Fees E."
+- Ellis County Commission and Planning and Zoning, 2026-11-19, minutes: minutes, https://www.ellisco.net/AgendaCenter/ViewFile/Minutes/_11192026-789
+  - "The areas that he reported on was Flint Hills Area Transportation, CityGO in Salina, RCAT with Hutchinson/Reno County and Lawrence Transit."
+  - "The four communities that were more focused on as “peer” communities were D-Tran in Dodge City, Finney County Transit in Garden City, City Bus in Liberal and LCAT in Emporia/Lyon County."
+- Ellis County Commission and Planning and Zoning, 2026-05-19, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_05192026-749
+  - Also mentions: conditional use
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "There would be a loss in fees collected for the waste being delivered to the transfer station which will not cover the cost of the trash being delivered to Garden City."
+  - "However, if approved, and upon commencement date, Ellis County would receive approximately $6,285 per megawatt, or $1,100,000 the first year."
+  - "The proposed construction of the solar facility includes solar panels, racking equipment, inverter stations (convert the power from direct current to alternating current), gravel access roads, a collector substation (convert the power from medium voltage to high voltage), operations and maintenance "
+  - "No overhead lines are allowed or permitted pursuant to this CUP, including within road right-of-way, except within that portion of the Property to be linked or used for the collector substation. e."
+- Ellis County Commission and Planning and Zoning, 2026-05-12, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_05122026-748
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "Younger went to Washinton DC, attended the Options meeting, attended the KCCA meeting in Hutchinson and attended the ribbon cutting for the Crisis Intervention Center."
+  - "Study Location Map (Hays, Ellis County, Kansas) Manhattan  Lawrence  Emporia  Smithville www.bgcons.com Page 27 Roadway Characteristics A site visit was performed on Tuesday February 24, 2026 to make field observations and tabulate existing roadway signage."
+  - "Mostly rural/agriculture properties. o Roadway segment abuts Hays city limits and is used by local traffic as a northeast loop road Fig. 3: 41st Street, looking eastbound near 260th Avenue 48th Street (240th Avenue to US-183) Manhattan  Lawrence  Emporia  Smithville Page 2 Page 28 www.bgcons.com "
+  - "Partially located within the city limits of Hays, KS Fig. 4: 48th Street, looking westbound Manhattan  Lawrence  Emporia  Smithville Page 3 Page 29 www.bgcons.com Speed Data and Analysis Traffic speed data was collected by radar on Tuesday February 24, 2026."
+- Ellis County Commission and Planning and Zoning, 2026-01-20, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_01202026-724
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "Zillow.com Page 135 Mill levy Comparison ~ - - ~ -· Emporia , ·- 170.91l - . .... _ --- - - ."
+  - "Garden City .t168!?1 Dodge City Pittsburg - -- - Lawrence •• ~1'2B"Fi7 Hays i.121iBo - - -- 110.00 135.00 160.00 Page 136 Property Tax Comparison Garden City I t'$5;iQ~' -- - - - -- - - - - - - - - - - - -- -- Lawrence Dodge City Emporia Hays . ' - - 1 ,....... $3f436 .. . ."
+  - "Pittsburg . - - - - ..$3)061 $0 $2,000 $4,000 Page 137 Median Family Income Comparison Garden City Hays Lawrence Dodge City Emporia Pittsburg so $25,000 $50,000 $75,000 Source:"
+  - "American Community Survey Page 138 Property Tax/Home Price - --- - - Emporia - • ·n97% - . l ' - Garden City • . 11~9;4~ - - - - - - - - -- - - ~ Dodge City -- ffB6% - - Pittsburg - .-:._ 1~ 83~ - ------- --- - .."
+- City of Hays, 2026-11-19, minutes: minutes, https://www.haysusa.com/AgendaCenter/ViewFile/Minutes/_11192026-1649
+  - "Reno County’s transit system in Hutchinson, funded by the County’s general fund and a dedicated mill levy totaling roughly $700,000 in local match; and Lawrence, where the City partners with the University of Kansas using a dedicated sales tax generating about $5 million per year, which voters recen"
+  - "City-operated fixed-route system funded through the City’s general fund at approximately $300,000 per year. • Garden City:"
+  - "City-operated fixed-route system funded through a 1% sales tax generating approximately $209,000 annually. • Emporia (LCAT):"
+  - "Kruse added that Garden City had been providing dispatch services for Dodge City, though Dodge City is transitioning to its own dispatch software."
+- City of Edgerton council and planning commission, 2026-11-12, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/AMENDED-FINAL-PACKET-11.12.26.pdf
+  - Also mentions: site plan, zoning
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "CONSIDER COURT ORDER REGARDING PETITION FOR PROPOSED ORDINANCE TO PROHIBIT HIGH IMPACT DATA CENTERS IN EDGERTON Motion: ____ Second: ___ Vote: ______ 28."
+  - "CONSIDER PETITION FOR PROPOSED ORDINANCE TO PROHIBIT TIER 2 AND TIER 3 BATTERY ENERGY STORAGE SYSTEMS (BESS) IN EDGERTON Motion: ____ Second: ___ Vote: ______ 30."
+- City of Edgerton council and planning commission, 2026-07-16, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Special-City-Council-Meeting-Packet-07.16.2026.pdf
+  - Leads named: Edgerton data center
+  - Also mentions: conditional use, rezon, site plan, variance, zoning
+  - "LEGAL POSITION STATEMENT—CITY PLANNING COMMISSION On June 9th, Edgerton Planning Commission approved a motion to deny Application FSP2026-0002, Final Site Plan for Edgerton Project located at 31800 W. 196th Street, finding that the submitted plan does not represent an overall development pattern tha"
+  - "McPherson Landfill, Inc. v."
+  - "FINAL SITE PLAN FOR EDGERTON PROJECT LOCATED AT 31800 W. 196TH STREET On June 9, 2026, Edgerton Planning Commission approved a motion to deny Application FSP2026-0002, Final Site Plan for Edgerton Project located at 31800 W. 196th Street, finding that the submitted plan does not represent an overall"
+  - "Typically for those items the applicant seeks a deviation from city code, applicant would provide detailed documentation and support of that request, like DAMAC Digital did related to proposed use of gravel for the surface at the transfer yard and substation."
+  - "During the standard plan review, Staff noted a code deficiency related to the proposed use of gravel as the surface at the proposed transfer yard and substation."
+- City of Edgerton council and planning commission, 2026-07-09, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-7.9.2026.pdf
+  - "Scott Lawrence, a Johnson County resident, expressed his thanks to DAMAC for their interest in spending their money in our small town."
+  - "Lawrence raised his concerns about potential lawsuits and city code violations related to environmental issues and water usage for the proposed data center Carrie Schmidt, a Gardner resident, criticized the lack of public hearings regarding the addition of data centers to business districts."
+  - "Senator Doug Shane, a Miami County resident, gave a thank you to the City Council for their service, and acknowledged the challenges surrounding data centers."
+  - "Mary Rogers, an Edgerton resident, expressed her strong opposition for the data center."
+  - "Representative Courtney Sappington, a Baldwin City resident, acknowledged the concerns about data centers and suggested the Council wait for the state legislature to consider regulations."
+- City of Edgerton council and planning commission, 2026-05-28, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/05.28.2026-FINAL-PACKET.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "Report by the Mayor • City Council discussion of Request for Moratorium on Future Applications for Data Center Development on June 11, 2026 19."
+  - "Hamby, P.E., CFM Vice President 1405 Wakarusa Drive  Lawrence, Kansas 66049 T: 785.749.4474  Web: www.bgcons.com City Council Action Item Council Meeting Date:"
+- City of Edgerton council and planning commission, 2025-03-13, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-03.13.2025.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "Potential base camp sites are in Riverside, Lawrence and KCK."
+- City of Edgerton council and planning commission, 2025-02-27, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-02.27.2025.pdf
+  - "Potential base camp sites are in Riverside, Lawrence and KCK."
+- City of Edgerton council and planning commission, 2024-12-12, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-12.12.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+- City of Edgerton council and planning commission, 2024-06-13, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Work-Session-Packet-06.13.2024.pdf
+  - "PUBLIC HOURS RESEARCH Information was gathered from 21 different community/recreation centers within 30 miles. - Blue Valley (2), Bonner Springs, De Soto, Eudora, JCPRD, Lawrence (4), Leawood, Lenexa, Merriam, Mission, Olathe, Osawatomie, Ottawa, Overland Park (2), Tonganoxie, Shawnee."
+- City of Edgerton council and planning commission, 2024-05-23, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-05.23.2024-reduced.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Final-Packet-AMENDED.pdf
+  - Also mentions: site plan
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "PETITION FOR PROPOSED ORDINANCE TO PROHIBIT HIGH IMPACT DATA CENTERS IN THE CITY OF EDGERTON TO PREVENT INDUSTRIAL NUISANCES, PROTECT THE PROPERTY OF ITS RESIDENTS, AND PRESERVE MUNICIPAL RESOURCE CAPACITY. 16."
+  - "Scott Lawrence, a Johnson County resident, expressed his thanks to DAMAC for their interest in spending their money in our small town."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/FINAL-PACKET.pdf
+  - Leads named: Edgerton data center
+  - Also mentions: site plan
+  - "Approve Termination And Release Of Permanent Drainage Easement At 31800 W. 196th Street, Edgerton, Kansas."
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "This resolution assigns the bonds for IP 32, located on 196th Street, to SparrowHawk LLC."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/00.COMBINEDPACKET.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/zz_08.25.22-City-Council-Meeting-Packet.pdf
+  - Also mentions: planned unit development
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Agenda-PACKET-9.8.22.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/AMENDED-City-Council-Packet-09-22-22.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/10.28.21-Council-Packet.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "She stated the lot owner has thus far been unable to secure a contractor to take care of the mobile home and remove it from the lot, but he will be speaking with another one this weekend."
+  - "Every year thereafter, for so long as the NDA is in effect and in which you make a written request, we will provide that same information. 7.2 You will be hosted on shared hardware in a Tyler data center or in a third-party data center."
+  - "Any hosting in a third-party data center shall be subject to your approval, such approval not to be unreasonably withheld."
+  - "In either event, databases containing your Data will be dedicated to you and inaccessible to our other customers. 7.3 Our Tyler data centers have fully-redundant telecommunications access, electrical power, and the required hardware to provide access to the Tyler Software in the event of a disaster,"
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Packet_11-12-20.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "As of the 2010 census, the city population was 1,671. + Population: 1671 ++ Part time Parks and Recreation + Miles to the Nearest Major Employees: 1 Metropolitan Area: 37 miles to ++ Acres of Park Land: 38 Kansas City ++ Acres of Athletics Land: 5 + City Budget: $3,520,000 ++ Community Facilities: 1"
+  - "Yes, pool with diving ++ Parks and Recreation Revenue: n/a board ++ Full time Parks and Recreation ++ Number of Parks: 1 Employees: 3 ++ Part time Parks and Recreation Employees: 46 22 Moundridge, Kansas Moundridge is a city in McPherson County, Kansas."
+  - "Ed Eilert Jeffrey O."
+  - "It also provides education and support to Spanish-speaking families."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/03-28-19-Council-Packet.pdf
+  - Leads named: Edgerton data center
+  - "Speakers are limited to three (3) minutes."
+  - "Nelson St, Edgerton, KS 66021 $ 34,000 $ - SW 4-8 EWWLS Generator 710 E."
+  - "Hamby, P.E., CFM Address: 1405 Wakarusa Drive Lawrence, KS 66049 Phone: 785-727-7278 2.2.2."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/07-25-19-Council-Packet.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "Hamby, P.E., CFM Address: 1405 Wakarusa Drive Lawrence, KS 66049 Phone: 785-727-7278 2.2.2."
+  - "May contain an auditory speaker."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/08-08-19-Council-Packet-FINAL.pdf
+  - Also mentions: variance
+  - "Speakers are limited to three (3) minutes."
+  - "Doug Hutchinson, Representative from D & J Land Development, introduced himself to Council and spoke on future development at 199th and Homestead. 7."
+  - "Hutchinson addressed the updates in Article 12 and stated the importance of line of sight for signs near I-35."
+  - "Hutchinson also stated that for their specific property they would seek a variance from the code."
+  - "May contain an auditory speaker."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/11-14-19-Council-Packet-FINAL.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "Respectfully submitted, Jon Carlson Senior Construction Observer 1405 Wakarusa Drive | Lawrence, KS 66049 T: 785.749.4474 | C: 785.331.8289 (Personal) Web: www.bgcons.com | Map | Email This message, including attachments, may contain confidential and legally privileged information intended solely fo"
+  - "David Hamby, P.E., CFM Address: 1405 Wakarusa Drive Lawrence, KS 66049 Phone: 785-749-4474 2.2.2."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Council-Packet-04-12-18-FINAL.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "Hendricks did acknowledge that he was alone speaking with the Mayor and Council."
+  - "Hamby, P.E., CFM Address: 1405 Wakarusa Drive Lawrence, KS 66049 Phone: 785-749-4474 2.2.2."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Council-Packet-05-10-18.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "Respectfully submitted, Jon Carlson Senior Construction Observer 1405 Wakarusa Drive | Lawrence, KS 66049 T: 785.749.4474 | F: 785.749.7340 C: 785.331.8289 (Personal) Web: www.bgcons.com | Map | Email This message, including attachments, may contain confidential and legally privileged information in"
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Agenda-Packet-06-28-18-FINAL.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "David Hamby, P.E., CFM Address: 1405 Wakarusa Drive Lawrence, Kansas 66049 Phone: 785-749-4474 2.2.2."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Council-Packet-08-23-18.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "David Hamby, P.E., CFM Address: 1405 Wakarusa Drive Lawrence, KS 66049 Phone: 785-749-4474 2.2.2."
+  - "Johnson County Public Works 1405 Wakarusa Drive  Lawrence, Kansas 66049 T: 785.749.4474  F: 785.749.7340  Web: www.bgcons.com CARS Form A 2018--2022 Project Application for the County Assistance Road System (CARS) Program Submit one form for each project."
+  - "Commerce Drive, Garden City, KS 67846 (620) 272-0535 fax:"
+
+### McPherson 2 power station (L100000401799), mcpherson County
+
+- Cowley County Commission and Planning and Zoning, 2026-07-07, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_07072026-369?packet=true
+  - "Assist members with obtaining medications at low  WRAP Network – First Health Network or no cost through Patient Assistance Programs, when available. | 5 Participating Public Entities & Local Companies  City of Winfield  City of Wellington  Winfield Schools USD 465  Pottawattamie County, Kansas"
+  - "We are asking for your awareness and support regarding a proposed telecommunications tower that raises serious concerns for our property, for the Walnut River corridor, and for Cowley County's heritage."
+  - "We have personally observed this field flood three times in the nine years we have lived here – making 101st road impassible, with the Walnut River cutting directly across the prospective tower site."
+  - "From our front porch, the tower and its lighting will be a permanent, unavoidable feature of our view across the Walnut River Basin south of Winfield."
+  - "The Walnut River corridor is active bald eagle habitat — a species we regularly observe at our property (just last week I videoed a Bald Eagle in a tree 150 yards from our home) and which is documented in Cornell Lab of Ornithology data for this area."
+- Cowley County Commission and Planning and Zoning, 2026-05-19, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_05192026-365?packet=true
+  - "Non-Fixed Assets AC-DISTRICT COURT speakers to address the judge, jury, or court."
+  - "Technology/Electronics CC-CONFERENCE ROOM SUITE 102 microphone pickup, high-quality speaker system, and digital display with navigation keypad."
+  - "Non-Fixed Assets CC-JAIL transporting large loads of laundry in commercial or institutional settings."
+  - "Gas-powered backup generator designed CEMETERY-EMERGENCY SERVICES 2004 Gas Generator to provide emergency electrical power 1 $1,200.00 Emergency Services:"
+  - "Complete sound system with speakers, 3639 Sound system amplifier, and controls, suitable for 1 $1,800.00 Maintenance:"
+- Cowley County Commission and Planning and Zoning, 2026-01-20, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_01202026-352?packet=true
+  - "Regular County Commission Meeting Minutes Tuesday, January 6, 2026 3 • Lucas Goff, County Administrator, presented a notification from Evergy for a preferred route for the transmission line from the Buffalo Flats substation in Garden Plain, KS to the Oklahoma border north of Delaware, OK."
+  - "FAS 67, over Walnut River, 132nd Rd, 1.65 miles west of US Hwy 77."
+  - "OS 83, over Tributary to Walnut River, 71st Rd, 0.07 miles north of Cowley 17."
+  - "OS 54, over Walnut River, 42nd Rd, 0.4 miles west of US Hwy 77."
+  - "OS 84, over Walnut River, Chestnut Ave, 0.4 miles east of Ark City Bypass."
+- Cowley County Commission and Planning and Zoning, 2025-06-03, minutes: minutes, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Minutes/_06032025-116
+  - "Vote 3-0 • Jon Jordan, Public Works Superintendent, presented bids from McPherson Concrete, Old Castle and the Railroad Yard for a culvert to be replaced on 51st Road."
+  - "Jon recommends using McPherson Concrete to build the culvert."
+  - "Commissioner Groom moved, Vice Chairman Maxwell seconded to approve the purchase of the culvert from McPherson Concrete not to exceed $27,711.34."
+- Cowley County Commission and Planning and Zoning, 2025-06-03, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_06032025-116?packet=true
+  - "The quotes were supplied by McPherson Concrete, Old Castle, and The Railroad Yard."
+  - "McPherson Concrete offers a dual RCB option measuring 7’ x 7’ for a delivered cost of $27,711.34."
+  - "Fiscal Impact: $27,711.34 – 36,911.97 Budgeted item with available funds Non-budgeted item available through reprioritization Non-budgeted item with additional funds requested Not Applicable Attachments: • RCB Quote from McPherson Concrete • RCB Quote from Old Castle • Half-Tanker Quote from The Rai"
+- Cowley County Commission and Planning and Zoning, 2024-06-18, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_06182024-94?packet=true
+  - "A bid was received from McPherson Concrete and emails from Old Caste declining to quote and Turner Co. declining to quote."
+  - "Vice Chairman Voegele moved, Commissioner Wilt seconded to approve the bid received from McPherson Concrete to purchase culvert replacements as presented."
+  - "He will look into the particular area Vice Chairman Voegele is speaking of. • There being no further business, Chairman Groom moved, Commissioner Wilt seconded to adjourn at 9:40 am."
+- Pottawatomie County Commission and Planning and Zoning, 2026-08-20, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_08202026-826
+  - "Marys Dusty Schwandt Onaga Jeffrey Tapp Wamego Theresa Breymeyer Wamego Raelynn Miller Belvue Carrie Ross Blaine Nichelle Fortunado St."
+  - "Marys Michele Jacobs Wamego Jaclyn Mullins Topeka Chase Ebert Wamego Natalie Gordon Westmoreland Nicholas Ridder Olsburg Scott Carmichael Wamego Cindy Falk Onaga Alexium Wood Wamego Natha Manges Burns Westmoreland Lawrence Ubel Wheaton Bill Kilian?"
+  - "Marys Shanna Goodman Wamego Matt Ubel Wheaton Chad Kinsley Wamego Andy Robinson St."
+  - "Marys Kieryn McCann McPherson Marsha DeHart Olsburg There were twenty-four Zoom attendees – Listening option only Call to order McCormack called the meeting to order at 6:00 P.M."
+  - "He explained the sign-up card for speaking / making comments He explained the hearing procedure and stated those who wished to speak would be permitted 3 minutes."
+- Ellis County Commission and Planning and Zoning, 2026-09-15, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_09152026-773
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "BB (Baseball) Brookville Kansas Emporia Middle School FB (Football);"
+  - "TRK (Track) Emporia Kansas Genesis Sports Complex SB (Softball) Goddard Kansas Graham County USD 281 FB (Football) Hill City Kansas Hays USD 489 FB (Football) Hays Kansas Hays USD 489 BB (Baseball) Hays Kansas Hays USD 489 Hays High School FB (Football);"
+  - "SB (Softball) Junction City Kansas Lakin Rec-Loucks Park BB (Baseball) Lakin Kansas Little River USD 444 FB (Football) Little River Kansas McAdams Park BB (Baseball) Wichita Kansas McAdams Park-Robert Thurman Field BB (Baseball) Wichita Kansas McPherson High School FB (Football) McPherson Kansas Med"
+- Ellis County Commission and Planning and Zoning, 2026-06-09, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_06092026-753
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "If approved and upon commencement date, Ellis County would receive approximately $6,285 per megawatt, or $1,100,000 in the first year."
+  - "Mike Werth asked if this is approved to move on to additional property to be added to this solar farm or if this will be protected under the current agreement and if the permits for additional battery storage be added now or later."
+  - "They do not have any intentions for battery storage."
+  - "McPherson, Kansas 67460 ("Contractor") 1."
+- Ellis County Commission and Planning and Zoning, 2025-08-12, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_08122025-692
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "Analysis Proposal, Consulting Agreement Page 30 Equitable Solutions, LLC 1525 Rural Street Emporia, Kansas 66801 620-386-0377 [email removed] Ellis County Appraiser’s Office 718 Main Street Hays, Kansas 67601 July 9, 2025 RE:"
+  - "Anderson, Atchison, Barton, Brown, Cowley, Jewell, Lyon, McPherson, Montgomery, Morris, Osage, Osbourne, Rooks, Russell, Smith, and Washington."
+  - "Ellis County Appraiser’s Office Equitable Solutions, LLC c/o Eugene Rupp, RMA c/o Ryan Janzen, CAE, RMA 718 Main Street 1525 Rural Street Hays, KS 67601 Emporia, KS 66801 V WORK SCHEDULE In the performance of the services provided for herein, such services and the hours Consultant is to work on any "
+- City of Hays, 2026-12-10, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_12102026-1653
+  - "Forbes Golf Course $16.00 $16.00 Emporia:"
+  - "Emporia Golf Course $9.50 McPherson:"
+  - "Turkey Creek Golf Course $16.00 $18.00 Garden City:"
+  - "Hesston Golf Course $10.00 Hutchinson:"
+  - "Salina Municipal Golf Course $15.00 Emporia:"
+- City of Hays, 2026-12-03, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_12032026-1652
+  - "Forbes Golf Course $16.00 $16.00 Emporia:"
+  - "Emporia Golf Course $9.50 McPherson:"
+  - "Turkey Creek Golf Course $16.00 $18.00 Garden City:"
+  - "Hesston Golf Course $10.00 Hutchinson:"
+  - "Salina Municipal Golf Course $15.00 Emporia:"
+- City of Edgerton council and planning commission, 2026-07-16, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Special-City-Council-Meeting-Packet-07.16.2026.pdf
+  - Leads named: Edgerton data center
+  - Also mentions: conditional use, rezon, site plan, variance, zoning
+  - "LEGAL POSITION STATEMENT—CITY PLANNING COMMISSION On June 9th, Edgerton Planning Commission approved a motion to deny Application FSP2026-0002, Final Site Plan for Edgerton Project located at 31800 W. 196th Street, finding that the submitted plan does not represent an overall development pattern tha"
+  - "McPherson Landfill, Inc. v."
+  - "FINAL SITE PLAN FOR EDGERTON PROJECT LOCATED AT 31800 W. 196TH STREET On June 9, 2026, Edgerton Planning Commission approved a motion to deny Application FSP2026-0002, Final Site Plan for Edgerton Project located at 31800 W. 196th Street, finding that the submitted plan does not represent an overall"
+  - "Typically for those items the applicant seeks a deviation from city code, applicant would provide detailed documentation and support of that request, like DAMAC Digital did related to proposed use of gravel for the surface at the transfer yard and substation."
+  - "During the standard plan review, Staff noted a code deficiency related to the proposed use of gravel as the surface at the proposed transfer yard and substation."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Packet_11-12-20.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "As of the 2010 census, the city population was 1,671. + Population: 1671 ++ Part time Parks and Recreation + Miles to the Nearest Major Employees: 1 Metropolitan Area: 37 miles to ++ Acres of Park Land: 38 Kansas City ++ Acres of Athletics Land: 5 + City Budget: $3,520,000 ++ Community Facilities: 1"
+  - "Yes, pool with diving ++ Parks and Recreation Revenue: n/a board ++ Full time Parks and Recreation ++ Number of Parks: 1 Employees: 3 ++ Part time Parks and Recreation Employees: 46 22 Moundridge, Kansas Moundridge is a city in McPherson County, Kansas."
+  - "Ed Eilert Jeffrey O."
+  - "It also provides education and support to Spanish-speaking families."
+
+### McPherson 3 power station (L100000401800), mcpherson County
+
+- Cowley County Commission and Planning and Zoning, 2026-07-07, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_07072026-369?packet=true
+  - "Assist members with obtaining medications at low  WRAP Network – First Health Network or no cost through Patient Assistance Programs, when available. | 5 Participating Public Entities & Local Companies  City of Winfield  City of Wellington  Winfield Schools USD 465  Pottawattamie County, Kansas"
+  - "We are asking for your awareness and support regarding a proposed telecommunications tower that raises serious concerns for our property, for the Walnut River corridor, and for Cowley County's heritage."
+  - "We have personally observed this field flood three times in the nine years we have lived here – making 101st road impassible, with the Walnut River cutting directly across the prospective tower site."
+  - "From our front porch, the tower and its lighting will be a permanent, unavoidable feature of our view across the Walnut River Basin south of Winfield."
+  - "The Walnut River corridor is active bald eagle habitat — a species we regularly observe at our property (just last week I videoed a Bald Eagle in a tree 150 yards from our home) and which is documented in Cornell Lab of Ornithology data for this area."
+- Cowley County Commission and Planning and Zoning, 2026-05-19, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_05192026-365?packet=true
+  - "Non-Fixed Assets AC-DISTRICT COURT speakers to address the judge, jury, or court."
+  - "Technology/Electronics CC-CONFERENCE ROOM SUITE 102 microphone pickup, high-quality speaker system, and digital display with navigation keypad."
+  - "Non-Fixed Assets CC-JAIL transporting large loads of laundry in commercial or institutional settings."
+  - "Gas-powered backup generator designed CEMETERY-EMERGENCY SERVICES 2004 Gas Generator to provide emergency electrical power 1 $1,200.00 Emergency Services:"
+  - "Complete sound system with speakers, 3639 Sound system amplifier, and controls, suitable for 1 $1,800.00 Maintenance:"
+- Cowley County Commission and Planning and Zoning, 2026-01-20, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_01202026-352?packet=true
+  - "Regular County Commission Meeting Minutes Tuesday, January 6, 2026 3 • Lucas Goff, County Administrator, presented a notification from Evergy for a preferred route for the transmission line from the Buffalo Flats substation in Garden Plain, KS to the Oklahoma border north of Delaware, OK."
+  - "FAS 67, over Walnut River, 132nd Rd, 1.65 miles west of US Hwy 77."
+  - "OS 83, over Tributary to Walnut River, 71st Rd, 0.07 miles north of Cowley 17."
+  - "OS 54, over Walnut River, 42nd Rd, 0.4 miles west of US Hwy 77."
+  - "OS 84, over Walnut River, Chestnut Ave, 0.4 miles east of Ark City Bypass."
+- Cowley County Commission and Planning and Zoning, 2025-06-03, minutes: minutes, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Minutes/_06032025-116
+  - "Vote 3-0 • Jon Jordan, Public Works Superintendent, presented bids from McPherson Concrete, Old Castle and the Railroad Yard for a culvert to be replaced on 51st Road."
+  - "Jon recommends using McPherson Concrete to build the culvert."
+  - "Commissioner Groom moved, Vice Chairman Maxwell seconded to approve the purchase of the culvert from McPherson Concrete not to exceed $27,711.34."
+- Cowley County Commission and Planning and Zoning, 2025-06-03, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_06032025-116?packet=true
+  - "The quotes were supplied by McPherson Concrete, Old Castle, and The Railroad Yard."
+  - "McPherson Concrete offers a dual RCB option measuring 7’ x 7’ for a delivered cost of $27,711.34."
+  - "Fiscal Impact: $27,711.34 – 36,911.97 Budgeted item with available funds Non-budgeted item available through reprioritization Non-budgeted item with additional funds requested Not Applicable Attachments: • RCB Quote from McPherson Concrete • RCB Quote from Old Castle • Half-Tanker Quote from The Rai"
+- Cowley County Commission and Planning and Zoning, 2024-06-18, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_06182024-94?packet=true
+  - "A bid was received from McPherson Concrete and emails from Old Caste declining to quote and Turner Co. declining to quote."
+  - "Vice Chairman Voegele moved, Commissioner Wilt seconded to approve the bid received from McPherson Concrete to purchase culvert replacements as presented."
+  - "He will look into the particular area Vice Chairman Voegele is speaking of. • There being no further business, Chairman Groom moved, Commissioner Wilt seconded to adjourn at 9:40 am."
+- Pottawatomie County Commission and Planning and Zoning, 2026-08-20, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_08202026-826
+  - "Marys Dusty Schwandt Onaga Jeffrey Tapp Wamego Theresa Breymeyer Wamego Raelynn Miller Belvue Carrie Ross Blaine Nichelle Fortunado St."
+  - "Marys Michele Jacobs Wamego Jaclyn Mullins Topeka Chase Ebert Wamego Natalie Gordon Westmoreland Nicholas Ridder Olsburg Scott Carmichael Wamego Cindy Falk Onaga Alexium Wood Wamego Natha Manges Burns Westmoreland Lawrence Ubel Wheaton Bill Kilian?"
+  - "Marys Shanna Goodman Wamego Matt Ubel Wheaton Chad Kinsley Wamego Andy Robinson St."
+  - "Marys Kieryn McCann McPherson Marsha DeHart Olsburg There were twenty-four Zoom attendees – Listening option only Call to order McCormack called the meeting to order at 6:00 P.M."
+  - "He explained the sign-up card for speaking / making comments He explained the hearing procedure and stated those who wished to speak would be permitted 3 minutes."
+- Ellis County Commission and Planning and Zoning, 2026-09-15, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_09152026-773
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "BB (Baseball) Brookville Kansas Emporia Middle School FB (Football);"
+  - "TRK (Track) Emporia Kansas Genesis Sports Complex SB (Softball) Goddard Kansas Graham County USD 281 FB (Football) Hill City Kansas Hays USD 489 FB (Football) Hays Kansas Hays USD 489 BB (Baseball) Hays Kansas Hays USD 489 Hays High School FB (Football);"
+  - "SB (Softball) Junction City Kansas Lakin Rec-Loucks Park BB (Baseball) Lakin Kansas Little River USD 444 FB (Football) Little River Kansas McAdams Park BB (Baseball) Wichita Kansas McAdams Park-Robert Thurman Field BB (Baseball) Wichita Kansas McPherson High School FB (Football) McPherson Kansas Med"
+- Ellis County Commission and Planning and Zoning, 2026-06-09, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_06092026-753
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "If approved and upon commencement date, Ellis County would receive approximately $6,285 per megawatt, or $1,100,000 in the first year."
+  - "Mike Werth asked if this is approved to move on to additional property to be added to this solar farm or if this will be protected under the current agreement and if the permits for additional battery storage be added now or later."
+  - "They do not have any intentions for battery storage."
+  - "McPherson, Kansas 67460 ("Contractor") 1."
+- Ellis County Commission and Planning and Zoning, 2025-08-12, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_08122025-692
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "Analysis Proposal, Consulting Agreement Page 30 Equitable Solutions, LLC 1525 Rural Street Emporia, Kansas 66801 620-386-0377 [email removed] Ellis County Appraiser’s Office 718 Main Street Hays, Kansas 67601 July 9, 2025 RE:"
+  - "Anderson, Atchison, Barton, Brown, Cowley, Jewell, Lyon, McPherson, Montgomery, Morris, Osage, Osbourne, Rooks, Russell, Smith, and Washington."
+  - "Ellis County Appraiser’s Office Equitable Solutions, LLC c/o Eugene Rupp, RMA c/o Ryan Janzen, CAE, RMA 718 Main Street 1525 Rural Street Hays, KS 67601 Emporia, KS 66801 V WORK SCHEDULE In the performance of the services provided for herein, such services and the hours Consultant is to work on any "
+- City of Hays, 2026-12-10, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_12102026-1653
+  - "Forbes Golf Course $16.00 $16.00 Emporia:"
+  - "Emporia Golf Course $9.50 McPherson:"
+  - "Turkey Creek Golf Course $16.00 $18.00 Garden City:"
+  - "Hesston Golf Course $10.00 Hutchinson:"
+  - "Salina Municipal Golf Course $15.00 Emporia:"
+- City of Hays, 2026-12-03, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_12032026-1652
+  - "Forbes Golf Course $16.00 $16.00 Emporia:"
+  - "Emporia Golf Course $9.50 McPherson:"
+  - "Turkey Creek Golf Course $16.00 $18.00 Garden City:"
+  - "Hesston Golf Course $10.00 Hutchinson:"
+  - "Salina Municipal Golf Course $15.00 Emporia:"
+- City of Edgerton council and planning commission, 2026-07-16, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Special-City-Council-Meeting-Packet-07.16.2026.pdf
+  - Leads named: Edgerton data center
+  - Also mentions: conditional use, rezon, site plan, variance, zoning
+  - "LEGAL POSITION STATEMENT—CITY PLANNING COMMISSION On June 9th, Edgerton Planning Commission approved a motion to deny Application FSP2026-0002, Final Site Plan for Edgerton Project located at 31800 W. 196th Street, finding that the submitted plan does not represent an overall development pattern tha"
+  - "McPherson Landfill, Inc. v."
+  - "FINAL SITE PLAN FOR EDGERTON PROJECT LOCATED AT 31800 W. 196TH STREET On June 9, 2026, Edgerton Planning Commission approved a motion to deny Application FSP2026-0002, Final Site Plan for Edgerton Project located at 31800 W. 196th Street, finding that the submitted plan does not represent an overall"
+  - "Typically for those items the applicant seeks a deviation from city code, applicant would provide detailed documentation and support of that request, like DAMAC Digital did related to proposed use of gravel for the surface at the transfer yard and substation."
+  - "During the standard plan review, Staff noted a code deficiency related to the proposed use of gravel as the surface at the proposed transfer yard and substation."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Packet_11-12-20.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "As of the 2010 census, the city population was 1,671. + Population: 1671 ++ Part time Parks and Recreation + Miles to the Nearest Major Employees: 1 Metropolitan Area: 37 miles to ++ Acres of Park Land: 38 Kansas City ++ Acres of Athletics Land: 5 + City Budget: $3,520,000 ++ Community Facilities: 1"
+  - "Yes, pool with diving ++ Parks and Recreation Revenue: n/a board ++ Full time Parks and Recreation ++ Number of Parks: 1 Employees: 3 ++ Part time Parks and Recreation Employees: 46 22 Moundridge, Kansas Moundridge is a city in McPherson County, Kansas."
+  - "Ed Eilert Jeffrey O."
+  - "It also provides education and support to Spanish-speaking families."
+
+### Nearman Creek power station (L100000103925), wyandotte County
+
+- City of Osawatomie, 2026-03-26, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_03262026-64
+  - Also mentions: mou, power purchase, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA March 26, 2026 6:00 p.m. | City Auditorium | 411 11th Street 1."
+  - "Resolution 1368 – Updating City of Osawatomie Event Operating Procedures B."
+  - "Adjourn NEXT REGULAR MEETING – April 9, 2026 OSAWATOMIE CITY COUNCIL AGENDA April 9, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – April 23, 2026 Osawatomie, Kansas."
+  - "Ian Day (36397 W. 367th Street) ~ Expressed his concerns regarding light and noise pollution that would be produced by a data center."
+
+### Osawatomie power station (L100000401935), miami County
+
+- Cowley County Commission and Planning and Zoning, 2026-08-04, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_08042026-382?packet=true
+  - "Institutional Setting(s): includes institutions that are a Nursing Facility, State Hospital (Kansas Neurological Institute, Osawatomie, Larned and Parsons), an ICF-IID, Traumatic Brain Injury Rehabilitation Facility (TBIRF), or a Psychiatric Residential Treatment Facility (PRTF)."
+- City of Osawatomie, 2026-12-10, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_12102026-104
+  - "OSAWATOMIE CITY COUNCIL AGENDA December 10, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Pay Application(s) - BG Consultants – Osawatomie WTP Design - $14,415.00 - BG Consultants – Osawatomie WWTP Feasibility Assessment - $2,660.75 D. 2027 CMB Licenses - Casey’s – 6th Street - Casey’s – East Main Street - Whistlestop - Bogey’s (Osawatomie Golf Course) - Gas Mart E."
+  - "Resolution 1406 – Updating Osawatomie Intersection Control Map 11."
+  - "Adjourn NEXT REGULAR MEETING – January 14, 2027 OSAWATOMIE CITY COUNCIL AGENDA January 14, 2027 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – January 28, 2027 Osawatomie, Kansas."
+- City of Osawatomie, 2026-11-30, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_11302026-102
+  - Also mentions: development agreement, industrial revenue bond, irb, rezon, site plan, tax abatement, tax exemption, zoning
+  - "CITY OF OSAWATOMIE PLANNING AND ZONING COMMISSION MEETING AGENDA November 30, 2026 | 5:00pm | CITY AUDITORIUM | Osawatomie KS 66064 1."
+  - "Data Center Public Hearing a."
+  - "Possible Action / Recommendation to Governing Body of the City of Osawatomie i."
+  - "Amendments to Osawatomie Zoning Regulations 1."
+  - "Adjournment City of Osawatomie – Planning and Zoning Commission Minutes March 10, 2026 ________________________________________________________________________ Osawatomie, Kansas."
+- City of Osawatomie, 2026-11-26, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_11262026-103
+  - "OSAWATOMIE CITY COUNCIL AGENDA December 10, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "January February March April May June July August September October November December 2025 18 265 1,612 1,506 2,389 2,377 2,337 2,471 1,545 1,492 917 615 2024 40 935 1,409 1,413 2,082 2,080 2,308 2,099 1,578 1,535 576 493 OSAWATOMIE POLICE DEPARTMENT 2026 STATISTICS JAN."
+  - "VISITORS 142 STATES # of States 21 # of GROUPS 0 COUNTRIES # of Countries 0 ORIGIN TRAIL (count) 0 OSAWATOMIE 4 MIAMI COUNTY 15 SPEAKING ENGAGEMENTS JOHNSON COUNTY 11 # of EVENTS 0 KS COUNTIES 44 FEES COLLECTED $- OTHER STATES 63 INTERNATIONAL 0 GROUP/TOUR/FIELD TRIP STATS DONATIONS # of PPL Type Fe"
+- City of Osawatomie, 2026-11-16, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_11162026-101
+  - "OSAWATOMIE PUBLIC LIBRARY BOARD OF TRUSTEES MEETING AGENDA November 16, 2026 | 6:00pm | Youth Department 1."
+  - "Adjourn Next Regular Meeting December 21, 2026 (Third Monday of the Month Unless Otherwise Changed) Trustees and Staﬀ Members __ Jim Steﬀensmeier (Chairman) __ Sandy Kerr __ Gabby Mar�n __ Doug Singer (Vice Chairman) __ Melissa McClendon __ Sam Moon (Director) __ Kim Coﬀelt __ Nicole Young __ Tammy "
+  - "Osawatomie Public Library Board of Trustees – Regular Meeting Minutes September 21, 2026 | 6:00 PM | Youth Department 1."
+  - "Public Comment Period Paige B., a resident of Osawatomie, delivered a public comment requesting clarification on library policies and procedures, specifically regarding summer reading prizes or awards, and employee/employee family eligibility for prizes within the Library department and across the C"
+  - "Bret Glendening (City of Osawatomie) – Financial overview of Fund 6. 7."
+- City of Osawatomie, 2026-11-12, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_11122026-99
+  - "OSAWATOMIE CITY COUNCIL AGENDA November 12, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Discuss School Bus Unloading Zone at Osawatomie Middle School 12."
+  - "Adjourn NEXT REGULAR MEETING – December 10, 2026 OSAWATOMIE CITY COUNCIL AGENDA December 10, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – January 14, 2027 Osawatomie, Kansas."
+  - "Do you research the effects that data centers inflect on our communities?"
+- City of Osawatomie, 2026-10-22, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_10222026-98
+  - "OSAWATOMIE CITY COUNCIL AGENDA October 22, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – November 12, 2026 OSAWATOMIE CITY COUNCIL AGENDA November 12, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – December 10, 2026 Osawatomie, Kansas."
+  - "Sarah Dorsett ~ I am a member of the Osawatomie Arts Commission."
+  - "The Osawatomie High School Junior Trip Fundraiser will have hamburgers, hot dogs and chips."
+- City of Osawatomie, 2026-10-22, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_10222026-98
+  - "Osawatomie, Kansas."
+  - "Do you research the effects that data centers inflect on our communities?"
+  - "T Jennifer McMahon (320 Brown Ave.) ~ I want to take the opportunity to thank the Osawatomie city council and city manager for working on my behalf."
+  - "COUNCIL REPORTS Lawrence Dickinson ~ I had a good time at the League Conference."
+  - "MAYOR’S REPORT Nick Hampson ~ I would echo Lawrence’s comment on the conference."
+- City of Osawatomie, 2026-10-19, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_10192026-100
+  - "OSAWATOMIE PUBLIC LIBRARY BOARD OF TRUSTEES MEETING AGENDA d le October 19, 2026 | 6:00pm | Library Conference Room el 1."
+  - "Adjourn Next Regular Meeting November 16, 2026 et (Third Monday of the Month Unless Otherwise Changed) M Trustees and Staﬀ Members ot __ Jim Steﬀensmeier (Chairman) __ Sandy Kerr __ Gabby Mar�n N __ Doug Singer (Vice Chairman) __ Melissa McClendon __ Sam Moon (Director) m __ Kim Coﬀelt __ Nicole You"
+  - "Public Comment Period ee Paige B., a resident of Osawatomie, delivered a public comment requesting clarification on library policies and procedures, specifically regarding summer reading prizes or awards, and employee/ employee family eligibility for prizes within the Library department and across t"
+  - "No Bret Glendening (City of Osawatomie) – Financial overview of Fund 6. 7."
+- City of Osawatomie, 2026-10-08, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_10082026-96
+  - Also mentions: annex, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA October 8, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – October 22, 2026 OSAWATOMIE CITY COUNCIL AGENDA October 22, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – November 12, 2026 Osawatomie, Kansas."
+  - "Does the city have a task force that goes out and finds information about a data center?"
+  - "Data centers take a lot of power."
+- City of Osawatomie, 2026-10-08, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_10082026-96
+  - "Osawatomie, Kansas."
+  - "Sarah Dorsett ~ I am a member of the Osawatomie Arts Commission."
+  - "The Osawatomie High School Junior Trip Fundraiser will have hamburgers, hot dogs and chips."
+  - "Fabric Building Clearspan $63,118.00 Avenue $78,200.78) North Loafing 820 Lincoln McCool $11,963.35 Sole bid received Shed Avenue Roofing Professional 411 11th Low total of 2 Memorial Hall Construction $32,692.97 Street (McCool: $42,243.12) Services 527 Brown McCool Library $4,434.46 Sole bid receiv"
+- City of Osawatomie, 2026-10-06, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_10062026-97
+  - "City Clerk's Office City Hall 509 5th Street 439 Main Street PO Box 37 - PO Box 37 Osawatomie, Kansas 66064 Osawatomie, Kansas 66064 (913) 755 - 2146 더 (913) 755 - 2146 [email removed] Osawatomie [email removed] NOTICE OF SPECIAL MEETING The Council, being the Governing Body of the City of Osawatomi"
+  - "You are hereby notified that pursuant to a written request, I have called and do hereby call a special meeting of the Council of the City of Osawatomie, Kansas, be held at CITY HALL, 439 MAIN STREET in said City at 4:00 P.M. on TUESDAY, OCTOBER 6, 2026 for the following purpose: 1."
+  - "Select Acting President of the Council in Accordance with Osawatomie Municipal Code 1-206 5."
+- City of Osawatomie, 2026-10-06, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_10062026-97
+  - "Osawatomie, Kansas."
+  - "SELECT ACTING PRESIDENT OF THE COUNCIL IN ACCORDANCE WITH OSAWATOMIE MUNICIPAL CODE 1-206 – Mayor Hampson and Council President Dickinson will be absent from Thursday’s meeting so we need to elect an acting Council President for Thursday’s meeting."
+- City of Osawatomie, 2026-09-24, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_09242026-95
+  - Leads named: Sherlock
+  - Also mentions: annex, development agreement, rezon, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA September 24, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – October 8, 2026 OSAWATOMIE CITY COUNCIL AGENDA October 8, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – October 22, 2026 Osawatomie, Kansas."
+  - "Barnett, Darlene Jenisch, Hyun Ju Gil Snow, Tilden Snow, Frank Henderson, Polly Plain, Andrew Baumann, Laury Dean, Henry Johns, David Ash, Woody McDougal, Ian Day, Clayton Sherlock, Sarah Markwell, Natalia Cortez-Barb, Elizabeth Holmes, Chastity Hendrickson, Jay Vehige, Jeff Hartl, Kim Schwinn, Kier"
+  - "INVOCATION. – Pastor Hyun Ju Gil Snow – Osawatomie First United Methodist Church CONSENT AGENDA."
+- City of Osawatomie, 2026-09-24, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_09242026-95
+  - Also mentions: annex, zoning
+  - "Osawatomie, Kansas."
+  - "Does the city have a task force that goes out and finds information about a data center?"
+  - "Data centers take a lot of power."
+  - "Jeff Hartl (37765 Cresent Hill Road) ~ We are being told that the future is in data centers."
+  - "Once you build these monstrosities, it will be too late for the environment, Osawatomie, Miami County and the world."
+- City of Osawatomie, 2026-09-21, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_09212026-93
+  - "OSAWATOMIE PUBLIC LIBRARY BOARD OF TRUSTEES MEETING AGENDA September 21, 2026 | 6:00pm | Youth Department 1."
+  - "Bret Glendening (City of Osawatomie) – Financial Overview, “Fund 6” 6."
+- City of Osawatomie, 2026-09-10, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_09102026-91
+  - "OSAWATOMIE CITY COUNCIL AGENDA September 10, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Appointments – Gabrielle Martin – Osawatomie Public Library Board of Trustees 10."
+  - "Adjourn NEXT REGULAR MEETING – September 24, 2026 OSAWATOMIE CITY COUNCIL AGENDA September 24, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – October 8, 2026 Osawatomie, Kansas."
+  - "Jeff Dorsett (109 Shady Lane) ~ Osawatomie Ambassadors is about six months old."
+- City of Osawatomie, 2026-09-10, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_09102026-91
+  - Leads named: Sherlock
+  - Also mentions: zoning
+  - "Osawatomie, Kansas."
+  - "Barnett, Darlene Jenisch, Hyun Ju Gil Snow, Tilden Snow, Frank Henderson, Polly Plain, Andrew Baumann, Laury Dean, Henry Johns, David Ash, Woody McDougal, Ian Day, Clayton Sherlock, Sarah Markwell, Natalia Cortez-Barb, Elizabeth Holmes, Chastity Hendrickson, Jay Vehige, Jeff Hartl, Kim Schwinn, Kier"
+  - "INVOCATION. – Pastor Hyun Ju Gil Snow – Osawatomie First United Methodist Church CONSENT AGENDA."
+  - "Pastor Hyun Ju Gil Snow – The Osawatomie Ministerial Association is sponsoring a big tent revival in honor of the Freedom Festival on Sunday, September 20th at the John Brown Park from 10:30 a.m. to 4 p.m."
+  - "We will have no recourse to protect our families and land from corporations including data centers."
+- City of Osawatomie, 2026-09-01, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_09012026-94
+  - "CITY OF OSAWATOMIE ARTS COMMISSION MEETING AGENDA Tuesday, September 1, 2026 | 6:00pm 1."
+- City of Osawatomie, 2026-08-27, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_08272026-87?html=true
+  - "Agenda - 08/27/2026 Notice of Budget Hearing The governing body of Osawatomie will meet on (Thursday) August 27, 2026, at 6:00 PM at Memorial Hall (411 11th Street) for the purpose of hearing and answering objections of taxpayers related to the proposed use of all funds and the amount of ad valorem "
+- City of Osawatomie, 2026-08-27, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_08272026-87
+  - "Agenda - 08/27/2026 Notice of Budget Hearing The governing body of Osawatomie will meet on (Thursday) August 27, 2026, at 6:00 PM at Memorial Hall (411 11th Street) for the purpose of hearing and answering objections of taxpayers related to the proposed use of all funds and the amount of ad valorem "
+- City of Osawatomie, 2026-08-27, packet: packet, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_08272026-87?packet=true
+  - "Notice of Budget Hearing The governing body of Osawatomie will meet on (Thursday) August 27, 2026, at 6:00 PM at Memorial Hall (411 11th Street) for the purpose of hearing and answering objections of taxpayers related to the proposed use of all funds and the amount of ad valorem tax."
+- City of Osawatomie, 2026-08-27, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_08272026-88
+  - "OSAWATOMIE CITY COUNCIL AGENDA August 27, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Ordinance 3883 – Adopting the 2027 Budget for the City of Osawatomie 11."
+  - "Adjourn NEXT REGULAR MEETING – September 10, 2026 OSAWATOMIE CITY COUNCIL AGENDA September 10, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – September 24, 2026 Osawatomie, Kansas."
+  - "Why are we being asked to sacrifice our drinking water to cool these data centers?"
+- City of Osawatomie, 2026-08-27, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_08272026-88
+  - "Osawatomie, Kansas."
+  - "Jeff Dorsett (109 Shady Lane) ~ Osawatomie Ambassadors is about six months old."
+  - "They share the important history of Osawatomie and what Osawatomie has to offer to visitors and locals."
+  - "Troy Harp (33301 Osawatomie Rd) ~ The citizens of Osawatomie has submitted a petition that has been certified by the county clerk."
+  - "Let the people of Osawatomie have their say in the legal process."
+- City of Osawatomie, 2026-08-24, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_08242026-90
+  - "OSAWATOMIE PUBLIC LIBRARY BOARD OF TRUSTEES MEETING AGENDA August 24, 2026 | 6:00pm | Library Conference Room 1."
+- City of Osawatomie, 2026-08-13, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_08132026-85
+  - Also mentions: zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA August 13, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – August 27. 2026 OSAWATOMIE CITY COUNCIL AGENDA August 27, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Ordinance ___ - Adopting the 2027 Budget for the City of Osawatomie 11."
+  - "Adjourn NEXT REGULAR MEETING – September 10, 2026 Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+- City of Osawatomie, 2026-08-13, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_08132026-85
+  - "Osawatomie, Kansas."
+  - "Why are we being asked to sacrifice our drinking water to cool these data centers?"
+  - "The strength of Osawatomie has never come from big industrial corporations."
+  - "We should not still be considering a data center."
+  - "Polly Plain (330 Main St.) ~ Polly read the seven deadly sins from Laura Carter of Virgina illustrating how they apply to the data center and leadership in Osawatomie."
+- City of Osawatomie, 2026-08-04, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_08042026-86
+  - "CITY OF OSAWATOMIE ARTS COMMISSION MEETING AGENDA Tuesday, August 4, 2026 | 6:00pm 1."
+  - "Adjourn Next Regular Meeting – September 8, 2026 City of Osawatomie Arts Commission Mee�ng Minutes May 5, 2026 Absent:"
+  - "City of Osawatomie Arts Commission Mee�ng Minutes June 2, 2026 Due to the absence of multiple members and a lack of quorum, this meeting was not called to order."
+- City of Osawatomie, 2026-07-23, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_07232026-84
+  - Also mentions: development agreement, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA July 23, 2026 6:00 p.m. | OSAWATOMIE MIDDLE SCHOOL | 428 Pacific Avenue 1."
+  - "Adjourn NEXT REGULAR MEETING – August 13, 2026 OSAWATOMIE CITY COUNCIL AGENDA August 13, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – August 27. 2026 Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+  - "This administration is already deeming these hyperscale data centers as critical infrastructure."
+- City of Osawatomie, 2026-07-23, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_07232026-84
+  - Also mentions: zoning
+  - "Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+  - "If Alcove can’t handle this small property, how are they going to handle a hyperscale data center?"
+  - "Chris Bowles (30750 Osawatomie Rd) ~ GW Weld met with me at a coffee shop."
+  - "Jeff Hartl (37765 Cresent Hill Road) ~ I did not know if I was going to have time to get there tonight, so I sent a letter to the newspaper editor explaining my feelings and what is going on in the data centers."
+- City of Osawatomie, 2026-07-20, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_07202026-89
+  - "OSAWATOMIE PUBLIC LIBRARY BOARD OF TRUSTEES MEETING AGENDA July 20, 2026 | 6:00pm | Library Conference Room 1."
+  - "Adjourn Next Regular Meeting August 17, 2026 (Third Monday of the Month Unless Otherwise Changed) Trustees and Staﬀ Members __ Jim Steﬀensmeier (Chairman) __ Vacancy __ Nicole Young __ Doug Singer (Vice Chairman) __ Kim Coﬀelt __ Sam Moon (Director) __ Sandy Kerr __ Melissa McClendon __ Tammy Filipi"
+- City of Osawatomie, 2026-07-09, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_07092026-83
+  - "OSAWATOMIE CITY COUNCIL AGENDA July 9, 2026 6:00 p.m. | OSAWATOMIE MIDDLE SCHOOL | 428 Pacific Avenue 1."
+  - "Adjourn NEXT REGULAR MEETING – July 23, 2026 OSAWATOMIE CITY COUNCIL AGENDA July 23, 2026 6:00 p.m. | OSAWATOMIE MIDDLE SCHOOL | 428 Pacific Avenue 1."
+  - "Adjourn NEXT REGULAR MEETING – August 13, 2026 Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+  - "Polly Plain (330 Main Street) ~ I feel that the data center will not help the tax base."
+- City of Osawatomie, 2026-07-09, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_07092026-83
+  - Also mentions: development agreement, zoning
+  - "Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+  - "This administration is already deeming these hyperscale data centers as critical infrastructure."
+  - "Troy Harp (33301 Osawatomie Road) ~ The city entered a predevelopment agreement with Alcove promising to collaborate on securing the necessary approvals."
+  - "There is no definition of a hyperscale data center in the zoning code."
+- City of Osawatomie, 2026-06-25, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_06252026-82
+  - Also mentions: special use, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA June 25, 2026 6:00 p.m. | OSAWATOMIE MIDDLE SCHOOL | 428 Pacific Avenue 1."
+  - "Adjourn NEXT REGULAR MEETING – July 9, 2026 OSAWATOMIE CITY COUNCIL AGENDA July 9, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – July 23, 2026 Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+  - "Troy Harp (33301 Osawatomie Road) ~ The city’s zonings ordinances establish what uses are allowed, where they are allowed, and under what conditions they may operate."
+- City of Osawatomie, 2026-06-25, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_06252026-82
+  - "Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+  - "Polly Plain (330 Main Street) ~ I feel that the data center will not help the tax base."
+  - "The presence of a data center is going to scare people away."
+  - "Laury Dean (1110 Pacific Ave) ~ When will the Osawatomie City Council be releasing the results of an environmental impact study to show the implications that the expanding resource pool will affect only the residents and not non-residents?"
+- City of Osawatomie, 2026-06-15, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_06152026-81
+  - "OSAWATOMIE PUBLIC LIBRARY BOARD OF TRUSTEES MEETING AGENDA June 15, 2026 | 6:00pm | Library Conference Room 1."
+  - "Adjourn Next Regular Meeting July 20th, 2026 (Third Monday of the Month Unless Otherwise Changed) Trustees and Staﬀ Members __ Jim Steﬀensmeier (Chairman) __ Kathryn Struckhoﬀ __ Nicole Young __ Doug Singer (Vice Chairman) __ Kim Coﬀelt __ Sam Moon (Director) __ Sandy Kerr __ Melissa McClendon __ Ta"
+- City of Osawatomie, 2026-06-11, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_06112026-69
+  - "OSAWATOMIE CITY COUNCIL AGENDA June 11, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – June 25, 2026 OSAWATOMIE CITY COUNCIL AGENDA June 25, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – July 9, 2026 Osawatomie, Kansas."
+  - "Troy Harp (33301 Osawatomie Road) ~ My property is 75 yards from where the proposed data center is going to be."
+  - "There are natural gas lines that run through my property and through these proposed data center buildings that they are talking about."
+- City of Osawatomie, 2026-06-11, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_06112026-69
+  - Also mentions: special use, zoning
+  - "Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+  - "Troy Harp (33301 Osawatomie Road) ~ The city’s zonings ordinances establish what uses are allowed, where they are allowed, and under what conditions they may operate."
+  - "A hyperscale data center or an AI factory is not defined anywhere in the zoning code."
+  - "The zoning ordinance never contemplated placing a hyperscale data center next to existing homes, businesses, properties or behavioral health facilities."
+- City of Osawatomie, 2026-06-02, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_06022026-70
+  - "CITY OF OSAWATOMIE ARTS COMMISSION MEETING AGENDA Tuesday, June 2, 2026 | 6:00pm Roll Call Approval of Minutes – May 2026 (Unavailable."
+- City of Osawatomie, 2026-06-02, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_06022026-70
+  - "City of Osawatomie Arts Commission M eeting M inutes June 2, 2026 Due to the absence of multiple members and a lack of quorum, this meeting was not called to order."
+- City of Osawatomie, 2026-05-28, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_05282026-68
+  - Also mentions: annex, tax abatement, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA May 28, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – June 11, 2026 OSAWATOMIE CITY COUNCIL AGENDA June 11, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – June 25, 2026 Osawatomie, Kansas."
+  - "Chris Bowles (30750 Osawatomie Road) ~ Across the United States, communities that have welcomed data centers have experienced $1 billion or more per year in tax loss subsidies."
+  - "The Joliete aquifer is projected to run dry by 2030 due to their industrial and data center water depletion."
+- City of Osawatomie, 2026-05-28, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_05282026-68
+  - "Osawatomie, Kansas."
+  - "Troy Harp (33301 Osawatomie Road) ~ My property is 75 yards from where the proposed data center is going to be."
+  - "There are natural gas lines that run through my property and through these proposed data center buildings that they are talking about."
+  - "They have to build a power plant."
+  - "Thomas Harp (33301 Osawatomie Road) ~ Why does the city need to create that 3million-gallon water treatment facility?"
+- City of Osawatomie, 2026-05-26, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_05262026-80
+  - "OSAWATOMIE PUBLIC LIBRARY BOARD OF TRUSTEES MEETING AGENDA May 26, 2026 | 6:00pm | Library Conference Room 1."
+  - "Adjourn Next Regular Meeting June 15th, 2026 (Third Monday of the Month Unless Otherwise Changed) Trustees and Staﬀ Members __ Jim Steﬀensmeier (Chairman) __ Kathryn Struckhoﬀ __ Nicole Young __ Doug Singer (Vice Chairman) __ Kim Coﬀelt __ Sam Moon (Director) __ Sandy Kerr __ Melissa McClendon __ Ta"
+- City of Osawatomie, 2026-05-14, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_05142026-67
+  - Also mentions: zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA May 14, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "XVI, Article 1 of City Code pertaining to Meetings of the Osawatomie Planning Commission 11."
+  - "Adjourn NEXT REGULAR MEETING – May 28, 2026 OSAWATOMIE CITY COUNCIL AGENDA May 28, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – June 11, 2026 Osawatomie, Kansas."
+  - "Chris Bowles (30750 Osawatomie Road) ~ Was the City represented by an independent counsel through negotiations with Alcove and GW Weld?"
+- City of Osawatomie, 2026-05-14, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_05142026-67
+  - Also mentions: annex, tax abatement, zoning
+  - "Osawatomie, Kansas."
+  - "Chris Bowles (30750 Osawatomie Road) ~ Across the United States, communities that have welcomed data centers have experienced $1 billion or more per year in tax loss subsidies."
+  - "The Joliete aquifer is projected to run dry by 2030 due to their industrial and data center water depletion."
+  - "What are the benefits from this data center?"
+  - "Troy Harp (33301 Osawatomie Road) ~ The data center will be 75 – 80 years from my deck located behind my house."
+- City of Osawatomie, 2026-05-05, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_05052026-71
+  - "CITY OF OSAWATOMIE ARTS COMMISSION MEETING AGENDA Tuesday, May 5, 2026 | 6:00pm 1."
+- City of Osawatomie, 2026-05-05, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_05052026-71
+  - "City of Osawatomie Arts Commission Meeting Minutes May 5, 2026 Absent:"
+- City of Osawatomie, 2026-04-23, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_04232026-66
+  - "OSAWATOMIE CITY COUNCIL AGENDA April 23, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – May 14, 2026 OSAWATOMIE CITY COUNCIL AGENDA May 14, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – May 28, 2026 Osawatomie, Kansas."
+  - "Mark Winkles (30130 W. 341st) – He asked council to take a closer and more critical look at the proposal of the data center."
+  - "Chris Bowles (30750 Osawatomie Road) ~ Health issues are being reported by residents that live near a Bitcoin mining facility in Texas."
+- City of Osawatomie, 2026-04-23, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_04232026-66
+  - "Osawatomie, Kansas."
+  - "Chris Bowles (30750 Osawatomie Road) ~ Was the City represented by an independent counsel through negotiations with Alcove and GW Weld?"
+  - "PRESENTATIONS, PROCLAMATIONS AND APPOINTMENTS ARBOR DAY 2026 – Lawrence Dickinson read the proclamation – Motion made by Schasteen, seconded by Bratton to approve the 2026 Arbor Day proclamation as presented."
+  - "RESOLUTION 1374 – ESTABLISHING ANNUAL MUNICIPAL EMPLOYEE APPRECIATION PROCLAMATION - The City of Osawatomie is served by a dedicated workforce across a wide range of professions, many of which are recognized each year through nationally established recognition days and weeks."
+  - "Lawrence Dickinson ~ I would like to second what Keven said."
+- City of Osawatomie, 2026-04-20, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_04202026-79
+  - "OSAWATOMIE PUBLIC LIBRARY BOARD OF TRUSTEES MEETING AGENDA April 20, 2026 | 6:00pm | Library Conference Room 1."
+  - "Adjourn Next Regular Meeting TBD | (Third Monday of the Month Unless Otherwise Changed) Trustees and Staﬀ Members __ Jim Steﬀensmeier (Chairman) __ Kathryn Struckhoﬀ __ Nicole Young __ Doug Singer (Vice Chairman) __ Kim Coﬀelt __ Sam Moon (Director) __ Sandy Kerr __ Melissa McClendon __ Tammy Filipi"
+  - "MAKERSPACE TECHNOLOGY Library 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 MakerSpace Replacement Cycle $2,500 $5,000 $2,500 $2,500 Within the Osawatomie Public Library MakerSpace, the following digital equipment is available: - Digital Conversion Sta�on - 3D Printer #1 - 3D Printer #2 (Non-Fun"
+  - "Reviewed and Approved by the Osawatomie Public Library Board of Trustees on the ______ day of _____________, 2026. _________________________ ______________________________ Signature, Chairman Signature, Library Director"
+- City of Osawatomie, 2026-04-09, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_04092026-65
+  - "OSAWATOMIE CITY COUNCIL AGENDA April 9, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – April 23, 2026 OSAWATOMIE CITY COUNCIL AGENDA April 23, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – May 14, 2026 Osawatomie, Kansas."
+  - "INVOCATION. – Lawrence Dickinson – First Presbyterian Church CONSENT AGENDA."
+  - "Ian Day (36397 W. 367th Street) ~ Asked questions regarding the data center."
+- City of Osawatomie, 2026-04-09, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_04092026-65
+  - "Osawatomie, Kansas."
+  - "Mark Winkles (30130 W. 341st) – He asked council to take a closer and more critical look at the proposal of the data center."
+  - "Chris Bowles (30750 Osawatomie Road) ~ Health issues are being reported by residents that live near a Bitcoin mining facility in Texas."
+  - "Councilmembers in other communities are being recalled or voted out that approved data centers in their community."
+  - "Mayor Nick Hampson replied that we do not have all the information about this data center."
+- City of Osawatomie, 2026-03-26, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_03262026-64
+  - Also mentions: mou, power purchase, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA March 26, 2026 6:00 p.m. | City Auditorium | 411 11th Street 1."
+  - "Resolution 1368 – Updating City of Osawatomie Event Operating Procedures B."
+  - "Adjourn NEXT REGULAR MEETING – April 9, 2026 OSAWATOMIE CITY COUNCIL AGENDA April 9, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – April 23, 2026 Osawatomie, Kansas."
+  - "Ian Day (36397 W. 367th Street) ~ Expressed his concerns regarding light and noise pollution that would be produced by a data center."
+- City of Osawatomie, 2026-03-26, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_03262026-64
+  - "Osawatomie, Kansas."
+  - "INVOCATION. – Lawrence Dickinson – First Presbyterian Church CONSENT AGENDA."
+  - "Ian Day (36397 W. 367th Street) ~ Asked questions regarding the data center."
+  - "Who is Alcove building the data center for?"
+  - "When will the data center be placed on the agenda for discussion with the public."
+- City of Osawatomie, 2026-03-16, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_03162026-78
+  - "OSAWATOMIE PUBLIC LIBRARY BOARD OF TRUSTEES MEETING AGENDA March 16, 2026 | 6:00pm | Library Conference Room 1."
+  - "Adjourn Next Regular Meeting | April 20, 2026 (Third Monday of the Month Unless Otherwise Changed) Trustees and Staﬀ Members __ Jim Steﬀensmeier (Chairman) __ Kathryn Struckhoﬀ __ Tammy Filipin (Liaison) __ Doug Singer (Vice Chairman) __ Kim Coﬀelt __ Sam Moon (Director) __ Vacant Seat (Secretary) _"
+- City of Osawatomie, 2026-03-12, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_03122026-45
+  - Also mentions: zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA March 12, 2026 6:00 p.m. | City Auditorium | 411 11th Street 1."
+  - "Pacific (2) 715 Walnut / Resolution 1357 - Condemnation of 715 Walnut (3) 715 Pacific / Resolution 1358 - Condemnation of 715 Pacific (4) 1130 Walnut / Resolution 1359 - Condemnation of 1130 Walnut (5) 820 10th Street / Resolution 1360 - Condemnation of 820 10th Street (6) 510 18th Street #1 / Resol"
+  - "Adjourn NEXT REGULAR MEETING – March 26, 2026 OSAWATOMIE CITY COUNCIL AGENDA March 26, 2026 6:00 p.m. | City Auditorium | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – April 9, 2026 Osawatomie, Kansas."
+  - "Motion made by Schasteen, seconded by Macek to approve Resolution 1352 – Establishing the calendar for the adoption of the 2027 budget for the City of Osawatomie, Kansas as presented."
+- City of Osawatomie, 2026-03-12, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_03122026-45
+  - Also mentions: zoning
+  - "Osawatomie, Kansas."
+  - "Ian Day (36397 W. 367th Street) ~ Expressed his concerns regarding light and noise pollution that would be produced by a data center."
+  - "He was also concerned about the amount of water consumption and what pollution from the data center would do to the paddlefish in the Marais des Cygnes River."
+  - "Luke Wilson (33465 Osawatomie Road) ~ Expressed his concerns regarding the data center."
+  - "His property will share two property lines with the proposed data center and he has concerns regarding noise and light pollution."
+- City of Osawatomie, 2026-02-26, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_02262026-46
+  - "OSAWATOMIE CITY COUNCIL AGENDA February 26, 2026 6:00 p.m. | City Auditorium | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – March 12, 2026 OSAWATOMIE CITY COUNCIL AGENDA March 12, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Pacific (3) 1130 Walnut / Resolution ___ - Condemnation of 1130 Walnut (4) 510 18th Street #1 / Resolution ___ - Condemnation of 510 18th Street #1 (5) 510 18th Street #2 / Resolution ___ - Condemnation of 510 18th Street #2 (6) 610 18th Street #8 / Resolution ___ - Condemnation of 610 18th Street #"
+  - "Adjourn NEXT REGULAR MEETING – March 26, 2026 Osawatomie, Kansas."
+  - "We will have a pastor come over from Wichita and he will be speaking to the church and anyone who would like to attend from the community."
+- City of Osawatomie, 2026-02-26, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_02262026-46
+  - "Osawatomie, Kansas."
+  - "Motion made by Schasteen, seconded by Macek to approve Resolution 1352 – Establishing the calendar for the adoption of the 2027 budget for the City of Osawatomie, Kansas as presented."
+  - "Motion made by Henness, seconded by Filipin to approve Resolution 1354 – Authorizing the City of Osawatomie to proceed with the bid process for the mill and overlay of Pacific Avenue (6th Street to 12th Street) with an add alternate for Brown Avenue (1st Street to 7th Street) as presented."
+- City of Osawatomie, 2026-02-24, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_02242026-21
+  - Also mentions: annex, zoning
+  - "CITY OF OSAWATOMIE PLANNING AND ZONING COMMISSION MEETING AGENDA February 24, 2026 | 5:00pm | CITY AUDITORIUM | Osawatomie KS 66064 1."
+  - "Adjournment City of Osawatomie – Planning and Zoning Commission Minutes of the October 14, 2025 Meeting Osawatomie, Kansas."
+  - "The Planning Commission Meeting was held at Memorial Hall located at 411 11th Street, Osawatomie, KS 66064."
+  - "Scanlon said that he left a copy of the first 54 pages (or first four Articles) of the Revised Zoning Regulations for Osawatomie in the AF Commissioners places tonight."
+  - "Nick Hampson, Mayor Lawrence Dickinson, Council President Dale Bratton Cathy Caldwell Kenny Diehm Tammy Filipin Derek Henness Dan Macek Kevin Schasteen Special thanks to these individuals:"
+- City of Osawatomie, 2026-02-23, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_02232026-16
+  - "OSAWATOMIE PUBLIC LIBRARY BOARD OF TRUSTEES MEETING AGENDA February 23, 2026 | 6:00pm | Library Conference Room 1."
+  - "Adjourn Next Regular Meeting | March 16, 2026 (Third Monday of the Month Unless Otherwise Changed) Trustees and Staﬀ Members __ Jim Steﬀensmeier (Chairman) __ Kathryn Struckhoﬀ __ Tammy Filipin (Liaison) __ Doug Singer (Vice Chairman) __ Kim Coﬀelt __ Sam Moon (Director) __ Vacant Seat (Secretary) _"
+  - "Next Regular Meeting January 19, 2026 (Third Monday of the Month) Osawatomie Public Library Board of Trustees – Regular Mee�ng Minutes Date:"
+  - "Adjournment - Adjourned at 6:58pm November 2025 Financials 1-02-2026 04:12 PM CITY OF OSAWATOMIE PAGE: 15 EXPENDITURES REPORT (UNAUDITED) AS OF:"
+  - "ARCHITECT’S SCOPE OF WORK January 15, 2026 revised Bret Glendening Osawatomie City Manager 540 Main Street Osawatomie, KS 66064 RE:"
+- City of Osawatomie, 2026-02-12, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_02122026-49
+  - "OSAWATOMIE CITY COUNCIL AGENDA February 12, 2026 6:00 p.m. | City Auditorium | 439 Main Street 1."
+  - "Charter Ordinance ___ - Authorizing the city’s website as an official publication of the City of Osawatomie, Kansas (no action) 11."
+  - "Adjourn NEXT REGULAR MEETING – February 26, 2026 OSAWATOMIE CITY COUNCIL AGENDA February 26, 2026 6:00 p.m. | City Auditorium | 411 11th Street 1."
+  - "Special Event Permit(s) - Stereo Competition – Osawatomie City Lake (Shelter House) – 3/28.2026 6."
+  - "Charter Ordinance ___ - Authorizing the city’s website as an official publication of the City of Osawatomie, Kansas 10."
+- City of Osawatomie, 2026-02-12, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_02122026-49
+  - "Osawatomie, Kansas."
+  - "We will have a pastor come over from Wichita and he will be speaking to the church and anyone who would like to attend from the community."
+  - "Herb Byer (29181 W. 335th St.) ~ I was wondering if there is any information that I could get about the data center?"
+  - "Kathy McElhinery (29209 Lone Star) ~ A data center worries me."
+  - "Shannon Bostick (32582 W. 379th St.) ~ When is the data center going to be placed on the agenda?"
+- City of Osawatomie, 2026-02-03, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_02032026-5
+  - "CITY OF OSAWATOMIE ARTS COMMISSION MEETING AGENDA Tuesday, February 3, 2026 | 6:00pm 1."
+  - "Adjourn Next Regular Meeting – March 3, 2026 Regular Meeting of the Osawatomie Arts Commission Tuesday, January 6, 2026 6:00 PM Roll Call:"
+- City of Osawatomie, 2026-01-26, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_01262026-15
+  - "OSAWATOMIE PUBLIC LIBRARY BOARD OF TRUSTEES MEETING AGENDA January 26, 2026 | 6:00pm | Library Conference Room 1."
+  - "Adjourn Regular Meeting | TBD February 2026 (Third Monday of the Month Unless Holiday or Other Conﬂict) Board Members __ Jim Steﬀensmeier (Chairman) __ Kathryn Struckhoﬀ __ Tammy Filipin (Liaison) __ Doug Singer (Vice Chairman) __ Kim Coﬀelt __ Sam Moon (Director) __ Vacant Seat (Secretary) __ Melis"
+  - "Next Regular Meeting January 19, 2026 (Third Monday of the Month) 1-02-2026 04:12 PM CITY OF OSAWATOMIE PAGE: 15 EXPENDITURES REPORT (UNAUDITED) AS OF:"
+  - "ARCHITECT’S SCOPE OF WORK January 15, 2026 revised Bret Glendening Osawatomie City Manager 540 Main Street Osawatomie, KS 66064 RE:"
+  - "Osawatomie Public Library Expansion Design Services Proposal Dear Bret:"
+- City of Osawatomie, 2026-01-22, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_01222026-48
+  - Also mentions: development agreement
+  - "OSAWATOMIE CITY COUNCIL AGENDA January 22, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – February 12, 2026 OSAWATOMIE CITY COUNCIL AGENDA February 12, 2026 6:00 p.m. | City Auditorium | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – February 26, 2026 Osawatomie, Kansas."
+  - "RESOLUTION 1337 – PRE-DEVELOPMENT AGREEMENT – NORTHLAND DATA CENTERS – Main points of note on the development agreement as it currently stands are below: 1."
+  - "Parties – City of Osawatomie and Alcove Development 2."
+- City of Osawatomie, 2026-01-22, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_01222026-48
+  - "Osawatomie, Kansas."
+  - "This address is a single-wide trailer and has been vacant for more than the allowed 6-month period for vacancy. 2. 1019 Walnut – vacant since at least July 2024."
+  - "This address is a single-wide trailer and has been vacant for more than the allowed 6-month period for vacancy. 4. 1130 Walnut – vacant since July of 2025."
+  - "There has been no maintenance performed at these trailers for years and each of them is in varying stages of disrepair and dilapidation. 6. 715 Walnut – This house was vacated around June of 2025."
+  - "In the resolution establishing the condemnation hearings, Staff have included the following proposed properties for consideration: 1019 Walnut, 1130 Walnut, 316 E."
+- City of Osawatomie, 2026-01-08, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_01082026-47
+  - Also mentions: development agreement, rezon, special use, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA January 8, 2026 6:00 p.m. | CITY AUDITORIUM | 439 MAIN STREET 1."
+  - "Resolution 1337 – Pre-Development Agreement – Northland Data Centers B."
+  - "Adjourn NEXT REGULAR MEETING – January 22, 2026 OSAWATOMIE CITY COUNCIL AGENDA January 22, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – February 12, 2026 Osawatomie, Kansas."
+  - "Polly Inscore ~ I am here tonight to address a serious issue that places the City of Osawatomie at legal and ethical risk."
+- City of Osawatomie, 2026-01-08, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_01082026-47
+  - Also mentions: development agreement
+  - "Osawatomie, Kansas."
+  - "RESOLUTION 1337 – PRE-DEVELOPMENT AGREEMENT – NORTHLAND DATA CENTERS – Main points of note on the development agreement as it currently stands are below: 1."
+  - "Parties – City of Osawatomie and Alcove Development 2."
+  - "City must provide 5 MW of renewable energy credits (all are available from the solar array and just this year, gained the right to market the REC’s from the WAPA and SPA Hydro PPA’s) 8."
+  - "Estimated economic impact: a. 250-350 construction jobs paying between $35 and $105/hour b. 600,000 SF data center campus, permanent FT EEs between 60 and 90 with salaries between $70,000 and $130,000/year. c."
+- City of Osawatomie, 2026-01-06, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_01062026-6
+  - "CITY OF OSAWATOMIE ARTS COMMISSION MEETING AGENDA Tuesday, January 6, 2026 | 6:00pm 1."
+  - "Adjourn Next Regular Meeting – February 3, 2026 Regular Meeting of the Osawatomie Arts Commission Tuesday, October 7, 2025 6:00 PM Roll Call:"
+  - "Tuesday, November 4, 2025 at 6:00 PM Regular Meeting of the Osawatomie Arts Commission Tuesday, December 2, 2025 6:04 PM Roll Call:"
+  - "Thanksgiving Day Word Calendar © calendarlabs.com The Osawatomie Arts Commission adopted staggered terms in August 2024."
+  - "In 2025, the City of Osawatomie created a board standardiza�on document that “reset” all appointed posi�on terms to begin in January and expire in December."
+- City of Osawatomie, 2026-01-06, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_01062026-6
+  - "Regular Meeting of the Osawatomie Arts Commission Tuesday, January 6, 2026 6:00 PM Roll Call:"
+- City of Osawatomie, 2025-08-05, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_08052025-4
+  - "CITY OF OSAWATOMIE ARTS COMMISSION MEETING AGENDA Tuesday, August 5, 2025 | 6:00pm 1."
+  - "Adjourn Next Meeting Date – September 2, 2025 Regular Meeting of the Osawatomie Arts Commission Monday, July 14, 2025 6:02 PM Roll Call:"
+- City of Osawatomie, 2025-08-05, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_08052025-4
+  - "Regular Meeting of the Osawatomie Arts Commission Tuesday, August 5, 2025 5:57 PM Roll Call:"
+- City of Osawatomie, 2025-07-14, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_07142025-72
+  - "CITY OF OSAWATOMIE ARTS COMMISSION MEETING AGENDA Monday, July 14, 2025 | 6:00pm 1."
+  - "Adjourn Next Meeting Date – August 4, 2025 Osawatomie Arts Commission (AMENDED MINUTES) Mee�ng Minutes – March 3, 2025 | 6:00pm Members Present:"
+  - "None Adjourn Monthly meeting of the Osawatomie Arts Commission Monday, April 7, 2025 6:00 PM Item #1 Roll Call:"
+  - "Monday May 5, 2025 at 6:00PM Sarah Dorsett April 8, 2025 Special Meeting of the Osawatomie Arts Commission Thursday, May 15, 2025 5:00 PM Roll Call:"
+  - "Monday June 2, 2025 at 6:00PM Regular Meeting of the Osawatomie Arts Commission Monday, June 2, 2025 6:00 PM Roll Call:"
+- City of Osawatomie, 2025-07-14, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_07142025-72
+  - "Regular Meeting of the Osawatomie Arts Commission Monday, July 14, 2025 6:02 PM Roll Call:"
+- City of Osawatomie, 2025-06-02, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_06022025-73
+  - "CITY OF OSAWATOMIE ARTS COMMISSION MEETING AGENDA Monday, June 2, 2025 | 6:00pm 1."
+  - "Adjourn Next Regular Meeting Date – July 7, 2025 Osawatomie Arts Commission (AMENDED MINUTES) Mee�ng Minutes – March 3, 2025 | 6:00pm Members Present:"
+  - "None Adjourn Monthly meeting of the Osawatomie Arts Commission Monday, April 7, 2025 6:00 PM Item #1 Roll Call:"
+  - "Monday May 5, 2025 at 6:00PM Sarah Dorsett April 8, 2025 Special Meeting of the Osawatomie Arts Commission Thursday, May 15, 2025 5:00 PM Roll Call:"
+  - "Monday June 2, 2025 at 6:00PM CITY OF OSAWATOMIE, KANSAS RESOLUTION No."
+- City of Osawatomie, 2025-06-02, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_06022025-73
+  - "Regular Meeting of the Osawatomie Arts Commission Monday, June 2, 2025 6:00 PM Roll Call:"
+- City of Osawatomie, 2025-05-05, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_05052025-74
+  - "CITY OF OSAWATOMIE ARTS COMMISSION MEETING AGENDA Monday, May 15, 2025 | 6:00pm 1."
+  - "Adjourn Next Regular Meeting Date – June 2, 2025 Osawatomie Arts Commission (AMENDED MINUTES) Mee�ng Minutes – March 3, 2025 | 6:00pm Members Present:"
+  - "None Adjourn Monthly meeting of the Osawatomie Arts Commission Monday, April 7, 2025 6:00 PM Item #1 Roll Call:"
+  - "Monday May 5, 2025 at 6:00PM Sarah Dorsett April 8, 2025 CITY OF OSAWATOMIE, KANSAS RESOLUTION No."
+  - "NOW, THEREFORE, be it resolved by the Governing Body of the City of Osawatomie:"
+- City of Osawatomie, 2025-05-05, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_05052025-74
+  - "Special Meeting of the Osawatomie Arts Commission Thursday, May 15, 2025 5:00 PM Roll Call:"
+- City of Osawatomie, 2025-04-07, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_04072025-75
+  - "CITY OF OSAWATOMIE ARTS COMMISSION MEETING AGENDA Monday, April 7, 2025 | 6:00pm 1."
+  - "Adjourn Next Regular Meeting Date – May 5, 2025 Osawatomie Arts Commission Mee�ng Minutes – March 3, 2025 | 6:00pm Members Present:"
+- City of Osawatomie, 2025-04-07, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_04072025-75
+  - "Monthly meeting of the Osawatomie Arts Commission Monday, April 7, 2025 6:00 PM Item #1 Roll Call:"
+- City of Osawatomie, 2025-03-03, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_03032025-76
+  - "CITY OF OSAWATOMIE ARTS COMMISSION MEETING AGENDA Monday, March 3, 2025 | 6:00pm 1."
+  - "Adjourn Next Regular Meeting Date – April 7, 2025 Osawatomie Arts Commission Mee�ng Minutes – February 3, 2025 | 6:00pm Members Present:"
+  - "Adjourn: 6:47 Poet Laureate Applica�on Guy Luckey I have lived and worked in Osawatomie and Miami County for over a quarter of a century."
+  - "I have a deep love for the people and the history of Osawatomie."
+  - "My desire, as Osawatomie Poet Laureate, would be to draw the aten�on of locals to our important history, burgeoning art scene, and natural beauty, and to atract those from far and near to come and experience it for themselves. ﬁve- Potawatomie And Osage Rivers meet here Osawatomie Indiana to here Po"
+- City of Osawatomie, 2025-03-03, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_03032025-76
+  - "Osawatomie Arts Commission Meeting Minutes – March 3, 2025 | 6:00pm Members Present:"
+- City of Edgerton council and planning commission, 2024-06-13, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Work-Session-Packet-06.13.2024.pdf
+  - "PUBLIC HOURS RESEARCH Information was gathered from 21 different community/recreation centers within 30 miles. - Blue Valley (2), Bonner Springs, De Soto, Eudora, JCPRD, Lawrence (4), Leawood, Lenexa, Merriam, Mission, Olathe, Osawatomie, Ottawa, Overland Park (2), Tonganoxie, Shawnee."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Packet-Documents-FINAL.pdf
+  - "Figure 8 compares a typical bill of 3,000 gallons per month under Edgerton rates in 2019 and 2020 and rates in Gardner, Paola, Spring Hill, Baldwin City, and Osawatomie in 2019."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/FINAL-Council-Packet-09-13-18.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "Karen Kindle, Finance Director Utility Bill Comparison $90.00 $83.90 $80.00 $77.85 $71.49 $70.00 $67.68 $66.35 $64.19 $62.65 $37.00 $60.00 $41.14 $28.83 $30.04 $27.44 $40.07 $50.00 $36.95 $40.00 $30.00 $46.90 $20.00 $36.75 $37.52 $37.64 $36.71 $31.42 $25.70 $10.00 $‐ Osawatomie Edgerton 2018 Edgerto"
+
+### Sherlock Generation Project (L100001088900), finney County
+
+- City of Osawatomie, 2026-09-24, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_09242026-95
+  - Leads named: Sherlock
+  - Also mentions: annex, development agreement, rezon, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA September 24, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – October 8, 2026 OSAWATOMIE CITY COUNCIL AGENDA October 8, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – October 22, 2026 Osawatomie, Kansas."
+  - "Barnett, Darlene Jenisch, Hyun Ju Gil Snow, Tilden Snow, Frank Henderson, Polly Plain, Andrew Baumann, Laury Dean, Henry Johns, David Ash, Woody McDougal, Ian Day, Clayton Sherlock, Sarah Markwell, Natalia Cortez-Barb, Elizabeth Holmes, Chastity Hendrickson, Jay Vehige, Jeff Hartl, Kim Schwinn, Kier"
+  - "INVOCATION. – Pastor Hyun Ju Gil Snow – Osawatomie First United Methodist Church CONSENT AGENDA."
+- City of Osawatomie, 2026-09-10, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_09102026-91
+  - Leads named: Sherlock
+  - Also mentions: zoning
+  - "Osawatomie, Kansas."
+  - "Barnett, Darlene Jenisch, Hyun Ju Gil Snow, Tilden Snow, Frank Henderson, Polly Plain, Andrew Baumann, Laury Dean, Henry Johns, David Ash, Woody McDougal, Ian Day, Clayton Sherlock, Sarah Markwell, Natalia Cortez-Barb, Elizabeth Holmes, Chastity Hendrickson, Jay Vehige, Jeff Hartl, Kim Schwinn, Kier"
+  - "INVOCATION. – Pastor Hyun Ju Gil Snow – Osawatomie First United Methodist Church CONSENT AGENDA."
+  - "Pastor Hyun Ju Gil Snow – The Osawatomie Ministerial Association is sponsoring a big tent revival in honor of the Freedom Festival on Sunday, September 20th at the John Brown Park from 10:30 a.m. to 4 p.m."
+  - "We will have no recourse to protect our families and land from corporations including data centers."
+
+### Walnut Energy Center power station (L100001023564), cowley County
+
+- Cowley County Commission and Planning and Zoning, 2026-10-20, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_10202026-390?packet=true
+  - "COUNTY COMMISSIONER TBD COUNTY COMMISSIONER TBD COUNTY COMMISSIONER TBD COUNTY COUNSELOR TBD VERIFIED BY TBD BEFORE THE BOARD OF COUNTY COMMISSIONERS OF COWLEY COUNTY, KANSAS ORDER DIRECTING VACATION OF PORTION OF TOWNSHIP ROAD NOW ON THIS ______ day of October 2026, at 6:00 P.M., the same being a r"
+  - "THEREUPON, the Board hears comments from interested parties and having considered the allegations of the Petition, finds that relief should be granted and the following road in Fairview and Walnut Townships, should be vacated, to wit:"
+- Cowley County Commission and Planning and Zoning, 2026-09-01, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_09012026-385?packet=true
+  - "The bridge is .5 miles east of US 77, over the Walnut River."
+  - "Bridges Included in the Program Bridge Location OS 83 Tributary to Walnut River on 71st Road, just north of Green's Farm Road (Cowley Route 17)."
+  - "OS 54 Over the Walnut River on 42nd Road, 0.45 mile west of U.S."
+  - "OS 84 Over the Walnut River on East Chestnut Avenue, 0.45 mile east of Arkansas City."
+  - "FAS 67 Over the Walnut River on 132nd Road (Cowley Route 18), 1.65 miles west of U.S."
+- Cowley County Commission and Planning and Zoning, 2026-08-18, minutes: minutes, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Minutes/_08182026-384
+  - "The bridge is .5 miles east of US 77, over the Walnut River."
+- Cowley County Commission and Planning and Zoning, 2026-08-18, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_08182026-384?packet=true
+  - "The existing culvert spans a tributary to the Walnut River."
+  - "Consideration to approve agreement with Kirkham Michael to design the repairs for OS 54 on 42nd Rd, 0.5 miles east of US 77 Hwy, over the Walnut River."
+  - "OS Bridge #54 is located on 42nd Road over the Walnut River (NBI #000180855506560)."
+- Cowley County Commission and Planning and Zoning, 2026-07-07, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_07072026-369?packet=true
+  - "Assist members with obtaining medications at low  WRAP Network – First Health Network or no cost through Patient Assistance Programs, when available. | 5 Participating Public Entities & Local Companies  City of Winfield  City of Wellington  Winfield Schools USD 465  Pottawattamie County, Kansas"
+  - "We are asking for your awareness and support regarding a proposed telecommunications tower that raises serious concerns for our property, for the Walnut River corridor, and for Cowley County's heritage."
+  - "We have personally observed this field flood three times in the nine years we have lived here – making 101st road impassible, with the Walnut River cutting directly across the prospective tower site."
+  - "From our front porch, the tower and its lighting will be a permanent, unavoidable feature of our view across the Walnut River Basin south of Winfield."
+  - "The Walnut River corridor is active bald eagle habitat — a species we regularly observe at our property (just last week I videoed a Bald Eagle in a tree 150 yards from our home) and which is documented in Cornell Lab of Ornithology data for this area."
+- Cowley County Commission and Planning and Zoning, 2026-06-02, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_06022026-366?packet=true
+  - "BRIDGE LOCATION OS 83 Tributary to Walnut River on 71st Rd, just north of Green’s Farm Road (Cowley Route 17)."
+  - "OS 54 Over Walnut River on 42nd Rd, 0.45 miles west of US Hwy 77."
+  - "OS 84 Over the Walnut River on E Chestnut Ave, 0.45 miles east of Arkansas City."
+  - "FAS 67 Over the Walnut River on 132nd Rd (Cowley Route 18), 1.65 miles west of US Hwy 77."
+- Cowley County Commission and Planning and Zoning, 2026-05-05, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_05052026-363?packet=true
+  - "BRIDGE LOCATION OS 83 Tributary to Walnut River on 71st Rd, just north of Green’s Farm Road (Cowley Route 17)."
+  - "OS 54 Over Walnut River on 42nd Rd, 0.45 miles west of US Hwy 77."
+  - "OS 84 Over the Walnut River on E Chestnut Ave, 0.45 miles east of Arkansas City."
+  - "FAS 67 Over the Walnut River on 132nd Rd (Cowley Route 18), 1.65 miles west of US Hwy 77."
+- Cowley County Commission and Planning and Zoning, 2026-04-23, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_04232026-362?packet=true
+  - "Some of the Senior Centers offer different activates such as cards, board games or informational speakers."
+  - "The Senior Centers have speakers on topics that are an interest to them and to help them find information they are looking for."
+  - "We are continually working on ways to reach and engage new and underserved audiences, including non- English speakers and new residents to Cowley County."
+  - "Fairview, Harvey, Maple, Ninnescah, Omnia, Richland, Rock Creek, Salem, Silver Creek, Vernon, Walnut and Windsor."
+- Cowley County Commission and Planning and Zoning, 2026-04-07, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_04072026-359?packet=true
+  - "BRIDGE LOCATION OS 83 Tributary to Walnut River on 71st Rd, just north of Green’s Farm Road (Cowley Route 17)."
+  - "OS 54 Over Walnut River on 42nd Rd, 0.45 miles west of US Hwy 77."
+  - "OS 84 Over the Walnut River on E Chestnut Ave, 0.45 miles east of Arkansas City."
+  - "FAS 67 Over the Walnut River on 132nd Rd (Cowley Route 18), 1.65 miles west of US Hwy 77."
+- Cowley County Commission and Planning and Zoning, 2026-02-17, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_02172026-355?packet=true
+  - "Vote 3-0 • Lucas Goff, County Administrator, presented Commissioners with a request from Scott Wheeler, Jr to write a letter of support for the 70th Anniversary of The Lawrence Welk Show national debut."
+  - "Commissioner Wilt moved, Chairman Maxwell seconded to approve the requested letter of support for the 70th Anniversary of The Lawrence Welk Show national debut as presented."
+  - "Vote 3-0 Regular County Commission Meeting Minutes Tuesday, February 3, 2026 3 • Karen Madison, County Clerk, presented township annual reports from Bolton, Liberty, Maple, Ninnescah, Pleasant Valley, Richland, Salem, Sheridan, Silver Creek, Tisdale, Vernon and Walnut townships."
+- Cowley County Commission and Planning and Zoning, 2026-02-03, minutes: minutes, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Minutes/_02032026-353
+  - "Vote 3-0 • Lucas Goff, County Administrator, presented Commissioners with a request from Scott Wheeler, Jr to write a letter of support for the 70th Anniversary of The Lawrence Welk Show national debut."
+  - "Commissioner Wilt moved, Chairman Maxwell seconded to approve the requested letter of support for the 70th Anniversary of The Lawrence Welk Show national debut as presented."
+  - "Vote 3-0 Regular County Commission Meeting Minutes Tuesday, February 3, 2026 3 • Karen Madison, County Clerk, presented township annual reports from Bolton, Liberty, Maple, Ninnescah, Pleasant Valley, Richland, Salem, Sheridan, Silver Creek, Tisdale, Vernon and Walnut townships."
+- Cowley County Commission and Planning and Zoning, 2026-02-03, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_02032026-353?packet=true
+  - "Consideration of a request for a letter of support for the 70th Anniversary of The Lawrence Welk Show national debut."
+  - ""The Lawrence Welk Show" played a variety of genres including Country, Jazz, Polka, and Patriotic, included tap and other dancing, and sought to be family friendly entertainment."
+  - "We respect Lawrence Welk and "The Lawrence Welk Show” and recognize its long-lasting contribution to American music and culture, hope it and his memory will continue to be treasured and handed down to future generations, and that he and the show will be a source of unity and inspiration for Kansans "
+  - "The Cuyahoga County Council in the State of Ohio is pleased to support your efforts, both state and nationwide, to raise awareness and celebrate the 70th Anniversary of The Lawrence Welk Show's national debut, as well as its positive contributions to music, television, and pop culture."
+  - "The stories of Lawrence Welk and Myron Floren are examples of what someone from anywhere in America can achieve, as they were both sons of Midwestern farmers who persevered."
+- Cowley County Commission and Planning and Zoning, 2026-01-20, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_01202026-352?packet=true
+  - "Regular County Commission Meeting Minutes Tuesday, January 6, 2026 3 • Lucas Goff, County Administrator, presented a notification from Evergy for a preferred route for the transmission line from the Buffalo Flats substation in Garden Plain, KS to the Oklahoma border north of Delaware, OK."
+  - "FAS 67, over Walnut River, 132nd Rd, 1.65 miles west of US Hwy 77."
+  - "OS 83, over Tributary to Walnut River, 71st Rd, 0.07 miles north of Cowley 17."
+  - "OS 54, over Walnut River, 42nd Rd, 0.4 miles west of US Hwy 77."
+  - "OS 84, over Walnut River, Chestnut Ave, 0.4 miles east of Ark City Bypass."
+- Cowley County Commission and Planning and Zoning, 2026-01-06, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_01062026-348?packet=true
+  - "BRIDGE LOCATION OS 83 Tributary to Walnut River on 71st Rd, just north of Green’s Farm Road (Cowley Route 17)."
+  - "OS 54 Over Walnut River on 42nd Rd, 0.45 miles west of US Hwy 77."
+  - "OS 84 Over the Walnut River on E Chestnut Ave, 0.45 miles east of Arkansas City."
+  - "FAS 67 Over the Walnut River on 132nd Rd (Cowley Route 18), 1.65 miles west of US Hwy 77."
+- Cowley County Commission and Planning and Zoning, 2025-10-21, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_10212025-327?packet=true
+  - "KS-Q-22-156 for Winfield Municipal Power Plant. • There being no further business, Chairman Wilt moved, Vice Chairman Maxwell seconded to adjourn at 9:26 am."
+  - "There are three other large tributaries, the Walnut River, Beaver Creek, and Grouse Creek all running in a southerly direction."
+  - "There are five types of trees primarily found on the river: cottonwood, sycamore, walnut, oak, and hackberry."
+  - "Walnut Dexter, KS 67038 Parkerfield Community Center Comments:"
+  - "Warnings may be either audible or visual, depending on the medium, and different systems have the ability to accommodate those with visual and hearing impairments, as well as the County's non-English speaking population."
+- Cowley County Commission and Planning and Zoning, 2024-02-06, minutes: minutes, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Minutes/_02062024-82
+  - "Vote 3-0 Regular County Commission Meeting Minutes Tuesday, February 6, 2024 3 • Karen Madison, County Clerk, presented 10 more township annual reports from Cedar, Harvey, Ninnescah, Omnia, Richland, Rock Creek, Silver Creek, Tisdale, Vernon and Walnut Townships."
+- Cowley County Commission and Planning and Zoning, 2024-02-06, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_02062024-82?packet=true
+  - "There are three other large tributaries, the Walnut River, Beaver Creek, and Grouse Creek all running in a southerly direction."
+  - "There are five types of trees primarily found on the river: cottonwood, sycamore, walnut, oak, and hackberry."
+  - "Climate 10 The climate is described as humid continental with cold winters and hot summers (Walnut Basin Advisory Committee, Kansas Water Office)."
+  - "Based in Winfield, Bluegrass Festival in Winfield - 3rd week in Walnut Valley Festival this event draws in September."
+  - "Kansas Sterling House of Arkansas City KS Assisted living facility in Arkansas City, Arkansas City Kansas Medicalodges Arkansas Arkansas City KS Nursing home in Arkansas City, Kansas City Arkansas City Arkansas City KS Retirement community in Arkansas City, Presbyterian Manor Kansas Walnut Towers Wi"
+- City of Osawatomie, 2026-12-10, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_12102026-104
+  - "OSAWATOMIE CITY COUNCIL AGENDA December 10, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Pay Application(s) - BG Consultants – Osawatomie WTP Design - $14,415.00 - BG Consultants – Osawatomie WWTP Feasibility Assessment - $2,660.75 D. 2027 CMB Licenses - Casey’s – 6th Street - Casey’s – East Main Street - Whistlestop - Bogey’s (Osawatomie Golf Course) - Gas Mart E."
+  - "Resolution 1406 – Updating Osawatomie Intersection Control Map 11."
+  - "Adjourn NEXT REGULAR MEETING – January 14, 2027 OSAWATOMIE CITY COUNCIL AGENDA January 14, 2027 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – January 28, 2027 Osawatomie, Kansas."
+- City of Osawatomie, 2026-11-12, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_11122026-99
+  - "OSAWATOMIE CITY COUNCIL AGENDA November 12, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Discuss School Bus Unloading Zone at Osawatomie Middle School 12."
+  - "Adjourn NEXT REGULAR MEETING – December 10, 2026 OSAWATOMIE CITY COUNCIL AGENDA December 10, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – January 14, 2027 Osawatomie, Kansas."
+  - "Do you research the effects that data centers inflect on our communities?"
+- City of Osawatomie, 2026-10-22, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_10222026-98
+  - "OSAWATOMIE CITY COUNCIL AGENDA October 22, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – November 12, 2026 OSAWATOMIE CITY COUNCIL AGENDA November 12, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – December 10, 2026 Osawatomie, Kansas."
+  - "Sarah Dorsett ~ I am a member of the Osawatomie Arts Commission."
+  - "The Osawatomie High School Junior Trip Fundraiser will have hamburgers, hot dogs and chips."
+- City of Osawatomie, 2026-10-08, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_10082026-96
+  - Also mentions: annex, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA October 8, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – October 22, 2026 OSAWATOMIE CITY COUNCIL AGENDA October 22, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – November 12, 2026 Osawatomie, Kansas."
+  - "Does the city have a task force that goes out and finds information about a data center?"
+  - "Data centers take a lot of power."
+- City of Osawatomie, 2026-10-08, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_10082026-96
+  - "Osawatomie, Kansas."
+  - "Sarah Dorsett ~ I am a member of the Osawatomie Arts Commission."
+  - "The Osawatomie High School Junior Trip Fundraiser will have hamburgers, hot dogs and chips."
+  - "Fabric Building Clearspan $63,118.00 Avenue $78,200.78) North Loafing 820 Lincoln McCool $11,963.35 Sole bid received Shed Avenue Roofing Professional 411 11th Low total of 2 Memorial Hall Construction $32,692.97 Street (McCool: $42,243.12) Services 527 Brown McCool Library $4,434.46 Sole bid receiv"
+- City of Osawatomie, 2026-09-24, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_09242026-95
+  - Leads named: Sherlock
+  - Also mentions: annex, development agreement, rezon, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA September 24, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – October 8, 2026 OSAWATOMIE CITY COUNCIL AGENDA October 8, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – October 22, 2026 Osawatomie, Kansas."
+  - "Barnett, Darlene Jenisch, Hyun Ju Gil Snow, Tilden Snow, Frank Henderson, Polly Plain, Andrew Baumann, Laury Dean, Henry Johns, David Ash, Woody McDougal, Ian Day, Clayton Sherlock, Sarah Markwell, Natalia Cortez-Barb, Elizabeth Holmes, Chastity Hendrickson, Jay Vehige, Jeff Hartl, Kim Schwinn, Kier"
+  - "INVOCATION. – Pastor Hyun Ju Gil Snow – Osawatomie First United Methodist Church CONSENT AGENDA."
+- City of Osawatomie, 2026-09-24, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_09242026-95
+  - Also mentions: annex, zoning
+  - "Osawatomie, Kansas."
+  - "Does the city have a task force that goes out and finds information about a data center?"
+  - "Data centers take a lot of power."
+  - "Jeff Hartl (37765 Cresent Hill Road) ~ We are being told that the future is in data centers."
+  - "Once you build these monstrosities, it will be too late for the environment, Osawatomie, Miami County and the world."
+- City of Osawatomie, 2026-09-10, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_09102026-91
+  - "OSAWATOMIE CITY COUNCIL AGENDA September 10, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Appointments – Gabrielle Martin – Osawatomie Public Library Board of Trustees 10."
+  - "Adjourn NEXT REGULAR MEETING – September 24, 2026 OSAWATOMIE CITY COUNCIL AGENDA September 24, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – October 8, 2026 Osawatomie, Kansas."
+  - "Jeff Dorsett (109 Shady Lane) ~ Osawatomie Ambassadors is about six months old."
+- City of Osawatomie, 2026-09-10, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_09102026-91
+  - Leads named: Sherlock
+  - Also mentions: zoning
+  - "Osawatomie, Kansas."
+  - "Barnett, Darlene Jenisch, Hyun Ju Gil Snow, Tilden Snow, Frank Henderson, Polly Plain, Andrew Baumann, Laury Dean, Henry Johns, David Ash, Woody McDougal, Ian Day, Clayton Sherlock, Sarah Markwell, Natalia Cortez-Barb, Elizabeth Holmes, Chastity Hendrickson, Jay Vehige, Jeff Hartl, Kim Schwinn, Kier"
+  - "INVOCATION. – Pastor Hyun Ju Gil Snow – Osawatomie First United Methodist Church CONSENT AGENDA."
+  - "Pastor Hyun Ju Gil Snow – The Osawatomie Ministerial Association is sponsoring a big tent revival in honor of the Freedom Festival on Sunday, September 20th at the John Brown Park from 10:30 a.m. to 4 p.m."
+  - "We will have no recourse to protect our families and land from corporations including data centers."
+- City of Osawatomie, 2026-08-13, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_08132026-85
+  - Also mentions: zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA August 13, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – August 27. 2026 OSAWATOMIE CITY COUNCIL AGENDA August 27, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Ordinance ___ - Adopting the 2027 Budget for the City of Osawatomie 11."
+  - "Adjourn NEXT REGULAR MEETING – September 10, 2026 Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+- City of Osawatomie, 2026-07-23, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_07232026-84
+  - Also mentions: development agreement, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA July 23, 2026 6:00 p.m. | OSAWATOMIE MIDDLE SCHOOL | 428 Pacific Avenue 1."
+  - "Adjourn NEXT REGULAR MEETING – August 13, 2026 OSAWATOMIE CITY COUNCIL AGENDA August 13, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – August 27. 2026 Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+  - "This administration is already deeming these hyperscale data centers as critical infrastructure."
+- City of Osawatomie, 2026-07-23, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_07232026-84
+  - Also mentions: zoning
+  - "Osawatomie, Kansas."
+  - "The Council Meeting was held at the Osawatomie Middle School Gymnasium located at 428 Pacific Ave."
+  - "If Alcove can’t handle this small property, how are they going to handle a hyperscale data center?"
+  - "Chris Bowles (30750 Osawatomie Rd) ~ GW Weld met with me at a coffee shop."
+  - "Jeff Hartl (37765 Cresent Hill Road) ~ I did not know if I was going to have time to get there tonight, so I sent a letter to the newspaper editor explaining my feelings and what is going on in the data centers."
+- City of Osawatomie, 2026-05-28, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_05282026-68
+  - Also mentions: annex, tax abatement, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA May 28, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – June 11, 2026 OSAWATOMIE CITY COUNCIL AGENDA June 11, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – June 25, 2026 Osawatomie, Kansas."
+  - "Chris Bowles (30750 Osawatomie Road) ~ Across the United States, communities that have welcomed data centers have experienced $1 billion or more per year in tax loss subsidies."
+  - "The Joliete aquifer is projected to run dry by 2030 due to their industrial and data center water depletion."
+- City of Osawatomie, 2026-05-14, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_05142026-67
+  - Also mentions: zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA May 14, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "XVI, Article 1 of City Code pertaining to Meetings of the Osawatomie Planning Commission 11."
+  - "Adjourn NEXT REGULAR MEETING – May 28, 2026 OSAWATOMIE CITY COUNCIL AGENDA May 28, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – June 11, 2026 Osawatomie, Kansas."
+  - "Chris Bowles (30750 Osawatomie Road) ~ Was the City represented by an independent counsel through negotiations with Alcove and GW Weld?"
+- City of Osawatomie, 2026-05-14, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_05142026-67
+  - Also mentions: annex, tax abatement, zoning
+  - "Osawatomie, Kansas."
+  - "Chris Bowles (30750 Osawatomie Road) ~ Across the United States, communities that have welcomed data centers have experienced $1 billion or more per year in tax loss subsidies."
+  - "The Joliete aquifer is projected to run dry by 2030 due to their industrial and data center water depletion."
+  - "What are the benefits from this data center?"
+  - "Troy Harp (33301 Osawatomie Road) ~ The data center will be 75 – 80 years from my deck located behind my house."
+- City of Osawatomie, 2026-03-26, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_03262026-64
+  - Also mentions: mou, power purchase, zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA March 26, 2026 6:00 p.m. | City Auditorium | 411 11th Street 1."
+  - "Resolution 1368 – Updating City of Osawatomie Event Operating Procedures B."
+  - "Adjourn NEXT REGULAR MEETING – April 9, 2026 OSAWATOMIE CITY COUNCIL AGENDA April 9, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – April 23, 2026 Osawatomie, Kansas."
+  - "Ian Day (36397 W. 367th Street) ~ Expressed his concerns regarding light and noise pollution that would be produced by a data center."
+- City of Osawatomie, 2026-03-12, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_03122026-45
+  - Also mentions: zoning
+  - "OSAWATOMIE CITY COUNCIL AGENDA March 12, 2026 6:00 p.m. | City Auditorium | 411 11th Street 1."
+  - "Pacific (2) 715 Walnut / Resolution 1357 - Condemnation of 715 Walnut (3) 715 Pacific / Resolution 1358 - Condemnation of 715 Pacific (4) 1130 Walnut / Resolution 1359 - Condemnation of 1130 Walnut (5) 820 10th Street / Resolution 1360 - Condemnation of 820 10th Street (6) 510 18th Street #1 / Resol"
+  - "Adjourn NEXT REGULAR MEETING – March 26, 2026 OSAWATOMIE CITY COUNCIL AGENDA March 26, 2026 6:00 p.m. | City Auditorium | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – April 9, 2026 Osawatomie, Kansas."
+  - "Motion made by Schasteen, seconded by Macek to approve Resolution 1352 – Establishing the calendar for the adoption of the 2027 budget for the City of Osawatomie, Kansas as presented."
+- City of Osawatomie, 2026-03-12, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_03122026-45
+  - Also mentions: zoning
+  - "Osawatomie, Kansas."
+  - "Ian Day (36397 W. 367th Street) ~ Expressed his concerns regarding light and noise pollution that would be produced by a data center."
+  - "He was also concerned about the amount of water consumption and what pollution from the data center would do to the paddlefish in the Marais des Cygnes River."
+  - "Luke Wilson (33465 Osawatomie Road) ~ Expressed his concerns regarding the data center."
+  - "His property will share two property lines with the proposed data center and he has concerns regarding noise and light pollution."
+- City of Osawatomie, 2026-02-26, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_02262026-46
+  - "OSAWATOMIE CITY COUNCIL AGENDA February 26, 2026 6:00 p.m. | City Auditorium | 411 11th Street 1."
+  - "Adjourn NEXT REGULAR MEETING – March 12, 2026 OSAWATOMIE CITY COUNCIL AGENDA March 12, 2026 6:00 p.m. | Memorial Hall | 411 11th Street 1."
+  - "Pacific (3) 1130 Walnut / Resolution ___ - Condemnation of 1130 Walnut (4) 510 18th Street #1 / Resolution ___ - Condemnation of 510 18th Street #1 (5) 510 18th Street #2 / Resolution ___ - Condemnation of 510 18th Street #2 (6) 610 18th Street #8 / Resolution ___ - Condemnation of 610 18th Street #"
+  - "Adjourn NEXT REGULAR MEETING – March 26, 2026 Osawatomie, Kansas."
+  - "We will have a pastor come over from Wichita and he will be speaking to the church and anyone who would like to attend from the community."
+- City of Osawatomie, 2026-02-12, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_02122026-49
+  - "OSAWATOMIE CITY COUNCIL AGENDA February 12, 2026 6:00 p.m. | City Auditorium | 439 Main Street 1."
+  - "Charter Ordinance ___ - Authorizing the city’s website as an official publication of the City of Osawatomie, Kansas (no action) 11."
+  - "Adjourn NEXT REGULAR MEETING – February 26, 2026 OSAWATOMIE CITY COUNCIL AGENDA February 26, 2026 6:00 p.m. | City Auditorium | 411 11th Street 1."
+  - "Special Event Permit(s) - Stereo Competition – Osawatomie City Lake (Shelter House) – 3/28.2026 6."
+  - "Charter Ordinance ___ - Authorizing the city’s website as an official publication of the City of Osawatomie, Kansas 10."
+- City of Osawatomie, 2026-01-22, agenda: agenda, https://www.osawatomieks.org/AgendaCenter/ViewFile/Agenda/_01222026-48
+  - Also mentions: development agreement
+  - "OSAWATOMIE CITY COUNCIL AGENDA January 22, 2026 6:00 p.m. | CITY AUDITORIUM | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – February 12, 2026 OSAWATOMIE CITY COUNCIL AGENDA February 12, 2026 6:00 p.m. | City Auditorium | 439 Main Street 1."
+  - "Adjourn NEXT REGULAR MEETING – February 26, 2026 Osawatomie, Kansas."
+  - "RESOLUTION 1337 – PRE-DEVELOPMENT AGREEMENT – NORTHLAND DATA CENTERS – Main points of note on the development agreement as it currently stands are below: 1."
+  - "Parties – City of Osawatomie and Alcove Development 2."
+- City of Osawatomie, 2026-01-22, minutes: minutes, https://www.osawatomieks.org/AgendaCenter/ViewFile/Minutes/_01222026-48
+  - "Osawatomie, Kansas."
+  - "This address is a single-wide trailer and has been vacant for more than the allowed 6-month period for vacancy. 2. 1019 Walnut – vacant since at least July 2024."
+  - "This address is a single-wide trailer and has been vacant for more than the allowed 6-month period for vacancy. 4. 1130 Walnut – vacant since July of 2025."
+  - "There has been no maintenance performed at these trailers for years and each of them is in varying stages of disrepair and dilapidation. 6. 715 Walnut – This house was vacated around June of 2025."
+  - "In the resolution establishing the condemnation hearings, Staff have included the following proposed properties for consideration: 1019 Walnut, 1130 Walnut, 316 E."
+- Ellis County Commission and Planning and Zoning, 2026-06-16, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_06162026-755
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "Walnut | Stockton, KS 67669 785/845-6142 [email removed] | http://www.agriculture.ks.gov Our applications have changed."
+- Ellis County Commission and Planning and Zoning, 2026-06-02, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_06022026-751
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "However, if approved, and upon commencement date, Ellis County would receive approximately $6,285 per megawatt, or $1,100,000 the first year."
+  - "The proposed construction of the solar facility includes solar panels, racking equipment, inverter stations (convert the power from direct current to alternating current), gravel access roads, a collector substation (convert the power from medium voltage to high voltage), operations and maintenance "
+  - "No overhead lines are allowed or permitted pursuant to this CUP, including within road right-of-way, except within that portion of the Property to be linked or used for the collector substation. e."
+  - "Additionally, a security fence will be provided around the collector substation in compliance with National Electric Code (NEC)."
+- Ellis County Commission and Planning and Zoning, 2026-05-19, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_05192026-749
+  - Also mentions: conditional use
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "There would be a loss in fees collected for the waste being delivered to the transfer station which will not cover the cost of the trash being delivered to Garden City."
+  - "However, if approved, and upon commencement date, Ellis County would receive approximately $6,285 per megawatt, or $1,100,000 the first year."
+  - "The proposed construction of the solar facility includes solar panels, racking equipment, inverter stations (convert the power from direct current to alternating current), gravel access roads, a collector substation (convert the power from medium voltage to high voltage), operations and maintenance "
+  - "No overhead lines are allowed or permitted pursuant to this CUP, including within road right-of-way, except within that portion of the Property to be linked or used for the collector substation. e."
+- City of Hays, 2026-08-13, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_08132026-1630
+  - "Michael Graham previously received an award of KHITC in 2024 for his Depot apartments project at 10th and Walnut."
+- City of Hays, 2026-08-06, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_08062026-1629
+  - "Michael Graham previously received an award of KHITC in 2024 for his Depot apartments project at 10th and Walnut."
+- City of Hays, 2026-03-16, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_03162026-1600
+  - "Michael Graham started the Depot project at 10th and Walnut for 48 apartments this past year."
+- City of Hays, 2026-02-16, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_02162026-1595
+  - "Michael Graham started the Depot project at 10th and Walnut for 48 apartments this past year."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Packet-3-26-20.pdf
+  - Leads named: Edgerton data center
+  - "Speakers are limited to three (3) minutes."
+  - "Mayor Roberts appreciated her speaking before the Council and offered his condolences for her loss."
+  - "Nelson St, Edgerton, KS 66021 $34,000 $0 4‐8 EWWLS Generator 710 E."
+  - "Bank National Association 425 Walnut St."
+  - "Bank National Association 425 Walnut Street Cincinnati, Ohio 45202 Attn:"
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/10-10-19-Council-Packet-1.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "Bank National Association 425 Walnut St."
+  - "Bank National Association, 425 Walnut Street, Cincinnati, Ohio 45202, Attention:"
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-10-25-18.pdf
+  - Leads named: Edgerton data center
+  - Also mentions: rezon, zoning
+  - "Speakers are limited to three (3) minutes."
+  - "CONSIDER ORDINANCE NO. 1091 ADOPTING A RECOMMENDATION BY THE CITY PLANNING COMMISSION TO APPROVE REZONING OF APPROXIMATELY 30 ACRES OF LAND [LOCATED DIRECTLY NORTH OF 31800 W. 196TH STREET AND EAST OF 32285 W. 191ST STREET] IN EDGERTON, KANSAS FROM JOHNSON COUNTY RUR, RURAL ZONING TO CITY OF EDGERTO"
+  - "PUBLIC HEARING – ZA2018-07 (REZONING FOR TWO (2) PARCELS OF LAND GENERALLY LOCATED DIRECTLY NORTH 31800 W. 196TH STREET AND EAST OF 32285 W. 191ST STREET) A public hearing in regard to rezoning application, ZA2018-07, pertaining to the rezoning of two (2) parcels (containing approximately 30 acres) "
+  - "Linn addressed the questions and comments by speaking more in depth about the plans for the water detention ponds, road plans, truck routes, and traffic on 199th Street."
+  - "Consider Ordinance No. 1091 Adopting A Recommendation By The City Planning Commission To Approve Rezoning Of Approximately 30 Acres Of Land [Located Directly North of 31800 W. 196th Street and East of 32285 W. 191st Street] In Edgerton, Kansas From Johnson County RUR, Rural Zoning To City Of Edgerto"
+
+### West Gardner power station (L100000401936), johnson County
+
+- City of Edgerton council and planning commission, 2025-02-27, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-02.27.2025.pdf
+  - Also mentions: conditional use
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "In December 2024, the Edgerton City Council approved a Conditional Use Permit (CUP) for a communications tower greater than 60 feet in height in the AG District located at the Evergy substation at 18827 Dillie Road."
+  - "A communications tower and Evergy substation are currently on the property."
+- City of Edgerton council and planning commission, 2024-12-12, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-12.12.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+
+## Records that name a lead
+
+- City of De Soto, 2026-11-24, minutes: minutes, https://www.desotoks.us/AgendaCenter/ViewFile/Minutes/_11242026-693
+  - Leads named: Beale Infrastructure
+  - Also mentions: site plan
+  - "Revisions include an improved native grass installation and maintenance plan, additional landscaping along the trail, removal of the battery energy storage system from the current approval, building and mechanical screening walls, a decommissioning plan for the bridging power area, and an updated so"
+  - "The applicant also discussed the sound study, stating that projected noise levels were compliant at the property boundaries, including under maximum generator operating conditions, and clarified that the project would have 160 backup generators, each with an approximately 1 A copy of the message can"
+  - "Consider Site Plan for Beale Infrastructure Phase 2 Mr."
+  - "Consider Final Plat for Beale Infrastructure – Phase 2 Mr."
+- City of De Soto, 2026-10-27, minutes: minutes, https://www.desotoks.us/AgendaCenter/ViewFile/Minutes/_10272026-689
+  - Leads named: Beale Infrastructure
+  - Also mentions: site plan
+  - "Sara VanDeCreek (8175 Ravenswood Ln) – She noted that she supported city staff’s recommendation to table the Beal Infrastructure Phase 2 data center site plan until outstanding issues are resolved but asked for a closer evaluation."
+  - "She urged the commission to clarify the actual distances, consider whether moving Building 4 would better protect nearby residents, and require independent noise measurements and enforceable protections once the data center is operational."
+  - "He noted that Geiger supports responsible data center development."
+  - "The proposal outlines a site plan for a single-story, nearly one-million-square-foot data center featuring a mechanical yard with air-cooled units, a screen wall for noise buffering, a temporary bridging power setup, and a Battery Energy Storage System (BESS) designed to Meeting Minutes from October"
+  - "Enrique Bellido, from Digital Realty, addressed the three concerns identified by city staff: decommissioning of the temporary bridging power substation, screening walls around mechanical equipment, and the proposed battery energy storage system."
+- City of Edgerton council and planning commission, 2026-12-10, agenda: Agenda, https://edgertonks.org/wp-content/uploads/0_Agenda-12.10.2026-Draft.pdf
+  - Leads named: Edgerton data center
+  - "Approve Application FP2026-0002, Final Plat For Edgerton Project, Located At 31800 W. 196th Street, Edgerton, Kansas Accepting Dedication Of Land For Public Purpose 8."
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+- City of Edgerton council and planning commission, 2026-12-10, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/FINAL-CITY-COUNCIL-PACKET-12.10.26.pdf
+  - Leads named: Edgerton data center
+  - "Approve Application FP2026-0002, Final Plat For Edgerton Project, Located At 31800 W. 196th Street, Edgerton, Kansas Accepting Dedication Of Land For Public Purpose 8."
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "She referenced meetings between President Trump, governors, and technology leaders regarding commitments to freeze electricity rates, provide independent energy sources for data centers, and self-regulate artificial intelligence."
+- City of Edgerton council and planning commission, 2026-10-08, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/10.8.26-PACKET-1.pdf
+  - Leads named: Edgerton data center
+  - Also mentions: zoning
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "Approve Application FP2026-0002, Final Plat for Edgerton Project, Located At 31800 W. 196th Street Including Dedication of Land for Public Purpose 6."
+  - "Clara White, an Edgerton resident, expressed concerns about alleged foreign influence in local activism related to anti-AI and data center activities."
+- City of Edgerton council and planning commission, 2026-09-24, agenda: Agenda, https://edgertonks.org/wp-content/uploads/1.-Agenda-09.24.2026.pdf
+  - Leads named: Edgerton data center
+  - "Approve Application FP2026-0002, Final Plat for Edgerton Project, Located At 31800 W. 196th Street Including Dedication of Land for Public Purpose 6."
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+- City of Edgerton council and planning commission, 2026-09-24, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-9.24.2026.pdf
+  - Leads named: Edgerton data center
+  - Also mentions: zoning
+  - "Approve Application FP2026-0002, Final Plat for Edgerton Project, Located At 31800 W. 196th Street Including Dedication of Land for Public Purpose 6."
+  - "Clara White, an Edgerton resident, expressed concerns about alleged foreign influence in local activism related to anti-AI and data center activities."
+  - "Carrie Schmidt, a Gardner resident, criticized the process used to add data centers to the zoning rules without public input, alleging this violated legal statutes."
+  - "Kim Twente, an Edgerton resident, expressed concerns about environmental risks associated with data center development, particularly the potential for dangerous chemicals to contaminate The provided minutes are a summarization of the official actions and formal decisions of the referenced City Counc"
+- City of Edgerton council and planning commission, 2026-08-27, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-8.27.2026.pdf
+  - Leads named: Edgerton data center
+  - "Clara White, an Edgerton resident, discussed her research on data centers and their potential benefits, such as local revenue generation, job creation, and reduced electricity rates."
+  - "She mentioned that certified teachers in Louisiana received significant bonus checks from revenue brought in by a data center in Richland Parish, Louisiana."
+  - "Carrie Schmidt, a Gardner resident, shared that a colleague and herself were contacted by Erin Brockovich, who expressed an interest in the controversy over the DAMAC data center in Edgerton."
+  - "Schmidt underscored that Erin Brockovich’s involvement indicates national attention to the data center controversy."
+  - "We had speakers and mics that were not functional."
+- City of Edgerton council and planning commission, 2026-08-13, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/FINAL-PACKET-08.13.2026.pdf
+  - Leads named: Edgerton data center
+  - Also mentions: site plan
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "Carrie Schmidt, a Gardner resident, criticized the process of allowing a data center in the Logistics Park District."
+  - "Schmidt states that data center infrastructure does not match warehousing, distribution and railway in the logistics park district."
+- City of Edgerton council and planning commission, 2026-07-23, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-7.23.2026.pdf
+  - Leads named: Edgerton data center
+  - Also mentions: site plan
+  - "Carrie Schmidt, a Gardner resident, criticized the process of allowing a data center in the Logistics Park District."
+  - "Schmidt states that data center infrastructure does not match warehousing, distribution and railway in the logistics park district."
+  - "She believes Edgerton has no guardrails on high scale data centers."
+  - "Kailey Dressler, a Gardner resident, highlighted code compliance issues with above-ground fuel tanks in the data center site plans."
+  - "Twente advocated for a citizen vote on data centers, citing environmental, economic, and transparency concerns."
+- City of Edgerton council and planning commission, 2026-06-11, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-6.11.2026.pdf
+  - Leads named: Edgerton data center
+  - Also mentions: rezon, site plan, tax exemption, variance, zoning
+  - "Debbie Gilliland, an Edgerton resident, spoke about her concerns regarding the data center."
+  - "Big companies such as Google, Microsoft, and Amazon are predicted to spend $364 billion to accelerate the construction of these data centers, it is all about money for them."
+  - "Data Centers sign contracts with utility companies that provide a special deal to them."
+  - "She is concerned about how all of the data in the data centers are sold for profit."
+  - "Wade Kiefer, IBEW representative, stated support for the data center but emphasizes accountability and responsible growth."
+- City of Edgerton council and planning commission, 2026-06-08, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-06.08.2026-Draft.pdf
+  - Leads named: Edgerton data center
+  - Also mentions: rezon, site plan, variance
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "CONSIDER RESOLUTION NO. 06-11-26A OF THE CITY OF EDGERTON, KANSAS, IMPOSING A MORATORIUM ON THE SUBMISSION OF REZONING APPLICATIONS, VARIANCES, PLATS, SITE PLANS, AND OTHER SUBMISSIONS UNDER THE EDGERTON UNIFIED DEVELOPMENT CODE FOR DATA CENTERS Motion: _____ Second: ___ Vote: ____ 11."
+- City of Edgerton council and planning commission, 2025-12-11, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-12.11.25.pdf
+  - Leads named: Edgerton data center
+  - "Approve Termination And Release Of Permanent Drainage Easement At 31800 W. 196th Street, Edgerton, Kansas."
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+- City of Edgerton council and planning commission, 2025-12-11, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-12-11-2025.pdf
+  - Leads named: Edgerton data center
+  - "Approve Termination and Release of Permanent Drainage Easement At 31800 W. 196th Street, Edgerton, Kansas."
+- City of Edgerton council and planning commission, 2025-11-13, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-11.13.25.pdf
+  - Leads named: Edgerton data center
+  - "This resolution assigns the bonds for IP 32, located on 196th Street, to SparrowHawk LLC."
+  - "This assignment is for IP 31 located on 196th Street."
+- City of Edgerton council and planning commission, 2025-11-13, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/FINAL-Packet-11.13.25.pdf
+  - Leads named: Edgerton data center
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "City Administrator, Beth Linn, stated this seemed like the right first phase, being this mobile unit because, generally speaking, we have not had many circumstances where most stations and City Hall are all out."
+  - "ELHC XXXI, LLC Project ELHC XXXII, LLC Project The City issued two series of bonds in 2016 to finance the costs of constructing commercial warehouse and distribution facilities, located at (1) 31800 W. 196th Street, the ELHC XXXI, LLC Project and (2) 31450 W. 196th Street, the ELHC XXXII, LLC Projec"
+- City of Edgerton council and planning commission, 2025-01-09, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-01.09.2025.pdf
+  - Leads named: Edgerton data center
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+- City of Edgerton council and planning commission, 2024-10-24, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-10.24.2024.pdf
+  - Leads named: Edgerton data center
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Final-Packet.pdf
+  - Leads named: Edgerton data center
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "Approve Termination and Release of Permanent Drainage Easement At 31800 W. 196th Street, Edgerton, Kansas."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/FINAL-PACKET-1.pdf
+  - Leads named: Edgerton data center
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "ELHC XXXII, LLC Project The City issued one series of bonds in 2016 to finance the costs of constructing a commercial project, consisting of an approximately 765,000 square foot warehouse and distribution facility, located at 31450 W. 196th Street, the ELHC XXXII, LLC Project, in Edgerton, Kansas."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Final-Packet-1.pdf
+  - Leads named: Edgerton data center
+  - Also mentions: rezon, site plan, special use, variance, zoning
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "CONSIDER RESOLUTION NO. 06-11-26A OF THE CITY OF EDGERTON, KANSAS, IMPOSING A MORATORIUM ON THE SUBMISSION OF REZONING APPLICATIONS, VARIANCES, PLATS, SITE PLANS, AND OTHER SUBMISSIONS UNDER THE EDGERTON UNIFIED DEVELOPMENT CODE FOR DATA CENTERS Motion: _____ Second: ___ Vote: ____ 11."
+  - "William La Falce – 516 W 4th St, Edgerton, KS, addressed the Council regarding the proposed data center project."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/FINAL-PACKET-6.pdf
+  - Leads named: Edgerton data center
+  - Also mentions: rezon, site plan, tax exemption, variance, zoning
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "Debbie Gilliland, an Edgerton resident, spoke about her concerns regarding the data center."
+  - "Big companies such as Google, Microsoft, and Amazon are predicted to spend $364 billion to accelerate the construction of these data centers, it is all about money for them."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Final-Packet-5.pdf
+  - Leads named: Edgerton data center
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "Clara White, an Edgerton resident, discussed her research on data centers and their potential benefits, such as local revenue generation, job creation, and reduced electricity rates."
+  - "She mentioned that certified teachers in Louisiana received significant bonus checks from revenue brought in by a data center in Richland Parish, Louisiana."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Final-Packet-6.pdf
+  - Leads named: Edgerton data center
+  - Also mentions: site plan
+  - "Approve Application FP2026-0002, Final Plat for Edgerton Project, Located At 31800 W. 196th Street Including Dedication of Land for Public Purpose 6."
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "Consider Application FP2026-0002, Final Plat for Edgerton Project, Located At 31800 W. 196th Street Including Dedication of Land for Public Purpose."
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/1-23-20-Council-Packet.pdf
+  - Leads named: Edgerton data center
+  - "Speakers are limited to three (3) minutes."
+  - "Essex Street to Homestead Lane • 196th Street:"
+  - "Homestead Lane east to Edgerton City Limits • Homestead Lane: 191st Street to 207th Street • Kill Creek Road: 191st Street to 187th Street • Waverly Road: 196th Street to 181st Street • Montrose Street: 183rd Street to 196th Street • Essex Street: 191st Street to termination south of 193rd Street (d"
+  - "Montrose Street west to Edgerton City Limits • Essex Street: 191st Street to termination south of 193rd Street • Homestead Lane: 191st Street to Interstate 35 • Kill Creek Road: 191st Street to 187th Street • Waverly Road: 196th Street to 181st Street • Montrose Street: 183rd Street to 196th Street "
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Council-Packet-04-11-19.pdf
+  - Leads named: Edgerton data center
+  - "Speakers are limited to three (3) minutes."
+  - "Kill Creek Road to Waverly • Waverly Road: 196th Street to 181st Street • 207th Street:"
+  - "Homestead Lane east to Edgerton City Limits • Montrose Street: 183rd Street to 196th Street • Essex Street: 191st Street to termination south of 193rd Street • 193rd Street:"
+  - "Waverly Road to Montrose Street • 196th Street:"
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/10-25-18-Agenda.pdf
+  - Leads named: Edgerton data center
+  - Also mentions: rezon, zoning
+  - "Speakers are limited to three (3) minutes."
+  - "CONSIDER ORDINANCE NO. 1091 ADOPTING A RECOMMENDATION BY THE CITY PLANNING COMMISSION TO APPROVE REZONING OF APPROXIMATELY 30 ACRES OF LAND [LOCATED DIRECTLY NORTH OF 31800 W. 196TH STREET AND EAST OF 32285 W. 191ST STREET] IN EDGERTON, KANSAS FROM JOHNSON COUNTY RUR, RURAL ZONING TO CITY OF EDGERTO"
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Council-Packet-11-8-18.pdf
+  - Leads named: Edgerton data center
+  - Also mentions: rezon, zoning
+  - "Speakers are limited to three (3) minutes."
+  - "CONSIDER ORDINANCE NO. 1091 ADOPTING A RECOMMENDATION BY THE CITY PLANNING COMMISSION TO APPROVE REZONING OF APPROXIMATELY 30 ACRES OF LAND [LOCATED DIRECTLY NORTH OF 31800 W. 196TH STREET AND EAST OF 32285 W. 191ST STREET] IN EDGERTON, KANSAS FROM JOHNSON COUNTY RUR, RURAL ZONING TO CITY OF EDGERTO"
+
+## Other power or data center mentions (check whether they are a new project)
+
+- Cowley County Commission and Planning and Zoning, 2026-11-17, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_11172026-391?packet=true
+  - "Items the County will not pay for: 1) Alcohol 2) Food and/or meals for non-county employees unless there is an appropriate work-related reason to do so (e.g., food for witnesses; invited speakers; jurors; etc.). 3) Employees going to lunch without a work purpose such as a business meeting 4) Holiday"
+  - GEM plants in the same county: Walnut Energy Center power station
+- Cowley County Commission and Planning and Zoning, 2026-09-15, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_09152026-386?packet=true
+  - "Large data centers consume staggering amounts of electricity which threatens local energy reliability and drives up utility costs for residential and small business taxpayers. • Water and Environmental Depletion:"
+  - "Industrial cooling fans and heavy backup generators produce constant, low-frequency hums and decibel spikes that degrade the peace of nearby residential neighborhoods and rural acreages. • Strained Public Infrastructure:"
+  - GEM plants in the same county: Walnut Energy Center power station
+- Cowley County Commission and Planning and Zoning, 2026-04-21, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_04212026-361?packet=true
+  - "After speaking to the owner, who denied dumping waste from the camper, no violations were observed. • Eric Neal, Noxious Weeds Director, presented the 2026 Cowley County Noxious Weeds Department Annual Management Plan to the Commissioners."
+  - GEM plants in the same county: Walnut Energy Center power station
+- Cowley County Commission and Planning and Zoning, 2026-04-07, minutes: minutes, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Minutes/_04072026-359
+  - "After speaking to the owner, who denied dumping waste from the camper, no violations were observed. • Eric Neal, Noxious Weeds Director, presented the 2026 Cowley County Noxious Weeds Department Annual Management Plan to the Commissioners."
+  - GEM plants in the same county: Walnut Energy Center power station
+- Cowley County Commission and Planning and Zoning, 2026-03-17, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_03172026-357?packet=true
+  - "Cowley County contracts with translation services that is available for individuals and family members that are non-English speakers."
+  - GEM plants in the same county: Walnut Energy Center power station
+- Cowley County Commission and Planning and Zoning, 2026-03-09, packet: packet, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Agenda/_03092026-377?packet=true
+  - "I, CALL TO ORDER AND ATTENDANCE - 4:00 PM : ㅋㅋ 느 ~ = 59604008 00000 [90000 000 12000 | vier [00000 00 | 00000 | ws mw 7 0 II."
+  - GEM plants in the same county: Walnut Energy Center power station
+- Cowley County Commission and Planning and Zoning, 2026-01-06, minutes: minutes, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Minutes/_01062026-348
+  - "Regular County Commission Meeting Minutes Tuesday, January 6, 2026 3 • Lucas Goff, County Administrator, presented a notification from Evergy for a preferred route for the transmission line from the Buffalo Flats substation in Garden Plain, KS to the Oklahoma border north of Delaware, OK."
+  - GEM plants in the same county: Walnut Energy Center power station
+- Cowley County Commission and Planning and Zoning, 2024-06-18, minutes: minutes, https://www.cowleycountyks.gov/AgendaCenter/ViewFile/Minutes/_06182024-94
+  - "He is concerned, after speaking with road and bridge employees, for the safety of the crews without enough workers to flag for road work."
+  - GEM plants in the same county: Walnut Energy Center power station
+- Pottawatomie County Commission and Planning and Zoning, 2026-11-19, agenda: agenda, https://www.pottcounty.org/AgendaCenter/ViewFile/Agenda/_11192026-849
+  - "Data Center Regulations – Continued discussion Draft Regulations from Hearing e."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-11-19, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_11192026-849
+  - "Snow gave an update on the draft data center regulations."
+  - "Busby made a motion to table discussion on the draft data center regulations until the December 17 meeting."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-11-02, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_11022026-838
+  - "Steve Minton thinks the County should hire an outside engineering firm to help draw up the data center regulations and spoke on interesting election contributions for county commission. 5.0 DEPARTMENT UPDATES: 5.1 Director of Human Resources:"
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-10-26, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_10262026-835
+  - "John Watt spoke on data centers and a website he created. 4.0 DEPARTMENT UPDATES: 4.1 Noxious Weed Director:"
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-10-19, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_10192026-834
+  - "John Watt spoke on an article from Sterling, Virginia about a data center running generators during code RED levels."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-10-15, agenda: agenda, https://www.pottcounty.org/AgendaCenter/ViewFile/Agenda/_10152026-847
+  - "Data Center Regulations – Continued discussion Draft Regulations from Hearing c."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-10-15, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_10152026-847
+  - "He explained the public comment process, noting each speaker is limited to 3 minutes."
+  - "He felt public comments should be longer than 3 minutes per speaker."
+  - "Busby there is a comment period by the public and the Chair has typically allowed 3 minutes per speaker."
+  - "Busby made a motion to table Bayer CUP request and the discussion on data center regulations, until the November 19 meeting."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-10-05, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_10052026-833
+  - "John Watt spoke on data centers and butterflies and asked commissioners how fires plan to be handled."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-09-28, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_09282026-832
+  - "Carl Carlson will move their farming operations to another county that bans data centers if a data center is placed in Pottawatomie County."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-09-21, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_09212026-831
+  - "Natha Manges Burns provided a handout on Data Centers and asked about misleading information about County funding certain entities. 4.0 DEPARTMENT UPDATES: 4.1 Emergency Medical Services Director:"
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-09-17, agenda: agenda, https://www.pottcounty.org/AgendaCenter/ViewFile/Agenda/_09172026-837
+  - "Data Center Regulations – Hearing Procedure Overview Draft Regulations | Staff Report | Written Comments 1 | Written Comments 2 d."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-08-20, agenda: agenda, https://www.pottcounty.org/AgendaCenter/ViewFile/Agenda/_08202026-826
+  - "Hearing 626-26 – UDR Amendment – Data Center Overlay District Staff Report | Draft Regulations | Advanced Write-in Comments 4."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-08-18, agenda: agenda, https://www.pottcounty.org/AgendaCenter/ViewFile/Agenda/_08182026-836
+  - "Data Center Regulations – Hearing Procedure Overview | Staff Report Draft Regulations | Staff Report | NACo Informational Primer d."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-07-20, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_07202026-817
+  - "Data centers are coming and there is a lot of foreign influence on false information and Americans buying into it."
+  - "At some point, the need for data centers will stop and Russia and China want data centers instead of in the United States. 4.4 County Counselor:"
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-07-16, agenda: agenda, https://www.pottcounty.org/AgendaCenter/ViewFile/Agenda/_07162026-827
+  - "Data Center Regulations – Hearing Procedure Overview Draft Regulations d."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-07-13, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_07132026-816
+  - "Steve Minton spoke on the Planning Commission scheduled Data Center public hearing meeting that has been rescheduled to August 20th. 4.0 DEPARTMENT UPDATES: 4.1 Health Department Director:"
+  - "Chad Kinsley asked what commissioners would like to add the RNR notice and stated the Planning Commission Data Center public hearing date has changed. 4.6 County Counselor:"
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-07-06, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_07062026-815
+  - "Kathryn Tolle requested a 3-year moratorium on data centers."
+  - "(Wamego 4th of July Fireworks, Parade, and Carnival, traffic, Thank you letter regarding the brush truck donated from Fire 5 to Belvue Fire and Belvue Fire donating their old truck to Marion County, multiple copies of letter concerning Data Centers, Thank You note regarding Cedar Creek Rd improvemen"
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-06-22, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_06222026-811
+  - "(inter-governmental meeting, funeral, re-appoint Robert Busby on the Planning Commission, Economic Development, Planning Commission, Juvenile Detention, Wheaton Council, Omaha Data Centers) 4.7 Administration Office:"
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-06-18, agenda: agenda, https://www.pottcounty.org/AgendaCenter/ViewFile/Agenda/_06182026-824
+  - "Data Center Regulations Draft Regulations, Updated based on May discussion d."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-06-18, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_06182026-824
+  - "The Chair explained the meeting procedure and stated the proposed data center regulations are a discussion item only for the Planning Commission."
+  - "Busby asked if the applicant can have battery energy storage."
+  - "Data Center Draft Regulations - Discussion Discussed:"
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-06-08, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_06082026-809
+  - "John Watt spoke on his concerns of a potential data center in the county."
+  - "Nina Oaks has concerns with the Planning Commission and feels the County needs a consultant dealing with data centers."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-06-01, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_06012026-808
+  - "Kinsley stated a Tax Sale is scheduled for July 9th at 11 a.m. in the Sunflower Room and asked commissioners if we should create a webpage for data center information."
+  - "After discussion, it was decided to link to Economic Development’s website and list date & times of any meetings on Data Centers."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-05-21, agenda: agenda, https://www.pottcounty.org/AgendaCenter/ViewFile/Agenda/_05212026-814
+  - "Data Center Regulations Draft Regulations, Updated based on April discussion d."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-04-30, agenda: agenda, https://www.pottcounty.org/AgendaCenter/ViewFile/Agenda/_04302026-813
+  - "Data Center Regulations First Draft Regulations for Discussion b."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-04-20, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_04202026-799
+  - Also mentions: zoning
+  - "Chad Kinsley updated on Facilities Planning Committee and stated Beltline is releasing commissioners to entertain discussions with the public on information on Data Centers."
+  - "Bernard Irvine reiterated public information on Data Centers and the license to listen; there is a zoning process currently pending to potentially allow for Data Centers in certain areas."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-04-16, agenda: agenda, https://www.pottcounty.org/AgendaCenter/ViewFile/Agenda/_04162026-803
+  - "Data Center Regulations First Draft Regulations for Discussion b."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-04-13, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_04132026-798
+  - "Matt Ubel commented on the need for transparency especially with executive sessions and the Data Centers."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-04-06, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_04062026-797
+  - "(legislative issues, RHID Public Hearing in Wamego, St George City Council, Brenda Schlegel’s retirement party, data center tour in Georgia) 6.4 Administration Office:"
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-03-30, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_03302026-796
+  - "(KCCA meeting, FEMA open house, data center tour, Pott/Wab Library) Board of Pottawatomie County Commissioners Page 1 of 2 March 30, 2026 Final 4.4 Administration Office:"
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-03-23, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_03232026-795
+  - "Chad Kinsley informed commissioners he had found a data center in Atlanta Georgia that was not fully operating currently they could tour."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-03-19, agenda: agenda, https://www.pottcounty.org/AgendaCenter/ViewFile/Agenda/_03192026-802
+  - "Data Center Regulations Kansas Commerce Data Center Myth-Busting Reference Guide c."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-03-09, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_03092026-793
+  - "Chad Kinsley reminded of upcoming meetings, discussed St Marys WW1 Arch funding at the county level, provided a handout on data centers “myth busters”, and asked for approval of a memorandum of agreement from Flint Hills Regional Council to do a table top exercise, contribution to not exceed $833."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-02-19, agenda: agenda, https://www.pottcounty.org/AgendaCenter/ViewFile/Agenda/_02192026-801
+  - "New Business Data Center Regulation Discussion c."
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-01-26, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_01262026-785
+  - "Steve Minton gave a shout out to the sign crew and mentioned solar and data centers are coming. 4.0 DEPARTMENT UPDATES: 4.1 County Appraiser:"
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2026-01-12, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_01122026-784
+  - "Chair declared regular meeting adjourned at 10:31 a.m. 9.0 WORK SESSION: 9.1 Data Centers ________________________ Chair, Terry Force ________________________ Vice Chair, Deloyce McKee ________________________ Member, Merl Page seal ________________________ Member, Bill Drew Attest: ________________"
+  - GEM plants in the same county: Jeffrey Energy Center
+- Pottawatomie County Commission and Planning and Zoning, 2025-03-17, minutes: minutes, https://www.pottcounty.org/AgendaCenter/ViewFile/Minutes/_03172025-728
+  - "(GOP, Evergy valuation, Data Center, County Council on Aging, Louisville Bridge) 5.5 Administration Office:"
+  - GEM plants in the same county: Jeffrey Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-11-17, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_11172026-787
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-11-10, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_11102026-786
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-11-03, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_11032026-783
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-10-20, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_10202026-781
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-10-13, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_10132026-780
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-10-06, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_10062026-778
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "Motion was carried by a voice vote of three to zero ISSUES FROM PERSONS NOT ON THE ORDER OF BUSINESS Ellis County resident Mike Werth spoke on the solar project, specifically battery storage."
+  - "He asked the Commission a few questions, one was about whether the wind farm CUP has restrictions on future battery storage?"
+  - "If battery storage is built off the windfarm lease will the county start a new CUP?"
+  - "Leiker noted they currently lack expertise in battery storage but committed to researching the topic and sharing all findings with the public."
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-09-15, minutes: minutes, https://www.ellisco.net/AgendaCenter/ViewFile/Minutes/_09152026-773
+  - "Motion was carried by a voice vote of three to zero ISSUES FROM PERSONS NOT ON THE ORDER OF BUSINESS Ellis County resident Mike Werth spoke on the solar project, specifically battery storage."
+  - "He asked the Commission a few questions, one was about whether the wind farm CUP has restrictions on future battery storage?"
+  - "If battery storage is built off the windfarm lease will the county start a new CUP?"
+  - "Leiker noted they currently lack expertise in battery storage but committed to researching the topic and sharing all findings with the public."
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-09-08, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_09082026-772
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-09-01, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_09012026-770
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-08-18, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_08182026-768
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-08-11, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_08112026-766
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-08-04, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_08042026-765
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-07-22, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_07222026-758
+  - "Other Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance.  Speakers are asked to only speak at the podium,  Speakers are asked to start with stating their name, county, and org"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-07-21, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_07212026-763
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-07-14, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_07142026-759
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-07-07, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_07072026-757
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "Counts are assumed to be the same as existing system unless otherwise specified. • Wiring for existing Intercoms and overhead speakers are assumed to be in working condition and will be reused."
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-06-02, minutes: minutes, https://www.ellisco.net/AgendaCenter/ViewFile/Minutes/_06022026-751
+  - "If approved and upon commencement date, Ellis County would receive approximately $6,285 per megawatt, or $1,100,000 in the first year."
+  - "Mike Werth asked if this is approved to move on to additional property to be added to this solar farm or if this will be protected under the current agreement and if the permits for additional battery storage be added now or later."
+  - "They do not have any intentions for battery storage."
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-05-19, minutes: minutes, https://www.ellisco.net/AgendaCenter/ViewFile/Minutes/_05192026-749
+  - "However, if approved, and upon commencement date, Ellis County would receive approximately $6,285 per megawatt, or $1,100,000 the first year."
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-05-05, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_05052026-747
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-04-14, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_04142026-744
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-04-07, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_04072026-741
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-03-17, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_03172026-738
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-03-10, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_03102026-735
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-03-03, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_03032026-733
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "It would also be requested to review wind and solar projects, as well as adding in language for data centers, battery storage sites, and other items identified by the Environmental Services Department since the last update approximately 5 years ago."
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-02-17, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_02172026-730
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-02-10, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_02102026-729
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-02-03, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_02032026-726
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "ENGINEER JAS/MW/kvp Enclosure Page 25 KANSAS DEPARTMENT OF TRANSPORTATION BUREAU OF MAINTENANCE COUNTY AGREEMENT TO TREAT NOXIOUS WEEDS This agreement made and entered into this 3 rd!oy of __F_e_b_r_u_a_ry~- , 2o2 6 , by and between the Board of County Commissioners of Ellis County, hereinafter refe"
+  - "WHEREAS, Developer desires to develop a solar-powered electrical generating facility (the “Project”) within the County that the Parties anticipate to affect the County, which Project development efforts include without limitation:"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-01-28, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_01282026-723
+  - "Other Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance.  Speakers are asked to only speak at the podium,  Speakers are asked to start with stating their name, county, and org"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-01-13, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_01132026-721
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "It is understood there are no plans for installation of battery storage for this project."
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2026-01-06, minutes: minutes, https://www.ellisco.net/AgendaCenter/ViewFile/Minutes/_01062026-720
+  - "It is understood there are no plans for installation of battery storage for this project."
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2025-10-07, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_10072025-702
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2025-09-09, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_09092025-696
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2025-08-19, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_08192025-693
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2025-07-01, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_07012025-681
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2024-09-10, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_09102024-619
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - GEM plants in the same county: Goodman Energy Center
+- Ellis County Commission and Planning and Zoning, 2024-01-09, agenda: agenda, https://www.ellisco.net/AgendaCenter/ViewFile/Agenda/_01092024-570
+  - "Issues from Persons Not on the Order of Business Public Forum Guidelines The Board requests all members of the public respect these guidelines so everyone who wants an opportunity to provide input will be given the chance. • Speakers are asked to only speak at the podium, • Speakers are asked to sta"
+  - "Customer Data may be transferred to, and stored and processed in, any country we or our Providers maintain facilities, unless you provision yo ur tenant in the United Scates, If you do, 1\licrosoft will provide Office 365 from data centers in the United Scates, and storage of the following customer "
+  - GEM plants in the same county: Goodman Energy Center
+- City of Hays, 2026-10-19, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_10192026-1642
+  - "Uses by Right: o Group Day Care Center o Single Family Detached o Planned Development o Standard Residential Neighborhood o Public Utilities o Transportation Stop (Bus & Taxi) o Schools, Private & Public Limited use: o Apartment o Manufactured Home o Assisted Living Facility o Modular Home o Child-C"
+  - "Noncombustible) Youth Residential o Recreation and Fitness, Outdoor o Duplex o Townhouse o Golf Course o Triplex o Home Occupations o Wireless Telecommunication Facilities o Library (Stealth & Attached) Uses by Exception: o Cemetery or Mausoleum o Government and Public Institutions o Funeral Home/ M"
+  - GEM plants in the same county: Goodman Energy Center
+- City of Hays, 2026-08-27, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_08272026-1633
+  - "Speakerphone capability or a telephone attachment or other piece of equipment, regardless of whether or not the hands-free device is permanently installed in the motor vehicle, that allows use of the mobile telephone without use of either of the operator’s hands."
+  - GEM plants in the same county: Goodman Energy Center
+- City of Hays, 2026-07-02, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_07022026-1623
+  - "In speaking with the architect and local contractors, the high inflationary environment impacted bids much more than originally estimated when the $5.5 million figure was shared with the City Commission back in February of 2022."
+  - GEM plants in the same county: Goodman Energy Center
+- City of Hays, 2026-04-02, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_04022026-1604
+  - "In speaking with Union Pacific, the rail crossings could cost around $1.25 million."
+  - GEM plants in the same county: Goodman Energy Center
+- City of Hays, 2026-02-26, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_02262026-1597
+  - "The speaker was excellent and a lot of information was learned about low income housing."
+  - GEM plants in the same county: Goodman Energy Center
+- City of Hays, 2026-02-12, minutes: minutes, https://www.haysusa.com/AgendaCenter/ViewFile/Minutes/_02122026-1594
+  - "The speaker was excellent and a lot of information was learned about low income housing."
+  - GEM plants in the same county: Goodman Energy Center
+- City of Hays, 2026-01-08, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_01082026-1589
+  - "A member shall neither, by conversation or otherwise, delay or interrupt the proceedings or the peace of the Commission nor disturb any member while speaking or refuse to obey the orders of the Commission or its presiding officer."
+  - "A member, once recognized, shall not be interrupted when speaking unless it be to call him/her to order, or as herein otherwise provided."
+  - "If a member, while speaking, be called to order, he/she shall cease speaking until the question of order be determined, and if in order, he/she shall be permitted to proceed."
+  - GEM plants in the same county: Goodman Energy Center
+- City of Hays, 2024-03-13, agenda: agenda, https://www.haysusa.com/AgendaCenter/ViewFile/Agenda/_03132024-1470
+  - "Currently, Midwest Energy has equipment on the roof of the old power plant that is planned for demolition."
+  - GEM plants in the same county: Goodman Energy Center
+- City of De Soto, 2026-09-22, minutes: minutes, https://www.desotoks.us/AgendaCenter/ViewFile/Minutes/_09222026-685
+  - Also mentions: site plan
+  - "Eric Soriano (22013 W 48th St, Shawnee Ks)– He expressed his support for the Panasonic landscape plan and data center site plan items."
+  - "Weisenburger presented the Digital Realty data center site plan, which includes a twostory, approximately 450,000 square-foot building, parking spaces, loading docks, landscaping, stormwater facilities, and related infrastructure."
+  - "There is an Evergy substation and a private substation onsite."
+  - "The Commission talked about water consumption and the closed loop system that the data center is proposing, and how that could affect the city’s wastewater system."
+  - "Enrique Bellido, a representative from Digital Realty, described the company as an established, well-capitalized data center operator with more than 20 years of experience, approximately 5,000 customers and 4,000 employees worldwide."
+  - GEM plants in the same county: West Gardner power station
+- City of De Soto, 2026-08-25, minutes: minutes, https://www.desotoks.us/AgendaCenter/ViewFile/Minutes/_08252026-681
+  - "Evergy’s Atlantic Substation is surrounded by the proposed tract, Panasonic is to the north, and a heavily wooded area that is in the process of being dedicated to JOCO Parks and Rec is to the east."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-11-20, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-11.20.26.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "CONSIDER RESOLUTION NO. 11-20-26A OF THE CITY OF EDGERTON, KANSAS, IN COMPLIANCE WITH CERTAIN ORDERS OF THE COURT, CALLING A SPECIAL ELECTION TO PRESENT A PETITION REGARDING HIGH-CAPACITY DATA CENTERS AND ESTABLISHING THE METHOD OF THE ELECTION Motion: ____ Second: ___ Vote: ______ 7."
+  - "CONSIDER RESOLUTION 11-20-26B OF THE CITY OF EDGERTON, KANSAS TO CALL A SPECIAL ELECTION FOR A VOTE ON A PETITION REGARDING BATTERY ENERGY STORAGE SYSTEMS AND ESTABLISHING THE METHOD OF THE ELECTION Motion: ____ Second: ___ Vote: ______ 8."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-11-20, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Packet-11-20-26.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "CONSIDER RESOLUTION NO. 11-20-26A OF THE CITY OF EDGERTON, KANSAS, IN COMPLIANCE WITH CERTAIN ORDERS OF THE COURT, CALLING A SPECIAL ELECTION TO PRESENT A PETITION REGARDING HIGH-CAPACITY DATA CENTERS AND ESTABLISHING THE METHOD OF THE ELECTION Motion: ____ Second: ___ Vote: ______ 7."
+  - "CONSIDER RESOLUTION 11-20-26B OF THE CITY OF EDGERTON, KANSAS TO CALL A SPECIAL ELECTION FOR A VOTE ON A PETITION REGARDING BATTERY ENERGY STORAGE SYSTEMS AND ESTABLISHING THE METHOD OF THE ELECTION Motion: ____ Second: ___ Vote: ______ 8."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-11-12, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-11.12.2026-AMENDED.docx
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-10-22, agenda: Agenda, https://edgertonks.org/wp-content/uploads/00.Agenda-10.22.2026-AMENDED.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-10-22, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-10.22.2026.pdf
+  - "Speakers are advised to maintain a hand-length distance to ensure sound quality."
+  - "The microphones use a touch system rather than a click, and microphones should be pointed at the speaker."
+  - "She criticized negative propaganda against data centers and AI, suggesting a disparity between public perception and the allowance of foreign influence within the U.S."
+  - "LaFalce emphasized the need for safeguards against such crimes, especially concerning emerging industries like data centers, and pointed out unresolved contamination issues at superfund sites, including a location in Olathe, Kansas."
+  - "Schmidt criticized the council for making data centers a permitted use without public hearings, arguing that public input is essential."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-10-22, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-10.22.2026-AMENDED.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "Clara White, an Edgerton resident, explained the use of closed-loop water recycling systems in data centers, emphasizing their efficiency in reducing local water consumption by 95 to 98%."
+  - "White mentioned that some data centers utilize treated city wastewater and highlighted the filtration of bacteria and the use of glycol to prevent bacterial growth."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-10-08, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-10.08.26.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-10-08, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-10.8.2026.pdf
+  - "Clara White, an Edgerton resident, explained the use of closed-loop water recycling systems in data centers, emphasizing their efficiency in reducing local water consumption by 95 to 98%."
+  - "White mentioned that some data centers utilize treated city wastewater and highlighted the filtration of bacteria and the use of glycol to prevent bacterial growth."
+  - "Chad Williams, an Edgerton resident, expressed his concerns about the lack of citizen involvement in major city projects, particularly the data center’s approval process."
+  - "Williams stated the by-right process for the data center limited citizen influence, despite the potential impact on water, power, infrastructure, and the community’s character."
+  - "Schmidt claims council violated Kansas Statutes by not holding a public hearing before adding data centers to the Unified Development Code and criticized them for suing over a petition ordinance."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-09-10, agenda: Agenda, https://edgertonks.org/wp-content/uploads/1.-Agenda-09.10.2026.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-08-27, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-08.27.2026.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-08-27, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/COMPILED-PACKET-08-27-2026.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "First, the city will prepare a request for proposals to hire a consultant for community engagements focused on emerging industries like data centers, battery energy storage systems, and others."
+  - "The City of Edgerton Council Chambers does not currently have a sound system to amplify speaking voices during public meetings."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-08-13, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-08.13.2026.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-08-13, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-8.13.2026.pdf
+  - "First, the city will prepare a request for proposals to hire a consultant for community engagements focused on emerging industries like data centers, battery energy storage systems, and others."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-07-23, agenda: Agenda, https://edgertonks.org/wp-content/uploads/1.-AMENDED-Agenda-07.23.2026.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "PETITION FOR PROPOSED ORDINANCE TO PROHIBIT HIGH IMPACT DATA CENTERS IN THE CITY OF EDGERTON TO PREVENT INDUSTRIAL NUISANCES, PROTECT THE PROPERTY OF ITS RESIDENTS, AND PRESERVE MUNICIPAL RESOURCE CAPACITY. 16."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-07-16, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-7.16.2026.pdf
+  - Also mentions: site plan
+  - "It was brought to his attention that some individuals have suggested he abstain from voting on matters related to the data center project based on his employment."
+  - "He stated the Planning Commission’s scope for site plan review is limited and argued that the Commission improperly relied on “discomfort” about a data center use rather than a code deficiency, effectively bypassing staff’s technical review process."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-07-09, agenda: Agenda, https://edgertonks.org/wp-content/uploads/1.-Agenda-07.9.2026.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-06-25, agenda: Agenda, https://edgertonks.org/wp-content/uploads/1.-Agenda-06.25.2026.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-06-25, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-6.25.2026.pdf
+  - "He also expressed concerns about the lack of live streaming for council meetings. • Carrie Schmidt, a Gardner resident, discussed her feelings towards the lack of regulations for data centers in Edgerton."
+  - "She criticized the bypassing of public hearings and planning commission recommendations for data centers."
+  - "Schmidt questions the lack of electrical load letters and traffic studies for data centers."
+  - "She warns that approving the DAMAC application could set a precedent for more data centers in Edgerton. • William LaFalce, an Edgerton resident, quoted philosopher John Locke on human nature and social contracts."
+  - "H stated his neighbors have a hard time getting into their driveways, even with a little rain. • Kim Twente, an Edgerton resident, expressed her opposition to the data center project."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-05-28, agenda: Agenda, https://edgertonks.org/wp-content/uploads/0.-Agenda-05.28.2026.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "Report by the Mayor • City Council discussion of Request for Moratorium on Future Applications for Data Center Development on June 11, 2026 19."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-05-28, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-5.28.2026.pdf
+  - Also mentions: special use, zoning
+  - "William La Falce – 516 W 4th St, Edgerton, KS, addressed the Council regarding the proposed data center project."
+  - "He stated that he believes these types of projects would provide greater benefits to the community than the proposed data center and urged the Council to carefully consider future development decisions."
+  - "Mary Rogers – 605 W Morgan St, Edgerton, KS, addressed the Council regarding the proposed data center project."
+  - "Kailey Dressler – 217 W Colleen Dr, Gardner, KS, addressed the Council regarding the proposed data center project."
+  - "Alina Dressler – 217 W Colleen Dr, Gardner, KS, addressed the Council regarding the proposed data center project."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-05-14, agenda: Agenda, https://edgertonks.org/wp-content/uploads/1.-Agenda-05.14.2026.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-04-23, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-04.23.2026.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-04-23, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/COMPILED-PACKET-04-23-26.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-04-14, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-04.14.2026-Special-1.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-04-09, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-04.9.2026.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-03-26, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-03.26.2026.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-03-12, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/FINAL-PACKET-3.12.26.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "Fire Administration, National Fire Data Center. - 32 - 2025 Edgerton, KS Governance Study Figure 16:"
+  - "May contain an auditory speaker."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-02-26, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-02.26.2026.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-02-26, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/PACKET-02-26-26.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "The general location of any infrastructure requirements, including but not limited to any public infrastructure internal to the PUD, any exterior public infrastructure extensions required to serve the development, any required lift 4 stations, substations, or treatment plants required to serve the p"
+  - "The general location of any infrastructure requirements, including but not limited to any public infrastructure internal to the PUD, any exterior public infrastructure extensions required to serve the development, any proposed locations and sizes of easements, any required lift stations, substations"
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-02-12, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-02-12-2026.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-02-12, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/FINAL-PACKET-02-12-2026.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-01-22, agenda: Agenda, https://edgertonks.org/wp-content/uploads/1.-Agenda-01.22.2026.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2026-01-08, agenda: Agenda, https://edgertonks.org/wp-content/uploads/1.-Agenda-01.08.2026.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-11-13, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-11.13.25.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-10-23, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-10.23.2025.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-10-23, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-10.23.2025.pdf
+  - "City Administrator, Beth Linn, stated this seemed like the right first phase, being this mobile unit because, generally speaking, we have not had many circumstances where most stations and City Hall are all out."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-10-23, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-10.23.2025.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-10-09, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-10.09.2025.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-10-09, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-10.09.25.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-09-25, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-09.25.2025.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-09-25, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/9.25.25-Final-Council-Packet.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "Mayor Roberts appreciates all parties for attending the meeting and speaking."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-09-11, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-09.11.2025.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-09-11, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Combined-Packet-9-11-25.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "Mayor Roberts appreciates all parties for attending the meeting and speaking."
+  - "Power Plant and Industrial Fuel Use Act of 1978, P.L. 100-42 - Section 403 – 42 U.S.C. 8373 s."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-08-28, agenda: Agenda, https://edgertonks.org/wp-content/uploads/AMENDED-Agenda-08.28.2025.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-08-28, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-8.28.25.pdf
+  - "Mayor Roberts appreciates all parties for attending the meeting and speaking."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-08-28, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/AMENDED-CITY-COUNCIL-PACKET-8.28.25.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-08-14, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-08.14.2025-1.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-08-14, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/8.14.25-City-Council-Packet.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-07-24, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-07.24.2025.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-07-24, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/CITY-COUNCIL-PACKET-07.24.25.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-07-10, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-07.10.2025.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-07-10, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/PACKET-07.10.2025.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-06-12, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/AMENDED-PACKET-6.12.25.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "Towns grant funding cannot be used to support strategic planning, consultant reviews, community conversations or related activities, and one-time programming, such as speaker fees, event fees, salary costs, or building renovations beyond safety and accessibility."
+  - "The funding cannot be used to support one-time programming such as speaker fees, event fees, construction costs, LED or electric signs, programming, and salaries, etc."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-05-22, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-05.22.2025.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-05-22, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/PACKET-5.22.25.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-05-08, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-05.08.2025.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-04-24, agenda: Agenda, https://edgertonks.org/wp-content/uploads/City-Council-Agenda-04.24.2025.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-04-24, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/CITY-COUNCIL-PACKET-04.24.25.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-04-10, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/CITY-COUNCIL-PACKET-4.10.25-1.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-03-27, agenda: Agenda, https://edgertonks.org/wp-content/uploads/AMENDED-Agenda-03.27.2025.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-03-27, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/AMENDED-City-Council-Packet-03.27.2025.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-03-13, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-03.13.2025.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-02-27, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-02.27.2025.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-02-13, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Amended-Agenda-02.13.2025.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-02-13, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Amended-Compiled-Packet-02.13.25.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-01-23, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-01.23.2025.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-01-23, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-01.23.2025.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2025-01-09, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-01.09.2025.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-12-12, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-12.12.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-11-14, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-11.14.2024-amended.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-11-14, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-11.14.2024-amended-1.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-11-04, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-11.04.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-11-04, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Agenda-Packet-11.04.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-10-29, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-10.29.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-10-29, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Combined-Packet-10.29.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-10-24, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-10.24.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-10-10, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-10.10.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-10-10, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-10.10.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-09-26, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Amended-Agenda-09.26.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-09-26, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Amended-City-Council-Packet-09.26.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-09-12, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-09.12.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-09-12, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-09.12.2024-1.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-08-22, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-08.22.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-08-22, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-08.22.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-08-08, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-08.08.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-08-08, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-08.08.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-07-25, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-07.25.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-07-25, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-07.25.2024.pdf
+  - "He stated he is speaking on behalf of the Peppertree neighborhood and himself asking for a barrier to be placed between their homes and the new development."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-07-25, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-07.25.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-07-11, agenda: Agenda, https://edgertonks.org/wp-content/uploads/0_Agenda-07.11.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-07-11, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-07.11.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-07-02, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-07.02.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-07-02, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Special-Council-Meeting-Packet-07.02.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-06-27, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-6.27.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-06-27, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-06.27.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-06-13, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-6.13.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-06-13, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Agenda-Packet-06.13.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-05-23, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-5.23.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-05-09, agenda: Agenda, https://edgertonks.org/wp-content/uploads/0.-Agenda-5.9.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-04-25, agenda: Agenda, https://edgertonks.org/wp-content/uploads/0Agenda-4.25.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-04-11, agenda: Agenda, https://edgertonks.org/wp-content/uploads/1Agenda-4.11.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-04-11, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/04.11.2024-City-Council-Packet-reducedfilesize.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-03-28, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-3.28.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-03-28, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/03.28.2024-City-Council-Packet.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-03-14, agenda: Agenda, https://edgertonks.org/wp-content/uploads/0.Agenda-3.14.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-03-14, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/PACKET-3.14.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-02-22, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-02.22.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-02-08, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-2.08.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-02-05, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/PACKET-02.05.24.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-01-25, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-01.25.2024-1.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-01-25, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/01.25.2024-AMENDED-City-Council-Packet.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-01-11, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-1-11-2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, 2024-01-11, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-1.11.2024.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/00.-Agenda-03.12.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/FINAL-PACKET-2.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/FINAL-PACKET-3.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/FINAL-PACKET-4.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/FINAL-PACKET-7.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - "He also expressed concerns about the lack of live streaming for council meetings. x Carrie Schmidt, a Gardner resident, discussed her feelings towards the lack of regulations for data centers in Edgerton."
+  - "She criticized the bypassing of public hearings and planning commission recommendations for data centers."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-04.10.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/AMENDED-Agenda-06.12.pdf
+  - "Speakers should address their comments to City Council only not members of the audience or staff."
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be a total of thirty (30) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/00COMBINEDPACKET.pdf
+  - Also mentions: planned unit development
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/COMPILED-Packet.pdf
+  - "Speakers must provide their name and address for the record and are limited to three (3) minutes."
+  - "The maximum time limit for all speakers will be thirty (30) minutes."
+  - "Speakers should address their comments to City Council members only and should not speak to fellow audience members."
+  - "City Council members will not engage in a dialogue or debate with speakers."
+  - "Speakers and audience members should conduct themselves in a civil and respectful manner."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Packet-01.28.21.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Agenda-Packet-08-26-21.pdf
+  - "May contain an auditory speaker."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-1-9-20.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-1-23-20.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-2-13-20.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-2-27-20.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-3-12-20-AMENDED.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-3-26-20.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-4-9-20.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Packet-4-9-20.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "He requested all speakers to speak slowly and clearly, this may cause a slower pace to the meeting than the City is accustomed to."
+  - "Mayor Roberts asked for all remote participants to have their microphones muted while not speaking and to turn the video feed off as to not distract people who are present."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-4-23-20.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-5-14-20.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-5-28-20.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Packet-06-25-20.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-07-09-20.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/08-27-20-AMENDED-City-Council-Packet.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-01-10-19-FINAL-AMENDED.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-01-24-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/City-Council-Packet-01-24-19-FINAL.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-02-14-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/2-14-19-Packet-smaller-2.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-02-28-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-03-14-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/03-14-19-Council-Packet.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-03-28-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-04-11-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/AMENDED-Agenda-04-25-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/04-25-19-Council-Packet-smaller-AMENDED.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-05-09-19-USE-THIS-ONE-AMENDED.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-05-23-19-AMENDED-1.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/05-23-19-Council-Packet-FINAL-1.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-06-13-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/06-13-19-Packet.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-06-27-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-07-11-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/7-11-19-Council-Packet.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-07-25-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-08-08-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-08-22-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/08-22-19-Council-Packet.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-09-12-19-FINAL.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Council-Packet-09-12-19-FINAL.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-09-26-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-10-10-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-10-24-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/10-24-19-Council-Packet.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-11-14-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-12-12-19.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/12-12-19-Council-Packet.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-04-12-18.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, minutes: Minutes, https://edgertonks.org/wp-content/uploads/Minutes-04-12-18.pdf
+  - "Mayor Roberts thanked those who spoke during Public Comment, and noted that due to the large number of items that will appear before the City Council on April 26, public comment will be limited to three minutes per speaker. 12."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Council-Agenda-04-26-18.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Council-Packet-04-26-18.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "Mayor Roberts thanked those who spoke during Public Comment, and noted that due to the large number of items that will appear before the City Council on April 26, public comment will be limited to three minutes per speaker. 12."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Council-Agenda-05-10-18-.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-05-24-18.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-06-14-18-FINAL-AMENDED.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-06-28-18-FINAL.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-07-12-18.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Agenda-Packet-07-12-18.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-07-26-18.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Council-Packet-07-26-18-1.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-08-09-18-1.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Council-Packet-08-09-18-1.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-08-23-18.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-09-13-18.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-09-27-18.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/Council-Packet-09-27-18.pdf
+  - "Speakers are limited to three (3) minutes."
+  - "Solar TS40 A solar powered TS40 is available that features off-grid power generation and independent flashing control."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-10-18-18-1.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-11-8-18.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-12-13-18.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-12-27-18.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/12-27-18-Council-Packet.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, packet: Agenda Packet, https://edgertonks.org/wp-content/uploads/20147-01-12-City-Council-Packet.pdf
+  - "With Hosted PBX, the phone system server resides in the provider's data center instead of your office."
+  - GEM plants in the same county: West Gardner power station
+- City of Edgerton council and planning commission, date not shown, agenda: Agenda, https://edgertonks.org/wp-content/uploads/Agenda-02-09-17.pdf
+  - "Speakers are limited to three (3) minutes."
+  - GEM plants in the same county: West Gardner power station
+
+## Bodies a script did not read (a person opens them)
+
+- Sumner County Commission (agendas and minutes since 2024) (Sumner): the county's address (sumnercountyks.com) fails its certificate check and a Chrome load did not return the page; sumnercounty.org, sumnercountyks.gov and sumner.ks.gov did not resolve (checked 2026-12-10); Chisholm Trail Energy Center (formerly Viola) is in Sumner County near Conway Springs. Who to ask: Sumner County Clerk, Wellington, Kansas; ask for the commission and planning agendas and any industrial revenue bond or tax agreement naming Evergy, Viola or Chisholm Trail since 2024. GEM plants in the county: Chisholm Trail Energy Center.
+- Reno County Commission (Reno): renocountyks.gov answers through the browser fingerprint route, but its agendas and minutes page (/agendas-minutes-meetings) links no agenda files, only the organization chart and a roles PDF (checked 2026-12-10); McNew Generating Station and Hutchinson Energy Center are in Reno County. Who to ask: Reno County Clerk, Hutchinson, Kansas. GEM plants in the county: Hutchinson energy center, McNew Generating Station.
+- City of Hutchinson and South Hutchinson council (Reno): hutchinsonks.gov has no AgendaCenter (404) and the council agenda files were not found from the home page (checked 2026-12-10); McNew sits next to South Hutchinson. Who to ask: Hutchinson City Clerk and South Hutchinson City Clerk. GEM plants in the county: Hutchinson energy center, McNew Generating Station.
+- Wilson County Commission and Benedict (Wilson): no county site answered at wilsoncountyks.org, wilsoncountyks.gov, wilsoncountyks.com or wilsoncounty.ks.gov (checked 2026-12-10); Crooked Creek Energy Center (Benedict) is in Wilson County. Who to ask: Wilson County Clerk, Fredonia, Kansas. GEM plants in the county: Crooked Creek Energy Center.
+- City of Winfield council and Cowley County planning (Cowley): winfieldks.org has no AgendaCenter (404) and posts its agendas as files a script did not find; the county's AgendaCenter is read (Cowley County); Walnut Energy Center (Kansas Power Pool) is in Winfield (checked 2026-12-10). Who to ask: Winfield City Clerk. GEM plants in the county: Walnut Energy Center power station.
+- Unified Government of Wyandotte County and Kansas City, Kansas (Wyandotte): wycokck.org answers through the browser fingerprint route but its commission agendas are on a separate meeting portal that was not found (checked 2026-12-10); Nearman Creek, Quindaro and Kaw (Board of Public Utilities) are in Wyandotte County, and the Quindaro diesel request in the SPP queue is there. Who to ask: Unified Government County Clerk, Kansas City, Kansas. GEM plants in the county: Kaw power station, Nearman Creek power station, Quindaro power station.
+- City of Lawrence commission and Douglas County Commission (Douglas): lawrenceks.gov answers through the browser fingerprint route and links lawrenceks.civicweb.net, a CivicWeb portal that was not read; dgcoks.gov has no AgendaCenter rows (checked 2026-12-10); Lawrence Energy Center is in Douglas County. Who to ask: Lawrence City Clerk and Douglas County Clerk. GEM plants in the county: Lawrence Energy Center (Kansas).
+- Finney County Commission and City of Garden City (Finney): finneycountyks.gov and garden-city.org have an AgendaCenter address that returns no dated files for 2026 (checked 2026-12-10); Sherlock Generation Project, Garden City power station and the Holcomb combustion turbine request are in Finney County. Who to ask: Finney County Clerk and Garden City Clerk. GEM plants in the county: Garden City power station, Sherlock Generation Project.
+- Johnson County Board of County Commissioners, Olathe and Gardner (Johnson): jocogov.org has no AgendaCenter (404), the Legistar addresses for Olathe and Sedgwick County answer with an error body to the open API (checked 2026-12-10), and gardnerkansas.gov has no dated files; West Gardner power station is in Johnson County, and Edgerton and De Soto data center campuses are read separately. Who to ask: Johnson County Clerk, Olathe, Kansas, and Gardner City Clerk. GEM plants in the county: West Gardner power station.
+- Sedgwick County Commission and City of Wichita council (Sedgwick): sedgwickcounty.org has no AgendaCenter (404) and wichita.gov answers through the browser fingerprint route without a dated agenda list (checked 2026-12-10); Gordon Evans Energy Center is in Sedgwick County. Who to ask: Sedgwick County Clerk and Wichita City Clerk. GEM plants in the county: Gordon Evans energy center.
+- Lyon County Commission and City of Emporia (Lyon): lyoncountyks.gov and emporiaks.gov have an AgendaCenter address that returns no dated files for 2026 (checked 2026-12-10); Emporia Energy Center is in Lyon County. Who to ask: Lyon County Clerk and Emporia City Clerk. GEM plants in the county: Emporia energy center.
+- McPherson County and City of McPherson (McPherson): mcphersoncountyks.us has an AgendaCenter address with no dated files for 2026 and the city's addresses did not resolve (checked 2026-12-10); McPherson 2 and 3 and the McPherson gas request in the SPP queue are there. Who to ask: McPherson County Clerk and McPherson City Clerk. GEM plants in the county: McPherson 2 power station, McPherson 3 power station.
+- Labette County Commission and Parsons (Labette): labettecounty.com has no AgendaCenter files (checked 2026-12-10); the 969 MW Labette County gas request (SPP GEN-2024-129) is a lead there. Who to ask: Labette County Clerk, Oswego, Kansas.
+- Remaining cities and counties with a plant or an SPP gas request (several counties): Chanute, Coffeyville, Riverton, Dodge City, Liberal, Seward County, Washington County (Clifton), Clay County, Great Bend, Garden City, Ulysses and Topeka were tried on 2026-12-10 and gave either no AgendaCenter rows, a 403 to a plain request, or no address; none is listed individually. Who to ask: the county or city clerk of the place; the plants are in the plant list of the local records report. GEM plants in the county: Evergy Kansas Central 2025 IRP power station 3, Evergy Kansas Central 2025 IRP power station 4, Evergy Kansas Central 2025 IRP power station 5, Riverton Power Plant.

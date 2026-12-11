@@ -1,0 +1,291 @@
+{
+ "meta": {
+  "task": "sc-plans",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-10",
+  "done": true,
+  "urls_attempted": 9,
+  "urls_verified": 9,
+  "searched": [
+   "Read Santee Cooper 2026 Triennial plan, executive summary, resource sections and Appendix C tables.",
+   "Read Dominion Energy South Carolina 2026 plan build plans and resource tables.",
+   "Searched Duke Carolinas 2026 filing and 2025 South Carolina update for every South Carolina gas site.",
+   "Opened cepci.org, pmpa.com and the Lockhart docket."
+  ]
+ },
+ "newplants": [],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "Santee Cooper near-term peaking turbines 2031",
+   "gem_plant_id": "",
+   "watch_case": "not_committed",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "South Carolina Public Service Authority",
+   "capacity_mw": "142",
+   "refs": {
+    "links": [
+     "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Page 82 of the PDF: 'LM resources totaling 142 MW in 2031'."
+    }
+   ],
+   "researcher_notes": "The 2026 Santee Cooper plan assumes 142 MW of dual-fuel aeroderivative turbines in 2031 to cover a near-term shortfall. It names no site and says the real resources will be chosen after the 2026 capacity request for proposals, whose answers came in September 2026. Check the shortlist and board materials in mid 2027."
+  },
+  {
+   "plant_name": "Dominion Urquhart CT 8",
+   "gem_plant_id": "L100000104178",
+   "watch_case": "not_committed",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Dominion Energy South Carolina Inc",
+   "capacity_mw": "201",
+   "refs": {
+    "links": [
+     "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Page 53 of the PDF: 'adds 201 MW of a brownfield CT in 2030' at Urquhart Station."
+    }
+   ],
+   "researcher_notes": "Only the Near-Term Load Growth sensitivity in Dominion's 2026 plan adds a second frame turbine of 201 MW at Urquhart in 2030, plus 208 MW of aeroderivative turbines in 2031. The preferred plan does not build either. Page 41 Table 9 lists it as a candidate resource."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100001046955",
+   "plant_name": "Santee Cooper 2025 IRP power station 1",
+   "concern_type": "plan_placeholder",
+   "question": "Should this placeholder drop to one 648 MW unit and be placed at the Santee Cooper site in Hampton County?",
+   "finding": "The 2026 Santee Cooper plan adds one 1x1 combined cycle of 648 MW in 2035, not two. It says environmental work will begin at a Santee Cooper site in Hampton County and the project is in the generator interconnection queue.",
+   "recommendation": "Remove unit 2 IRP, keep unit 1 IRP at 648 MW and 2035, point the Data Source at the 2026 plan, and move the approximate point to Hampton County once the site is named.",
+   "researcher_notes": "Source is the Santee Cooper 2026 Triennial Integrated Resource Plan filed September 30, 2026. Executive summary page 2 says an NGCC resource in 2035 is needed. Page 5 Table 1 lists NGCC 648 MW for the Adjusted Economic Portfolio, the preferred one. Page 7 and page 108 say Santee Cooper plans environmental assessments at a site it owns in Hampton County. The gem entry has two 648 MW units, which the plan does not show. The plan does not name the site more closely.",
+   "refs": [
+    "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Plan page 14 of the PDF: 'environmental assessments at a site owned by Santee Cooper and located in Hampton County'; page 12 Table 1 NGCC 648."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001082476",
+   "plant_name": "Santee Cooper 2025 IRP power station 2",
+   "concern_type": "plan_placeholder",
+   "question": "Should this placeholder change to two 449 MW dual-fuel frame gas turbines in 2045?",
+   "finding": "The 2026 plan's preferred portfolio adds two industrial frame gas turbines totaling 898 MW in 2045, set up as dual-fuel. The placeholder shows one 449 MW unit in 2039, which matches an older plan.",
+   "recommendation": "Update the start year to 2045 and add a second 449 MW unit, citing the 2026 plan, and keep the status announced.",
+   "researcher_notes": "Santee Cooper 2026 plan, page 112 of the PDF: 'Two new industrial frame CTs are added in 2045, totaling 898 MW (configured as a dual-fuel unit to assure firm fuel supply)'. Appendix C Table C-5 gives 898 MW of gas turbine in 2045. No site is named. In the non-preferred Economically Optimized portfolio only one 449 MW turbine is added in 2045.",
+   "refs": [
+    "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Page 112 of the PDF, quoted sentence above."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001082475",
+   "plant_name": "DESC 2026 IRP power station 1",
+   "concern_type": "plan_placeholder",
+   "question": "Should this 480 MW placeholder be two 240 MW units?",
+   "finding": "Dominion Energy South Carolina's 2026 plan adds two large frame gas turbines totaling 480 MW in 2045 as a 2x0 F-class group. The record shows one 480 MW unit.",
+   "recommendation": "Split the unit into two 240 MW units dated 2045 and cite the 2026 plan, or keep one unit and say the plant total is 480 MW.",
+   "researcher_notes": "Dominion 2026 plan, page 43 of the PDF: 'adds 466 MW of a new advanced class Frame CT in 2040 and 480 MW of large Frame CTs in 2045'. Page 41 Table 9 lists 'New 2x0 F-Class CT Greenfield' at 480 MW. Station 2 at 466 MW in 2040 matches the single advanced class turbine. No site is named.",
+   "refs": [
+    "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+   ],
+   "verifications": [
+    {
+     "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Pages 6, 41 and 43 of the PDF."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000104178",
+   "plant_name": "Urquhart Station",
+   "concern_type": "capacity",
+   "question": "Is the capacity of Urquhart unit CT7 199 MW rather than 193 MW?",
+   "finding": "The Dominion 2026 plan gives the new turbine as 199 MW on page 21 and 201 MW in two tables. The 193 MW figure is the capacity of the four old turbines and boiler being replaced.",
+   "recommendation": "Change CT7 capacity to 199 MW with the plan as the source, unless the Commission order 2025-69 states a different nameplate.",
+   "researcher_notes": "Page 21 map text: 'Replaces 4 CTs and 1 Boiler (193 MW) with 1 new CT (199 MW)'. Page 33 Table 7 lists 'Urquhart 7 (201 MW)' with an in-service year of 2029, while the text says commercial operation by the end of 2028. Amalia Llano set 193 MW and 2028 on 2026-11-07.",
+   "refs": [
+    "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+   ],
+   "verifications": [
+    {
+     "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Page 21 and page 33 of the PDF, quoted above."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "irp_plans": {
+   "plan Duke Energy Carolinas": {
+    "decision": "answered",
+    "evidence": "The only new gas plant sited in South Carolina is Anderson County CC3, 1,367 MW winter nameplate, in service Q4 2030 or Q1 2031, certificate granted April 24, 2026 (Appendix C page 21 Table C-8, document 7 page 12). It matches the existing Anderson Natural Gas Plant Project of 1,365 MW, so no add. Person County, Marshall, Buck, Smith, Belews Creek and Davie or Davidson County are North Carolina sites read in the North Carolina batch. Existing South Carolina units (Mill Creek, Darlington County 12 and 13, W S Lee) appear in Appendix B only as existing units, uprates (W S Lee CC 17 MW winter from May 2027) and retirements. Darlington County, W S Lee and Mill Creek show no new unit.",
+    "how": "The South Carolina filing of the 2026 Carolinas Resource Plan (docket 2026-10-E, 22 documents) and the 2025 South Carolina update were read for every gas line.",
+    "read": [
+     "https://dms.psc.sc.gov/Attachments/Matter/49e6116b-2109-4d41-8745-9c0f1ed2c397",
+     "https://dms.psc.sc.gov/Attachments/Matter/4612b8bb-6f90-428e-9a3f-12d0c1a041f2"
+    ],
+    "date": "2026-12-10"
+   },
+   "plan Duke Energy Progress": {
+    "decision": "answered",
+    "evidence": "Same plan as Duke Energy Carolinas. Darlington County and H B Robinson are Duke Energy Progress sites. No Duke Energy Progress gas addition is sited in South Carolina. Generic combined cycles in 2032 to 2034 have no site.",
+    "how": "The same filed plan in docket 2026-8-E (22 documents) was compared with the Duke Energy Carolinas one.",
+    "read": [
+     "https://dms.psc.sc.gov/Attachments/Matter/49e6116b-2109-4d41-8745-9c0f1ed2c397"
+    ],
+    "date": "2026-12-10"
+   },
+   "plan Dominion Energy South Carolina": {
+    "decision": "answered",
+    "evidence": "Preferred plan adds Canadys 1,098 MW share in 2033 (three 1x1 blocks of about 450 MW gas turbine plus 280 MW steam turbine, about 2,180 MW total, which matches GEM's 3 x 730), one 466 MW frame turbine in 2040 and two turbines totaling 480 MW in 2045. These match the two placeholders. Urquhart CT 7 is 199 MW in the plan, not 193 (question raised). Cope appears as coal-primary and dual-fuel with no conversion, consistent with the shelved row. Urquhart CT 8 is a sensitivity option only (watch item).",
+    "how": "The 2026 plan (docket 2026-9-E, 127 pages) was read: preferred build plan, all core, sensitivity and supplemental build plans, existing resource table and peaking replacement section.",
+    "read": [
+     "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+    ],
+    "date": "2026-12-10"
+   },
+   "plan South Carolina Public Service Authority (Santee Cooper)": {
+    "decision": "answered",
+    "evidence": "Committed gas: Canadys joint plant (Santee Cooper share 1,098 MW), Rainey combined cycle conversion (178 MW winter, 2028), Winyah two LM6000 turbines (108 MW, fourth quarter 2027). Preferred portfolio adds a 648 MW 1x1 combined cycle in 2035 at a Hampton County site, 142 MW of turbines in 2031 and two 449 MW frame turbines in 2045. Questions raised on both Santee Cooper placeholders and a watch item for the 2031 turbines. No new add: every named project already has a GEM record.",
+    "how": "The 2026 Triennial plan (docket 2026-18-E, all attachments) was read, including all appendix C portfolio tables.",
+    "read": [
+     "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "plan Lockhart Power Company": {
+    "decision": "answered",
+    "evidence": "Hydro and purchased power utility; no gas or oil resource named. Nothing to add.",
+    "how": "The 2024 plan docket 2024-11-E page was opened.",
+    "read": [
+     "https://dms.psc.sc.gov/Web/Dockets/Detail/118777"
+    ],
+    "date": "2026-12-10"
+   },
+   "owner North Carolina Electric Membership Corp": {
+    "decision": "answered",
+    "evidence": "NCEMC owns 7% of the Anderson project and 100 MW of the W S Lee combined cycle (Duke plan Appendix B note). It files its resource plan in North Carolina, not with the South Carolina Commission, so there is no South Carolina plan to read.",
+    "how": "Checked the Anderson project record and the Duke plan notes.",
+    "read": [
+     "https://dms.psc.sc.gov/Attachments/Matter/49e6116b-2109-4d41-8745-9c0f1ed2c397"
+    ],
+    "date": "2026-12-10"
+   },
+   "owner Broad River Power LLC": {
+    "decision": "answered",
+    "evidence": "An independent power producer for the Broad River energy center in Cherokee County; no plan filed with the Commission and no new unit named in any plan read. Nothing to add.",
+    "how": "Checked the Duke plan and Commission plan list.",
+    "read": [
+     "https://dms.psc.sc.gov/Attachments/Matter/49e6116b-2109-4d41-8745-9c0f1ed2c397"
+    ],
+    "date": "2026-12-10"
+   },
+   "Central Electric Power Cooperative": {
+    "decision": "answered",
+    "evidence": "cepci.org opens and publishes no resource plan; its supply is planned inside the Santee Cooper plan (Combined System) and its own purchase agreements: 230 MW 1x1 combined cycle and 292 MW gas turbine on the Southern Company system, both outside South Carolina, plus a 6% share of Anderson CC3.",
+    "read": [
+     "https://cepci.org/",
+     "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "Piedmont Municipal Power Agency": {
+    "decision": "answered",
+    "evidence": "pmpa.com opens and publishes no resource plan; it buys from Santee Cooper and Duke and owns a nuclear share.",
+    "read": [
+     "https://www.pmpa.com/"
+    ],
+    "date": "2026-12-10"
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
+   "used_for": [
+    "plan reading"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+   "used_for": [
+    "plan reading"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://dms.psc.sc.gov/Attachments/Matter/49e6116b-2109-4d41-8745-9c0f1ed2c397",
+   "used_for": [
+    "plan reading"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://dms.psc.sc.gov/Attachments/Matter/4612b8bb-6f90-428e-9a3f-12d0c1a041f2",
+   "used_for": [
+    "plan reading"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-349",
+   "used_for": [
+    "plan reading"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.duke-energy.com/-/media/pdfs/our-company/2025-sc-irp-update.pdf",
+   "used_for": [
+    "plan reading"
+   ],
+   "outcome": "verified",
+   "note": ""
+  }
+ ]
+}

@@ -62,11 +62,13 @@ start (the "Cycle window" line of campaigns/<quarter>/README.md), the plant was 
 in the database this cycle: its line carries `checked_in_db` (the oldest of those dates) and the
 page shows it grayed and done until a person calls it; such a plant that has items gets no
 `checked` line, so its card sits with the suggestions until the items are answered. A plant with
-suggestions whose unit in development has a blank or pre-cycle Last Updated
-is flagged `to_check` and gets the same `checked` line with severity `major`, so the page lists
-it on the to check tab with its suggestions (Baird 2026-12-08). Only the units in development count:
-once each of them shows a Last Updated from this cycle the researcher has already checked the plant,
-whatever the dates on its operating or retired units, and it stays off the to check tab (Baird 2026-12-09). The card lands in the first staging dir of that scope
+suggestions stays on the suggestions tab. When some of its units in development have a blank or
+pre-cycle Last Updated and nothing suggested (no line or item on that unit, and no change for every
+unit), they get a second card of the plant, pid "<GEM id>#check" with `check_of` set, `no_changes`,
+and the same `checked` line, so the page lists them on the to check tab (Baird 2026-12-10, replacing
+the 2026-12-08 rule that moved the whole plant there). A `checked` line's `check_units` names the
+units in development not updated this cycle, which the page highlights. Only the units in development
+count: operating or retired units never put a plant on the to check tab (Baird 2026-12-09). The card lands in the first staging dir of that scope
 (a discovery dir never gets one). The page's status filter opens on the plants in
 development, so the researcher can say every one of them was looked at.
 
@@ -325,6 +327,43 @@ def line_kind(r):
     if r.get("reverified") or r.get("verdict") == "match":
         return "reverified"
     return "change" if r.get("verdict") == "change" else "fill"
+
+
+# why a watch item is not an add yet, in the reviewer's words, from schema_constants.WATCH_CASES
+WATCH_WHY = {
+    "no_generation": "No gas or oil generating unit is named yet. A campus, site or program with no plant in it is not added.",
+    "under_threshold": "Every unit named is under the size threshold for adding, and they are not engines that add up to it.",
+    "drive_or_storage": "It is not yet clear whether the turbines make electricity or drive machinery such as compressors.",
+    "duplicate_check": "It may be a plant GEM already has under another name.",
+    "not_committed": "A plan only studies it as an option. No project is described yet.",
+    "other_scope": "It is in another state or country, so it belongs to that batch.",
+    "unverified": "No source for it could be opened and checked yet.",
+}
+# the page core's abbreviations (review_core/web/app.js ABBR): a period after one never ends a sentence
+_ABBR_END = re.compile(r"\b(?:[A-Z]|Mr|Mrs|Ms|Dr|St|No|vs|approx|Inc|Co|Corp|Ltd|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|e\.g|i\.e)\.$")
+_SENT_END = re.compile(r"(?<=[.!?])[\"')\]]?\s+(?=[A-Z0-9\"(\[])")
+
+
+def watch_head(reason, notes):
+    """A watch item's headline and the rest of its note. A reason that is the start of the note
+    is completed to the note's whole first sentence, and the rest is the note after it; a reason
+    of its own keeps the whole note as the rest."""
+    reason, notes = " ".join(str(reason).split()), " ".join(str(notes).split())
+    if not notes:
+        return reason, ""
+    if not reason or notes.startswith(reason.rstrip(".")):
+        floor = max(len(reason.rstrip(".")) - 1, 1)
+        for m in _SENT_END.finditer(notes):
+            if m.start() >= floor and not _ABBR_END.search(notes[:m.start()].rstrip("\"')]")):
+                return notes[:m.start()].strip(), notes[m.end():].strip()
+        return notes, ""
+    return reason, notes
+
+
+def first_sentences(text, n):
+    """The first n sentences of a text (abbreviations kept whole), or all of it when shorter."""
+    ends = [m for m in _SENT_END.finditer(text) if not _ABBR_END.search(text[:m.start()].rstrip("\"')]"))]
+    return text[:ends[n - 1].start()].strip() if len(ends) >= n else text
 
 
 def tier_of(r):
@@ -600,7 +639,16 @@ def item(r, label, kind, unit_row=None, us=True):
         it["monitor_kind"] = monitor_kind(r)
         it["lead_for"] = lead_for(r)
         it["plant_name"] = r.get("plant_name") or ""
-        it["reason"] = r.get("monitor_reason") or r.get("item") or ""
+        # the headline is the reason in full (a reason clipped mid-word by an older assembler is
+        # completed from the note), and the body opens with the note after that sentence, so the
+        # card never says the same thing twice (Baird 2026-12-10)
+        head, rest = watch_head(r.get("monitor_reason") or r.get("item") or "", r.get("researcher_notes") or "")
+        it["headline"] = head
+        if rest:
+            it["finding"] = first_sentences(rest, 2)      # the whole note stays under the notes dropdown
+        why = WATCH_WHY.get(r.get("watch_case") or "")
+        if why:
+            it["why"] = why
         # recheck_by stays in the staged record for the next batch's briefs; the reviewer never sees it (Baird 2026-10-26)
         fields = r.get("fields") or {}
         it["capacity_mw"] = str(fields.get("Capacity (MW)") or r.get("capacity_mw") or "")
@@ -781,20 +829,31 @@ def build(dirs, export_csv=None):
                     have["units"].append(unit_entry(uid, row))
             fresh = not stale(have["units"], start)
             dev = [u for u in have["units"] if is_dev_status(u.get("status"))]
-            if have["lines"] and dev and stale(dev, start):
-                # a plant in development not updated this cycle goes on the to check tab even with
-                # suggestions: its "checked" line sits with them as a major line, marked once the
-                # suggestions are decided (Baird 2026-12-08). Only the units in development are
-                # asked: when each was updated this cycle the plant was already checked, however
-                # old the dates on its other units (Lake Catherine, Baird 2026-12-09)
-                line = checked_line(have["dir"], lid, have["units"], us)
-                line["severity"] = "major"
-                have["lines"].append(line)
-                have["to_check"] = True
-            elif not have["lines"] and not (fresh and have["items"]):
+            if have["lines"]:
+                # a plant with suggestions stays on the suggestions tab. Its units in development that were not
+                # updated this cycle and have nothing suggested go on a second card of the plant, "<id>#check",
+                # on the to check tab, with those units highlighted (Baird 2026-12-10, replacing the 2026-12-08
+                # rule that moved the whole plant there). A change for every unit counts for each of them
+                touched = set()
+                for o in have["lines"] + have["items"]:
+                    if o.get("gem_unit_id"):
+                        touched.add(o["gem_unit_id"])
+                    if o.get("kind") == "plant":
+                        touched.update(o.get("sibling_unit_ids") or [])
+                due = [u for u in dev if stale([u], start) and u["gem_unit_id"] not in touched]
+                if due:
+                    line = checked_line(have["dir"], lid, have["units"], us)
+                    line["check_units"] = [u["gem_unit_id"] for u in due]
+                    plants[(have["dir"], lid + "#check", "plant")] = {
+                        **{k: have[k] for k in ("name", "country", "state", "dir", "statewide", "wiki")},
+                        "pid": lid + "#check", "plant_pid": lid, "card_kind": "plant", "no_changes": True,
+                        "check_of": lid, "units": [dict(u) for u in have["units"]], "lines": [line], "items": []}
+            elif not (fresh and have["items"]):
                 line = checked_line(have["dir"], lid, have["units"], us)
                 if fresh:
                     line["checked_in_db"] = min(u["last_updated"][:10] for u in have["units"])
+                else:
+                    line["check_units"] = [u["gem_unit_id"] for u in dev if stale([u], start)]
                 have["lines"].append(line)
                 have["no_changes"] = True
         by_plant = {}

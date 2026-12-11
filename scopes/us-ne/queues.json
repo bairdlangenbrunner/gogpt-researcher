@@ -1,0 +1,55 @@
+{
+ "_about": "Queue settings for pull_queues.py --state NE. name is the State/Province value in the GEM export. All of Nebraska is in SPP (OPPD, NPPD and LES are transmission owners; Western Area Power sits in the west with two rows). SPP rows are read by the State column (NE), so owner is empty (owner and shared_owner are used only for MISO). known maps a GEM plant id to regexes that name the plant in a substation or line, county or town; set 2026-12-10 from the SPP active list of 2026-12-09 before the first run. Every match still says check, and a county-only match is never kept as a known match. Leads with no GEM plant to answer: GEN-2024-211, -212 and -213 (Cass County substation 3740, 303, 303 and 360 MW gas, 2034), GEN-2025-SR20, -SR24 and -SR26 (OPPD surplus thermal at Omaha, Fort Calhoun and Plattsmouth), GEN-2024-017 to -023 and GEN-2023-222 and -223 (NPPD at New Beatrice Power Station 345 kV; may revive the cancelled Beatrice unit 2, 717 MW), GEN-2024-020 and -021 (Olive Creek 345 kV, 2030), GEN-2012-021 (4.8 MW gas at Terry Bundy). WAPA has no public queue of its own for Nebraska; its interconnection page points to SPP.",
+ "state": "NE",
+ "name": "Nebraska",
+ "markets": [
+  "SPP"
+ ],
+ "owner": "",
+ "shared_owner": "",
+ "pjm_states": [],
+ "known": {
+  "L100001048166": [
+   "olive creek",
+   "princeton",
+   "gen-2023-224",
+   "gen-2023-225"
+  ],
+  "L100000402113": [
+   "new beatrice",
+   "beatrice power"
+  ],
+  "L100000402172": [
+   "substation 3740",
+   "cass county"
+  ],
+  "L100000407374": [
+   "substation 1363",
+   "turtle creek",
+   "sarpy county"
+  ],
+  "L100000402048": [
+   "84th (&|and) bluff",
+   "terry bundy",
+   "eras-2025-001"
+  ],
+  "L100000104041": [
+   "north omaha",
+   "s1211|substation 1211"
+  ],
+  "L100000408880": [
+   "standing bear",
+   "1209 and 1252|1209 to 1252"
+  ]
+ },
+ "known_set": "2026-12-10, from the SPP active list of 2026-12-09; patterns need correcting from the first run's points of interconnection",
+ "known_names": {
+  "L100001048166": "Princeton Road Station",
+  "L100000402113": "Beatrice power station",
+  "L100000402172": "Cass County power station",
+  "L100000407374": "Turtle Creek power station",
+  "L100000402048": "Terry Bundy generating station",
+  "L100000104041": "North Omaha Station",
+  "L100000408880": "Standing Bear Lake Station"
+ }
+}

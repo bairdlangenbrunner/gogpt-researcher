@@ -1,0 +1,212 @@
+{
+ "meta": {
+  "plant_id": "L100001084864",
+  "plant_name": "Lone Star Data Center Power Plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:19:04-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001096417",
+   "unit_name": "1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.datacenterdynamics.com/en/news/pace-plans-100mw-texas-first-data-center-in-glasscock-county/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.datacenterdynamics.com/en/news/pace-plans-100mw-texas-first-data-center-in-glasscock-county/",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Data Center Dynamics article at https://www.datacenterdynamics.com/en/news/pace-plans-100mw-texas-first-data-center-in-glasscock-county/ says the Lone Star Project 'utilizes behind-the-meter natural gas' to power the campus, so the gas supplies routine power and is not a backup fleet. The value stays no. The article gives no engine counts."
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Start year",
+    "Operator(s)",
+    "City",
+    "Latest Activity"
+   ],
+   "notes": "Searched the Data Center Dynamics and Baxtel articles, the developer's news page, the Texas commission docket list, and the grid operator queue. None names a turbine type, make, start date or an air permit. The project is a plan announced in 2026 with 100 MW initial size. Latest Activity is not filled because the announcement is recent."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "31.86404",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/pace-plans-100mw-texas-first-data-center-in-glasscock-county/",
+    "https://www.google.com/maps/search/?api=1&query=31.86404,-101.48135"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.datacenterdynamics.com/en/news/pace-plans-100mw-texas-first-data-center-in-glasscock-county/",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=31.86404,-101.48135",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "GEM's point is 169 km from Glasscock County, so I propose a point near the county seat.\n\nLocation:\n- https://www.datacenterdynamics.com/en/news/pace-plans-100mw-texas-first-data-center-in-glasscock-county/ says the site is 'at a site in Glasscock', the county.\n- The geocoder puts Garden City, the Glasscock County seat, at 31.86404, -101.48135. GEM's current point 31.32123, -99.81063 lies east of Glasscock County, near Brady.\n- No address, parcel or permit was found, so the point is approximate and only marks the county. Pin: https://www.google.com/maps/search/?api=1&query=31.86404,-101.48135."
+  },
+  "Longitude": {
+   "value": "-101.48135",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/pace-plans-100mw-texas-first-data-center-in-glasscock-county/",
+    "https://www.google.com/maps/search/?api=1&query=31.86404,-101.48135"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.datacenterdynamics.com/en/news/pace-plans-100mw-texas-first-data-center-in-glasscock-county/",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=31.86404,-101.48135",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Same note as the latitude."
+  },
+  "Location accuracy": {
+   "value": "approximate",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/pace-plans-100mw-texas-first-data-center-in-glasscock-county/",
+    "https://www.google.com/maps/search/?api=1&query=31.86404,-101.48135"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.datacenterdynamics.com/en/news/pace-plans-100mw-texas-first-data-center-in-glasscock-county/",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=31.86404,-101.48135",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Only the county is named by the source, so the point is approximate."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001096417",
+   "concern_type": "identity",
+   "question": "Is the Environmental Integrity Project 'Lone Star Power Plant' the same project as this plant?",
+   "finding": "That site lists a proposed 162 MW plant, while GEM and the news show 100 MW for Pace's Lone Star Project in Glasscock County. I could not read the listing because its page is drawn by scripts, and a web search found no 162 MW Lone Star plant.",
+   "recommendation": "Do not merge or add the EIP id rec_d3dtq3o7l7g4fps53blg yet. Ask the Environmental Integrity Project for the site and the owner of that entry.",
+   "note": "Listing: https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53blg. GEM already holds EIP id 886cf957-bfd3-4fa0-85de-79ab80a6f3db for this plant.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100001096417",
+   "concern_type": "location",
+   "question": "Is GEM's point for Lone Star in the wrong county?",
+   "finding": "GEM's point 31.32123, -99.81063 is about 169 km east of Glasscock County, where the Data Center Dynamics article places the site.",
+   "recommendation": "Move the point to Glasscock County. Use the Garden City point in the location finding until an address is found.",
+   "note": "Source: https://www.datacenterdynamics.com/en/news/pace-plans-100mw-texas-first-data-center-in-glasscock-county/. Local area is also spelled 'Glassrock' in GEM and should be 'Glasscock'.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/pace-plans-100mw-texas-first-data-center-in-glasscock-county/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001096417",
+   "concern_type": "Turbine/Engine Technology",
+   "question": "What technology does the Lone Star plant use?",
+   "finding": "No source names the technology. The articles only say behind-the-meter natural gas.",
+   "recommendation": "Leave the technology as unknown. Search again when an air permit application is filed.",
+   "note": "Searched https://www.datacenterdynamics.com/en/news/pace-plans-100mw-texas-first-data-center-in-glasscock-county/, https://baxtel.com/news/pace-to-develop-100mw-data-center-in-glasscock-county-texas, the developer's news page https://www.pace-infra.ai/newsroom (the page loaded but did not mention the project), the Texas commission docket list and the grid operator queue. The queue entry 27INR0324 at Monticello is in another part of Texas and is not this plant.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/pace-plans-100mw-texas-first-data-center-in-glasscock-county/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001096417",
+   "concern_type": "Notes",
+   "question": "Is the possible 1 GW scale worth a Notes line?",
+   "finding": "The existing note already records that the scheme could scale to 1 GW. No new source was found.",
+   "recommendation": "No change.",
+   "note": "Existing Notes were not touched.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/pace-plans-100mw-texas-first-data-center-in-glasscock-county/",
+   "used_for": [
+    "Backup Power",
+    "Latitude",
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Names Pace, Glasscock County, 100 MW and behind-the-meter natural gas."
+  },
+  {
+   "url": "https://baxtel.com/news/pace-to-develop-100mw-data-center-in-glasscock-county-texas",
+   "used_for": [
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Same announcement."
+  },
+  {
+   "url": "https://www.pace-infra.ai/newsroom",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Loads but does not mention Lone Star."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53blg",
+   "used_for": [
+    "identity"
+   ],
+   "outcome": "failed",
+   "note": "Drawn by scripts."
+  }
+ ],
+ "location": {
+  "method": "site_reference",
+  "location_route": "The Data Center Dynamics article names Glasscock County, and the point is the county seat of Garden City.",
+  "moved_m": 169400,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_TX/maps/L100001084864_1.png",
+  "needs_review": true,
+  "review_note": "The source names only the county. GEM's point is outside the county. A satellite look at the Garden City point shows only a general area and cannot confirm the site."
+ }
+}

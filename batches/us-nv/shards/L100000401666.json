@@ -1,0 +1,107 @@
+{
+ "meta": {
+  "plant_id": "L100000401666",
+  "plant_name": "Nevada cogeneration Associates 1 power station",
+  "state": "Nevada",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:05:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401749",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This confirms that the unit is still operating.\n\nStatus:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet.\n- Plant 54350, Nevada Cogen Assoc#1 GarnetVly, generators GTA, GTB, GTC and STM all read '(OP) Operating'.\n- The nameplates are 21.7 MW three times and 29.7 MW, which add up to 94.8 MW. GEM shows 95 MW.\n- No mothballing, retirement or owner change is shown."
+    },
+    "Planned retire": {
+     "value": "2032",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The planned retirement still holds.\n\nPlanned retirement:\n- In the same EIA table, all four generators show Planned Retirement Month 12 and Planned Retirement Year 2032.\n- This matches GEM. The date is a scheduled event that is already recorded, so no new entry is needed.",
+     "reverified": true
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:3695d39a-7307-4560-b7fd-899917ea1862/original/as/00360-20240507-tsd.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:3695d39a-7307-4560-b7fd-899917ea1862/original/as/00360-20240507-tsd.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This gives a source for the Backup Power value of no.\n\nBackup Power:\n- Open the Clark County technical support document for permit 00360 at https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:3695d39a-7307-4560-b7fd-899917ea1862/original/as/00360-20240507-tsd.pdf and go to page 2, section II, Process Description.\n- It says the plant runs three natural gas turbine generators and one 29.74 MW steam turbine generator 'to produce electrical power'.\n- The same paragraph lists 'a rental back-up generator' and a diesel fire pump as other emission units. That generator supports the plant itself and is not a data center backup fleet.\n- So Backup Power stays no. The document does not use the words backup power for the plant, so the match is implied."
+    }
+   },
+   "not_found": [
+    "Retired year"
+   ],
+   "notes": "The unit is still operating and its 2032 planned retirement is confirmed by the October 2026 EIA table. No mothballing, retirement notice or sale was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet rows for plant 54350."
+  },
+  {
+   "url": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:3695d39a-7307-4560-b7fd-899917ea1862/original/as/00360-20240507-tsd.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Clark County technical support document for permit 00360."
+  },
+  {
+   "url": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:f21cd83d-6b85-46a4-b220-8fb201209a32/original/as/00360-20240507-per.pdf",
+   "used_for": [],
+   "outcome": "verified",
+   "note": "Final Title V permit, issued May 2024, names the plant."
+  }
+ ]
+}

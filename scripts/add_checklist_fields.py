@@ -101,7 +101,8 @@ def annotate(lanes, export, year, us):
         before = (r.get("monitor_reason"), r.get("recheck_by"), r.get("monitor_kind"))
         reason = ws(r.get("monitor_reason")) or ws(r.pop("item", ""))
         if not reason:
-            reason = re.split(r"(?<=[.!?])\s+", ws(r.get("researcher_notes")), 1)[0][:200]
+            # the note's whole first sentence, never clipped mid-word (Baird 2026-12-10)
+            reason = re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])", ws(r.get("researcher_notes")), 1)[0]
         r.pop("item", None)
         r["monitor_reason"] = reason
         r.setdefault("recheck_by", "")

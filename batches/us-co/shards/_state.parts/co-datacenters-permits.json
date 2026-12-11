@@ -1,0 +1,1235 @@
+{
+ "meta": {
+  "task": "co-datacenters-permits",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-10T13:23:42",
+  "done": true,
+  "urls_attempted": 35,
+  "urls_verified": 33,
+  "searched": [
+   "Read the Colorado air permit documents for every data center site on the list, counting the engines from the permit equipment tables.",
+   "Listed the Colorado air permit portal by week for 2026 and part of 2024 and 2025 and read the documents of each unmatched power facility.",
+   "Compared the Energy Information Administration October 2026 generator file for Colorado oil and gas plants of 20 megawatts or more with the GEM Colorado list and found Fountain Valley and the Horizon plant missing.",
+   "Read Morgan County, Arapahoe County, Colorado Springs, Denver and Douglas County meeting files for 2026 and the Larimer County 1041 filing.",
+   "Searched news and county pages for Weld County data center and gas generation proposals."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Amazon Aurora DEN-22 Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Colorado",
+    "Local area (taluk, county)": "Arapahoe",
+    "City": "Aurora",
+    "Other Name(s)": "DEN-22, Amazon Data Services DEN-22",
+    "Latitude": "39.7243",
+    "Longitude": "-104.7675",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Amazon Data Services Inc [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+    ],
+    "Owners Data Source": [
+     "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+    ],
+    "links": [
+     "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The air permit gives the issued to name as Amazon Data Services, Inc., the facility name DEN-22 and the physical location 19650 Winter Park Avenue, Aurora, Arapahoe County, on page 1. The point 39.7243, -104.7675 is the street level point the Nominatim geocoder gives for East Winter Park Avenue in Aurora."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [],
+   "not_found": {
+    "Start year": "The permit history shows the first phase engine serial numbers were added in August 2020 but no document found gives a start year for the campus."
+   },
+   "researcher_notes": "This is a back-up diesel engine fleet at an Amazon data center in Aurora, Arapahoe County. The Colorado air permit 19AR0178, issuance 4, dated August 31, 2026, lists 45 diesel engines: 18 Caterpillar 3516C-HD on Pad 1, one Caterpillar 3516C house engine, and 26 Caterpillar 3516E on Pad 2. The permit gives horsepower only, 3,634, 2,937 and 4,043 horsepower. The permit has no kilowatt figure, so the capacity cells are blank. The horsepower alone adds up to about 173,000 horsepower, which is about 129 megawatts of shaft power, so the fleet is well above the 50 megawatt line even after generator losses. The point is a street level geocode of the permit address, so the location is approximate. An application cover letter of June 2025 for a general land development permit at the same facility describes the land as east of Havana Street and north of Quincy Avenue in Aurora, which is a different part of the city. The location step should settle which is right. A page 11 history says issuance 1 of May 23, 2019 was issued to Haras Developments LLC and renamed to Amazon Data Services in issuance 2 of August 11, 2020. The Amazon entity already exists in the GEM entity list as Amazon Data Services Inc.",
+   "action": "Create the Amazon Aurora DEN-22 Data Center power station with the four unit rows below. Leave capacity blank on every unit. Set Backup Power to yes.",
+   "units": [
+    {
+     "unit_name": "P1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "15",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Status Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Capacity Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Captive Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Backup Power Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Colorado air permit, number 19AR0178, issuance 4, dated August 31, 2026, for a back-up electric power supply facility. Page 1 and page 2 list the diesel engines by pad. Attachment B on page 17 lists Pad 1 engines 1 to 15 as having completed self-certification, which is the final approval to operate."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2020",
+       "period": "August",
+       "sources": [
+        "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "The permit gives each engine only as horsepower and gives no electrical kilowatt rating. The permit, the approval letter and the application cover letter were searched and none states a kilowatt figure.",
+      "Capacity Per Engine": "The permit gives only horsepower for each engine, so no electrical rating per engine is stated in any document found.",
+      "Start year": "The permit history gives August 2020 for the first phase engine serial numbers but no start year for each engine. The county records and the company release were searched and none gives a start year."
+     },
+     "researcher_notes": "Unit P1 is the first fifteen engines on Pad 1. Page 1 lists eighteen Caterpillar 3516C-HD engines of 3,634 horsepower each for Pad 1. Attachment B on page 17 shows Pad 1 engines 1 to 15 with serial numbers and Yes under self-certification complete. The permit history on page 11 says issuance 2 of August 11, 2020 added the serial numbers of the first phase engines. Capacity is left blank because only horsepower is stated."
+    },
+    {
+     "unit_name": "P1B",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "3",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Status Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Capacity Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Captive Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Backup Power Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Colorado air permit, number 19AR0178, issuance 4, dated August 31, 2026, for a back-up electric power supply facility. Page 1 and page 2 list the diesel engines by pad. Attachment B on page 17 shows Pad 1 engines 16 to 18 with no serial number and No under self-certification complete."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "The permit gives each engine only as horsepower and gives no electrical kilowatt rating. The permit, the approval letter and the application cover letter were searched and none states a kilowatt figure.",
+      "Capacity Per Engine": "The permit gives only horsepower for each engine, so no electrical rating per engine is stated in any document found."
+     },
+     "researcher_notes": "Unit P1B is Pad 1 engines 16, 17 and 18. Attachment B on page 17 lists them as Caterpillar 3516C-HD of 3,634 horsepower with serial number TBD and says they had not completed self-certification when the permit was issued on August 31, 2026. They are permitted but not yet built, so the status is pre-construction."
+    },
+    {
+     "unit_name": "P2H",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Status Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Capacity Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Captive Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Backup Power Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Colorado air permit, number 19AR0178, issuance 4, dated August 31, 2026, for a back-up electric power supply facility. Page 1 and page 2 list the diesel engines by pad. Page 1 lists one Caterpillar 3516C engine of 2,937 horsepower as the Pad 2 house engine, AIRS point 002. Attachment B shows serial number TBD."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "The permit gives each engine only as horsepower and gives no electrical kilowatt rating. The permit, the approval letter and the application cover letter were searched and none states a kilowatt figure.",
+      "Capacity Per Engine": "The permit gives only horsepower for each engine, so no electrical rating per engine is stated in any document found."
+     },
+     "researcher_notes": "Unit P2H is the one house engine on Pad 2, a Caterpillar 3516C of 2,937 horsepower at design rating. The permit history on page 11 says issuance 4 added this engine and 26 more as initial approval to operate. Attachment B on page 17 shows serial number TBD and No for self-certification."
+    },
+    {
+     "unit_name": "P2",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "26",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Status Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Capacity Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Captive Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ],
+      "Backup Power Data Source": [
+       "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Colorado air permit, number 19AR0178, issuance 4, dated August 31, 2026, for a back-up electric power supply facility. Page 1 and page 2 list the diesel engines by pad. Page 2 lists twenty six Caterpillar 3516E engines of 4,043 horsepower each on Pad 2, AIRS point 003. Attachment B shows serial numbers TBD."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "The permit gives each engine only as horsepower and gives no electrical kilowatt rating. The permit, the approval letter and the application cover letter were searched and none states a kilowatt figure.",
+      "Capacity Per Engine": "The permit gives only horsepower for each engine, so no electrical rating per engine is stated in any document found."
+     },
+     "researcher_notes": "Unit P2 is the twenty six engines on Pad 2, Pad 2-1 to Pad 2-26. Page 2 lists them as Caterpillar 3516E engines of 4,043 horsepower at design rating. The permit history on page 11 says issuance 4 of August 31, 2026 added them. Attachment B on page 17 shows no serial numbers and No for self-certification, so they are permitted but not yet built."
+    }
+   ],
+   "record_id": "us-co:new:amazon-aurora-den-22-data-center-power-station"
+  },
+  {
+   "plant_name": "Fountain Valley power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Colorado",
+    "Local area (taluk, county)": "El Paso",
+    "City": "Fountain",
+    "Other Name(s)": "Fountain Valley Power Facility, Fountain Valley Power Plant",
+    "Latitude": "38.5569",
+    "Longitude": "-104.6875",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Fountain Valley Power [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AWutiPgp1vpcWkCpblOYzyxFgn0i165UTB9qaZMHFKut22Vx3%C3%89%C3%81EEy8V1LJWjsrydtCWMGFjyMJmiQqVhl6K77Q%3D/"
+    ],
+    "links": [
+     "https://www.gridinfo.com/plant/fountain-valley-power-facility/55453",
+     "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AWutiPgp1vpcWkCpblOYzyxFgn0i165UTB9qaZMHFKut22Vx3%C3%89%C3%81EEy8V1LJWjsrydtCWMGFjyMJmiQqVhl6K77Q%3D/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Sheet Operating of the October 2026 generator file, plant 55453, gives the plant name Fountain Valley Power Facility, entity name Fountain Valley Power LLC, county El Paso, latitude 38.5569 and longitude -104.6875."
+    },
+    {
+     "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AWutiPgp1vpcWkCpblOYzyxFgn0i165UTB9qaZMHFKut22Vx3%C3%89%C3%81EEy8V1LJWjsrydtCWMGFjyMJmiQqVhl6K77Q%3D/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Colorado air agency letter of May 17, 2023 to the plant manager of Fountain Valley Power, LLC at 18693 Boca Raton Heights, Fountain, about the renewal of the Title V operating permit for the Fountain Valley Power Plant, facility 041-0897."
+    },
+    {
+     "url": "https://www.gridinfo.com/plant/fountain-valley-power-facility/55453",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A GridInfo page for the Fountain Valley Power Facility, EIA plant 55453, address 18693 Boca Raton Heights, Fountain, with six combustion turbines S1 to S6."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": {},
+   "researcher_notes": "Fountain Valley Power is an operating natural gas plant of six combustion turbines at 38 megawatts each, 228 megawatts in all, near Fountain in El Paso County. GEM has no plant by this name or at this address. The nearby Front Range power plant is a different plant, EIA plant 55283. The Energy Information Administration generator file for October 2026, sheet Operating, lists plant 55453 with generators S1 to S6, all operating since July or August 2001. A 2001 Black Hills Corporation press release says the 240 megawatt plant was running and sold its output to Public Service of Colorado under a ten year contract. The company in the Colorado air agency letter and in the federal energy file is Fountain Valley Power, LLC. The sources searched do not say who owns that company today, so the owner is the operating company named in the permit record. The location point is the Energy Information Administration plant point and is approximate.",
+   "action": "Create the Fountain Valley power station with six unit rows S1 to S6, each 38 megawatts, natural gas, gas turbine, operating since 2001.",
+   "units": [
+    {
+     "unit_name": "S1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.0",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Energy Information Administration monthly generator file for October 2026, sheet Operating, row for plant 55453 Fountain Valley Power Facility, generator S1. It gives 38 megawatts nameplate, natural gas fired combustion turbine, operating, first operation July 2001."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit S1 is generator S1 of plant 55453 in the sheet Operating of the Energy information Administration monthly generator file for October 2026. The row gives nameplate capacity 38.0 megawatts, technology Natural Gas Fired Combustion Turbine, energy source NG, status Operating and operating month 7 of 2001."
+    },
+    {
+     "unit_name": "S2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.0",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Energy Information Administration monthly generator file for October 2026, sheet Operating, row for plant 55453 Fountain Valley Power Facility, generator S2. It gives 38 megawatts nameplate, natural gas fired combustion turbine, operating, first operation July 2001."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit S2 is generator S2 of plant 55453 in the sheet Operating of the Energy information Administration monthly generator file for October 2026. The row gives nameplate capacity 38.0 megawatts, technology Natural Gas Fired Combustion Turbine, energy source NG, status Operating and operating month 7 of 2001."
+    },
+    {
+     "unit_name": "S3",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.0",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Energy Information Administration monthly generator file for October 2026, sheet Operating, row for plant 55453 Fountain Valley Power Facility, generator S3. It gives 38 megawatts nameplate, natural gas fired combustion turbine, operating, first operation July 2001."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit S3 is generator S3 of plant 55453 in the sheet Operating of the Energy information Administration monthly generator file for October 2026. The row gives nameplate capacity 38.0 megawatts, technology Natural Gas Fired Combustion Turbine, energy source NG, status Operating and operating month 7 of 2001."
+    },
+    {
+     "unit_name": "S4",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.0",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Energy Information Administration monthly generator file for October 2026, sheet Operating, row for plant 55453 Fountain Valley Power Facility, generator S4. It gives 38 megawatts nameplate, natural gas fired combustion turbine, operating, first operation July 2001."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit S4 is generator S4 of plant 55453 in the sheet Operating of the Energy information Administration monthly generator file for October 2026. The row gives nameplate capacity 38.0 megawatts, technology Natural Gas Fired Combustion Turbine, energy source NG, status Operating and operating month 7 of 2001."
+    },
+    {
+     "unit_name": "S5",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.0",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Energy Information Administration monthly generator file for October 2026, sheet Operating, row for plant 55453 Fountain Valley Power Facility, generator S5. It gives 38 megawatts nameplate, natural gas fired combustion turbine, operating, first operation July 2001."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit S5 is generator S5 of plant 55453 in the sheet Operating of the Energy information Administration monthly generator file for October 2026. The row gives nameplate capacity 38.0 megawatts, technology Natural Gas Fired Combustion Turbine, energy source NG, status Operating and operating month 7 of 2001."
+    },
+    {
+     "unit_name": "S6",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.0",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Energy Information Administration monthly generator file for October 2026, sheet Operating, row for plant 55453 Fountain Valley Power Facility, generator S6. It gives 38 megawatts nameplate, natural gas fired combustion turbine, operating, first operation August 2001."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period": "August",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit S6 is generator S6 of plant 55453 in the sheet Operating of the Energy information Administration monthly generator file for October 2026. The row gives nameplate capacity 38.0 megawatts, technology Natural Gas Fired Combustion Turbine, energy source NG, status Operating and operating month 8 of 2001."
+    }
+   ],
+   "record_id": "us-co:new:fountain-valley-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "CoreSite DE3 Denver Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "under_threshold",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "CoreSite Real Estate DE3, LLC",
+   "capacity_mw": "49.0",
+   "refs": {
+    "links": [
+     "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AWjz9w5jnav9GH3q5HxKmIpjwvLVnrflS%C3%89x%C3%89fiOfGm6bPfnenQzgcu1DKsCWN0FyWR36GpN4XCdtGdQB6ev8jgs%3D/",
+     "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/Ae2Tt9KpZLbz6iomWjdUFjfaXxWty%C3%89qQd1aaUAH2994QAuBffBkKVOm%C3%81JhM%C3%89oqLjrTJBAWHp70Jtsc0QUnQUH4M%3D/",
+     "https://www.powersystems.rehlko.com/sea/wp-content/uploads/kd3500.pdf",
+     "https://coloradosun.com/2026/06/18/colorado-data-center-update-pollution-protests-moratoriums/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AWjz9w5jnav9GH3q5HxKmIpjwvLVnrflS%C3%89x%C3%89fiOfGm6bPfnenQzgcu1DKsCWN0FyWR36GpN4XCdtGdQB6ev8jgs%3D/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Colorado construction permit, number 24DE0836, issuance 1 of July 17, 2025, on page 1: fourteen diesel fueled Kohler KD3500 engines, 5,040 horsepower each, at 4900 North Race Street, Denver, issued to CoreSite Real Estate DE3, LLC."
+    },
+    {
+     "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/Ae2Tt9KpZLbz6iomWjdUFjfaXxWty%C3%89qQd1aaUAH2994QAuBffBkKVOm%C3%81JhM%C3%89oqLjrTJBAWHp70Jtsc0QUnQUH4M%3D/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A notice of startup received September 4, 2026 for permit 24DE0836 listing six Kohler KD3500 engines with start up on August 21, 2026."
+    },
+    {
+     "url": "https://www.powersystems.rehlko.com/sea/wp-content/uploads/kd3500.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A manufacturer specification sheet for the Kohler KD3500 generator set. It gives a 60 hertz standby rating of 3500 kilowatts."
+    },
+    {
+     "url": "https://coloradosun.com/2026/06/18/colorado-data-center-update-pollution-protests-moratoriums/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Colorado Sun article of June 18, 2026. It says the three phase CoreSite campus would draw 65 to 75 megawatts when fully built and would draw from the Xcel grid."
+    }
+   ],
+   "researcher_notes": "CoreSite is building a data center at 4900 North Race Street in Denver. The Colorado construction permit 24DE0836 allows fourteen Kohler KD3500 diesel engines. The permit gives horsepower only. The Kohler specification sheet gives 3,500 kilowatts standby for the KD3500, so fourteen engines add up to 49.0 megawatts, just under the 50 megawatt line. A notice of startup shows six of the fourteen engines began operating on August 21, 2026. The Colorado Sun says the full campus is three phases and would draw 65 to 75 megawatts from the Xcel grid. A later permit for more engines would put the site over the line, so it should be checked again in June 2027."
+  },
+  {
+   "plant_name": "GlobalAI Windsor data center",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Global AI",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.kunc.org/news/2026-09-12/weld-county-commissioners-approve-permit-for-global-ai-data-center"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.kunc.org/news/2026-09-12/weld-county-commissioners-approve-permit-for-global-ai-data-center",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A KUNC report of September 12, 2026 says Weld County commissioners approved the Global AI data center permit, that Poudre Valley Rural Electric Association is prepared to deliver 35 megawatts, that the data center is expected to start at 27.5 megawatts in its first phase and that generators would be used only in emergencies."
+    }
+   ],
+   "researcher_notes": "Weld County commissioners approved a permit for a 41 acre data center on the former Carestream site near Windsor. The KUNC report says the power comes from Poudre Valley Rural Electric Association, 35 megawatts offered and 27.5 megawatts in the first phase, and that the owner's lawyer said generators would be used only in emergencies. No on site gas or diesel fleet is named, so no generation is listed. The Weld County air permit portal and the county notices were searched for a generator permit for this site and none was found. The report is checked again in March 2027 in case a generator permit is filed."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100001088558",
+   "plant_name": "QTS Aurora Denver 1 Data Center power station",
+   "concern_type": "capacity",
+   "question": "Should the QTS Aurora engine ratings be changed from 4.0 and 1.9 megawatts per engine to the 2.5 megawatts the permit papers give?",
+   "finding": "The QTS application for the construction permit says each of the 40 Kohler KD2500 generators is rated at 2,500 kilowatts electric, and the June 2025 application says each of the 98 new generators is rated at 2,500 kilowatts electric. That makes unit 1 100.0 megawatts and unit 2 245.0 megawatts, 345.0 megawatts in all, the same total the CPR article gives. GEM has 40 engines at 4.0 megawatts, 160.0 megawatts, and 98 engines at 1.9 megawatts, 186.2 megawatts.",
+   "recommendation": "Change unit 1 to 40 engines at 2.5 megawatts and 100.0 megawatts and unit 2 to 98 engines at 2.5 megawatts and 245.0 megawatts, and add the two QTS permit application addresses to the Capacity Data Source. Both units are Amalia Llano's October 2026 values, so name the permit applications as the documents that disagree.",
+   "researcher_notes": "The January 2024 application to change permit 22AR0210 says on its first page that QTS is permitted to build 40 Kohler diesel emergency generators, and its text says the Kohler KD2500 sets are each rated at 2,500 kilowatts electric. The June 2025 application to add the second and third data halls says there will be 98 EPA Tier 2 generators and names a Caterpillar 3516C set rated at 2,500 kilowatts electric. Permit issuance 2 of March 7, 2025 lists the Kohler KD2500 engines with a design rating of 3,621 horsepower, and four of them have serial numbers, so the first group is only partly installed. The 98 generators are still only an application as of the newest document on record, so unit 2 stays pre-construction. The address of the CPR article is the one GEM already cites for the 138 generators and 345 megawatts.",
+   "refs": [
+    "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AdneMEyApoP1VvHY3ttifXDUmaSuA7oP%C3%89%C3%81c%C3%81tRWEt6WDBMczEP0mnH87CrunZqFlrSrFep7hFKae1raxH%C3%81bXn1E%3D/",
+    "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/ASzKc6ooYJXNCvRoobOYz0zk4IZZfcUZKz0ZD9Yq5oKF5CuTt1jEGEAsJaDIno93%C3%8108ThpuBBR0mX9SXlBLuiPM%3D/",
+    "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AeoN88tky21a7PfMAzabQfcdBm5%C3%81lb0MSucuXQKtSThrvFUjjMsU6bNC8b44QW18akoy2%C3%89whQLpHDfyM72SF%C3%81Ec%3D/"
+   ],
+   "verifications": [
+    {
+     "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AdneMEyApoP1VvHY3ttifXDUmaSuA7oP%C3%89%C3%81c%C3%81tRWEt6WDBMczEP0mnH87CrunZqFlrSrFep7hFKae1raxH%C3%81bXn1E%3D/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The application of January 2, 2024, received February 22, 2024. Its text says each Kohler KD2500 generator set is rated at 2,500 kilowatts electric and that 40 Kohler diesel fired generators GEN001 to GEN040 are permitted at 1160 N Gun Club Rd, Aurora."
+    },
+    {
+     "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/ASzKc6ooYJXNCvRoobOYz0zk4IZZfcUZKz0ZD9Yq5oKF5CuTt1jEGEAsJaDIno93%C3%8108ThpuBBR0mX9SXlBLuiPM%3D/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The application of June 16, 2025 for the QTS DEN1 DC2 and DC3 expansion. Page 1 says a total of 98 EPA Tier 2 generators with 2,500 kilowatt electric Caterpillar 3516C sets."
+    },
+    {
+     "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AeoN88tky21a7PfMAzabQfcdBm5%C3%81lb0MSucuXQKtSThrvFUjjMsU6bNC8b44QW18akoy2%C3%89whQLpHDfyM72SF%C3%81Ec%3D/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Construction permit 22AR0210 issuance 2, dated March 7, 2025, page 1, lists the Kohler KD2500 engines at 1160 N Gun Club Rd, Aurora, general description emergency generators for data center."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001048229",
+   "plant_name": "Williams Creek Generating Station",
+   "concern_type": "capacity",
+   "question": "Should the Williams Creek capacity of 400 megawatts be checked against the 480 megawatt Horizon figure in the Energy Information Administration file?",
+   "finding": "The Colorado Springs Utilities Horizon permit application of March 2025 described ten gas fired simple cycle turbines at a nominal 400 megawatt plant, and the Energy Information Administration file lists the planned Horizon plant as 10 turbines and 480 megawatts. Colorado Springs Utilities cancelled air permit 25EP0178 for the Horizon site on October 14, 2026 and said the project would not be built there. GEM already records the Williams Creek site as the new location.",
+   "recommendation": "Keep 400 megawatts for Williams Creek, which is the utility's own figure, and add a Notes line that the Horizon permit was cancelled on October 14, 2026 and that the Energy Information Administration file still lists the planned plant as Horizon at 480 megawatts.",
+   "researcher_notes": "The cancellation form for permit 25EP0178 is signed by the utility and gives October 14, 2026 as the date. It says the Horizon Power Plant project was cancelled and will not be constructed, and that AIRS points 041-2223-001 through 011 are cancelled. The utility's Horizon Utility Campus page of March 2025 says 400 megawatts of new natural gas generation. A Colorado Springs city council work session of April 27, 2026 mentions a tour of proposed locations of the Horizon Power Plant and a safety risk board for it, so the site search was still open in April. GEM's Other Name(s) already lists Horizon Utility Campus. A new air permit for Williams Creek was not found on the Colorado air portal.",
+   "refs": [
+    "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AWcOKEuHlgk2Z71DQcn99WEhpZ6vHCjDNzIIGMAaWjeu1imWPVfxdH953q3K8R8ddtLB1f0UH%C3%81sJlExkAgS3Fgk%3D/",
+    "https://www.csu.org/blog/horizon-utility-campus",
+    "https://legistar2.granicus.com/coloradosprings/meetings/2026/4/2780_M_City_Council_Work_Session_26-04-27_Meeting_Minutes.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AWcOKEuHlgk2Z71DQcn99WEhpZ6vHCjDNzIIGMAaWjeu1imWPVfxdH953q3K8R8ddtLB1f0UH%C3%81sJlExkAgS3Fgk%3D/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The air emissions point and permit cancellation request for permit 25EP0178, Colorado Springs Utilities, date ceased October 14, 2026. The reason box says the Horizon Power Plant project was cancelled and will not be constructed. The text is read by optical character recognition."
+    },
+    {
+     "url": "https://www.csu.org/blog/horizon-utility-campus",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Colorado Springs Utilities page Horizon Utility Campus, published March 20, 2025, introduces the campus and 400 megawatts of new natural gas fueled generation."
+    },
+    {
+     "url": "https://legistar2.granicus.com/coloradosprings/meetings/2026/4/2780_M_City_Council_Work_Session_26-04-27_Meeting_Minutes.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Minutes of the Colorado Springs City Council work session of April 27, 2026, council member reports, mention a tour of the proposed locations of the Horizon Power Plant and an observer assigned to its Safety Risk Management Board."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "cdphe-hyland-air": {
+    "status": "searched",
+    "how": "Listed query 298 of the Colorado air records portal by one week windows for all of 2026, January to May 2024 and January to April 2025, saved every row, and downloaded and read the permit, application, notice of startup, technical review and cancellation documents of each unmatched power and data center facility. The portal could not be listed for the rest of 2024 and 2025 because bulk loaded days return more than 5,000 rows. The keyword search needs keyword type names the service does not publish.",
+    "found": "One plant GEM lacks, Fountain Valley Power. One data center fleet to correct, QTS Aurora. One new data center fleet, Amazon DEN-22. A fleet just under the line, CoreSite DE3. The Colorado Springs Horizon permit was cancelled October 14, 2026.",
+    "read": [
+     "https://oitco.hylandcloud.com/CDPHERMPublicAccess query 298 listings for 2026, 2025-01-01 to 2025-04-22 and 2024-01-01 to 2024-05-24",
+     "batches/us-co/harvest/facilities.json",
+     "scopes/us-co/work/permits/_unmatched.md",
+     "scopes/us-co/work/permits/_data_centers.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "cdphe-notices": {
+    "status": "searched",
+    "how": "Read the 2026-12-10 public notice list in scopes/us-co/work/permits/_notices.md for data center and power plant names.",
+    "found": "No data center or new gas plant notice is open. The open ones are BIV Generation Company in Brush and the Rocky Mountain Energy Center Title V renewal, which the plant agents read.",
+    "read": [
+     "scopes/us-co/work/permits/_notices.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-planning-records": {
+    "status": "searched",
+    "how": "Read every 2026 Morgan County commissioners agenda, packet and minutes file that is posted, 90 files. Read every 2026 agenda and minutes file of the Arapahoe County and Colorado Springs Legistar sites and Denver and Douglas County. Read the Larimer County 1041 filing for Platte River's Rawhide turbines. Read the Weld County 2026 notice pages. The Adams County and Pueblo County Legistar sites stop in 2022 and 2021. The Weld County minutes site needs a session the script could not get, and Aurora, El Paso County, Fort Lupton, Keenesburg, Platteville, Brush, Limon, Wellington and the small town boards were searched by name through news and notices, not by their own agendas.",
+    "found": "Morgan County has only solar and battery storage permits and data center zoning rules. Arapahoe County names QTS Phase II and Amazon as projects. Colorado Springs council members toured the proposed Horizon Power Plant sites on April 25, 2026. Platte River's Rawhide turbines are a Larimer County 1041 application for LM6000 aeroderivative turbines of at least 200 megawatts.",
+    "read": [
+     "https://arapahoe.legistar1.com/arapahoe/meetings/2026/9/3002_M_Board_of_County_Commissioners_Study_Session_26-09-29_Meeting_Minute_Summaries_%28Study_Session%29.pdf",
+     "https://legistar2.granicus.com/coloradosprings/meetings/2026/4/2780_M_City_Council_Work_Session_26-04-27_Meeting_Minutes.pdf",
+     "https://larimer.gov/sites/default/files/platte-river-1041-permit-application-supplemental-filing-march-28-2025.pdf",
+     "https://morgancounty.colorado.gov/elected-officials/commissioners/2026-agendas-and-minutes",
+     "https://webapi.legistar.com/v1/arapahoe/events",
+     "https://webapi.legistar.com/v1/coloradosprings/events",
+     "https://webapi.legistar.com/v1/denver/events",
+     "https://webapi.legistar.com/v1/douglascounty/events",
+     "https://www.weld.gov/Legal-and-Public-Notices/Commissioner-Notices/2026-Commissioner-Notices",
+     "batches/us-co/harvest/local_records.json"
+    ],
+    "date": "2026-12-10"
+   }
+  },
+  "queues": {},
+  "ids_followup": {},
+  "data_centers": {
+   "amazon-amazon-data-services-den-22": {
+    "decision": "add",
+    "record_id": "us-co:new:amazon-aurora-den-22-data-center-power-station",
+    "plant_id": "",
+    "note": "The Colorado air permit 19AR0178 issuance 4 of August 31, 2026 lists 45 diesel engines at 19650 Winter Park Avenue, Aurora: 18 Caterpillar 3516C-HD, one Caterpillar 3516C and 26 Caterpillar 3516E, in the equipment table on pages 1 and 2 and Attachment B on page 17. The table gives horsepower only, about 173,000 horsepower in all, so capacity is blank.",
+    "checked": "2026-12-10"
+   },
+   "amazon-amazon-data-services-data-center": {
+    "decision": "no_generators",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The general permit 03 application of June 2025 is a land development permit for earth moving at the same Amazon DEN-22 site. It names no engine. The engines are on permit 19AR0178 and are staged as an add under the DEN-22 site.",
+    "checked": "2026-12-10"
+   },
+   "colorado-state-univ-powe-colorado-state-": {
+    "decision": "not_data_center",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The site is the Colorado State University Powerhouse Energy Campus at 430 N. College Avenue in Fort Collins, an engine research laboratory. The final approval letter of March 17, 2026 for permit 18LR0104 covers three emission points. A university release says the largest engine there is a 3.5 megawatt donated turbine generator, so the site is far below 50 megawatts and is not a data center.",
+    "checked": "2026-12-10"
+   },
+   "crusoe-energy-gregory-07-crusoe-energy-g": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The site is a cryptocurrency mining data center on a well pad in Jackson County. The Gregory permit papers add two Waukesha gas engines. A March 30, 2026 Colorado air agency letter moved this and the other pads from Crusoe Energy Systems to NYDIG DFM, LLC. Two engines of a few megawatts each are far below 50 megawatts. The rating figures in the scanned application could not be read.",
+    "checked": "2026-12-10"
+   },
+   "crusoe-energy-oxbow-pad-crusoe-energy-ox": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The Oxbow pad is one of the Crusoe cryptocurrency mining pads now held by NYDIG DFM, LLC. The March 30, 2026 transfer letter lists three emission points for it. Three gas engines on one well pad are far below 50 megawatts.",
+    "checked": "2026-12-10"
+   },
+   "crusoe-energy-surprise-s-crusoe-energy-s": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The Surprise S4 pad is a Crusoe cryptocurrency mining pad now held by NYDIG DFM, LLC. The March 30, 2026 transfer letter lists eight emission points for it, and general permit 02 limits each point to a single engine class. Eight gas engines of a few megawatts each stay below 50 megawatts.",
+    "checked": "2026-12-10"
+   },
+   "crusoe-energy-surprise-s-crusoe-energy-s-2": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The Surprise S9 pad is a Crusoe cryptocurrency mining pad now held by NYDIG DFM, LLC. The March 30, 2026 transfer letter lists three emission points for it. Three gas engines are below 50 megawatts.",
+    "checked": "2026-12-10"
+   },
+   "crusoe-energy-veneta-pad-crusoe-energy-v": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The Veneta pad is a Crusoe cryptocurrency mining pad now held by NYDIG DFM, LLC. The March 30, 2026 transfer letter lists two emission points for it. Two gas engines are below 50 megawatts. Ray Ranch North, also on that letter, has seven points and is likewise far below 50 megawatts.",
+    "checked": "2026-12-10"
+   },
+   "equinix-llc-vdc-i-llc-equinix-llc-vdc-i-": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Permit 99DG0880 issuance 5 of May 30, 2024 covers eight diesel engines at the Equinix Telecommunication network hub in Douglas County: six Cummins QSK60 of 2,922 horsepower and two of 2,919 horsepower. The horsepower totals 23,376, which is at most 17.4 megawatts of shaft power. The site is below 50 megawatts.",
+    "checked": "2026-12-10"
+   },
+   "flexential-corp-compark-flexential-corp-": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The Flexential Compark data center in Englewood filed seven notices of startup on April 25, 2024 under permit 21DG0377, each for one MTU 20V4000G94S generator. Seven generators of about 2.5 megawatts each come to about 17.5 megawatts, below 50 megawatts. The notice gives no kilowatt rating, so the per engine figure is the manufacturer's standard class and is not staged.",
+    "checked": "2026-12-10"
+   },
+   "iron-mountain-data-cente-iron-mountain-d": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The Iron Mountain Fortrust data center at 4300 Brighton Boulevard in Denver sent the Colorado air agency twelve emission notices on May 14, 2024 for 12 standby generators under permits 18DE0397 to 18DE0404 and 26DE0459 to 26DE0462. A data center directory entry says the site has 2 megawatt and 2.5 megawatt generators, so twelve generators total at most 30 megawatts, below 50.",
+    "checked": "2026-12-10"
+   },
+   "qts-quality-technology-services-qts-den1": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001088558",
+    "note": "Permit 22AR0210 is the QTS Aurora DEN1 permit. The earlier site list read it as having no generators because its first page is a letter. It lists 40 Kohler KD2500 engines and an application for 98 more, and GEM holds both groups as QTS Aurora Denver 1 Data Center power station.",
+    "checked": "2026-12-10"
+   },
+   "qts-aurora": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001088558",
+    "note": "The permit and both applications give 2,500 kilowatts electric for every generator, so unit 1 is 40 engines at 2.5 megawatts, 100.0 megawatts, and unit 2 is 98 engines at 2.5 megawatts, 245.0 megawatts. GEM has 4.0 and 1.9 megawatts per engine. A question record carries the change because this lane has no updates record.",
+    "checked": "2026-12-10"
+   },
+   "coresite-real-estate-de3": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The CoreSite DE3 construction permit 24DE0836 allows fourteen Kohler KD3500 engines at 3,500 kilowatts each, 49.0 megawatts, just under 50. Six engines began operating on August 21, 2026. Placed on the watch list for June 2027.",
+    "checked": "2026-12-10"
+   },
+   "sidus-group-denver-data-center": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Permit 09DE0597 issuance 6 of October 22, 2026, issued to Intelishift US LLC for the Denver Data Center at 900 South Broadway, lists six Volvo Penta TAD 1641GE engines of about 752 to 757 horsepower. That is about 4,500 horsepower in all, about 3.4 megawatts of shaft power.",
+    "checked": "2026-12-10"
+   },
+   "wal-mart-colorado-data-center-7497": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The Walmart Colorado Data Center at 10625 Federal Drive, Colorado Springs, has permit 12EP1155. On August 7, 2026 Walmart cancelled generators 13 to 18, points 019 to 024, saying they were never installed. That leaves at most twelve installed generators. The permit itself and any kilowatt ratings were not in the records the portal listing returned, and no press item gives them. Twelve generators at a typical 2 megawatts would be about 24 megawatts, but no document found states the rating.",
+    "checked": "2026-12-10"
+   },
+   "lockheed-martin-denver-data-center": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The Colorado air facility record 001-0189 lists no permit number. The permit documents listed for January to May 2024, January to April 2025 and all of 2026 hold nothing filed for this facility, and no press item gives a generator fleet.",
+    "checked": "2026-12-10"
+   },
+   "910-generation-denver-gas-and-electric-building": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Permit 02DE0437 issuance 4 of January 24, 2025 covers four MTU Detroit T1637K36 diesel engines of 2,935 horsepower each at 910 15th Street, Denver, an electric power generation facility. That is 11,740 horsepower in all, at most 8.8 megawatts of shaft power.",
+    "checked": "2026-12-10"
+   }
+  },
+  "irp_plans": {},
+  "dedup": {
+   "us-co:new:amazon-aurora-den-22-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "The only GEM data center plant in Arapahoe County is QTS Aurora Denver 1, at 1160 N Gun Club Rd, a different operator and a different permit, 22AR0210. No other Amazon plant is in the Colorado GEM list."
+   },
+   "us-co:new:fountain-valley-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM holds no plant at 18693 Boca Raton Heights or called Fountain Valley. The nearby El Paso County plants are Front Range power plant, EIA plant 55283, Ray Nixon, Martin Drake and Williams Creek, all different plants. No other batch record is in Fountain."
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQew7MRXz1UnyRgWKwCcq%C3%89atKFMkd6I6LhWP7M0tQr8vmsgxI4cR501qz2ilP6O66tPiLibhLL3N5TQercVuZ68%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/ASzKc6ooYJXNCvRoobOYz0zk4IZZfcUZKz0ZD9Yq5oKF5CuTt1jEGEAsJaDIno93%C3%8108ThpuBBR0mX9SXlBLuiPM%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AdneMEyApoP1VvHY3ttifXDUmaSuA7oP%C3%89%C3%81c%C3%81tRWEt6WDBMczEP0mnH87CrunZqFlrSrFep7hFKae1raxH%C3%81bXn1E%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AeoN88tky21a7PfMAzabQfcdBm5%C3%81lb0MSucuXQKtSThrvFUjjMsU6bNC8b44QW18akoy2%C3%89whQLpHDfyM72SF%C3%81Ec%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AWjz9w5jnav9GH3q5HxKmIpjwvLVnrflS%C3%89x%C3%89fiOfGm6bPfnenQzgcu1DKsCWN0FyWR36GpN4XCdtGdQB6ev8jgs%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/Ae2Tt9KpZLbz6iomWjdUFjfaXxWty%C3%89qQd1aaUAH2994QAuBffBkKVOm%C3%81JhM%C3%89oqLjrTJBAWHp70Jtsc0QUnQUH4M%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.powersystems.rehlko.com/sea/wp-content/uploads/kd3500.pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AcncPLcXxbzyOWoZ7V7I6b56KgMVwkBMII0VxcLijuT0swioQEpvFNp9%C3%891k2PGXt3qmYsyY3NWDpPEkDKii4LYs%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/Adb4HduRie3Z5%C3%81vgU%C3%81lejB6SMzvGD0HqrODtkpaLT%C3%81oz262sl5qMZFaHbeB8Jo5RQ8NTHSkVAtQ80Ecy%C3%81oeoemw%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AXjOdL2ex7JOXCy5n22KzxPzVeRs2xf3FK5VRM6WrsNVEGsyetKM9Nc8d9D8CKjsf94hnl%C3%89XadC9iYq7scz9Osw%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQn4pvAXrNEKvNX1bYwpyYGvCu%C3%81iVu0bMxy%C3%89HJKSsoJO19aAGjJByc42GfGcrZwIv88BzhQVme6ReK5QPO0eWIA%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/ASlO0aCfHTg%C3%89ZRR8LSiAojZrIwxSuXXeCA6t6z1vNzTupmmmxKCbN2MIx07Km63zCqj4l8Qc71N9YacXrxdDqug%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AUTbY1Cxrix3OdxKZIUbtVeBpvDb6OhDofUeDjibfxjGpgLyXWl6KaS7ZPA3TG4z9y0sBX4cJJTO3Zc6IxvtcNM%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AWTK%C3%81Rw1uu%C3%89xV2O0YXcV%C3%81LWRWiraiA%C3%81k4ujwsrrUDi2ebNd5yj%C3%89MTX25X0my6k%C3%81rZgcrUFvQu1ge9OHgy6fxJeI%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/ATQmpnkug%C3%813z6yzPs7sxZfjmP1brHlOFGoZdC3tXkx%C3%89UD%C3%81YYSNx5QpXEXE6toAKJjjTjLTQjSIYDc7KuQrbddAY%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AWd90z%C3%81M6%C3%89kDSNFyWhSB99paYhnZiw3aMGdsYP9yKY8gGiX9GoGsr%C3%81bLeBjEMaBbo3wO%C3%89%C3%81NW1XXQFWNMNYmS00E%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AWcOKEuHlgk2Z71DQcn99WEhpZ6vHCjDNzIIGMAaWjeu1imWPVfxdH953q3K8R8ddtLB1f0UH%C3%81sJlExkAgS3Fgk%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AWutiPgp1vpcWkCpblOYzyxFgn0i165UTB9qaZMHFKut22Vx3%C3%89%C3%81EEy8V1LJWjsrydtCWMGFjyMJmiQqVhl6K77Q%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.gridinfo.com/plant/fountain-valley-power-facility/55453",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.csu.org/blog/horizon-utility-campus",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.kunc.org/news/2026-09-12/weld-county-commissioners-approve-permit-for-global-ai-data-center",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://coloradosun.com/2026/06/18/colorado-data-center-update-pollution-protests-moratoriums/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://arapahoe.legistar1.com/arapahoe/meetings/2026/9/3002_M_Board_of_County_Commissioners_Study_Session_26-09-29_Meeting_Minute_Summaries_%28Study_Session%29.pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://legistar2.granicus.com/coloradosprings/meetings/2026/4/2780_M_City_Council_Work_Session_26-04-27_Meeting_Minutes.pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AaqvNgacijT82pT3erDOna2rZBwaAtemzZv0m41bfgsk5I%C3%89qi5gz6wnh%C3%81Pqlz%C3%81mk9%C3%89aAP0RCUVQnl%C3%8905qNeNQZ4%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/ATQiOIqFMmIczCJRM6ElFtwR55N5tjMR7ojLcv%C3%89GppgWH9z3ZP%C3%81rwsKAFEXg2tJF7AtQcbM87iybW60FgYr9Xm4%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AXT0986v3a%C3%81sUs6iOki%C3%81cOPXkGpHQnvhTOEfaWacYgd0Blxi%C3%816Ij2jSgd7W6AyPnAI8FbfsMZH8wcBDDxcywu2A%3D/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://baxtel.com/data-center/iron-mountain-den-1",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://minutes.weld.gov/WebLink/Browse.aspx?dbid=0&repo=CTBIMAGES",
+   "used_for": [
+    "local records"
+   ],
+   "outcome": "blocked",
+   "note": "Laserfiche WebLink shows a cookie error to the fetch ladder, the listing call answered 401 with a session cookie and the electronic file address returned an error page."
+  },
+  {
+   "url": "https://energynews.pro/en/westbridge-launches-fontus-a-strategic-380-mw-data-centre-in-colorado",
+   "used_for": [
+    "data center lead"
+   ],
+   "outcome": "failed",
+   "note": "The page is script rendered and did not return the expected text to the verifier, so the 380 megawatt Fontus data center lead is not cited."
+  }
+ ]
+}

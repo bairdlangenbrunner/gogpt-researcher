@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "plant_id": "L100000401783",
+  "plant_name": "Front Range power plant",
+  "state": "Colorado",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:53:28-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401868",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2003,
+       "period": "April",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA-860M table for October 2026 gives the operating month and year."
+      }
+     ],
+     "note": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet: Plant 55283, generators 1, 2 and 3, status OP, nameplate 153.9, 153.9 and 246.5 MW, Natural Gas Fired Combined Cycle, operating April 2003, owner City of Colorado Springs, no planned retirement year. No retirement, mothballing or planned retirement is listed. The status is unchanged."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.csu.org/hubfs/Document-Library/EIRP.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.csu.org/hubfs/Document-Library/EIRP.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The 2026 Electric Integrated Resource Plan from Colorado Springs Utilities is at https://www.csu.org/hubfs/Document-Library/EIRP.pdf. Go to Section 7.2.8 (the 95x45, FRPP 2045 Case). It calls the Front Range Power Plant 'existing baseload generation', so the plant is not an emergency or standby set. Appendix A.2 on page 59 of the appendices describes it as a natural gas combined cycle plant that began commercial operation in 2003 with a 542 MW summer capacity. Table 4-1 lists Front Range as 'Combined Cycle' with a model retirement date of 12/31/2050, and the recommended plan keeps the plant online through 2045. So Backup Power stays no."
+    }
+   },
+   "not_found": [],
+   "notes": "The unit is still operating in the EIA table for October 2026. Backup Power no is now backed by a document that describes the plant's duty. Planned retirement: Table 4-1 of the 2026 plan lists a retirement date of 12/31/2050 for Front Range, but this is a planning assumption and the plan keeps the plant online through 2045. I did not report a planned retirement year. Capacity: the plan gives 542 MW of summer capacity while GEM shows 554 MW from the EIA nameplate figures. I left capacity alone."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the workbook with python; Plant 55283, generators 1, 2 and 3, status OP, nameplate 153.9, 153.9 and 246.5 MW, Natural Gas Fired Combined Cycle, operating April 2003, owner City of Colorado Springs, no planned retirement year"
+  },
+  {
+   "url": "https://www.csu.org/hubfs/Document-Library/EIRP.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Document describes the plant's duty."
+  }
+ ]
+}

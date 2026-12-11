@@ -1,0 +1,142 @@
+{
+ "meta": {
+  "plant_id": "L100000402513",
+  "plant_name": "Cherokee County cogeneration power station",
+  "state": "South Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401781",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Still operating.\n\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 55043. Generators GT1 and ST1, unit code CC1, both read status OP Operating, operating year 1998.\n- No retirement, mothballing or planned retirement is listed."
+    },
+    "Capacity (MW)": {
+     "value": "117.7",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Nameplate capacity.\n\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 55043. Generator GT1 nameplate is 76.5 MW and generator ST1 is 41.2 MW, which sum to 117.7 MW for the combined cycle block. Net summer capability is 51 plus 35 MW.\n- GEM shows 101 MW. Nameplate is what we record, so the value should be 117.7 MW."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://newsroom.santeecooper.com/news/santee-cooper-purchases-natural-gas-generating-facility-in-cherokee-as-a-shared-resource-with-central-electric-power-cooperative/"
+     ],
+     "verifications": [
+      {
+       "url": "https://newsroom.santeecooper.com/news/santee-cooper-purchases-natural-gas-generating-facility-in-cherokee-as-a-shared-resource-with-central-electric-power-cooperative/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power stays no.\n\n- A Santee Cooper release from November 1, 2023 at https://newsroom.santeecooper.com/news/santee-cooper-purchases-natural-gas-generating-facility-in-cherokee-as-a-shared-resource-with-central-electric-power-cooperative/ says the plant will 'enhance grid reliability and add nearly 100 megawatts to the utility's combined electric system'. It is a grid-connected cogeneration plant, not backup for one site."
+    }
+   },
+   "not_found": [
+    "Latest Activity",
+    "Retired year",
+    "Planned retire",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "Operating confirmed. Capacity should be 117.7 MW. Ownership changed in November 2023, see the owner question."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401781",
+   "concern_type": "Owner(s)",
+   "question": "Should the owner change from Cherokee County Cogeneration Partners LLC to Santee Cooper?",
+   "finding": "A Santee Cooper release from November 1, 2023 says Santee Cooper completed the purchase of Cherokee Cogeneration Partners LLC as a shared resource with Central Electric Power Cooperative. The EIA table for October 2026 still names Cherokee County Cogen Partners LLC as the owner.",
+   "recommendation": "Ask the project manager how Santee Cooper and Central Electric Power Cooperative split ownership, then enter the owner shares. Until then leave the owner as it is and add the sale to Notes.",
+   "note": "Santee Cooper release: https://newsroom.santeecooper.com/news/santee-cooper-purchases-natural-gas-generating-facility-in-cherokee-as-a-shared-resource-with-central-electric-power-cooperative/. The first paragraph says it 'has completed the purchase of Cherokee Cogeneration Partners LLC'. Santee Cooper's acquisition page is https://www.santeecooper.com/about/cherokee-plant/. I found only one publisher that reports the closed sale and no document that gives the ownership split, so I did not change the owner. The Notes line from April 2023 says only that the board approved the purchase. Suggested new Notes line above it: 'Santee Cooper completed the purchase on November 1, 2023, as a shared resource with Central Electric Power Cooperative.' The operator is also likely Santee Cooper now but no document states it.",
+   "refs": [
+    "https://newsroom.santeecooper.com/news/santee-cooper-purchases-natural-gas-generating-facility-in-cherokee-as-a-shared-resource-with-central-electric-power-cooperative/",
+    "https://www.santeecooper.com/about/cherokee-plant/"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Santee Cooper"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, plant 55043."
+  },
+  {
+   "url": "https://newsroom.santeecooper.com/news/santee-cooper-purchases-natural-gas-generating-facility-in-cherokee-as-a-shared-resource-with-central-electric-power-cooperative/",
+   "used_for": [
+    "Backup Power",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Santee Cooper release, November 1, 2023."
+  },
+  {
+   "url": "https://www.santeecooper.com/about/cherokee-plant/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Santee Cooper acquisition page."
+  },
+  {
+   "url": "https://scstatehouse.gov/reports/SanteeCooper/2023 Year-end report to Santee Cooper Advisory Board.pdf",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "failed",
+   "note": "Fetch failed, saved copy lacked the word acquisition."
+  },
+  {
+   "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "All Duke queue rows listed are withdrawn and name the Riverview substation or this plant's own interconnection; none shows a new unit."
+  }
+ ]
+}

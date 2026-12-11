@@ -1,0 +1,595 @@
+# South Carolina local records, 2026-12-10
+
+Records filed since 2024-01-01. Every file address below is citable as it stands. A record is a lead: open it and cite it there.
+
+## Bodies read
+
+- Beaufort County Council and committees: 30 meetings with files since 2024-01-01, 30 files read
+- Georgetown County Council (Winyah Generating Station): 30 meetings with files since 2024-01-01, 30 files read
+- Jasper County Council (Jasper power station, Hardeeville): 1 meetings with files since 2024-01-01, 2 files read
+- Pickens County Council (W S Lee area): 30 meetings with files since 2024-01-01, 30 files read
+- York County Council (data center leads, Catawba): 30 meetings with files since 2024-01-01, 30 files read
+- Lancaster County boards and councils: 30 meetings with files since 2024-01-01, 30 files read
+- City of Columbia council and committees: 30 meetings with files since 2024-01-01, 30 files read
+- City of Florence boards and council: 30 meetings with files since 2024-01-01, 30 files read
+- City of Spartanburg and boards (Valara): 30 meetings with files since 2024-01-01, 30 files read
+- Berkeley County Council and planning (Bushy Park, Canadys corridor, Cross, data center campuses): 1 file links listed since 2024-01-01, 1 files read
+- Colleton County Council (Canadys power station, Colleton County hearing): 15 file links listed since 2024-01-01, 7 files read
+- Cherokee County Council (Broad River, Mill Creek, Cherokee cogeneration): 182 file links listed since 2024-01-01, 25 files read
+- Darlington County Council (Darlington County power station): 137 file links listed since 2024-01-01, 1 files read
+- Spartanburg County Council (Valara): 169 file links listed since 2024-01-01, 30 files read
+- Aiken County Council and planning (Urquhart, data center campuses): 359 file links listed since 2024-01-01, 30 files read
+- Orangeburg County Council (Cope Station): 146 file links listed since 2024-01-01, 30 files read
+- Greenville County Council: 0 file links listed since 2024-01-01, 0 files read
+- Richland County Council (Columbia energy center area, McMeekin): 16 file links listed since 2024-01-01, 15 files read
+- Dorchester County Council: 1 file links listed since 2024-01-01, 1 files read
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee): 172 file links listed since 2024-01-01, 28 files read
+
+## Records that name a GEM plant
+
+### Anderson Natural Gas Plant Project (L100001047688)
+
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-06-16, packet: 6.16.2026 Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/06/County-Council-Agenda-Packet-June-16-2026.pdf
+  - Leads named: FEE IN LIEU, Fee in Lieu, Fee in lieu, fee in lieu, fee-in-lieu
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and a company currently know to the county as Project Flat Rock, with respect to certain economic development property in the county, whereby such property will be sub"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and a company known to the county at the time as Project Health with respect to certain economic development property in the county, whereby such property will be subj"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and a company or companies known to the county at this time as Project Next with respect to certain economic development property in the county, whereby such property "
+  - "A Resolution approving and consenting to the transfer and assignment by COI Anderson Phase 2-150, LLC, to, and assumption by, Big RGA VA MS Owner 1 LLC of a certain existing fee in lieu of tax and special source credit agreement to which the county is a party; and other matters related thereto. [Pro"
+  - "A Resolution to direct the Economic Development Department to provide proposed fee in lieu of tax incentive agreements to the Economic Advisory Board; and other matters related thereto."
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-01-01, packet: 1.6.2026 Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/01/1.6.2026-Agenda-Packet-1.pdf
+  - "Adopt an Anderson County-specific landscape using native plants and encourage developers and homeowners to participate. 19."
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-01-01, packet: 1.20.2026 Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/01/1.20.2026-Agenda-Packet.pdf
+  - Leads named: FEE IN LIEU, Santee Cooper, fee in lieu
+  - "An Ordinance to amend Division 9 (Economic Advisory Board) of Chapter 2 of the Code of Ordinances, Anderson County, South Carolina, to add a provision that board voting members cannot have an interest in property on which a fee in lieu of tax agreement or a special source revenue agreement is propos"
+  - "I am Kathy 29 Hipp from Anderson School District Three, and I am 30 here to speak on agenda item 9(b), 2025-056, a 31 resolution identifying a power generating project for 32 Duke Energy of Carolinas. 33 I do have a handout that I'd like to share with 34 Council, because three minutes is not enough "
+  - "It's in great need of replacement, and 19 we're in the process of trying to replace it. 20 Where this project will help us is that it will 21 give us hope and a source of knowing that through a 22 fee in lieu agreement for the next 20 to 25 years, we 23 will have a steady income flow that can help u"
+  - "Okay, give me just two 37 seconds, if you will. 38 Next point I want to make is you may think of 39 Santee Cooper is also a generating station in our 40 district."
+  - "That's a state owned generation station. 41 We get no tax money from Santee Cooper. 42 The third statement I'll make, I think, wraps it 43 up."
+
+### Broad River energy center (L100000401752)
+
+- City of Columbia council and committees, 2026-12-01, packet: City Council Meeting PKT 120126 Final, https://columbiasc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8111,plainText=false)
+  - "Meeting(s) with City staff and meeting minutes, when necessary Task 2 - Asset Criticality Task 2.1 – Criticality Analysis In the first 5-year contract, the City divided each major watershed (Broad River, Congaree River, Gills Creek, Lower Saluda River) into smaller subbasins and performed a critical"
+- City of Columbia council and committees, 2026-10-20, packet: City Council Meeting PKT 10202026, https://columbiasc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8050,plainText=false)
+  - "R-2026-071 - Authorizing Condemnation for Easement Acquisition for CIP Project #SS7589-02 for the Broad River Sanitary Sewer Force Main Page 11 of 15 Page 20 of 264 Replacement & Gravity Sewer Capacity Improvements from I-20 to the Broad River Pump Station;"
+  - "R-2026-071 - Authorizing Condemnation for Easement Acquisition for CIP Project #SS7589-02 for the Broad River Sanitary Sewer Force Main Replacement & Gravity Sewer Capacity Improvements from I-20 to the Broad River Pump Station;"
+- City of Columbia council and committees, 2026-10-06, agenda: City Council Meeting AG_100626, https://columbiasc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8017,plainText=false)
+  - "R-2026-071 - Authorizing Condemnation for Easement Acquisition for CIP Project #SS7589-02 for the Broad River Sanitary Sewer Force Main Replacement & Gravity Sewer Capacity Improvements from I-20 to the Broad River Page 8 of 10 Pump Station;"
+- City of Columbia council and committees, 2026-10-06, packet: City Council Meeting PKT_100626_Amended, https://columbiasc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8025,plainText=false)
+  - Leads named: Winyah
+  - "R-2026-071 - Authorizing Condemnation for Easement Acquisition for CIP Project #SS7589-02 for the Broad River Sanitary Sewer Force Main Replacement & Gravity Sewer Capacity Improvements from I-20 to the Broad River Page 8 of 10 Page 8 of 488 Pump Station;"
+  - "Ellen Anderson, President of the Forest Heights Community Association expressed concerns regarding Item 26 (Annexation, Future Land Use Map Amendment and Zoning Map Amendment for 651 Blue Ridge Terrace, 6.06 acres Blue Ridge Terrace, 6700 Monticello Road, E/S Monticello Road, R E/S Monticello Road, "
+  - "ANNEXATION, FUTURE LAND USE MAP AMENDMENT, AND ZONING MAP AMENDMENT for 651 Blue Ridge Terrace, 6.06 acres Blue Ridge Terrace, 6700 Monticello Road, E/S Monticello Road, R E/S Monticello Road, N of Clover Road, B/S Clover Road, and S/S Winyah Drive;"
+  - "McDowell, Council voted unanimously to give second reading approval to the Annexation, Future Land Use Map Amendment and Zoning Map Amendment for 651 Blue Ridge Terrace, 6.06 acres Blue Ridge Terrace, 6700 Monticello Road, E/S Monticello Road, R E/S Monticello Road, N of Clover Road, B/S Clover Road"
+  - "R-2026-071 - Authorizing Condemnation for Easement Acquisition for CIP Project #SS7589-02 for the Broad River Sanitary Sewer Force Main Replacement & Gravity Sewer Capacity Improvements from I-20 to the Broad River Pump Station;"
+
+### Jasper power station (L100000401850)
+
+- Beaufort County Council and committees, 2026-11-09, packet: County Council Meeting 11.09.2026 Packet Add On, https://beaufortcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8822,plainText=false)
+  - Leads named: Fee in Lieu, Fee-In-Lieu, backup generat, fee-in-lieu, hyperscale
+  - "An Ordinance authorizing Beaufort County Council to declare a temporary moratorium on the acceptance, processing, approval, or issuance of certain applications, permits, and approvals for data centers in Beaufort County, South Carolina; providing for a comprehensive study of the potential cumulative"
+  - "Staff believes the proposed MCIP framework provides an effective means of supporting long-term redevelopment efforts while leveraging future fee-in-lieu-of-tax (“FILOT”) revenues generated from private investment within the MCIP to fund eligible public improvements."
+  - "They allow counties to: - Offer Fee in Lieu of Taxes (FILOT) agreements - Redistribute tax revenue for infrastructure and development - Support job creation and private investment Is There an Actual Park?"
+  - "Fee in Lieu of Taxes (FILOT):"
+  - "Revenues generated from industries or businesses located in Jasper County portion of the Park and to be retained by County pursuant to the Park Agreement shall be distributed within Jasper County in accordance with the terms of the Park Agreement."
+- Beaufort County Council and committees, 2026-10-26, packet: County Council Meeting 10.26.2026 Agenda Packet Add On, https://beaufortcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8770,plainText=false)
+  - Leads named: DOMINION ENERGY SOUTH CAROLINA, Fee in Lieu, Fee-In-Lieu, fee-in-lieu
+  - "Brock, JD, Clerk to Council Page 143 of 550 Easement # 908057 INDENTURE, made this _________ day of ____________________, 2026 by and between Beaufort County of the State of South Carolina, hereinafter called “Grantor” (whether singular or plural), and the DOMINION ENERGY SOUTH CAROLINA, INC., a Sou"
+  - "Sworn to before me this ______ day of ____________, 2026 _________________________________ Signature of Notary Public State of SC My commission expires: ___________ ________________________________ Print Name of Notary Public RIGHT OF WAY GRANT TO DOMINION ENERGY SOUTH CAROLINA, INC."
+  - "DESC C/O Right of Way Dept., 81 May River Road, Bluffton, SC 29910 RW-4-E-SC (Rev. 4-2019) Page 145 of 550 RW-4-E-SC (Rev. 4-2019) Page 146 of 550 DOMINION ENERGY SOUTH CAROLINA, INC."
+  - "RIGHT OF WAY INFORMATION R/W AGENT FILE NUMBER EASEMENT NO. 3 DAYS BEFORE DIGGING IN SOUTH CAROLINA CALL 811 IT'S THE LAW PALMETTO UTILITY PROTECTION SERVICE DEVELOPER'S SIGNATURE BLOCK PRELIMINARY DOMINION ENERGY SOUTH CAROLINA, INC."
+  - "Staff believes the proposed MCIP framework provides an effective means of supporting long-term redevelopment efforts while leveraging future fee-in-lieu-of-tax (“FILOT”) revenues generated from private investment within the MCIP to fund eligible public improvements."
+- Beaufort County Council and committees, 2026-10-19, packet: Finance, Administration, and Economic Development Committee 10.19.2026 Finance Packet Add On, https://beaufortcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8750,plainText=false)
+  - Leads named: Fee-In-Lieu, fee-in-lieu
+  - "Staff believes the proposed MCIP framework provides an effective means of supporting long-term redevelopment efforts while leveraging future fee-in-lieu-of-tax (“FILOT”) revenues generated from private investment within the MCIP to fund eligible public improvements."
+  - "(iv) confirm the commitment of the Town to develop the Project to benefit the Park; and (v) ratify the methodology by which and the amount of fee-in-lieu-of ad valorem taxes with respect to the property located in the Park (“Fees”) shall be paid to the Town."
+  - "Distribution of Fee-In-Lieu-Of-Tax Payments."
+  - "Collection and Distribution of Fee-In-Lieu-Of-Tax Payment."
+  - "The Parties covenant and agree that, upon the request of either, the other will provide to the requesting Party copies of the fee-in-lieu-of-tax records and distributions pertaining to Property, as such records become available in the normal course of Town and Beaufort County procedures. 10."
+- Jasper County Council (Jasper power station, Hardeeville), 2026-01-05, agenda: One Time Event 01.05.2026 Agenda, https://jaspercosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=35,plainText=false)
+  - "Heirs Rezoning E) Lisa Wagner - Consideration of 1st Reading of an Ordinance to amend Article 10 of the Jasper County Land Development Regulations, Stormwater Management, Section 10.2.B, Applicability and Exemptions, to provide a conditional exemption for new development of commercial sites located "
+- Jasper County Council (Jasper power station, Hardeeville), 2026-01-05, packet: One Time Event 01.05.2026 Agenda e-packet, https://jaspercosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=37,plainText=false)
+  - "Heirs Rezoning E) Lisa Wagner - Consideration of 1st Reading of an Ordinance to amend Article 10 of the Jasper County Land Development Regulations, Stormwater Management, Section 10.2.B, Applicability and Exemptions, to provide a conditional exemption for new development of commercial sites located "
+  - "Any zoning map amendment to designate a property as RE should be carefully considered by assessing the following factors, including but not limited to: impact on environmentally sensitive areas and critical natural resources; impact on health, safety and welfare of the Jasper County residents; impac"
+  - "Text Amendment – Jasper County Land Development Regulations, Article 10, Stormwater Management Section 10.2.B Submitted For: 1st Reading Recommendation:"
+  - "This agenda item is a proposed amendment to the Jasper County Land Development Regulations, Article 10.2.B, Stormwater Management."
+  - "Jasper County’s current stormwater ordinance was adopted in adopted in October 2011."
+
+### John S Rainey power station (L100000402276)
+
+- City of Columbia council and committees, 2026-11-17, packet: City Council Meeting PKT 11172026, https://columbiasc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8090,plainText=false)
+  - Leads named: Winyah
+  - "T This is the Denny Terrace neighborhood and people drive 60 mph or more F on Winyah, Denny, Dorchester and one other street I can't remember."
+  - "I’m absolutely opposed to the Murphy’s gas station proposed for the intersection of Sunset 1 Betsy Newman 4/12/2026 and North Main and any changes in city laws that must be passed to allow for it. 1 Bob Petrulis 4/12/2026 1 Perry Rainey 4/11/2026 Title loan companies are restricted for a reason."
+
+### W.S. Lee Steam Station (L100000104179)
+
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-04-04, packet: 4.7.2026 Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/04/4.07.2026-Agenda-Packet.pdf
+  - Leads named: CENTRAL ELECTRIC, Central Electric, FEE IN LIEU, Fee in Lieu, fee in lieu
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and Duke Energy Carolinas, LLC with respect to certain economic development property in the county, whereby such property will be subject to certain payments in lieu o"
+  - "We’re going to 6 move on to item number (b), 2026-014, an Ordinance to 7 amend Division 2 of Chapter 24, Section 24-49 (Planning 8 Commission) of the Code of Ordinances, Anderson County, 9 South Carolina, to add a provision that a Planning 10 Commission member cannot have an interest in property 11 "
+  - "This is a $2.5 billion 44 gas combined cycle generation facility that probably 45 will be much more than the 2.5 billion in total capital 46 investment."
+  - "And I wanted to share with any of those 22 folks, if they're here, the experience we've had in 23 District Seven with the Lee Steam Plant. 24 Duke Power has had that plant, I don't know how 25 many decades, and they switched from coal power to 26 natural gas power, and that was a great relief, becau"
+  - "The generators 50 themselves, the turbines, have to be repaired at some 24 Anderson County Council - County Council Meeting - March 17, 2026 1 -- certain intervals."
+
+## Records that name a lead
+
+- Beaufort County Council and committees, 2026-11-02, packet: Natural Resources Committee Packet Add On, https://beaufortcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8812,plainText=false)
+  - Leads named: backup generat, hyperscale
+  - "An Ordinance authorizing Beaufort County Council to declare a temporary moratorium on the acceptance, processing, approval, or issuance of certain applications, permits, and approvals for data centers in Beaufort County, South Carolina; providing for a comprehensive study of the potential cumulative"
+  - "AN ORDINANCE AUTHORIZING BEAUFORT COUNTY COUNCIL TO DECLARE A TEMPORARY MORATORIUM ON THE ACCEPTANCE, PROCESSING, APPROVAL, OR ISSUANCE OF CERTAIN APPLICATIONS, PERMITS, AND APPROVALS FOR DATA CENTERS IN BEAUFORT COUNTY, SOUTH CAROLINA;"
+  - "PROVIDING FOR A COMPREHENSIVE STUDY OF THE POTENTIAL CUMULATIVE IMPACTS OF DATA CENTERS;"
+  - "Staff recommends approval of the proposed moratorium ordinance for data centers."
+  - "The Natural Resources Committee of County Council directed staff to examine how Beaufort County can better prepare for the possibility of a data center locating in the County."
+- Beaufort County Council and committees, 2026-10-12, packet: County Council Meeting 10.12.2026 Council Agenda Packet Add On, https://beaufortcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8740,plainText=false)
+  - Leads named: DOMINION ENERGY SOUTH CAROLINA
+  - "Brock, JD, Clerk to Council Page 142 of 332 Easement # 908057 INDENTURE, made this _________ day of ____________________, 2026 by and between Beaufort County of the State of South Carolina, hereinafter called “Grantor” (whether singular or plural), and the DOMINION ENERGY SOUTH CAROLINA, INC., a Sou"
+  - "Sworn to before me this ______ day of ____________, 2026 _________________________________ Signature of Notary Public State of SC My commission expires: ___________ ________________________________ Print Name of Notary Public RIGHT OF WAY GRANT TO DOMINION ENERGY SOUTH CAROLINA, INC."
+  - "DESC C/O Right of Way Dept., 81 May River Road, Bluffton, SC 29910 RW-4-E-SC (Rev. 4-2019) Page 144 of 332 RW-4-E-SC (Rev. 4-2019) Page 145 of 332 DOMINION ENERGY SOUTH CAROLINA, INC."
+  - "RIGHT OF WAY INFORMATION R/W AGENT FILE NUMBER EASEMENT NO. 3 DAYS BEFORE DIGGING IN SOUTH CAROLINA CALL 811 IT'S THE LAW PALMETTO UTILITY PROTECTION SERVICE DEVELOPER'S SIGNATURE BLOCK PRELIMINARY DOMINION ENERGY SOUTH CAROLINA, INC."
+- Georgetown County Council (Winyah Generating Station), 2026-12-08, agenda: County Council Meeting December 8th, https://georgetowncosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=920,plainText=false)
+  - Leads named: FEE IN LIEU, FEE-IN-LIEU
+  - "Council District #3. 8d Ordinance No. 26-40 - AUTHORIZING, PURSUANT TO TITLE 12, CHAPTER 44 OF THE CODE OF LAWS OF SOUTH CAROLINA 1976, AS AMENDED, THE EXECUTION AND DELIVERY OF A FEE-IN-LIEU OF AD VALOREM TAXES AND INCENTIVE AGREEMENT BY AND BETWEEN GEORGETOWN COUNTY, SOUTH CAROLINA, AND AGRU/AMERI"
+  - "PROVIDING FOR A FEE-IN-LIEU OF AD VALOREM TAXES INCENTIVE AND CERTAIN SPECIAL SOURCE REVENUE CREDITS;"
+  - "AND PROVIDING OTHER RELATED MATTERS. 8e Ordinance No. 26-41 - AN ORDINANCE AUTHORIZING THE EXECUTION AND DELIVERY OF A FEE IN LIEU OF AD VALOREM TAXES AND SPECIAL SOURCE REVENUE CREDIT AGREEMENT BY AND BETWEEN GEORGETOWN COUNTY, SOUTH CAROLINA, AND INTERFOR U.S."
+  - "INC., ACTING FOR ITSELF, ANY AFFILIATES, AND/OR OTHER PROJECT SPONSORS, TO PROVIDE FOR A FEE IN LIEU OF AD VALOREM TAXES ARRANGEMENT;"
+  - "Council District #3. 11f Ordinance No. 26-40 - AUTHORIZING, PURSUANT TO TITLE 12, CHAPTER 44 OF THE CODE OF LAWS OF SOUTH CAROLINA 1976, AS AMENDED, THE EXECUTION AND DELIVERY OF A FEE-IN-LIEU OF AD VALOREM TAXES AND INCENTIVE AGREEMENT BY AND BETWEEN GEORGETOWN COUNTY, SOUTH CAROLINA, AND AGRU/AMER"
+- Georgetown County Council (Winyah Generating Station), 2026-12-08, packet: County Council Meeting Agenda Packet, https://georgetowncosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=924,plainText=false)
+  - Leads named: FEE IN LIEU, FEE IN-LIEU, FEE-IN-LIEU, Fee in Lieu, Fee-in-Lieu, Santee Cooper, fee in lieu
+  - "Council District #3. 8d Ordinance No. 26-40 - AUTHORIZING, PURSUANT TO TITLE 12, CHAPTER 44 OF THE CODE OF LAWS OF SOUTH CAROLINA 1976, AS AMENDED, THE EXECUTION AND DELIVERY OF A FEE-IN-LIEU OF AD VALOREM TAXES AND INCENTIVE AGREEMENT BY AND BETWEEN GEORGETOWN COUNTY, SOUTH CAROLINA, AND AGRU/AMERI"
+  - "PROVIDING FOR A FEE-IN-LIEU OF AD VALOREM TAXES INCENTIVE AND CERTAIN SPECIAL SOURCE REVENUE CREDITS;"
+  - "AND PROVIDING OTHER RELATED MATTERS. 8e Ordinance No. 26-41 - AN ORDINANCE AUTHORIZING THE EXECUTION AND DELIVERY OF A FEE IN LIEU OF AD VALOREM TAXES AND SPECIAL SOURCE REVENUE CREDIT AGREEMENT BY AND BETWEEN GEORGETOWN COUNTY, SOUTH CAROLINA, AND INTERFOR U.S."
+  - "INC., ACTING FOR ITSELF, ANY AFFILIATES, AND/OR OTHER PROJECT SPONSORS, TO PROVIDE FOR A FEE IN LIEU OF AD VALOREM TAXES ARRANGEMENT;"
+  - "Council District #3. 11f Ordinance No. 26-40 - AUTHORIZING, PURSUANT TO TITLE 12, CHAPTER 44 OF THE CODE OF LAWS OF SOUTH CAROLINA 1976, AS AMENDED, THE EXECUTION AND DELIVERY OF A FEE-IN-LIEU OF AD VALOREM TAXES AND INCENTIVE AGREEMENT BY AND BETWEEN GEORGETOWN COUNTY, SOUTH CAROLINA, AND AGRU/AMER"
+- Georgetown County Council (Winyah Generating Station), 2026-11-10, packet: County Council Meeting  Nov 10 AP, https://georgetowncosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=906,plainText=false)
+  - Leads named: FEE IN LIEU, FEE-IN-LIEU, Fee In Lieu, Fee in Lieu, Fee-in-Lieu, Santee Cooper, fee in lieu
+  - "PROVIDING FOR A FEE-IN-LIEU OF AD VALOREM TAXES AND CERTAIN SPECIAL SOURCE REVENUE CREDITS;"
+  - "(i) to enter into agreements with investors to establish projects through which the economic development of the State of South Carolina (“State”) will be promoted and trade developed, thus utilizing and employing the manpower, agricultural products, and natural resources of the State; and (ii) to co"
+  - "PAGE 1 OF 6 Page 245 of 766 WHEREAS, the Company has caused to be prepared and presented to this meeting the form of the Fee in Lieu of Ad Valorem Taxes and Incentive Agreement, a form of which is attached as Exhibit B, by and between the County and the Company (“Fee Agreement”), which provides for,"
+  - "PROVIDING FOR A FEE-IN-LIEU OF AD VALOREM TAXES AND CERTAIN SPECIAL SOURCE REVENUE CREDITS AND THE INCLUSION OF CERTAIN PROPERTY LOCATED IN GEORGETOWN COUNTY IN A MULTI- COUNTY INDUSTRIAL PARK, IF NOT ALREADY SO INCLUDED;"
+  - "(ii) to covenant with those investors to accept certain fee in lieu of ad valorem tax (“FILOT”) payments including, but not limited to, negotiated FILOT (“Negotiated FILOT”) payments;"
+- Georgetown County Council (Winyah Generating Station), 2026-10-27, packet: County Council Meeting Oct 27, https://georgetowncosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=895,plainText=false)
+  - Leads named: Santee Cooper
+  - "This includes background well MW- 4V and downgradient/side-gradient wells MW-2VR, MW-5V, MW-6VR, MW-7VR, MW-8V, MW-AM-4R and MW-AM-6."
+  - "This includes background well MW-1HR, MW-3H, MW-5HR, MW-6H, MW-8H, MW-9HR, MW-11H, MW-25H, MW-26H, MW-27H, and MW-28H."
+  - "This includes background well MW- 1CD, MW-2CD, and MW-3CD."
+  - "Parking for the commercial site(s) will meet the minimum requirements of the Zoning Ordinance (Article XI), and also have a parking lot of 50 spaces located in the Santee Cooper transmission line right-of-way (see site plan)."
+  - "Approval for encroachment in this space under the transmission lines has been applied for and approved by Santee Cooper transmission encroachment services (see attached email from Wes Brunson of Santee Cooper)."
+- Georgetown County Council (Winyah Generating Station), 2026-10-13, packet: County Council Meeting October 13th Agenda Packet, https://georgetowncosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=879,plainText=false)
+  - Leads named: Santee Cooper, Winyah
+  - "The year 2026 marks the 500th anniversary of the first documented African arrivals to Winyah Bay in the area of present-day Georgetown, South Carolina, with Spanish explorer Lucas Vázquez de Ayllón."
+  - "Parking for the commercial site(s) will meet the minimum requirements of the Zoning Ordinance (Article XI), and also have a parking lot of 50 spaces located in the Santee Cooper transmission line right-of-way (see site plan)."
+  - "Approval for encroachment in this space under the transmission lines has been applied for and approved by Santee Cooper transmission encroachment services (see attached email from Wes Brunson of Santee Cooper)."
+- Georgetown County Council (Winyah Generating Station), 2026-09-22, packet: County Council Meeting 9/22 AP, https://georgetowncosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=872,plainText=false)
+  - Leads named: Santee Cooper
+  - "Parking for the commercial site(s) will meet the minimum requirements of the Zoning Ordinance (Article XI), and also have a parking lot of 50 spaces located in the Santee Cooper transmission line right-of-way (see site plan)."
+  - "Approval for encroachment in this space under the transmission lines has been applied for and approved by Santee Cooper transmission encroachment services (see attached email from Wes Brunson of Santee Cooper)."
+- Georgetown County Council (Winyah Generating Station), 2026-09-08, packet: County Council Meeting 9/8, https://georgetowncosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=861,plainText=false)
+  - Leads named: Santee Cooper
+  - "Parking for the commercial site(s) will meet the minimum requirements of the Zoning Ordinance (Article XI), and also have a parking lot of 50 spaces located in the Santee Cooper transmission line right-of-way (see site plan)."
+  - "Approval for encroachment in this space under the transmission lines has been applied for and approved by Santee Cooper transmission encroachment services (see attached email from Wes Brunson of Santee Cooper). 9."
+- Pickens County Council (W S Lee area), 2026-12-07, packet: Pickens County Council Meeting Agenda Packet (corrected) - to publish correct Ordinance 691 Third Reading Draft, https://pickenscosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1218,plainText=false)
+  - Leads named: backup generat
+  - "ORDINANCES FOR SECOND READING: a) Second Reading of Ordinance No. 694 Establishing a Six-Month Moratorium on Data Centers and Other Matters Related Thereto b) Second Reading of Ordinance No. 696 Approving a Development Agreement Concerning Speedway Business and Technology Park, Authorizing the Execu"
+  - "Jim Selton addressed Council regarding the proposed Lake Overlay and data centers."
+  - "Holloman’s presentation on data centers before voting on First Reading in Title Only of the Moratorium on Data Centers."
+  - "Council received a presentation from Frank Holloman, Senior Attorney with the Southern Environmental Law Center, regarding potential environmental, community, and regulatory impacts associated with data center development."
+  - "Holloman provided an overview of issues that local governments should consider when evaluating proposed data center developments."
+- Pickens County Council (W S Lee area), 2026-10-05, packet: Pickens County Council Meeting Agenda Packet, https://pickenscosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1192,plainText=false)
+  - Leads named: Fee In Lieu
+  - "Public Hearing and Third Reading of an Ordinance No. 687 Authorizing (1) the Execution and Delivery of One or More Fee In Lieu of Tax Agreements By and Between Pickens County, and a Project Known to the County at This Time as Project Brothers, Its Sponsor Affiliates, Affiliates, and Related Entities"
+- Pickens County Council (W S Lee area), 2026-09-08, packet: Pickens County Council Agenda Packet, https://pickenscosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1168,plainText=false)
+  - Leads named: Fee In Lieu
+  - "Minutes of the Regular Pickens County Council Meeting on August 3, 2026 Page 5 of 22 Councilor Lang made a motion to consider an ad hoc committee to discuss data centers."
+  - "Vice Chairman Lollis agreed that data centers would need to be addressed."
+  - "Chairman Saitta made a motion to send Data Centers to the UDSO Ad Hoc Committee."
+  - "Public Hearing and Third Reading of an Ordinance No. 687 Authorizing (1) the Execution and Delivery of One or More Fee In Lieu of Tax Agreements By and Between Pickens County, and a Project Known to the County at This Time as Project Brothers, Its Sponsor Affiliates, Affiliates, and Related Entities"
+- York County Council (data center leads, Catawba), 2026-12-07, agenda: York County Council Meeting 12-7-26 Agenda, https://yorkcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5587,plainText=false)
+  - Leads named: FEE-IN-LIEU, Fee-in-Lieu
+  - "Council to Consider Second Reading of AN ORDINANCE AUTHORIZING THE FIRST AMENDMENT OF THAT CERTAIN FEE-IN-LIEU OF TAX AND INCENTIVE AGREEMENT BY AND BETWEEN YORK COUNTY, SOUTH CAROLINA AND A COMPANY CURRENTLY KNOWN TO THE COUNTY AS PROJECT GATEWAY, WHEREBY THE PROJECT INVESTMENT COMMITMENT IS INCREA"
+  - "The proposed amendment would extend the existing Fee-in-Lieu of Tax (FILOT) Agreement from 20 to 30 years for both existing and new qualifying investment, extend the investment period to accommodate additional capital investment, and establish a seven-year Special Source Revenue Credit (SSRC) applic"
+  - "Council to consider a Resolution AUTHORIZING THE EXECUTION AND DELIVERY OF AN AMENDMENT TO AN EXISTING FEE-IN-LIEU OF TAX AGREEMENT BETWEEN YORK COUNTY AND PRATT (ROCK HILL CORRUGATING), LLC AND SP ROCK HILL LEGACY EAST #2, LLC (THE “FEE AGREEMENT”) TO IDENTIFY THE NEW OWNER OF THE REAL PROPERTY THA"
+  - "Council to Consider Adopting a Resolution APPROVING, CONSENTING TO, AND RATIFYING THE ASSIGNMENT AND ASSUMPTION OF A FEE-IN-LIEU OF TAX AGREEMENT BY AND BETWEEN YORK COUNTY, SOUTH CAROLINA AND NUCYCLE LLC TO EACH OF SOUTHEAST RECYCLING GROUP, LLC AND SRG LAND, LLC Executive Summary:"
+- York County Council (data center leads, Catawba), 2026-12-07, packet: York County Council Meeting 12-7-26 Agenda, https://yorkcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5589,plainText=false)
+  - Leads named: FEE IN LIEU, FEE-IN-LIEU, Fee in Lieu, Fee-in-Lieu, fee in lieu
+  - "Council to Consider Second Reading of AN ORDINANCE AUTHORIZING THE FIRST AMENDMENT OF THAT CERTAIN FEE-IN-LIEU OF TAX AND INCENTIVE AGREEMENT BY AND BETWEEN YORK COUNTY, SOUTH CAROLINA AND A COMPANY CURRENTLY KNOWN TO THE COUNTY AS PROJECT GATEWAY, WHEREBY THE PROJECT INVESTMENT COMMITMENT IS INCREA"
+  - "The proposed amendment would extend the existing Fee-in-Lieu of Tax (FILOT) Agreement from 20 to 30 years for both existing and new qualifying investment, extend the investment period to accommodate additional capital investment, and establish a seven-year Special Source Revenue Credit (SSRC) applic"
+  - "Council to consider a Resolution AUTHORIZING THE EXECUTION AND DELIVERY OF AN AMENDMENT TO AN EXISTING FEE-IN-LIEU OF TAX AGREEMENT BETWEEN YORK COUNTY AND PRATT (ROCK HILL CORRUGATING), LLC AND SP ROCK HILL LEGACY EAST #2, LLC (THE “FEE AGREEMENT”) TO IDENTIFY THE NEW OWNER OF THE REAL PROPERTY THA"
+  - "Council to Consider Adopting a Resolution APPROVING, CONSENTING TO, AND RATIFYING THE ASSIGNMENT AND ASSUMPTION OF A FEE-IN-LIEU OF TAX AGREEMENT BY AND BETWEEN YORK COUNTY, SOUTH CAROLINA AND NUCYCLE LLC TO EACH OF SOUTHEAST RECYCLING GROUP, LLC AND SRG LAND, LLC Executive Summary:"
+  - "The proposed amendment would extend the existing Fee-in-Lieu of Tax (FILOT) Agreement from 20 to 30 years for both existing and new qualifying investment, extend the investment period to accommodate additional capital investment, and establish a seven-year Special Source Revenue Credit (SSRC) applic"
+- York County Council (data center leads, Catawba), 2026-12-07, record: York County Council Meeting 12.7.26 Actions, https://yorkcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5592,plainText=false)
+  - Leads named: FEE-IN-LIEU, Fee-in-Lieu
+  - "Approved a Resolution AUTHORIZING THE EXECUTION AND DELIVERY OF AN AMENDMENT TO AN EXISTING FEE-IN-LIEU OF TAX AGREEMENT BETWEEN YORK COUNTY AND PRATT (ROCK HILL CORRUGATING), LLC AND SP ROCK HILL LEGACY EAST #2, LLC (THE “FEE AGREEMENT”) TO IDENTIFY THE NEW OWNER OF THE REAL PROPERTY THAT IS SUBJEC"
+  - "Approved Second Reading of AN ORDINANCE AUTHORIZING THE FIRST AMENDMENT OF THAT CERTAIN FEE-IN-LIEU OF TAX AND INCENTIVE AGREEMENT BY AND BETWEEN YORK COUNTY, SOUTH CAROLINA AND A COMPANY CURRENTLY KNOWN TO THE COUNTY AS PROJECT GATEWAY, WHEREBY THE PROJECT INVESTMENT COMMITMENT IS INCREASED, THE IN"
+  - "The proposed amendment would extend the existing Fee-in-Lieu of Tax (FILOT) Agreement from 20 to 30 years for both existing and new qualifying investment, extend the investment period to accommodate additional capital investment, and establish a seven-year Special Source Revenue Credit (SSRC) applic"
+  - "Deferred a Resolution APPROVING, CONSENTING TO, AND RATIFYING THE ASSIGNMENT AND ASSUMPTION OF A FEE-IN-LIEU OF TAX AGREEMENT BY AND BETWEEN YORK COUNTY, SOUTH CAROLINA AND NUCYCLE LLC TO EACH OF SOUTHEAST RECYCLING GROUP, LLC AND SRG LAND, LLC Executive Summary:"
+- York County Council (data center leads, Catawba), 2026-11-16, agenda: York County Council Meeting 11-16-26 Agenda AMENDED, https://yorkcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5577,plainText=false)
+  - Leads named: FEE-IN-LIEU, Fee-in-Lieu
+  - "Council to Hold a Public Hearing and Consider Third Reading of AN ORDINANCE AUTHORIZING THE EXECUTION AND DELIVERY OF A FEE-IN-LIEU OF AD VALOREM TAX AND INCENTIVE AGREEMENT BY AND BETWEEN YORK COUNTY, SOUTH CAROLINA AND ONE OR MORE COMPANIES IDENTIFIED FOR THE TIME BEING AS "York County is committe"
+  - "Council to Consider Second Reading of AN ORDINANCE AUTHORIZING THE FIRST AMENDMENT OF THAT CERTAIN FEE-IN-LIEU OF TAX AGREEMENT BY AND BETWEEN YORK COUNTY, SOUTH CAROLINA, AND PROJECT ELEVATE, RELATING TO, WITHOUT LIMITATION, (1) UPDATING THE INVESTMENT REQUIREMENT OF THE PROJECT AND (2) EXTENDING T"
+  - "The proposed amendment would extend the existing Fee-in-Lieu of Tax (FILOT) Agreement from 20 to 30 years for both existing and new qualifying investment, extend the investment period to accommodate additional capital investment, and establish a seven-year Special Source Revenue Credit (SSRC) applic"
+- York County Council (data center leads, Catawba), 2026-11-16, packet: York County Council Meeting 11-16-26 Agenda Packet AMENDED, https://yorkcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5578,plainText=false)
+  - Leads named: FEE IN LIEU, FEE-IN-LIEU, Fee in Lieu, Fee-in-Lieu, fee in lieu
+  - "Council to Hold a Public Hearing and Consider Third Reading of AN ORDINANCE AUTHORIZING THE EXECUTION AND DELIVERY OF A FEE-IN-LIEU OF AD VALOREM TAX AND INCENTIVE AGREEMENT BY AND BETWEEN YORK COUNTY, SOUTH CAROLINA AND ONE OR MORE COMPANIES IDENTIFIED FOR THE TIME BEING AS "York County is committe"
+  - "Council to Consider Second Reading of AN ORDINANCE AUTHORIZING THE FIRST AMENDMENT OF THAT CERTAIN FEE-IN-LIEU OF TAX AGREEMENT BY AND BETWEEN YORK COUNTY, SOUTH CAROLINA, AND PROJECT ELEVATE, RELATING TO, WITHOUT LIMITATION, (1) UPDATING THE INVESTMENT REQUIREMENT OF THE PROJECT AND (2) EXTENDING T"
+  - "The proposed amendment would extend the existing Fee-in-Lieu of Tax (FILOT) Agreement from 20 to 30 years for both existing and new qualifying investment, extend the investment period to accommodate additional capital investment, and establish a seven-year Special Source Revenue Credit (SSRC) applic"
+  - "Proposed Incentive Amendment The property is currently subject to an existing Fee-in-Lieu of Tax (FILOT) Agreement that includes a 50% Special Source Revenue Credit (SSRC), scheduled to expire at the end of 2026."
+  - "Strategic Plan Grow Economic Opportunites Recommendation Economic Development recommends approval of the assignment and assumption of the existing Fee-in-Lieu of Tax (FILOT) Agreement and the proposed amendment to the Special Source Revenue Credit (SSRC) for Project Pear."
+- York County Council (data center leads, Catawba), 2026-11-16, record: York County Council Meeting 11-16-26 Actions, https://yorkcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5581,plainText=false)
+  - Leads named: FEE-IN-LIEU, Fee-in-Lieu, QTS
+  - "Debbie Zabor, Westport Village, York, South Carolina addressed Council regarding her opposition to QTS operating in Rock Hill and the traffic safety concerns in the area."
+  - "Rebecca Cichy, Allison Acres Community, Rock Hill, South Carolina addressed Council regarding her opposition to QTS operating in Rock Hill."
+  - "Shirley Oates, 291 South Paraham Road, Rock Hill, South Carolina, addressed Council regarding her opposition to QTS operating in Fort Mill and her concerns with the increase in traffic in the area."
+  - "Gave Second Reading of AN ORDINANCE AUTHORIZING THE FIRST AMENDMENT OF THAT CERTAIN FEE-IN-LIEU OF TAX AGREEMENT BY AND BETWEEN YORK COUNTY, SOUTH CAROLINA, AND PROJECT ELEVATE, RELATING TO, WITHOUT LIMITATION, (1) UPDATING THE INVESTMENT REQUIREMENT OF THE PROJECT AND (2) EXTENDING THE INVESTMENT P"
+  - "The proposed amendment would extend the existing Fee-in-Lieu of Tax (FILOT) Agreement from 20 to 30 years for both existing and new qualifying investment, extend the investment period to accommodate additional capital investment, and establish a seven-year Special Source Revenue Credit (SSRC) applic"
+- York County Council (data center leads, Catawba), 2026-11-02, agenda: York County Council Meeting 11-2-26 Agenda, https://yorkcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5546,plainText=false)
+  - Leads named: FEE-IN-LIEU
+  - "Council to Consider Second Reading of AN ORDINANCE AUTHORIZING THE EXECUTION AND DELIVERY OF A FEE-IN-LIEU OF AD VALOREM TAX AND INCENTIVE AGREEMENT BY AND BETWEEN YORK COUNTY, SOUTH CAROLINA AND ONE OR MORE COMPANIES IDENTIFIED FOR THE TIME BEING AS “PROJECT UTOPIA” WITH RESPECT TO CERTAIN ECONOMIC"
+  - "Council to Consider First Reading by Title Only of AN ORDINANCE AUTHORIZING THE FIRST AMENDMENT OF THAT CERTAIN FEE-IN-LIEU OF TAX AGREEMENT BY AND BETWEEN YORK COUNTY, SOUTH CAROLINA, AND PROJECT ELEVATE, RELATING TO, WITHOUT LIMITATION, (1) UPDATING THE INVESTMENT REQUIREMENT OF THE PROJECT AND (2"
+- York County Council (data center leads, Catawba), 2026-11-02, packet: York County Council Meeting 11-2-26 Agenda Packet, https://yorkcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5547,plainText=false)
+  - Leads named: FEE-IN-LIEU, Fee-in-Lieu
+  - "Council to Consider Second Reading of AN ORDINANCE AUTHORIZING THE EXECUTION AND DELIVERY OF A FEE-IN-LIEU OF AD VALOREM TAX AND INCENTIVE AGREEMENT BY AND BETWEEN YORK COUNTY, SOUTH CAROLINA AND ONE OR MORE COMPANIES IDENTIFIED FOR THE TIME BEING AS “PROJECT UTOPIA” WITH RESPECT TO CERTAIN ECONOMIC"
+  - "Council to Consider First Reading by Title Only of AN ORDINANCE AUTHORIZING THE FIRST AMENDMENT OF THAT CERTAIN FEE-IN-LIEU OF TAX AGREEMENT BY AND BETWEEN YORK COUNTY, SOUTH CAROLINA, AND PROJECT ELEVATE, RELATING TO, WITHOUT LIMITATION, (1) UPDATING THE INVESTMENT REQUIREMENT OF THE PROJECT AND (2"
+  - "Proposed Incentive Amendment The property is currently subject to an existing Fee-in-Lieu of Tax (FILOT) Agreement that includes a 50% Special Source Revenue Credit (SSRC), scheduled to expire at the end of 2026."
+  - "Strategic Plan Grow Economic Opportunites Recommendation Economic Development recommends approval of the assignment and assumption of the existing Fee-in-Lieu of Tax (FILOT) Agreement and the proposed amendment to the Special Source Revenue Credit (SSRC) for Project Pear."
+  - "Proposed Incentive Agreement To support the proposed investment, York County is considering a 20-year Fee-in-Lieu of Tax (FILOT) Agreement and a 40% Special Source Revenue Credit (SSRC) for a period of 10 years."
+- York County Council (data center leads, Catawba), 2026-11-02, record: York County Council Meeting 11-2-26 Actions, https://yorkcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5556,plainText=false)
+  - Leads named: FEE-IN-LIEU
+  - "Gave Second Reading of AN ORDINANCE AUTHORIZING THE EXECUTION AND DELIVERY OF A FEE-IN-LIEU OF AD VALOREM TAX AND INCENTIVE AGREEMENT BY AND BETWEEN YORK COUNTY, SOUTH CAROLINA AND ONE OR MORE COMPANIES IDENTIFIED FOR THE TIME BEING AS “PROJECT UTOPIA” WITH RESPECT TO CERTAIN ECONOMIC DEVELOPMENT PR"
+  - "Gave First Reading by Title Only of AN ORDINANCE AUTHORIZING THE FIRST AMENDMENT OF THAT CERTAIN FEE-IN-LIEU OF TAX AGREEMENT BY AND BETWEEN YORK COUNTY, SOUTH CAROLINA, AND PROJECT ELEVATE, RELATING TO, WITHOUT LIMITATION, (1) UPDATING THE INVESTMENT REQUIREMENT OF THE PROJECT AND (2) EXTENDING THE"
+- York County Council (data center leads, Catawba), 2026-10-19, agenda: York County Council Meeting 10-19-26 Agenda, https://yorkcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5532,plainText=false)
+  - Leads named: FEE IN LIEU, Fee-in-Lieu
+  - "York County previously entered into a Fee-in-Lieu of Tax (FILOT) Agreement dated June 5, 2017, with SP Rock Hill Legacy I, LLC, for property located within Legacy Park West in Rock Hill."
+  - "Council to Consider First Reading by Title Only of AN ORDINANCE AUTHORIZING THE EXECUTION AND DELIVERY OF A FEE IN LIEU OF TAX AGREEMENT BY AND BETWEEN YORK COUNTY AND ONE OR MORE COMPANIES IDENTIFIED FOR THE TIME BEING AS “PROJECT UTOPIA” WITH RESPECT TO CERTAIN ECONOMIC DEVELOPMENT PROPERTY IN THE"
+- York County Council (data center leads, Catawba), 2026-10-19, packet: York County Council Meeting 10-19-26 Agenda Packet, https://yorkcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5533,plainText=false)
+  - Leads named: FEE IN LIEU, FEE-IN-LIEU, Fee-In-Lieu, Fee-in-Lieu, fee-in-lieu
+  - "York County previously entered into a Fee-in-Lieu of Tax (FILOT) Agreement dated June 5, 2017, with SP Rock Hill Legacy I, LLC, for property located within Legacy Park West in Rock Hill."
+  - "Council to Consider First Reading by Title Only of AN ORDINANCE AUTHORIZING THE EXECUTION AND DELIVERY OF A FEE IN LIEU OF TAX AGREEMENT BY AND BETWEEN YORK COUNTY AND ONE OR MORE COMPANIES IDENTIFIED FOR THE TIME BEING AS “PROJECT UTOPIA” WITH RESPECT TO CERTAIN ECONOMIC DEVELOPMENT PROPERTY IN THE"
+  - "Motion Executive Summary York County previously entered into a Fee-in-Lieu of Tax (FILOT) Agreement dated June 5, 2017, with SP Rock Hill Legacy I, LLC, for property located within Legacy Park West in Rock Hill."
+  - "Background On June 5, 2017, York County Council approved a Fee-in-Lieu of Tax (FILOT) Agreement with SP Rock Hill Legacy I, LLC, supporting an industrial development within Legacy Park West in Staff Report Page 1 of 2 Page 224 of 303 Rock Hill."
+  - "Fee-In-Lieu of Tax Agreement dated as of June 5, 2017 (the “FILOT Agreement”) between ES 335-365 E."
+- York County Council (data center leads, Catawba), 2026-10-19, record: York County Council Meeting 10-19-26 Actions, https://yorkcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5536,plainText=false)
+  - Leads named: FEE IN LIEU, Fee-in-Lieu, QTS
+  - "Penland stated his concerns with the QTS mailers that have been sent out to area residents."
+  - "York County previously entered into a Fee-in-Lieu of Tax (FILOT) Agreement dated June 5, 2017, with SP Rock Hill Legacy I, LLC, for property located within Legacy Park West in Rock Hill."
+  - "Gave First Reading by Title Only of AN ORDINANCE AUTHORIZING THE EXECUTION AND DELIVERY OF A FEE IN LIEU OF TAX AGREEMENT BY AND BETWEEN YORK COUNTY AND ONE OR MORE COMPANIES IDENTIFIED FOR THE TIME BEING AS “PROJECT UTOPIA” WITH RESPECT TO CERTAIN ECONOMIC DEVELOPMENT PROPERTY IN THE COUNTY, WHEREB"
+- Lancaster County boards and councils, 2026-11-09, packet: Lancaster County Council Meeting Packet for the 11-9-2026 County Council Regular Meeting, https://lancastercosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2934,plainText=false)
+  - Leads named: data center includes supporting facilities such as emergency generat
+  - "Solar power plant structures must be set back 150 feet from the property line with any adjacent residential uses or a lot within the LDR, MDR, MFR, MFRA, HDR, and UR Districts."
+  - "A data center includes supporting facilities such as emergency generators, cooling systems, electrical substations, battery energy storage systems, fuel storage, security facilities, and administrative offices."
+  - "SOLAR FARM An energy generation facility comprised of one or more freestanding, ground mounted devices that capture solar energy and convert it to electrical energy for use in locations other than where it is generated."
+  - "A solar farm is also known as a solar power plant, solar generation plant, solar power plant, or solar thermal power plant."
+  - "Generation, production, or treatment facilities such as power plants, water, and sewage plants."
+- Lancaster County boards and councils, 2026-11-05, minutes: Fire Commission Meeting Fire Commission Minutes 11-5-2026, https://lancastercosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2978,plainText=false)
+  - Leads named: fee in lieu
+  - "Schools do not pay either funding source and you must also consider a fee in lieu."
+  - "If you select millage on fee in lieu, it will be based on the contracted price; therefore, you will lose some funding on that."
+- City of Florence boards and council, 2026-11-09, packet: City Council Meeting Complete Agenda - November 9, 2026, https://florencesc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5434,plainText=false)
+  - Leads named: Fee in Lieu
+  - "Cotov then reviewed Fee in Lieu of Taxes (FILOT), a negotiated alternative to traditional property taxes for qualifying capital investments."
+- Colleton County Council (Canadys power station, Colleton County hearing), date not shown, packet: Agenda, https://colletoncounty.org/sites/default/files/uploads/agendas/12-06-22-council-packet.pdf
+  - Leads named: FEE IN LIEU, FEE-IN-LIEU, Fee In Lieu, Fee-In-Lieu, Fee-in-Lieu
+  - "Providing for the Allocation of Fee-In-Lieu of Taxes Paid by Gehl Foods Southeast, LLC and NM GL, L.L.C."
+  - "Authorizing the Execution and Delivery of an Assignment and Assumption of Incentive Agreements and Release from Incentive Agreements Among Colleton County, South Carolina, Crescent Dairy & Beverages, LLC, and Gehl Foods Southeast, LLC and a Partial Assignment and Assumption of Fee In Lieu of Tax Agr"
+  - "Old Business a) 3rd Reading Ordinance 22-O-10, Authorizing Pursuant To Title 12, Chapter 44 Of The Code of Laws of South Carolina 1976, As Amended, the Execution and Delivery of a Fee-In-Lieu of Ad Valorem Taxes Agreement, By and Between Colleton County, South Carolina and Boise Cascade Building Mat"
+  - "D. 2nd Reading Ordinance 22-O-15, An Amended and Restated Ordinance Authorizing the Execution and Delivery of a Fee-In-Lieu of Tax Agreement by and Among Colleton County, South Carolina, Gehl Foods Southeast, LLC and NM GL, L.L.C., Whereby Colleton County Will Enter Into a Fee-In-Lieu of Taxes Arran"
+  - "Authorizing the Execution and Delivery of an Assignment and Assumption of Incentive Agreements and Release from Incentive Agreements Among Colleton County, South Carolina, Crescent Dairy & Beverages, LLC, and 4 County Council Meeting November 1, 2022 Gehl Foods Southeast, LLC and a Partial Assignmen"
+- Colleton County Council (Canadys power station, Colleton County hearing), date not shown, packet: Agenda, https://colletoncounty.org/sites/default/files/uploads/agendas/council-packet-4-12-22-with-map.pdf
+  - Leads named: Fee-In-Lieu
+  - "Old Business A. 2nd Reading Ordinance 22-O-01, An Ordinance Authorizing The Execution And Delivery Of A Fee-In-Lieu Of Tax Agreement By And Between Colleton County And An Industry Currently Known To The County As “Project Ruby,” Whereby Colleton County Will Enter Into A Fee-In-Lieu Of Taxes Arrangem"
+  - "Providing For The Allocation Of Fee-In-Lieu Of Taxes Paid By Project Ruby Under The Agreement For Establishment Of Multi-County Industrial/Business Park;"
+  - "Councilman Taylor moved to approve the 2nd Reading Ordinance 22-O-01, An Ordinance Authorizing The Execution And Delivery Of A Fee-In-Lieu Of Tax Agreement By And Between Colleton County And An Industry Currently Known To The County As “Project Ruby,” Whereby Colleton County Will Enter Into A Fee-In"
+- Colleton County Council (Canadys power station, Colleton County hearing), date not shown, packet: Agenda, https://colletoncounty.org/sites/default/files/uploads/agendas/council-packet-2-1-22.pdf
+  - Leads named: FEE-IN-LIEU, Fee-In-Lieu
+  - "New Business a) 1st Reading Ordinance 22-O-01, By Title Only, An Ordinance Authorizing The Execution And Delivery Of A Fee-In-Lieu Of Tax Agreement By And Between Colleton County And An Industry Currently Known To The County As “Project Ruby”, Whereby Colleton County Will Enter Into A Fee-In-Lieu Of"
+  - "Providing For The Allocation Of Fee-In-Lieu Of Taxes Paid By Project Ruby Under The Agreement For Establishment Of Multi-County Industrial/Business Park;"
+  - "Immediately ORDINANCE NO. 22-O-01 COUNCIL-ADMINISTRATOR FORM OF GOVERNMENT FOR COLLETON COUNTY [AN ORDINANCE AUTHORIZING THE EXECUTION AND DELIVERY OF A FEE-IN- LIEU OF TAX AGREEMENT BY AND BETWEEN COLLETON COUNTY AND AN INDUSTRY CURRENTLY KNOWN TO THE COUNTY AS “PROJECT RUBY”, WHEREBY COLLETON COUN"
+  - "PROVIDING FOR THE ALLOCATION OF FEE-IN-LIEU OF TAXES PAID BY PROJECT RUBY UNDER THE AGREEMENT FOR ESTABLISHMENT OF MULTI- COUNTY INDUSTRIAL/BUSINESS PARK;"
+- Cherokee County Council (Broad River, Mill Creek, Cherokee cogeneration), 2025-05-19, minutes: May 19, 2025, https://cherokeecountysc.gov/wp-content/uploads/2025/06/Minutes-5-19-2025.pdf
+  - Leads named: Fee in Lieu
+  - "Councilman Billy Blanton made the motion to adopt Resolution No. 2025-02 authorizing under certain conditions, the execution & delivery by Cherokee Co., SC, of a Fee in Lieu of Tax & Special Source Revenue Credit Agreement with Project Kingfisher with respect to a Project in the County whereby the P"
+- Cherokee County Council (Broad River, Mill Creek, Cherokee cogeneration), date not shown, agenda: January 5, 2026, https://cherokeecountysc.gov/wp-content/uploads/2026/01/AGENDA-PH-REG-MEET-1.5.26.pdf
+  - Leads named: fee in lieu
+  - "Pursuant to the Agreement, the company will pay an annual fee in lieu of ad valorem taxes to the County."
+- Cherokee County Council (Broad River, Mill Creek, Cherokee cogeneration), date not shown, minutes: January 5, 2026, https://cherokeecountysc.gov/wp-content/uploads/2026/02/Minutes-1-5-26.pdf
+  - Leads named: fee in lieu
+  - "Pursuant to the Agreement, the company will pay an annual fee in lieu of ad valorem taxes to the County."
+- Cherokee County Council (Broad River, Mill Creek, Cherokee cogeneration), date not shown, agenda: March 2, 2026, https://cherokeecountysc.gov/wp-content/uploads/2026/02/AGENDA-REG-MEET-3.2.26.pdf
+  - Leads named: Fee in Lieu
+  - "ADOPTION OF RESOLUTION: • No. 2026-01 authorizing, under certain conditions, the execution & delivery by Cherokee County, South Carolina of a Fee in Lieu of Taxes Agreement with PROJECT LIBERTY with respect to a project in the county whereby the project would be subject to payment of certain Fee in "
+- Cherokee County Council (Broad River, Mill Creek, Cherokee cogeneration), date not shown, record: March 2, 2026, https://cherokeecountysc.gov/wp-content/uploads/2026/03/DATE667.pdf
+  - Leads named: Fee in Lieu
+  - "Councilman David Smith made the motion to adopt Resolution 2026-01 authorizing, under certain conditions, the execution & delivery by Cherokee County, SC of a Fee in Lieu of Taxes Agreement with Project Liberty with respect to a project in the county whereby the Project would be subject to payment o"
+- Spartanburg County Council (Valara), 2026-12-14, agenda: Main Agenda - Tentative, https://www.spartanburgcounty.gov/AgendaCenter/ViewFile/Agenda/_12142026-2061
+  - Leads named: Backup generat, Data Center, including:  Mechanical equipment;  Generat, FEE IN LIEU, Fee in Lieu, backup generat, fee in lieu, fee-in-lieu
+  - "Chapter 1, Code of Laws of South Carolina 1976, as amended, and the Ordinance; and (2) a Development Agreement by and among the County, AIB CLT2 DC LLC, a limited liability company, and AIB CLT2 PG LLC, a limited liability company, for the development of a data center on real property located on the"
+  - "Render third reading to an Ordinance authorizing the execution and delivery of an Amended and Restated Fee in Lieu of Tax Agreement by and between Spartanburg County, South Carolina, and Michelin North America, Inc. with respect to certain economic development property in the County, whereby such pr"
+  - "Render third reading to an Ordinance authorizing the execution and delivery of a Fee in Lieu of Tax Agreement by and between Spartanburg County, South Carolina and Red Rock Developments, LLC (Previously identified as Project Amelia) with respect to certain economic development property in the County"
+  - "Render third reading to an Ordinance authorizing the execution and delivery of a Fee in Lieu of Tax Agreement by and between Spartanburg County, South Carolina and APAR USA LLC, a company previously identified as Project Silver Streak, with respect to certain economic development property in the Cou"
+  - "Render third reading to an Ordinance authorizing the execution and delivery of an Amended and Restated Fee in Lieu of Tax Agreement by Spartanburg County, South Carolina, and Airsys Cooling Technologies, Inc., Airsys Holdings, Inc., and Sacred Mountain LLC with respect to certain economic developmen"
+- Spartanburg County Council (Valara), 2026-12-07, agenda: Special Meeting | Final Agenda, https://www.spartanburgcounty.gov/AgendaCenter/ViewFile/Agenda/_12072026-2060
+  - Leads named: Backup generat, Data Center, including:  Mechanical equipment;  Generat, backup generat, fee-in-lieu
+  - "WHEREAS, a digital computing facility has operated continuously on the Property since 2022, served by approximately fifty (50) megawatts (MW) of electric service from Duke Energy, and Company has owned and operated that facility since November 2023 (the “Existing Facility”);"
+  - "WHEREAS, Company currently employs eleven (11) full-time employees at the Existing Facility, pays full ad valorem property taxes on the Property and the Existing Facility, and does not receive any fee-in-lieu-of-tax or other tax abatement;"
+  - "Data center buildings Administrative offices Security facilities Electrical substation Transmission infrastructure."
+  - "Utility corridors Fiber and telecommunications facilities Battery energy storage systems Backup generation facilities Water, sewer and stormwater improvements Warehouses and maintenance facilities Any uses accessory or ancillary thereto Page 6 of 30 Maximum development rights:"
+  - "Power Capacity: 50 MW (cumulative Power for entire Property) The required permits to construct the project are as follows: 1."
+- Spartanburg County Council (Valara), 2026-11-16, agenda: Main Agenda - Final, https://www.spartanburgcounty.gov/AgendaCenter/ViewFile/Agenda/_11162026-2056
+  - Leads named: Backup generat, Data Center, including: • Mechanical equipment; • Generat, Data Center, including:  Mechanical equipment;  Generat, FEE IN LIEU, Fee in Lieu, Valara, backup generat, fee in lieu, fee-in-lieu
+  - "Staff has asked to discuss with Council contractual terms regarding development agreements for Numara, LLC and Valara Holdings, LLC, 300 Jones Road, LLC, AIB CLT1, LLC AIB CLT2 DC, LLC, 3 DC, LLC and AIB CLT4 DC, LLC."
+  - "To consider an Ordinance authorizing the execution and delivery of a Development Agreement by and between Spartanburg County, Numara LLC, a Delaware limited liability company, and Valara Holdings LLC, a Delaware limited liability company, relating to the high-performance computing center on real pro"
+  - "To consider an Ordinance authorizing the execution and delivery of a Development Agreement by and between Spartanburg County, and AIB CLT1 LLC, a South Carolina limited liability company, for the development of a data center on real property located at 389 Tyger River Industrial Drive in the County "
+  - "To consider an Ordinance authorizing the execution and delivery of a Development Agreement by and between Spartanburg County, South Carolina and 300 Jones Road Associates LLC, a South Carolina limited liability company for the development of a data center on approximately 137 acres of real property "
+  - "To consider the proposed enactment of an Ordinance authorizing the delivery by Spartanburg County, South Carolina of a Fee in Lieu of Tax Agreement between the County and Exeter 380 Wingo Corp Land, LLC, a Delaware limited liability company, with respect to the acquisition, installation and construc"
+- Spartanburg County Council (Valara), 2026-11-03, agenda: Special Called Council Meeting | Notice and Final Agendas, https://www.spartanburgcounty.gov/AgendaCenter/ViewFile/Agenda/_11032026-2054
+  - Leads named: Backup generat, VALARA, Valara, backup generat, fee in lieu, fee-in-lieu
+  - "To consider an Ordinance authorizing the execution and delivery of a Development Agreement by and between Spartanburg County, Numara LLC, a Delaware limited liability company, and Valara Holdings LLC, a Delaware limited liability company, relating to the high-performance computing center on real pro"
+  - "To consider an Ordinance authorizing the execution and delivery of a Development Agreement by and between Spartanburg County, and AIB CLT1 LLC, a South Carolina limited liability company, for the development of a data center on real property located at 389 Tyger River Industrial Drive in the County "
+  - "To consider an Ordinance authorizing the execution and delivery of a Development Agreement by and between Spartanburg County, South Carolina and 300 Jones Road Associates LLC, a South Carolina limited liability company for the development of a data center on approximately 137 acres of real property "
+  - "Render second reading to an Ordinance authorizing the execution and delivery of a Development Agreement by and between Spartanburg County, Numara LLC, a Delaware limited liability company, and Valara Holdings LLC, a Delaware limited liability company, relating to the high-performance computing cente"
+  - "An ordinance authorizing the execution and delivery of a Development Agreement by and between Spartanburg County and 300 Jones Road Associates LLC, a South Carolina limited liability company for the development of a data center on approximately 137 acres of real property located at or near 430 Jones"
+- Spartanburg County Council (Valara), 2026-10-22, agenda: Special Called Meetings - Final Agendas, https://www.spartanburgcounty.gov/AgendaCenter/ViewFile/Agenda/_10222026-2051
+  - Leads named: Backup generat, VALARA, Valara, backup generat
+  - "Staff has asked to discuss with Council contractual terms regarding development agreements for Numara, LLC and Valara Holdings, LLC."
+  - "Consider rendering first reading to an Ordinance authorizing the execution and delivery of a Development Agreement by and between Spartanburg County, Numara LLC, a Delaware limited liability company, and Valara Holdings LLC, a Delaware limited liability company, relating to the high-performance comp"
+  - "STATE OF SOUTH CAROLINA ) ) ORDINANCE NO. _____ COUNTY OF SPARTANBURG ) AN ORDINANCE AUTHORIZING THE EXECUTION AND DELIVERY OF A DEVELOPMENT AGREEMENT BY AND BETWEEN SPARTANBURG COUNTY, NUMARA LLC, A DELAWARE LIMITED LIABILITY COMPANY, AND VALARA HOLDINGS LLC, A DELAWARE LIMITED LIABILITY COMPANY, R"
+  - "Spartanburg County, a political subdivision of the State of South Carolina ("County"), and Numara LLC, a Delaware limited liability company, as owner of the Property (as defined herein) and Valara Holdings LLC, a Delaware limited liability company with series, as ground lessee of the Property, on be"
+  - "WHEREAS, the Company has developed a data center and proposes to continue developing the Property as a data center of 457 MW consisting of substations, utility infrastructure, fiber infrastructure, administrative offices, security facilities, computer and technology assets, onsite power generation s"
+- Spartanburg County Council (Valara), 2026-10-21, agenda: Special Called Meeting Notice and Agenda | Executive Session, https://www.spartanburgcounty.gov/AgendaCenter/ViewFile/Agenda/_10212026-2050
+  - Leads named: Valara
+  - "Staff has asked to discuss with Council contractual terms regarding development agreements for Numara, LLC and Valara Holdings, LLC."
+- Spartanburg County Council (Valara), 2026-10-19, agenda: Main Agenda - Final, https://www.spartanburgcounty.gov/AgendaCenter/ViewFile/Agenda/_10192026-2048
+  - Leads named: Backup generat, FEE IN LIEU, Fee in Lieu, VALARA, Valara, backup generat, fee in lieu, fee-in-lieu
+  - "Receipt of legal advice subject to the attorney-client privilege regarding litigation related to data centers."
+  - "Staff has asked to discuss with Council contractual terms regarding development agreements for Numara, LLC and Valara Holdings, LLC; 300 Jones Road Associates, LLC and AIB CLT1, LLC."
+  - "Receive information and take desired action in reference to an Ordinance authorizing the execution and delivery of an Amended and Restated Fee in Lieu of Tax Agreement by and between Spartanburg County, South Carolina, and Michelin North America, Inc. with respect to certain economic development pro"
+  - "Receive information and take desired action in reference to a Resolution authorizing, under certain conditions, the execution and delivery by Spartanburg County, South Carolina of a Fee in Lieu of Tax Agreement with Red Rock Developments, LLC with respect to a project in the County whereby the proje"
+  - "Receive information and take desired action in reference to an Ordinance authorizing the execution and delivery of a Fee in Lieu of Tax Agreement by and between Spartanburg County, South Carolina and Red Rock Developments, LLC with respect to certain economic development property in the County, wher"
+- Aiken County Council and planning (Urquhart, data center campuses), 2026-12-08, agenda: December 8, 2026 CC Main Meeting DOCS, https://www.aikencountysc.gov/AgendaCenter/ViewFile/Agenda/_12082026-270
+  - Leads named: Fee In Lieu, Fee in Lieu, Fee-in-Lieu, fee in lieu, fee-in-lieu
+  - "(2) The Amendment Of That Certain Fee In Lieu Of Tax Agreement Dated As Of December 1, 2006 By And Between The County And The Company;"
+  - "(3) The Amendment Of That November 17, 2026 Council Meeting • MINUTES - Page 3 CC 4 Certain Fee In Lieu Of Tax Agreement Dated As Of December 1, 2011 By And Between The County And The Company;"
+  - "(4) The Execution And Delivery Of A Fee In Lieu Of Tax Agreement By And Between The County And Bridgestone Americas Tire Operations, LLC (Formerly Identified As Project Ranger) With Respect To Certain New Investment By The Company In The County;"
+  - "(3) The Amendment Of That Certain Fee In Lieu Of Tax Agreement Dated As Of December 1, 2011 By And Between The County And The Company;"
+  - "(ii) to covenant with such investors to accept certain fee in lieu of ad valorem tax (“FILOT”) payments, including, but not limited to, negotiated FILOT (“Negotiated FILOT”) payments made pursuant to the Negotiated FILOT Act, with respect to a project;"
+- Aiken County Council and planning (Urquhart, data center campuses), 2026-12-08, agenda: December 8, 2026 Main Council Meeting Agenda, https://www.aikencountysc.gov/AgendaCenter/ViewFile/Agenda/_12082026-271
+  - Leads named: Fee In Lieu
+  - "(2) The Amendment Of That Certain Fee In Lieu Of Tax Agreement Dated As Of December 1, 2006 By And Between The County And The Company;"
+  - "(3) The Amendment Of That Certain Fee In Lieu Of Tax Agreement Dated As Of December 1, 2011 By And Between The County And The Company;"
+  - "(4) The Execution And Delivery Of A Fee In Lieu Of Tax Agreement By And Between The County And Bridgestone Americas Tire Operations, LLC (Formerly Identified As Project Ranger) With Respect To Certain New Investment By The Company In The County;"
+- Aiken County Council and planning (Urquhart, data center campuses), 2026-11-17, agenda: November 17, 2026 Main Meeting Agenda, https://www.aikencountysc.gov/AgendaCenter/ViewFile/Agenda/_11172026-257
+  - Leads named: Fee In Lieu
+  - "(2) The Amendment Of That Certain Fee In Lieu Of Tax Agreement Dated As Of December 1, 2006 By And Between The County And The Company;"
+  - "(3) The Amendment Of That Certain Fee In Lieu Of Tax Agreement Dated As Of December 1, 2011 By And Between The County And The Company;"
+  - "(4) The Execution And Delivery Of A Fee In Lieu Of Tax Agreement By And Between The County And Bridgestone Americas Tire Operations, LLC (Formerly Identified As Project Ranger) With Respect To Certain New Investment By The Company In The County;"
+- Aiken County Council and planning (Urquhart, data center campuses), 2026-11-17, agenda: November 17, 2026 CC Meeting DOCS, https://www.aikencountysc.gov/AgendaCenter/ViewFile/Agenda/_11172026-258
+  - Leads named: Fee In Lieu, Fee in Lieu, Fee-In-Lieu, Fee-in-Lieu, fee in lieu, fee-in-lieu
+  - "Resolution Committing To Negotiate A Fee-In-Lieu Of Ad Valorem Taxes Agreement Between Aiken County and Project Ranger;"
+  - "(2) The Amendment Of That Certain Fee In Lieu Of Tax Agreement Dated As Of December 1, 2006 By And Between The County And The Company;"
+  - "(3) The Amendment Of That Certain Fee In Lieu Of Tax Agreement Dated As Of December 1, 2011 By And Between The County And The Company;"
+  - "(4) The Execution And Delivery Of A Fee In Lieu Of Tax Agreement By And Between The County And A Company Currently Identified At This Time As Project Ranger With Respect To Certain New Investment By The Company In The County;"
+  - "Harold Williams addressed Council re: the data center on Atomic Road."
+- Orangeburg County Council (Cope Station), 2026-12-07, agenda: County Council Regular Meeting Agenda, https://www.orangeburgcounty.org/AgendaCenter/ViewFile/Agenda/_12072026-577
+  - Leads named: Fee In Lieu
+  - "An Ordinance Authorizing the Execution and Delivery of a Fee In Lieu of Tax Agreement By and Between a Company Known for the Time Being as “Project Roll” (the “Company”) and Orangeburg County, Whereby Orangeburg County Will Enter Into a Fee In Lieu of Tax Agreement With the Company, Providing for Pa"
+- Orangeburg County Council (Cope Station), 2026-12-07, agenda: County Council Regular Meeting Agenda, https://www.orangeburgcounty.org/AgendaCenter/ViewFile/ArchivedAgenda/_12072026-326
+  - Leads named: Fee In Lieu
+  - "An Ordinance Authorizing the Execution and Delivery of a Fee In Lieu of Tax Agreement By and Between a Company Known for the Time Being as “Project Roll” (the “Company”) and Orangeburg County, Whereby Orangeburg County Will Enter Into a Fee In Lieu of Tax Agreement With the Company, Providing for Pa"
+- Orangeburg County Council (Cope Station), 2026-11-02, agenda: County Council Regular Meeting Agenda, https://www.orangeburgcounty.org/AgendaCenter/ViewFile/Agenda/_11022026-573
+  - Leads named: Fee In Lieu
+  - "An Ordinance An Ordinance Authorizing The Execution And Delivery Of A Fee In Lieu Of Tax Agreement By And Between A Company Known For The Time Being As “Project Roll” (The “Company”) And Orangeburg County, Whereby Orangeburg County Will Enter Into A Fee In Lieu Of Tax Agreement With The Company, Pro"
+  - "A Resolution To State The Commitment Of Orangeburg County To Enter Into A Fee In Lieu Of Tax Agreement With A Company Known For The Time Being As “Project Roll” And/Or Its Designee;"
+  - "To Provide The General Terms Of The Fee In Lieu Of Tax Agreement, Including The Provision Of A Special Source Revenue Credit;"
+  - "To Identify The Project For Purposes Of The Fee In Lieu Of Tax Simplification Act;"
+- Orangeburg County Council (Cope Station), 2026-11-02, minutes: , https://www.orangeburgcounty.org/AgendaCenter/ViewFile/Minutes/_11022026-573
+  - Leads named: Fee In Lieu, fee-in-lieu
+  - "OTHER MATTERS Orangeburg County Council Minutes (Regular Session) November 2, 2026 2 Wilber Shuler spoke in opposition to data centers in Orangeburg County, expressing concern that increased utility demand could result in higher utility costs for residents."
+  - "An Ordinance Authorizing The Execution And Delivery Of A Fee In Lieu Of Tax Agreement By And Between A Company Known For The Time Being As “Project Roll” (The “Company”) And Orangeburg County, Whereby Orangeburg County Will Enter Into A Fee In Lieu Of Tax Agreement With The Company, Providing For Pa"
+  - "Council considered first reading, by title only, of an ordinance authorizing the execution and delivery of a fee-in-lieu-of-tax agreement with a company identified for the meeting as Project Rule, together with a related resolution."
+  - "A Resolution To State The Commitment Of Orangeburg County To Enter Into A Fee In Lieu Of Tax Agreement With A Company Known For The Time Being As “Project Roll” And/Or Its Designee;"
+  - "To Provide The General Terms Of The Fee In Lieu Of Tax Agreement, Including The Provision Of A Special Source Revenue Credit;"
+- Orangeburg County Council (Cope Station), 2026-09-21, agenda: County Council Regular Meeting Agenda, https://www.orangeburgcounty.org/AgendaCenter/ViewFile/Agenda/_09212026-567
+  - Leads named: Fee-In-Lieu
+  - "An Ordinance Authorizing Pursuant To Title 12, Chapter 44 Of The Code Of Laws Of South Carolina 1976, As Amended, The Execution And Delivery Of A Fee-In-Lieu Of Ad Valorem Taxes Agreement, By And Between Orangeburg County, South Carolina And The Okonite Company, Inc., A Company Previously Known To T"
+- Orangeburg County Council (Cope Station), 2026-09-21, minutes: , https://www.orangeburgcounty.org/AgendaCenter/ViewFile/Minutes/_09212026-567
+  - Leads named: Fee-In-Lieu, fee-in-lieu
+  - "An Ordinance Authorizing Pursuant To Title 12, Chapter 44 Of The Code Of Laws Of South Carolina 1976, As Amended, The Execution And Delivery Of A Fee-In-Lieu Of Ad Valorem Taxes Agreement, By And Between Orangeburg County, South Carolina And The Okonite Company, Inc., A Company Previously Known To T"
+  - "The County Attorney explained that the project had previously received a fee-in-lieu-of-tax arrangement and that the requested action would formally include the property in the multi- county industrial park as a precaution."
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-11-12, packet: 12.01.2026 Agenda Packet CCM, https://www.andersoncountysc.org/wp-content/uploads/2026/11/12.01.2026-Agenda-Packet-CCM.pdf
+  - Leads named: Fee in Lieu, fee in lieu
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax and special source credit agreement by and between Anderson County, South Carolina and a company identified for the time being as Project Patriot, with respect to certain economic development property in the county, whereby "
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax and special source credit agreement by and between Anderson County, South Carolina and a company identified for the time being as Project Butterfly with respect to certain economic development property in the county, whereby"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax and special source credit agreement by and between Anderson County, South Carolina and a company identified for the time being as Project Badger with respect to certain economic development property in the county, whereby su"
+  - "An Ordinance authorizing the execution and delivery of a special source revenue credit agreement by and among Anderson County, South Carolina, the City of Anderson, and a company identified for the time being as Project Peak, with respect to special source revenue credits to be applied against fee i"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and a company or companies known to the county at this time as Project Foxhound with respect to certain economic development property in the county, whereby such prope"
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-11-11, packet: 11.17.2026 County Council Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/11/11.17.2026-County-Council-Agenda-Packet-1.pdf
+  - Leads named: FEE IN LIEU, Fee in Lieu, fee in lieu
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax and special source credit agreement by and between Anderson County, South Carolina and a company identified for the time being as Project Patriot, with respect to certain economic development property in the county, whereby "
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax and special source credit agreement by and between Anderson County, South Carolina and JD Anderson SC, L.L.C."
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and SC Anderson Elrod, LLC with respect to certain economic development property in the county, whereby such property will be subject to certain payments in lieu of ta"
+  - "ORDINANCE NO. 2026-059 AN ORDINANCE AUTHORIZING THE EXECUTION AND DELIVERY OF A FEE IN LIEU OF TAX AND SPECIAL SOURCE CREDIT AGREEMENT BY AND BETWEEN ANDERSON COUNTY, SOUTH CAROLINA AND A COMPANY IDENTIFIED FOR THE TIME BEING AS PROJECT PATRIOT, WITH RESPECT TO CERTAIN ECONOMIC DEVELOPMENT PROPERTY "
+  - "The following is a summary of the key provisions of this Fee in Lieu of Tax and Special Source Credit Agreement."
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-10-11, packet: 11.03.2026 Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/10/11.03.2026-CCM-Agenda-Packet.pdf
+  - Leads named: FEE IN LIEU, Fee in Lieu, fee in lieu
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax and special source credit agreement by and between Anderson County, South Carolina and JD Anderson SC, L.L.C."
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and SC Anderson Elrod, LLC with respect to certain economic development property in the county, whereby such property will be subject to certain payments in lieu of ta"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax and special source credit agreement by and between Anderson County, South Carolina and a company identified for the time being as Project Patriot, with respect to certain economic development property in the county, whereby "
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and a company known to the county at this time as Project Big Brother (Gray Industrial Realty 8, LLC) with respect to certain economic development property in the coun"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and a company or companies known to the county at this time as Project Elrod with respect to certain economic development property in the county, whereby such property"
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-10-10, packet: 10.20.2026 Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/10/10.20.2026-County-Council-Agenda-Packet.pdf
+  - Leads named: Fee in Lieu, fee in lieu
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and a company or companies known to the county at this time as Project Elrod with respect to certain economic development property in the county, whereby such property"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax and special source credit agreement by and between Anderson, South Carolina and [Project St Nick] with respect to certain economic development property in the county, whereby such property will be subject to certain payments"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and a company known to the county at this time as Project Big Brother with respect to certain economic development property in the county, whereby such property will b"
+  - "A Resolution authorizing and approving the assignment and assumption of a fee in lieu of tax and incentive agreement by and among Anderson County, South Carolina and Electrolux Home Products, Inc; and other matters related thereto."
+  - "The following is a summary of the key provisions of this Fee in Lieu of Tax and Special Source Credit Agreement (the “Fee Agreement”."
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-10-06, packet: 10.06.2026 Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/10/County-Council-Agenda-Packet-October-6-2026.pdf
+  - Leads named: FEE IN LIEU, Fee in Lieu, fee in lieu, fee-in-lieu
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax and special source credit agreement by and between Anderson, South Carolina and [Project St Nick] with respect to certain economic development property in the county, whereby such property will be subject to certain payments"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and a company known to the county at this time as Project Big Brother with respect to certain economic development property in the county, whereby such property will b"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and a company or companies known to the county at this time as Project Elrod with respect to certain economic development property in the county, whereby such property"
+  - "A Resolution authorizing and approving the assignment and assumption of a fee in lieu of tax and incentive agreement by and among Anderson County, South Carolina and Electrolux Home Products, Inc; and other matters related thereto."
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax and special source credit agreement by and between Anderson, South Carolina and [Project St Nick] with respect to certain economic development property in the county, whereby such property will be subject to certain payments"
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-09-09, packet: 9.15.2026 Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/09/9.15.2026-Agenda-Packet-CCM.pdf
+  - Leads named: Fee in Lieu, fee in lieu
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax and special source credit agreement by and between Anderson, South Carolina and [Project St Nick] with respect to certain economic development property in the county, whereby such property will be subject to certain payments"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and a company known to the county at this time as Project Big Brother with respect to certain economic development property in the county, whereby such property will b"
+  - "The following is a summary of the key provisions of this Fee in Lieu of Tax and Special Source Credit Agreement."
+  - "This summary is inserted for convenience only and does not constitute a part of this Fee in Lieu of Tax and Special Source Credit Agreement or a summary compliant with Section 12-44-55 of the Code."
+  - "(b) encourage industries now located in the State to expand their investments and thus make use of and employ manpower, products, and other resources of the State; and (c) enter into a fee agreement with entities meeting the requirements of the FILOT Act, which identifies certain property of such en"
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-08-09, packet: 9.01.2026 Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/08/9.01.2026-County-Council-Agenda-Packet.pdf
+  - Leads named: Fee in Lieu, fee in lieu
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax and special source credit agreement by and between Anderson County, South Carolina and Artiflex, LLC and Red Bullet 25, LLC, formerly known to the County as Project Flat Rock, with respect to certain economic development pro"
+  - "An Ordinance imposing a moratorium on the acceptance, processing, or approval of development applications for data centers and all other land use or development approvals for data centers; and other matters related thereto."
+  - "The following is a summary of the key provisions of this Fee in Lieu of Tax and Special Source Credit Agreement."
+  - "This summary is inserted for convenience only and does not constitute a part of this Fee in Lieu of Tax and Special Source Credit Agreement or a summary compliant with Section 12-44-55 of the Code."
+  - "(b) encourage industries now located in the State to expand their investments and thus make use of and employ manpower, products, and other resources of the State; and (c) enter into a fee agreement with entities meeting the requirements of the FILOT Act, which identifies certain property of such en"
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-08-08, packet: 8.18.2026 Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/08/8.18.2026-County-Council-Agenda-Packet.pdf
+  - Leads named: Fee in Lieu, Fee in lieu, fee in lieu
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax and special source credit agreement by and between Anderson County, South Carolina and Artiflex, LLC and Red Bullet 25, LLC, formerly known to the County as Project Flat Rock, with respect to certain economic development pro"
+  - "An Ordinance imposing a moratorium on the acceptance, processing, or approval of development applications for data centers and all other land use or development approvals for data centers; and other matters related thereto."
+  - "The following is a summary of the key provisions of this Fee in Lieu of Tax and Special Source Credit Agreement."
+  - "This summary is inserted for convenience only and does not constitute a part of this Fee in Lieu of Tax and Special Source Credit Agreement or a summary compliant with Section 12-44-55 of the Code."
+  - "(b) encourage industries now located in the State to expand their investments and thus make use of and employ manpower, products, and other resources of the State; and (c) enter into a fee agreement with entities meeting the requirements of the FILOT Act, which identifies certain property of such en"
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-07-21, packet: 7.21.2026 Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/07/County-Council-Agenda-Packet-7.21.2026.pdf
+  - Leads named: FEE IN LIEU, Fee in Lieu, Fee in lieu, fee in lieu
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and among Anderson County, South Carolina, International Vitamin Corporation, and Nutra Manufacturing, LLC with respect to certain economic development property in the county, whereby such property will be subje"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and among Anderson County, South Carolina, RES South Carolina Holdings, LLC, and Arthrex Manufacturing, Inc. with respect to certain economic development property in the county, whereby such property will be sub"
+  - "An Ordinance imposing a moratorium on the acceptance, processing, or approval of development applications for data centers and all other land use or development approvals for data centers; and other matters related thereto."
+  - "But there's a lot of questions as 50 far as what are we giving up for these fee in lieu of 7 Anderson County Council - County Council Meeting - June 16, 2026 1 tax deals, and how much is this costing the taxpayers 2 for 30 to 50 years."
+  - "We should have a strategic plan on the kind of 19 industries we wish to bring to this county, in which 20 case would authorize a fee in lieu of tax deal. 21 So, thank you very much for listening."
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-07-08, packet: 8.04.2026 County Council Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/07/8.04.2026-County-Council-Agenda-Packet.pdf
+  - Leads named: Fee in Lieu, fee in lieu
+  - "I was 32 years with Hewlett-Packard. 4 I ran a number of organizations that helped clients put 5 in data centers."
+  - "I spent eight years as the director 6 of operations at a large church in Georgia, where the 7 data center was part of my responsibility. 8 And so I read the minutes of the last Council 9 meeting, and thank you, Councilman Davis, for the 10 proposal for the moratorium."
+  - "I currently own a small 11 consulting firm, and I deliver artificial intelligence 12 workshops primarily to churches and nonprofits, and I'm 13 a firm believer that we need to maintain AI leadership 14 as a country, especially for national security reasons 15 and just because of the productivity tha"
+  - "Allow me to explain. 21 Even five years ago, most data centers that were 22 built were very quiet in nature."
+  - "They have to use lots and lots of water. 31 And they generate -- they can generate lots of noise. 32 That's not in every situation, but that's a problem. 33 So you might have a data center in a county that's 34 a great neighbor, and you might have one that's 35 constructed for AI that's a disaster t"
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-06-29, agenda: 6.29.2026 Amended Agenda Special Called Meeting, https://www.andersoncountysc.org/wp-content/uploads/2026/06/Amended-Agenda-Special-Called-CCM-June-29-2026.pdf
+  - Leads named: fee in lieu
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement and a special source credit agreement by and between Anderson County, South Carolina and a company currently known to the county as Project Flat Rock, with respect to certain economic development property in the co"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and a company known to the county at the time as Project Health with respect to certain economic development property in the county, whereby such property will be subj"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and a company or companies known to the county at this time as Project Next with respect to certain economic development property in the county, whereby such property "
+  - "An Ordinance imposing a moratorium on the acceptance, processing, or approval of development applications for data centers and all other land use or development approvals for data centers; and other matters related thereto."
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-06-01, packet: 6.29.2026 Special Called Agenda, https://www.andersoncountysc.org/wp-content/uploads/2026/06/1-Agenda-Packet-County-Council-Special-Called-6.29.2026.pdf
+  - Leads named: FEE IN LIEU, Fee in Lieu, Fee in lieu, fee in lieu
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement and a special source credit agreement by and between Anderson County, South Carolina and a company currently known to the county as Project Flat Rock, with respect to certain economic development property in the co"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and a company known to the county at the time as Project Health with respect to certain economic development property in the county, whereby such property will be subj"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and a company or companies known to the county at this time as Project Next with respect to certain economic development property in the county, whereby such property "
+  - "An Ordinance imposing a moratorium on the acceptance, processing, or approval of development applications for data centers and all other land use or development approvals for data centers; and other matters related thereto."
+  - "ORDINANCE NO. 2026-033 AN ORDINANCE AUTHORIZING THE EXECUTION AND DELIVERY OF A FEE IN LIEU OF TAX AND SPECIAL SOURCE CREDIT AGREEMENT BY AND BETWEEN ANDERSON COUNTY, SOUTH CAROLINA AND A COMPANY CURRENTLY KNOWN TO THE COUNTY AS PROJECT FLAT ROCK, WITH RESPECT TO CERTAIN ECONOMIC DEVELOPMENT PROPERT"
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-05-06, packet: 6.02.2026 Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/05/6.02.2026-Agenda-Packet.pdf
+  - Leads named: fee in lieu
+  - "So, I'm coming 18 to speak about two items, but mostly on the fee in lieu 19 agreement that Mr."
+  - "Wilson have brought 30 up prior to awarding this new fee in lieu."
+  - "I've seen there is no buffer at all 17 between William Wilson's property and this, this data 18 center, the Vertiv (verbatim) Data Center."
+  - "Nothing 19 wrong with data centers."
+  - "Typically, the data centers and, and 20 these spec buildings are happy to put a buffer up."
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-05-05, packet: 5.05.2026 Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/05/5.05.2026-Agenda-Packet.pdf
+  - Leads named: FEE IN LIEU, Fee-in-Lieu, fee in lieu
+  - "A Resolution with respect to consenting to the transfer via an assignment of interest of 134 Long Road Owner, LLC to Stag Industrial Holdings, LLC of the fee in lieu of tax agreement dated as of December 31, 2024 by and between Anderson County and 134 Long Road Owner, LLC; and other matters related "
+  - "A Resolution authorizing a five year extension of the investment period under that certain fee in lieu of tax and special source credit agreement between Anderson County, South Carolina and Decennial SC, LLC; and other matters related thereto."
+  - "Moving on to 17 item number 7(a), Ordinance’s third reading. 18 This is 7(a), 2026-014, an Ordinance to amend 19 Division 2 of Chapter 24, Section 24-49 (Planning 20 Commission) of the Code of Ordinances, Anderson County, 21 South Carolina, to add a provision that a Planning 22 Commission member can"
+  - "The Planning 31 Commission -- I don’t know of a Planning Commission -- 32 I ain’t saying it never has happened, but I’ve never 33 known them to be involved in a fee in lieu agreement. 34 And that’s what the Economic Development thing was 35 about, fee in lieu agreements, because they’re on the 36 fo"
+  - "By 1986 Anderson County was able to address its own property and liability insurance, offer a fee in lieu of taxes for industrial development valued at $85 million of more (1988), develop industrial or business parks (1989), local government sales tax including the onecent local option sales tax (19"
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-05-05, packet: 05.19.2026 Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/05/05.19.2026-Agenda-Packet.pdf
+  - Leads named: FEE IN LIEU, fee in lieu
+  - "A Resolution with respect to consenting to the transfer via an assignment of interest of 134 Long Road Owner, LLC to Stag Industrial Holdings, LLC of the fee in lieu of tax agreement dated as of December 31, 2024, by and between Anderson County and 134 Long Road Owner, LLC; and other matters related"
+  - "Thayer. 9 Moving on to item number 8(a), Resolution 8(a), 10 2026-023, a Resolution with respect to consenting to 11 the transfer via an assignment of interest of 134 Long 12 Road Owner, LLC to Stag Industrial Holdings, LLC of the 13 fee in lieu of tax agreement dated as of December 31, 14 2024 by a"
+  - "Moving on to 24 item number (b), 2026-024, a Resolution authorizing a 25 five year extension of the investment period under that 26 certain fee in lieu of tax and special source credit 27 agreement between Anderson County, South Carolina and 28 Decennial SC, LLC; and other matters related thereto. 2"
+  - "Certainly not the waters, which we as- sume have no function except to turn turbines, float barges, and carry off sewage."
+  - "TO STAG INDUSTRIAL HOLDINGS, LLC OF THE FEE IN LIEU OF TAX AGREEMENT DATED AS OF DECEMBER 31, 2024 BY AND BETWEEN ANDERSON COUNTY AND 134 LONG ROAD OWNER, L.L.C.;"
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-04-04, packet: 4.21.2026 Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/04/4.21.2026-Agenda-Packet.pdf
+  - Leads named: FEE IN LIEU, Fee in Lieu, Fee in lieu, Fee-in-Lieu, fee in lieu
+  - "An Ordinance to amend Division 2 of Chapter 24, Section 24-49 (Planning Commission) of the Code of Ordinances, Anderson County, South Carolina, to add a provision that a Planning Commission member cannot have an interest in property on which a fee in lieu of tax agreement and/or a special source rev"
+  - "This fee in lieu deal is for 4 19 percent, not the, not the standard 6 percent and it's 20 for 40 years. 21 I understand there's a concern at the County 22 Council level that we're worried if we vote this down, 23 that we might actually lose the, lose the power plant 24 and we won't get anything."
+  - "But I would like you 34 to be as instrumental in voting this fee in lieu deal 35 down to get the maximum tax revenue so we could 36 possibly put it towards our roads."
+  - "It is the primary tool the state uses 20 to determine how much money it sends to our local 21 classroom. 22 And here's the trap we will fall into by approving 23 this fee in lieu."
+  - "But 33 here's the reality, that wealth is a phantom because of 34 the lenient fee in lieu terms that you are proposing, 35 the actual cash coming into our county won't nearly 36 match the value the state thinks we have."
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-03-03, packet: 3.3.2026-Agenda-Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/03/3.3.2026-Agenda-Packet.pdf
+  - Leads named: CENTRAL ELECTRIC, Central Electric, FEE IN LIEU, Fee in Lieu, fee in lieu
+  - "And Ordinance to amend Division 9 (Economic Advisory Board) of Chapter 2 of the Code of Ordinances, Anderson County, South Carolina, to add a provision that board voting members cannot have an interest in property on which a fee in lieu of tax agreement or a special source revenue agreement is propo"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and a company or companies known to the county at this time as [Project Flyrod #1] with respect to certain economic development property in the county whereby such pro"
+  - "An Ordinance to amend Division 2 of Chapter 24, Section 24-49 to add a provision that a Planning Commission member cannot have an interest in property on which a fee in lieu of tax agreement and/or a special source revenue agreement is proposed; and other matters related thereto."
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and Duke Energy Carolinas, LLC with respect to certain economic development property in the county, whereby such property will be subject to certain payments in lieu o"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax and special source credit agreement by and among Anderson County, South Carolina and companies know to the county and referred to at this time as “Project Bento” with respect to certain economic development property in the c"
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-03-03, packet: 3.17.2026 Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/03/3.17.2026-Agenda-Packet.pdf
+  - Leads named: CENTRAL ELECTRIC, Central Electric, FEE IN LIEU, Fee in Lieu, fee in lieu
+  - "An Ordinance to amend Division 2 of Chapter 24, Section 24-49 (Planning Commission) of the Code of Ordinances, Anderson County, South Carolina, to add a provision that a Planning Commission member cannot have an interest in property on which a fee in lieu of tax agreement and/or a special source rev"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and Duke Energy Carolinas, LLC with respect to certain economic development property in the county, whereby such property will be subject to certain payments in lieu o"
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax and special source credit agreement by and among Anderson County, South Carolina and companies know to the county and referred to at this time as “Project Bento” with respect to certain economic development property in the c"
+  - "Show the motion carries 18 Anderson County Council - County Council Meeting - March 3, 2026 1 unanimously. 2 We’re going to move on now to item number (c), 3 2026-014, an Ordinance to amend Division 2 of Chapter 4 24, Section 24-49 to add a provision that a 5 Planning Commission member cannot have a"
+  - "I’m not aware 18 of the fee in lieu of tax issues coming up before the 19 Planning Commissioners, but we have had a lot of 20 citizens fussing at us individually, about too many of 21 us realtors and developers on the Planning Commission 22 Board."
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-02-02, packet: 2.17.2026 Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/02/2.17.2026-Agenda-Packet-1.pdf
+  - Leads named: Fee in Lieu, fee in lieu
+  - "An Ordinance authorizing the execution and delivery of a fee in lieu of tax agreement by and between Anderson County, South Carolina and a company or companies known to the county at this time as [Project Flyrod #1] with respect to certain economic development property in the county whereby such pro"
+  - "The following is a summary of the key provisions of this Fee in Lieu of Tax and Special Source Credit Agreement."
+  - "This summary is inserted for convenience only and does not constitute a part of this Fee in Lieu of Tax and Special Source Credit Agreement or a summary compliant with Section 12-44-55 of the Code."
+  - "(b) encourage industries now located in the State to expand their investments and thus make use of and employ manpower, products, and other resources of the State; and (c) enter into a fee agreement with entities meeting the requirements of the FILOT Act, which identifies certain property of such en"
+  - "Inasmuch as the Company anticipates an initial investment of sums sufficient for the Project to qualify for a fee in lieu of tax arrangement under Section 12-44-50(A)(1) of the FILOT Act, the County and the Company have negotiated the amount of the FILOT Payments in accordance therewith."
+- Anderson County Council and Planning Commission (Anderson natural gas plant, Rainey, Lee), 2026-01-02, packet: 2.3.2026 Agenda Packet, https://www.andersoncountysc.org/wp-content/uploads/2026/01/2.3.2026-Agenda-Packet.pdf
+  - Leads named: fee in lieu
+  - "An Ordinance to amend Division 9 (Economic Advisory Board) of Chapter 2 of the Code of Ordinances, Anderson County, South Carolina, to add a provision that board voting members cannot have an interest in property on which a fee in lieu of tax agreement or a special source revenue agreement is propos"
+  - "WHEREAS, Anderson County Council adopts ordinances which approve, pursuant to state law, economic development projects involving fee in lieu of tax agreements and/or special source revenue agreements;"
+  - "Section 2-654 (3) No voting member of the board shall have an interest in a property on which an economic development project is proposed which has a fee in lieu of tax agreement and/or a special source revenue agreement."
+  - "If a voting member of the board has such an interest in property, the county council shall not entertain a request for a fee in lieu of tax agreement and/or a special source revenue agreement for that property."
+
+## Other power or data center mentions
+
+- Beaufort County Council and committees, 2026-11-09, agenda: County Council Meeting Agenda, https://beaufortcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8773,plainText=false)
+  - "An Ordinance authorizing Beaufort County Council to declare a temporary moratorium on the acceptance, processing, approval, or issuance of certain applications, permits, and approvals for data centers in Beaufort County, South Carolina; providing for a comprehensive study of the potential cumulative"
+- Beaufort County Council and committees, 2026-11-02, agenda: Natural Resources Committee Agenda, https://beaufortcosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8760,plainText=false)
+  - "An Ordinance authorizing Beaufort County Council to declare a temporary moratorium on the acceptance, processing, approval, or issuance of certain applications, permits, and approvals for data centers in Beaufort County, South Carolina; providing for a comprehensive study of the potential cumulative"
+- Pickens County Council (W S Lee area), 2026-12-07, agenda: Pickens County Council Meeting Agenda, https://pickenscosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1216,plainText=false)
+  - "ORDINANCES FOR SECOND READING: a) Second Reading of Ordinance No. 694 Establishing a Six-Month Moratorium on Data Centers and Other Matters Related Thereto b) Second Reading of Ordinance No. 696 Approving a Development Agreement Concerning Speedway Business and Technology Park, Authorizing the Execu"
+- Pickens County Council (W S Lee area), 2026-12-03, packet: Pickens County Council UDSO Ad Hoc Committee Agenda Packet, https://pickenscosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1215,plainText=false)
+  - "Data Centers – Frank Holdman, a led attorney on Data Centers, will speak at the November Council meeting."
+  - "Councilor Linvill asked about the time limits of potential moratoriums on data centers."
+  - "Vice Chairman Saitta stated he felt it was unlikely a data center would come to Pickens County without tax incentives."
+  - "Administrator Roper stated that recently someone asked during an unrelated meeting about the Council’s appetite for incentivizing a data center."
+- Pickens County Council (W S Lee area), 2026-11-02, agenda: Pickens County Council Meeting Agenda, https://pickenscosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1200,plainText=false)
+  - "OTHER AGENDA ITEMS: a) Data Center Presentation by Mr."
+- Pickens County Council (W S Lee area), 2026-11-02, packet: Pickens County Council Meeting Agenda Packet, https://pickenscosc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1202,plainText=false)
+  - "OTHER AGENDA ITEMS: a) Data Center Presentation by Mr."
+  - "And stated the committee is reviewing: o Residential/neighborhood noise – no action, under advice of Sheriff o Industrial noise – no action, already regulated o Construction noise – proposed update of language to UDSO o Special event ordinance – permit process under consideration o Data Centers Chai"
+  - "Councilor Linvill made a motion to add a First Reading in Title Only for a moratorium on data centers to the November 2, 2026, Council meeting."
+  - "Councilor Linvill asked Administrator Roper stated that previously he was able to answer that Pickens County had not been approached; however, now the county has had a developer ask the question about county’s appetite for data centers."
+  - "Chairman Saitta stated he is against data centers but that it would be unlikely for a data center to come to Pickens County because the Council would not support tax incentives."
+- Cherokee County Council (Broad River, Mill Creek, Cherokee cogeneration), 2026-02-05, agenda: February 5, 2026, https://cherokeecountysc.gov/wp-content/uploads/2026/02/Agenda-2-5-2026.pdf
+  - "PUBLIC COMMENT REGARDING THE DATA CENTER:"
+- Cherokee County Council (Broad River, Mill Creek, Cherokee cogeneration), date not shown, agenda: January 20, 2026, https://cherokeecountysc.gov/wp-content/uploads/2026/01/AGENDA-REG-MEET-12026.pdf
+  - "PUBLIC COMMENT REGARDING THE DATA CENTER: • Courtney Smith • Allison Tracy • Asia Arnold • Denise Maista 7."
+- Cherokee County Council (Broad River, Mill Creek, Cherokee cogeneration), date not shown, minutes: January 20, 2026, https://cherokeecountysc.gov/wp-content/uploads/2026/02/Minutes-1-20-26.pdf
+  - "Courtney Smith spoke to council regarding the AI Data Centers and the hidden community impact that these businesses bring."
+  - "She closed by saying that communities deserve resident approval before AI Data centers are built; no secrecy; no hidden deals; and full transparency."
+  - "Allison Tracy spoke to council regarding the A1 Data Centers."
+  - "Asia Arnold spoke against the Data Centers in Cherokee County."
+- Cherokee County Council (Broad River, Mill Creek, Cherokee cogeneration), date not shown, minutes: February 5, 2026, https://cherokeecountysc.gov/wp-content/uploads/2026/02/Minutes-2-5-26.pdf
+  - "Denise Maista spoke to council giving her concerns regarding the Data Center."
+- Spartanburg County Council (Valara), 2026-12-01, agenda: December 1, 2026 PC Meeting, https://www.spartanburgcounty.gov/AgendaCenter/ViewFile/Agenda/_12012026-2059
+  - "O-19-29) for the development of Data Centers (No Action Requested) Todd Okolichany presented the planning process for Amendments to the Performance Zoning Ordinance, (Ordinance No."
+  - "O-19-29) for the development of Data Centers."
+- Spartanburg County Council (Valara), 2026-11-03, agenda: November 3, 2026 PC Meeting, https://www.spartanburgcounty.gov/AgendaCenter/ViewFile/Agenda/_11032026-2053
+  - "O-19-29) for the development of Data Centers (No Action Requested) 10."
+- Spartanburg County Council (Valara), 2026-10-27, agenda: October 27, 2026 BZA Agenda, https://www.spartanburgcounty.gov/AgendaCenter/ViewFile/Agenda/_10272026-2052
+  - "CHAVEZ CARMELO SET U METER PIN: 6-13-10-134.00 1 DEED: 123H / 442 WATER TELEACOM 2" REBAR FOUND PLAT: 9 / 33 MW MANHOLE T MANHOLE W H NEWMAN ESTATE SUBDIVISION LOT 2 ZONING:"
+- Spartanburg County Council (Valara), 2026-10-04, agenda: Travel Notice, https://www.spartanburgcounty.gov/AgendaCenter/ViewFile/Agenda/_10042026-2046
+  - "Members will be joined by County staff and others as they learn from community leaders, utility executives, and industry experts about Loudon County’s experience with data center development."
+- Spartanburg County Council (Valara), 2026-09-22, agenda: September 22, 2026 BZA Agenda, https://www.spartanburgcounty.gov/AgendaCenter/ViewFile/Agenda/_09222026-2042
+  - "On June 22, 2026, Spartanburg County Council passed First Reading of an ordinance imposing a moratorium on the acceptance, processing, or approval of development applications for new data centers, as well as all other land use or development approvals for data centers."
+  - "Based on Planning Staff’s experience, staff determined the application was for a data center, and in light of the Pending Ordinance Doctrine, Spartanburg County Planning and Development could not accept applications for new data centers."
+  - "Thomas Davies asked whether an applicant submitting a development application is required to identify the proposed use, noting that in this case, the applicant did not identify the project as a data center."
+  - "He noted that the applicant's engineers, Thomas & Hutton, submitted a response addressing all five items on June 29, 2026, and that the County had not subsequently challenged that response. 7 Attorney Sam Outten also provided background regarding the property's prior approvals and the applicant's un"
+  - "Outten referenced a 2022 County incentive agreement identifying a data processing facility as the intended use, an October 2025 letter from Laurie Oakman stating that the ULMO does not prohibit data centers and that they are reviewed as industrial uses, and a zoning verification letter issued in Oct"
+- Orangeburg County Council (Cope Station), 2026-10-05, minutes: , https://www.orangeburgcounty.org/AgendaCenter/ViewFile/Minutes/_10052026-568
+  - "He also discussed data centers, water and power infrastructure, zoning regulations, and the potential impact of changing property lines and the County tax base."
+
+## Not read by a script
+
+- Greenville County Council: index page http://www.greenvillecounty.org/apps/DirectoryListings/countycouncilagendas/ not read (status 000)
+- Lexington County Council (McMeekin Station, data center leads): lexingtoncountysc.gov does not answer and www.lex-co.com returns 404 for its agenda paths; the county uses lex-co.com. The sweep searches the county's site by hand and asks the clerk for agendas that name a data center or generator
+- Kershaw County Council (Project Ballast, Bethune Energy): kershaw.sc.gov answers 200 but its council pages list no dated files; ask the clerk for 2025 and 2026 agendas and minutes naming Project Ballast or Bethune Energy
+- Fairfield and Calhoun counties (Parr, Columbia energy center): fairfieldsc.com lists news items only and calhouncounty.sc.gov does not answer; ask the clerks
+- Charleston County and the Charleston, Goose Creek and Moncks Corner councils (Bushy Park, Hagood, data centers): the agenda pages build file lists by script; the sweep reads them by name search and the permit system is eplweb.charlestoncounty.gov/energov_prod/selfservice
+- Santee Cooper board of directors: https://www.santeecooper.com/about/leadership/board-meetings/ lists the schedule, agendas and minutes; the sweep reads it by hand (it is a state agency, so its board packets name the Canadys, Winyah and Cross plans)
+- Economic development: SC Department of Commerce, county development boards and fee-in-lieu agreements: no single announcement list was found; county council ordinances name the project codes. The sweep searches Berkeley, Colleton, Lexington, Aiken and Anderson ordinances for data center project names

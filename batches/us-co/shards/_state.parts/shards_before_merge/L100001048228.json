@@ -1,0 +1,140 @@
+{
+ "meta": {
+  "plant_id": "L100001048228",
+  "plant_name": "Canyon Peak Power Station",
+  "state": "Colorado",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T13:00:00-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001055325",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- The EIA-860M table for October 2026, at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 68741, generators CPP_1 to CPP_6, shows each as 26.1 MW, GT, status '(OP) Operating', operating month 8, year 2026.\n- The Energy Information Administration list the Energy Innovation Project and the Sierra Club call under construction is older than this file, so GEM's operating status stands.\n- A TransAlta quarterly report at https://www.sec.gov/Archives/edgar/data/0001144800/000114480026000041/q22026newsreleasecombined.htm (Acquisition section) still said in mid 2026 that the sale depends on Canyon Peak reaching commercial in-service, which was expected in the third quarter. No document saying the sale closed was found.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2026,
+       "period": "August",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA-860M lists all six turbines operating from August 2026"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.stblaw.com/about-us/news/view/2026/06/10/transalta-to-acquire-mountain-peak-power-and-canyon-peak-power"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.stblaw.com/about-us/news/view/2026/06/10/transalta-to-acquire-mountain-peak-power-and-canyon-peak-power",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power:\n- Open https://www.stblaw.com/about-us/news/view/2026/06/10/transalta-to-acquire-mountain-peak-power-and-canyon-peak-power. It describes Mountain Peak Power and Canyon Peak Power as gas peaking plants with a long-term contract with a Colorado cooperative.\n- A peaking plant that serves a contract is not a backup unit, so Backup Power stays no.\n- The EIA table lists the sector as IPP Non-CHP, not standby."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "No retirement, mothballing or owner change was found. The TransAlta purchase was announced in June 2026 and was expected to close in the fourth quarter of 2026. The owner stays Canyon Peak Power LLC until a closed sale is reported."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001055325",
+   "concern_type": "Owner(s)",
+   "question": "Has TransAlta closed its purchase of Canyon Peak Power?",
+   "finding": "TransAlta agreed in June 2026 to buy Canyon Peak Power from Blackstone, with closing expected early in the fourth quarter of 2026. No document found says the sale closed.",
+   "recommendation": "Leave the owner as Canyon Peak Power LLC. Add the pending sale to Notes and put it on the possible-updates sheet.",
+   "note": "The announcement is at https://www.stblaw.com/about-us/news/view/2026/06/10/transalta-to-acquire-mountain-peak-power-and-canyon-peak-power and the quarterly report is at https://www.sec.gov/Archives/edgar/data/0001144800/000114480026000041/q22026newsreleasecombined.htm in the Acquisition section.",
+   "refs": [
+    "https://www.stblaw.com/about-us/news/view/2026/06/10/transalta-to-acquire-mountain-peak-power-and-canyon-peak-power",
+    "https://www.sec.gov/Archives/edgar/data/0001144800/000114480026000041/q22026newsreleasecombined.htm"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 68741 rows read."
+  },
+  {
+   "url": "https://www.stblaw.com/about-us/news/view/2026/06/10/transalta-to-acquire-mountain-peak-power-and-canyon-peak-power",
+   "used_for": [
+    "Backup Power",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001144800/000114480026000041/q22026newsreleasecombined.htm",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Fetched through the declared SEC route."
+  },
+  {
+   "url": "https://www.power-technology.com/news/transalta-1bn-deal-acquire-two-gas-plants/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "failed",
+   "note": "Verifier did not find the word peaking."
+  },
+  {
+   "url": "https://energynews.pro/en/transalta-buys-two-colorado-gas-peaking-plants-in-a-1-billion-deal",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "failed",
+   "note": "Verifier did not find expected text."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d4f1u58q7easr8ra1ej0",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Lead site, not cited."
+  }
+ ]
+}

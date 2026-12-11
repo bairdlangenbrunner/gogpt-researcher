@@ -1,0 +1,95 @@
+{
+  "_about": "Queue settings for pull_queues.py --state NV. name is the State/Province value in the GEM export. Nevada has no regional transmission organization market. NV Energy (Nevada Power in the south, Sierra Pacific in the north) runs its own interconnection queue and posts it on its OASIS site (oasis.oati.com/NEVP) and on its interconnection page (nvenergy.com, under Doing Business, Interconnection). Neither answered a script on 2026-12-09: the OASIS host gave no reply and the NV Energy page is built by script in the browser. pull_queues.py has no reader for either, so the requests are read from the Berkeley Lab Queued Up file through lbnl_entities (market name to the file's entity code: NVE is NV Energy with 497 Nevada rows, CAISO has 121 Nevada rows, LADWP, WAPA-DSW and N-C have a handful). The file ends in 2025, so NV Energy's own posted queue is read by hand for newer requests and answered in coverage.json under queues, key market NV Energy. How to download it by hand: open oasis.oati.com/NEVP in a browser, choose the Generator Interconnection queue under the Interconnection menu (public, no sign-in), and export the table; or open the NV Energy interconnection page and download the queue spreadsheet it links. The third-party list at interconnection.fyi (West, non-ISO, NV Energy) is a lead only. Context for the reader: NV Energy joined the California ISO Western Energy Imbalance Market in 2021 and plans to join the Extended Day-Ahead Market (docket 25-10025), but those are markets, not queues, and the Western Transmission Expansion Coalition planning study (WestTEC) lists transmission, not generation requests. owner is the Nevada transmission owners whose state-blank entries are Nevada's; there is no shared owner list because no regional queue is read. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer. Every match still says check. A county-only match is never a known match.",
+  "state": "NV",
+  "name": "Nevada",
+  "markets": [
+    "NVE",
+    "CAISO",
+    "LADWP",
+    "WAPA",
+    "N-C"
+  ],
+  "lbnl_entities": {
+    "NVE": "NVE",
+    "CAISO": "CAISO",
+    "LADWP": "LADWP",
+    "WAPA": "WAPA-DSW",
+    "N-C": "N-C"
+  },
+  "owner": "nevada power|sierra pacific power|nv energy|^nve\\b|valley electric|overton power|lincoln county power|mt\\.? wheeler|wells rural|harney electric|plumas|liberty utilities|southwest gas",
+  "shared_owner": "",
+  "pjm_states": [],
+  "known": {
+    "L100000402050": [
+      "apex"
+    ],
+    "L100000402116": [
+      "lenzie"
+    ],
+    "L100000402117": [
+      "clark\\b"
+    ],
+    "L100000402266": [
+      "desert star"
+    ],
+    "L100000402274": [
+      "fort churchill"
+    ],
+    "L100000402118": [
+      "harry allen"
+    ],
+    "L100000402119": [
+      "higgins"
+    ],
+    "L100000402120": [
+      "las vegas gen"
+    ],
+    "L100001080993": [
+      "monarch",
+      "copia"
+    ],
+    "L100000401666": [
+      "nevada cogeneration|nca ?1"
+    ],
+    "L100000401665": [
+      "nevada cogeneration|nca ?2"
+    ],
+    "L100001084862": [
+      "nexus fulcrum",
+      "sierra biofuel"
+    ],
+    "L100000104045": [
+      "valmy"
+    ],
+    "L100001090338": [
+      "peru ridge",
+      "fleet"
+    ],
+    "L100000401664": [
+      "saguaro"
+    ],
+    "L100000401584": [
+      "silverhawk"
+    ],
+    "L100001090335": [
+      "south valley",
+      "fleet"
+    ],
+    "L100001083817": [
+      "stella"
+    ],
+    "L100000402121": [
+      "sun peak"
+    ],
+    "L100000104048": [
+      "ts power",
+      "dunphy"
+    ],
+    "L100000402275": [
+      "tracy"
+    ],
+    "L100000408877": [
+      "western 102"
+    ]
+  }
+}

@@ -1,0 +1,224 @@
+[
+ {
+  "id": "tceq-registry-open-data",
+  "role": "permit_record",
+  "name": "TCEQ Central Registry files on data.texas.gov (five regional datasets, Socrata JSON, RN to air permit number)",
+  "url": "https://data.texas.gov/resource/msah-s2rv.json?$limit=5",
+  "what": "The complete list of regulated entities and their air programs: RN, site name, county, customer, industry code, and for program AIRNSR the New Source Review permit or standard permit registration number and status, for AIROP the Title V or federal operating permit. Datasets msah-s2rv (Central Texas), 5eqq-7nad (North Texas), 9iad-hrn8 (Border and Permian Basin), t34q-qzi3 (Dallas and Fort Worth), tzyg-j7q4 (Coastal and East Texas). scopes/us-tx/harvest_permits.py reads every new power and data center air registration since 2024 and searches every GEM plant, lead and owner by site name, customer name and legal name. This is where each plant's RN for the Notes box comes from (see scopes/us-tx/work/permits/_rn_table.md). It stayed up while TCEQ's own sites were down.",
+  "proof": {
+   "kind": "json",
+   "expect": "ref_num_txt"
+  }
+ },
+ {
+  "id": "tceq-central-registry",
+  "role": "permit_record",
+  "name": "TCEQ Central Registry public search (RN and customer number, www15.tceq.texas.gov/crpub)",
+  "url": "https://www15.tceq.texas.gov/crpub/",
+  "what": "Regulated entity (RN) and customer (CN) search and the entity detail page, including every permit ID of a site. The open data entry above carries the same RN and permit list; this is the page to cite for an RN.",
+  "proof": {
+   "kind": "html",
+   "expect": "Central Registry"
+  },
+  "human_wall": "TCEQ announced a cyber incident (its temporary homepage, checked 2026-12-10) and this host timed out or answered 404 from every route tried (fetch ladder, Chrome render, host variants, Wayback). The harvester reads the newest Wayback copy and the Central Registry open data on data.texas.gov instead. When TCEQ restores the system, rerun scopes/us-tx/harvest_permits.py; until then a person with the TCEQ Central Registry or Records Online open (or a call to the regional office, 512-239-1000) checks any plant whose air permit is only on this system."
+ },
+ {
+  "id": "tceq-records-online",
+  "role": "permit_record",
+  "name": "TCEQ Records Online (document images by RN, permit number or name)",
+  "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_SEARCH",
+  "what": "The application, technical review, permit and correspondence for every air permit and standard permit registration. scopes/us-tx/harvest_permits.py searches it by RN for every matched plant and power-like pending facility, lists the newest documents and reads them. Result addresses are session links that rot, so only the dID document addresses (IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&Rendition=Web&dID=N) and their Wayback copies are recorded.",
+  "proof": {
+   "kind": "html",
+   "expect": "TCEQ"
+  },
+  "human_wall": "TCEQ announced a cyber incident (its temporary homepage, checked 2026-12-10) and this host timed out or answered 404 from every route tried (fetch ladder, Chrome render, host variants, Wayback). The harvester reads the newest Wayback copy and the Central Registry open data on data.texas.gov instead. When TCEQ restores the system, rerun scopes/us-tx/harvest_permits.py; until then a person with the TCEQ Central Registry or Records Online open (or a call to the regional office, 512-239-1000) checks any plant whose air permit is only on this system."
+ },
+ {
+  "id": "tceq-air-permits-online",
+  "role": "permit_record",
+  "name": "TCEQ Air Permits online (NSR permit and standard permit search, www2.tceq.texas.gov/airperm)",
+  "url": "https://www2.tceq.texas.gov/airperm/index.cfm",
+  "what": "Search of New Source Review permits by account, permit number, county or name, including the electric generating unit standard permit (permit 6005) registrations and the permit by rule list. The registry open data lists the same permit numbers.",
+  "proof": {
+   "kind": "html",
+   "expect": "permit"
+  },
+  "human_wall": "TCEQ announced a cyber incident (its temporary homepage, checked 2026-12-10) and this host timed out or answered 404 from every route tried (fetch ladder, Chrome render, host variants, Wayback). The harvester reads the newest Wayback copy and the Central Registry open data on data.texas.gov instead. When TCEQ restores the system, rerun scopes/us-tx/harvest_permits.py; until then a person with the TCEQ Central Registry or Records Online open (or a call to the regional office, 512-239-1000) checks any plant whose air permit is only on this system."
+ },
+ {
+  "id": "tceq-pending-permits",
+  "role": "permit_notices",
+  "name": "TCEQ pending permits datatable (every application on public notice with links to the notice, application and draft permit)",
+  "url": "https://www.tceq.texas.gov/assets/public/comm_exec/permits/permit-datatables.html",
+  "what": "Air rows read as 'Air Quality Permit Number ...' with applicant, place, reason and the document links. Read by harvest_permits.py from the live page, or the newest Wayback copy while TCEQ is down (a 2025-12-23 copy is saved).",
+  "proof": {
+   "kind": "html",
+   "expect": "Pending Permits",
+   "sample": "https://web.archive.org/web/20251223155008id_/https://www.tceq.texas.gov/assets/public/comm_exec/permits/permit-datatables.html"
+  },
+  "human_wall": "TCEQ announced a cyber incident (its temporary homepage, checked 2026-12-10) and this host timed out or answered 404 from every route tried (fetch ladder, Chrome render, host variants, Wayback). The harvester reads the newest Wayback copy and the Central Registry open data on data.texas.gov instead. When TCEQ restores the system, rerun scopes/us-tx/harvest_permits.py; until then a person with the TCEQ Central Registry or Records Online open (or a call to the regional office, 512-239-1000) checks any plant whose air permit is only on this system."
+ },
+ {
+  "id": "tceq-titlev-pending",
+  "role": "permit_notices",
+  "name": "TCEQ Title V pending applications list",
+  "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/titlev-pending-permits.html",
+  "what": "Applicant, area, permit number, received date and completeness for every Title V application. Read by harvest_permits.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "Title V",
+   "sample": "https://web.archive.org/web/20250524225222id_/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/titlev-pending-permits.html"
+  },
+  "human_wall": "TCEQ announced a cyber incident (its temporary homepage, checked 2026-12-10) and this host timed out or answered 404 from every route tried (fetch ladder, Chrome render, host variants, Wayback). The harvester reads the newest Wayback copy and the Central Registry open data on data.texas.gov instead. When TCEQ restores the system, rerun scopes/us-tx/harvest_permits.py; until then a person with the TCEQ Central Registry or Records Online open (or a call to the regional office, 512-239-1000) checks any plant whose air permit is only on this system."
+ },
+ {
+  "id": "tceq-nsr-pending",
+  "role": "permit_notices",
+  "name": "TCEQ NSR pending applications list",
+  "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+  "what": "Every New Source Review application that is pending, by applicant and permit number. Read by harvest_permits.py (a 2026-01-07 Wayback copy exists).",
+  "proof": {
+   "kind": "html",
+   "expect": "Applicant",
+   "sample": "https://web.archive.org/web/20260107075632id_/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html"
+  },
+  "human_wall": "TCEQ announced a cyber incident (its temporary homepage, checked 2026-12-10) and this host timed out or answered 404 from every route tried (fetch ladder, Chrome render, host variants, Wayback). The harvester reads the newest Wayback copy and the Central Registry open data on data.texas.gov instead. When TCEQ restores the system, rerun scopes/us-tx/harvest_permits.py; until then a person with the TCEQ Central Registry or Records Online open (or a call to the regional office, 512-239-1000) checks any plant whose air permit is only on this system."
+ },
+ {
+  "id": "tceq-public-notices",
+  "role": "permit_notices",
+  "name": "TCEQ public notice search (eNotice) and the Commissioners' agenda for contested permits",
+  "url": "https://www14.tceq.texas.gov/epic/eNotice/index.cfm?fuseaction=main.PublicNoticeShortResults",
+  "what": "Notices of receipt of application and intent to obtain a permit, with the county and company. Contested air permits are set for the Commissioners' agenda (www.tceq.texas.gov/agency/decisions/agendas). The pending datatable carries the same notice links.",
+  "proof": {
+   "kind": "html",
+   "expect": "Notice"
+  },
+  "human_wall": "TCEQ announced a cyber incident (its temporary homepage, checked 2026-12-10) and this host timed out or answered 404 from every route tried (fetch ladder, Chrome render, host variants, Wayback). The harvester reads the newest Wayback copy and the Central Registry open data on data.texas.gov instead. When TCEQ restores the system, rerun scopes/us-tx/harvest_permits.py; until then a person with the TCEQ Central Registry or Records Online open (or a call to the regional office, 512-239-1000) checks any plant whose air permit is only on this system."
+ },
+ {
+  "id": "tceq-egu-standard-permit",
+  "name": "TCEQ air quality standard permit for natural gas electric generating units (permit 6005) program page",
+  "url": "https://www.tceq.texas.gov/permitting/air/newsourcereview/combustion/ng-egu-sp",
+  "what": "Explains the registration route (Form PI-1S, STEERS) used by data center backup fleets and gas peakers; each registration is a Records Online packet and an AIRNSR row in the registry open data.",
+  "proof": {
+   "kind": "html",
+   "expect": "Electric Generating"
+  },
+  "human_wall": "TCEQ announced a cyber incident (its temporary homepage, checked 2026-12-10) and this host timed out or answered 404 from every route tried (fetch ladder, Chrome render, host variants, Wayback). The harvester reads the newest Wayback copy and the Central Registry open data on data.texas.gov instead. When TCEQ restores the system, rerun scopes/us-tx/harvest_permits.py; until then a person with the TCEQ Central Registry or Records Online open (or a call to the regional office, 512-239-1000) checks any plant whose air permit is only on this system."
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO air facility search (SIC 4911, 4931, 7374 in Texas)",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=TX&p_sic=4911",
+  "what": "Cross-check of permitted electric generation and data processing sites, read by harvest_permits.py. A lead list only.",
+  "proof": {
+   "kind": "json",
+   "expect": "Results"
+  }
+ },
+ {
+  "id": "puc-interchange",
+  "name": "Public Utility Commission of Texas Interchange (cases, filings, documents)",
+  "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=55826&ItemMatch=Equal&DocumentType=ALL&SortOrder=Ascending",
+  "what": "Case search by case style or utility name, the filing list of a case and its PDFs. Use batches/us-tx/harvest/psc_dockets.md from scopes/us-tx/harvest_psc.py, which searches generation, loan, large load, data center, interconnection and resource adequacy cases since 2021 and every named utility and developer, and reads the key filings. Texas Energy Fund projects 54999, 55812, 55826 and 56896 are on the hand-checked list; each loan applicant's own case is found by the Texas Energy Fund search.",
+  "proof": {
+   "kind": "html",
+   "expect": "Interchange"
+  }
+ },
+ {
+  "id": "puc-interchange-document",
+  "name": "PUC Interchange filed document (PDF)",
+  "url": "https://interchange.puc.texas.gov/Documents/55826_50_1427514.PDF",
+  "what": "A filed PDF at /Documents/<control>_<item>_<id>.PDF, citable with the control number.",
+  "proof": {
+   "kind": "pdf",
+   "sample": "https://interchange.puc.texas.gov/Documents/55826_50_1427514.PDF"
+  }
+ },
+ {
+  "id": "comptroller-ch313",
+  "role": "local_records",
+  "name": "Texas Comptroller Chapter 313 school district value limitation agreements (all applications since 2002)",
+  "url": "https://comptroller.texas.gov/economy/development/prop-tax/ch313/agreement-docs.php",
+  "what": "One state-wide table of every application: school district, number, applicant, application date, first tax year and phase, each with a details page and the agreement documents. Read by scopes/us-tx/harvest_local.py; rows naming a power or data center project, a GEM plant or a lead become local records.",
+  "proof": {
+   "kind": "html",
+   "expect": "Applying Entity"
+  }
+ },
+ {
+  "id": "comptroller-jeti",
+  "role": "local_records",
+  "name": "Texas Comptroller JETI (Jobs, Energy, Technology and Innovation Act) agreements",
+  "url": "https://comptroller.texas.gov/economy/development/prop-tax/jeti/current-agreements.php",
+  "what": "The replacement for Chapter 313: J-numbers with applicant, school district, project type (Fossil Fuel Electric Power Generation rows are gas plant leads: NRG THW GT, NRG Cedar Bayou 5, NRG Greens Bayou 6, Energy Forge One), investment and jobs. Read by harvest_local.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "Application #"
+  }
+ },
+ {
+  "id": "local-county-agendas",
+  "role": "local_records",
+  "name": "County commissioners court agenda centers (Ector, Taylor, Cameron and the counties listed in harvest_local.py NOT_POSTED)",
+  "url": "https://www.ectorcountytx.gov/AgendaCenter",
+  "what": "Use batches/us-tx/harvest/local_records.md from harvest_local.py, which reads every agenda and minutes file since 2024-01-01 for the counties it can walk (Chapter 312 abatements, rezonings, data center and peaker agreements). The counties it cannot walk are listed in that file with what was tried; the research opens them for every lead and in-development plant.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "queues-ercot",
+  "name": "ERCOT Generator Interconnection Status (GIS) monthly report",
+  "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
+  "what": "Use batches/us-tx/harvest/queues.json from pull_queues.py --state TX (the ERCOT reader reads the newest GIS_Report workbook: Project Details Large Gen and Small Gen, Inactive and Cancellation tabs). Every ERCOT request number (two digits, INR, four digits) goes in Notes as an additive line when the research comes across it; it is never searched for and never an Other ID. A brand-new request that has not asked for a full study is not in the report.",
+  "proof": {
+   "kind": "html",
+   "expect": "GIS_Report"
+  }
+ },
+ {
+  "id": "queues-spp",
+  "name": "SPP generator interconnection active queue (Texas panhandle, Southwestern Public Service)",
+  "url": "https://opsportal.spp.org/Studies/GIActive",
+  "what": "pull_queues.py --state TX reads the open CSV https://opsportal.spp.org/Studies/GenerateActiveCSV and keeps rows in state TX.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "queues-miso",
+  "name": "MISO generator interconnection queue (Entergy Texas, southeast Texas)",
+  "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+  "what": "pull_queues.py --state TX reads the anonymous JSON and keeps state TX rows and Entergy Texas owner rows.",
+  "proof": {
+   "kind": "json",
+   "expect": "projectNumber",
+   "sample": "https://www.misoenergy.org/api/giqueue/getprojects"
+  }
+ },
+ {
+  "id": "queues-epe",
+  "name": "El Paso Electric active generator interconnection queue (PDF, no reader)",
+  "url": "https://www.epelectric.com/el-paso-electric/uploads/epes-interconnection-queue-active.pdf",
+  "what": "El Paso Electric (WECC, far west Texas) has no market queue and no reader. The active queue PDF, linked from https://epelectric.com/company/generator-interconnection, is read by hand: on 2026-12-10 it held gas requests Q26-LG-3-26-4 (3,000 MW), Q26-LG-3-30 (516.8 MW) and Q26-LG-3-31 (1,033.6 MW) in El Paso County, none in GEM. The Berkeley Lab Queued Up file (entity EPE, 19 Texas rows) is a lagging cross-check.",
+  "proof": {
+   "kind": "pdf",
+   "expect": "Q26-LG"
+  }
+ },
+ {
+  "id": "irp-plans",
+  "name": "Resource plans and system assessments of Texas planners",
+  "url": "https://www.ercot.com/gridinfo/resource",
+  "what": "scopes/us-tx/irp_plans.json lists the newest plan of each planner (El Paso Electric, Southwestern Public Service, Entergy Texas, SWEPCO, Austin Energy, CPS Energy, LCRA, Brazos, Golden Spread, Rayburn Country, municipal utilities and ERCOT as system planner; AEP Texas, Oncor and CenterPoint are wires only). irp_plans.py downloads and indexes them and each is read in full. ERCOT's Capacity, Demand and Reserves report and long-term load forecast are at this page and https://www.ercot.com/gridinfo/load/forecast.",
+  "proof": {
+   "kind": "html",
+   "expect": "Resource Adequacy"
+  }
+ }
+]

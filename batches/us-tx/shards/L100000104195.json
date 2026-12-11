@@ -1,0 +1,174 @@
+{
+ "meta": {
+  "plant_id": "L100000104195",
+  "plant_name": "Coleto Creek power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:06:23-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001028188",
+   "unit_name": "Unit 1, timepoint 2",
+   "findings": {
+    "Status Detail": {
+     "value": "March 2025: Coleto Creek Power, LLC applied to the state for an air permit to convert the Unit 1 boiler from coal to natural gas. Application received March 28, 2025. Source: https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/AIR_NSR_179653-390926_Permits_Public_20250503_Tech_f9cb519f.pdf",
+     "refs": [
+      "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/AIR_NSR_179653-390926_Permits_Public_20250503_Tech_f9cb519f.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/AIR_NSR_179653-390926_Permits_Public_20250503_Tech_f9cb519f.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status Detail:\n- A Texas Commission on Environmental Quality air permit file for the Coleto Creek Power Station is at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/AIR_NSR_179653-390926_Permits_Public_20250503_Tech_f9cb519f.pdf . In its summary table, the line 'Project Received Date' reads 'March 28, 2025'.\n- The summary says Coleto Creek Power, LLC 'has submitted Form PI-1S to authorize the conversion of the Unit 1 Boiler from burning coal, lignite, petcoke, fuel oil to burning natural gas'.\n- The application date is the date the unit reached the pre-construction step. The issued permit only allows construction.\n\nWhy the status stays pre-construction:\n- The October 2026 EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 6178, generator 1, as operating, 622.4 MW, conventional steam coal, since June 1980. That row is the old coal unit. It also shows a planned repower in December 2026.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "March",
+       "sources": [
+        "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/AIR_NSR_179653-390926_Permits_Public_20250503_Tech_f9cb519f.pdf"
+       ],
+       "note": "The air permit application was received by the state on March 28, 2025."
+      }
+     ]
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/AIR_NSR_179653-390926_Permits_Public_20250503_Tech_f9cb519f.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/AIR_NSR_179653-390926_Permits_Public_20250503_Tech_f9cb519f.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Conversion:\n- The air permit file at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/AIR_NSR_179653-390926_Permits_Public_20250503_Tech_f9cb519f.pdf says Coleto Creek Power, LLC 'has submitted Form PI-1S to authorize the conversion of the Unit 1 Boiler from burning coal, lignite, petcoke, fuel oil to burning natural gas'.\n- This matches the value already in the database."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/AIR_NSR_179653-390926_Permits_Public_20250503_Tech_f9cb519f.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/AIR_NSR_179653-390926_Permits_Public_20250503_Tech_f9cb519f.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- The same air permit file at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/AIR_NSR_179653-390926_Permits_Public_20250503_Tech_f9cb519f.pdf says the electrical power is produced in a single boiler, called Unit 1, which will burn natural gas. It describes a utility boiler that supplies routine power, not a backup engine.\n- So the value no is right."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "Cancellation year"
+   ],
+   "notes": "Pre-construction is right. The start year and capacity are raised as questions. The permit does not state a megawatt rating, only boiler heat input. Latest Activity is left alone because the project is moving: the permit application was March 2025 and the owner filed a new utility commission case in September 2026."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001028188",
+   "concern_type": "Start year",
+   "question": "Is the start year for the Coleto Creek gas conversion 2026 or 2027?",
+   "finding": "The ERCOT queue entry 26INR0664 shows an in-service date of December 15, 2026. The October 2026 EIA-860M table shows a planned repower in December 2026. The Environmental Integrity Project data of July 2026 expects operation in 2027. The Vistra press release of May 30, 2024 says the coal unit retires in 2027.",
+   "recommendation": "Leave the start year at 2026 for now. Ask the project manager to look for a Vistra earnings update that gives a firm gas start date.",
+   "note": "Sources:\n- Vistra press release: https://investor.vistracorp.com/2024-05-30-Vistra-Announces-Plans-to-Add-Up-to-2,000-MW-of-Gas-Fueled-Dispatchable-Power-in-ERCOT . It says the coal plant 'is set to retire in 2027'.\n- EIA-860M table for October 2026: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx . Sheet Operating, plant 6178, generator 1, columns Planned Repower Year 2026 and Month 12.\n- ERCOT queue entry 26INR0664 came from the pre-sweep harvest of the ERCOT queue report at https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933 . The listing page itself did not show the number when opened, so it is a lead only.\n- The Environmental Integrity Project page is https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53b60 . It loaded without content in the fetch tool, so I could not read the 2027 date myself.",
+   "refs": [
+    "https://investor.vistracorp.com/2024-05-30-Vistra-Announces-Plans-to-Add-Up-to-2,000-MW-of-Gas-Fueled-Dispatchable-Power-in-ERCOT",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001028188",
+   "concern_type": "Capacity (MW)",
+   "question": "Should the gas capacity stay at 600 MW when EIA shows 622.4 MW nameplate?",
+   "finding": "The October 2026 EIA-860M table shows 622.4 MW nameplate and 655 MW summer capacity for the existing coal unit. The Vistra press release says 'up to 600 MW'.",
+   "recommendation": "Leave 600 MW. It follows the owner's own figure for the gas unit. Revisit when a permit or owner source states a megawatt rating for the gas unit.",
+   "note": "EIA-860M for October 2026 is at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx , sheet Operating, plant 6178, generator 1. Vistra press release is at https://investor.vistracorp.com/2024-05-30-Vistra-Announces-Plans-to-Add-Up-to-2,000-MW-of-Gas-Fueled-Dispatchable-Power-in-ERCOT .",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://investor.vistracorp.com/2024-05-30-Vistra-Announces-Plans-to-Add-Up-to-2,000-MW-of-Gas-Fueled-Dispatchable-Power-in-ERCOT"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://investor.vistracorp.com/2024-05-30-Vistra-Announces-Plans-to-Add-Up-to-2,000-MW-of-Gas-Fueled-Dispatchable-Power-in-ERCOT",
+   "used_for": [
+    "Start year",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Press release of May 30, 2024."
+  },
+  {
+   "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/AIR_NSR_179653-390926_Permits_Public_20250503_Tech_f9cb519f.pdf",
+   "used_for": [
+    "Status Detail",
+    "Conversion/replacement?",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "A saved mirror of a state air permit file. Project received date March 28, 2025."
+  },
+  {
+   "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/AIR_NSR_179653-390926_Permits_Public_20250502_Init_c2f21a77.pdf",
+   "used_for": [
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Mirror of the application form; names the site and RN100226919."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded; row read from downloaded file."
+  },
+  {
+   "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "failed",
+   "note": "Listing page does not contain the entry number."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53b60",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "failed",
+   "note": "Page returned a 1.9 KB shell with no facility text through fetch.py."
+  }
+ ]
+}

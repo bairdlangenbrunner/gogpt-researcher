@@ -1,0 +1,80 @@
+{
+ "meta": {
+  "plant_id": "L100000402114",
+  "plant_name": "Canaday power station",
+  "state": "Nebraska",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T14:30:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403215",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Excel file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 2226 Canaday, generator 1 is a natural gas steam turbine with nameplate 108.8 MW and operating year 1958. Status reads Operating. No retirement year, planned retirement year or change of owner is listed. I found no news of a retirement or mothballing."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://nppd.com/powering-nebraska/energy-resources/gas-oil"
+     ],
+     "verifications": [
+      {
+       "url": "https://nppd.com/powering-nebraska/energy-resources/gas-oil",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The NPPD web page on its gas and oil plants is at https://nppd.com/powering-nebraska/energy-resources/gas-oil. It says these plants protect customers from the cost of replacement power during times of high energy use or when a baseload plant is offline.\n\n- The page lists Canaday Station at Lexington as 100 MW, one unit, natural gas, in service May 31, 1958.\n- It treats the plant as grid capacity for NPPD customers, not backup for one site, so Backup Power stays no.\n- The page does not use the words backup power."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the EIA table for October 2026. Backup Power stays no, based on NPPD's description of the plant as grid capacity."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read from disk."
+  },
+  {
+   "url": "https://nppd.com/powering-nebraska/energy-resources/gas-oil",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  }
+ ]
+}

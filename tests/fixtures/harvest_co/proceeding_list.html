@@ -1,0 +1,36 @@
+
+    <style type="text/css">
+      .clsText            { font-family: Arial, Helvetica, sans-serif; font-size: 10pt }
+      .clsTableText       { font-family: Arial, Helvetica, sans-serif;font-size: 8pt;color: black}
+      .clsTableTextConf   { font-family: Arial, Helvetica, sans-serif;font-size: 8pt;color: red }
+      .clsTableTextHighlyConf   { font-family: Arial, Helvetica, sans-serif;font-size: 8pt;color: red;font-weight: 800 }
+   </style>
+   <html>
+   <body onload="startPage()"><table  width="100%" style="table-layout:fixed" >
+<tr>
+<td class="clsText" width="525" ><a href="EFI.Show_Docket?p_session_id=&p_docket_id=26A-0486E" target="_blank">Tri-State/White River Assoc. - Joint Transfer</a></td>
+<td class="clsText" width="105" >Dec 04, 2026</td>
+<td class="clsText" width="150" >26A-0486E</td>
+<td class="clsText" width="85" >Active</td>
+</tr>
+<tr>
+<td class="clsText" width="525" ><a href="EFI.Show_Docket?p_session_id=&p_docket_id=26AL-0483E" target="_blank">Black Hills Colo.- AL 922- Tariff 11 - Interest Rate 2027</a></td>
+<td class="clsText" width="105" >Dec 03, 2026</td>
+<td class="clsText" width="150" >26AL-0483E</td>
+<td class="clsText" width="85" >Effective</td>
+</tr>
+</table>
+
+   <script language="javascript" type="text/javascript">
+        function startPage() {
+
+        // register with parent page if it exists and has an observer
+
+       if (window.top != null && window.top.observer != null) {
+          window.top.observer.addPublisher("runMessage","runLookup");
+          window.top.observer.publish("runMessage", "2 Proceedings Found");
+       }
+     }
+   </script>
+ </body>
+              </html>

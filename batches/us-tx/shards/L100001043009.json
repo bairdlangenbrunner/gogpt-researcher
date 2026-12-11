@@ -1,0 +1,180 @@
+{
+ "meta": {
+  "plant_id": "L100001043009",
+  "plant_name": "Spenser peaking power plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:27:30-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001048480",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "February 17, 2025: ENGIE withdrew the Spenser project from the Texas Energy Fund loan program and said it is at an earlier stage of development than its other project.",
+     "refs": [
+      "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF"
+     ],
+     "verifications": [
+      {
+       "url": "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "New line for the top of Status Detail.\n\nWhere to find it:\n- Open the letter filed with the Public Utility Commission of Texas at https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF. It is dated February 17, 2025.\n- The paragraph that starts 'Our Spenser project (APP-00000220) is at an even earlier stage of the development process' asks to 'withdraw the Spenser project from further consideration'.\n- The status stays pre-construction. The letter does not say the project is cancelled.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2024,
+       "period": "July",
+       "sources": [
+        "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112014576"
+       ],
+       "period_note": "The registry shows an air permit linked to the site from July 24, 2024. The application date itself is in Texas environmental agency records that were offline on December 10, 2026. The location of this registry site is Brazoria County, so see the question on location.",
+       "note": "air permit 176993 for Spencer Plantation Generation owned by ENGIE North America first appears in July 2024"
+      }
+     ]
+    },
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://interchange.puc.texas.gov/Documents/56455_74_1398564.PDF",
+      "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF"
+     ],
+     "verifications": [
+      {
+       "url": "https://interchange.puc.texas.gov/Documents/56455_74_1398564.PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Replacement link for a dead Texas environmental agency link. The status stays pre-construction.\n\nStatus:\n- Open https://interchange.puc.texas.gov/Documents/56455_74_1398564.PDF. The notice of intent filed May 30, 2024 says the loan 'will finance the anticipated 483 MW Spenser peaking power generation facility'.\n- Open https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF. The February 17, 2025 letter withdraws the project from the loan program and calls it early stage.\n- The registry row at https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112014576 shows air permit 176993 for 'SPENCER PLANTATION GENERATION', principal 'ENGIE NORTH AMERICA INC', first linked on 2024-07-24. A permit only allows construction.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2024,
+       "period": "July",
+       "sources": [
+        "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112014576"
+       ],
+       "period_note": "Registry link date, not the application date.",
+       "note": "air permit 176993 first appears in July 2024"
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology and Equipment Manufacturer/Model: the old Texas environmental agency link was offline on December 10, 2026 and no other document naming a gas turbine or the SGT6-2000E was found.",
+    "City: no document places the plant in a city. See the question on location.",
+    "Backup Power source: none found.",
+    "Start year: no source gives one."
+   ],
+   "notes": "No source gives a start year. The loan letters describe a 483 MW peaking plant that was withdrawn from the loan program in February 2025."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001048480",
+   "concern_type": "location",
+   "question": "Is the Spenser peaking plant really in Denton County at the existing Garland Spencer plant?",
+   "finding": "GEM's point of 33.19767, -97.10549 sits at the City of Garland's existing Spencer power station in Denton County. The Texas Central Registry row for the permit RN112014576 is named 'SPENCER PLANTATION GENERATION', held by ENGIE North America, in Brazoria County, described as 'WEST OF BRAZORIA ON WEST NEW YORK ST'.",
+   "recommendation": "Ask the project manager to confirm with the ENGIE project, then move the point near Brazoria, around 29.04182, -95.57210, and set City to Brazoria and Local area to Brazoria County. Do not change it until confirmed.",
+   "note": "Open https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112014576. The Notes box already holds RN112014576. The Brazoria coordinate is only the geocoded street named in the registry, not the plant, so it stays approximate. I did not confirm that Spencer Plantation Generation is this project. The ENGIE letters at https://interchange.puc.texas.gov/Documents/56455_74_1398564.PDF give no location.",
+   "refs": [
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112014576",
+    "https://interchange.puc.texas.gov/Documents/56455_74_1398564.PDF"
+   ],
+   "proposed_value": {
+    "City": "Brazoria"
+   }
+  },
+  {
+   "gem_unit_id": "G100001048480",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that says whether the Spenser unit is backup power?",
+   "finding": "I searched the two ENGIE letters filed with the Public Utility Commission of Texas and the registry row. None says it is backup power.",
+   "recommendation": "Leave Backup Power as no.",
+   "note": "The documents opened are https://interchange.puc.texas.gov/Documents/56455_74_1398564.PDF and https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF and https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112014576. The Texas environmental agency permit documents were offline on December 10, 2026.",
+   "refs": [
+    "https://interchange.puc.texas.gov/Documents/56455_74_1398564.PDF",
+    "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112014576"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001048480",
+   "concern_type": "Equipment Manufacturer/Model",
+   "question": "Where does the Siemens SGT6-2000E turbine model for Spenser come from?",
+   "finding": "The old source was a Texas environmental agency document that was offline on December 10, 2026. I found no other document that names the model.",
+   "recommendation": "Keep the model. Replace the link when the agency's records return.",
+   "note": "A web search for ENGIE Spenser turbine found nothing.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "ENGIE North America Inc.",
+   "role": "owner",
+   "lookup_result": "ENGIE entity exists on 228 units. Not staged."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/56455_74_1398564.PDF",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Notice of intent letter, 483 MW."
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+   "used_for": [
+    "Status",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Withdrawal letter."
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112014576",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry row."
+  },
+  {
+   "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8143798&Rendition=Web",
+   "used_for": [
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "blocked",
+   "note": "Texas environmental agency sites were down on December 10, 2026."
+  }
+ ]
+}

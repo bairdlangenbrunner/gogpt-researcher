@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "plant_id": "L100001084657",
+  "plant_name": "Moon Hammer power plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:13:38-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001096148",
+   "unit_name": "1",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "1300.0",
+     "refs": [
+      "https://cleanview.co/power-projects/planned/natural-gas-power-plants/ercot/30INR0077/moon-hammer"
+     ],
+     "verifications": [
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/ercot/30INR0077/moon-hammer",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Cleanview page at https://cleanview.co/power-projects/planned/natural-gas-power-plants/ercot/30INR0077/moon-hammer says 'capacity of 1,300 MW'. Cleanview is a lead site, so this rests on a lead only."
+    },
+    "Start year": {
+     "value": "2030",
+     "refs": [
+      "https://cleanview.co/power-projects/planned/natural-gas-power-plants/ercot/30INR0077/moon-hammer"
+     ],
+     "verifications": [
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/ercot/30INR0077/moon-hammer",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The same page says it is 'expected to come online in November 2030'. A projected year is a new scheduled event added by a person."
+    },
+    "Status": {
+     "value": "announced",
+     "refs": [
+      "https://cleanview.co/power-projects/planned/natural-gas-power-plants/ercot/30INR0077/moon-hammer"
+     ],
+     "verifications": [
+      {
+       "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/ercot/30INR0077/moon-hammer",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The page lists it as a planned plant in the grid operator queue. A queue entry means announced."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Equipment Manufacturer/Model",
+    "Latitude",
+    "Longitude"
+   ],
+   "notes": "Nothing found names the turbines or any air permit. No backup power statement exists."
+  }
+ ],
+ "plant_findings": {
+  "Notes": {
+   "value": "ERCOT interconnection number 30INR0077.",
+   "refs": [
+    "https://cleanview.co/power-projects/planned/natural-gas-power-plants/ercot/30INR0077/moon-hammer"
+   ],
+   "verifications": [
+    {
+     "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/ercot/30INR0077/moon-hammer",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Texas rule: add the queue number to Notes above existing text. The Cleanview page at https://cleanview.co/power-projects/planned/natural-gas-power-plants/ercot/30INR0077/moon-hammer gives 'ERCOT 30INR0077'. The queue entry was made January 13, 2026, with a 345 kV tap between Gray and Tesla."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001096148",
+   "concern_type": "Owner(s)",
+   "question": "Is Moon Hammer LLC or Synergetic Partners the developer?",
+   "finding": "Cleanview at https://cleanview.co/power-projects/planned/natural-gas-power-plants/ercot/30INR0077/moon-hammer names Synergetic Partners as developer. A second site, https://www.infrasure.ai/project/ercot-30inr0077-moon-hammer, names Moon Hammer LLC, which matches GEM.",
+   "recommendation": "Leave the owner as Moon Hammer LLC. Confirm in the ERCOT queue workbook, where the applicant name should appear.",
+   "note": "I could not open the ERCOT queue workbook from the report listing page at https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933.",
+   "refs": [
+    "https://cleanview.co/power-projects/planned/natural-gas-power-plants/ercot/30INR0077/moon-hammer"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001096148",
+   "concern_type": "location",
+   "question": "Where is the Moon Hammer site near Wheeler?",
+   "finding": "GEM's point is approximate at 35.50348, -100.34728. I found no address, parcel or permit for the site. The queue connects to a 345 kV line from Gray to Tesla.",
+   "recommendation": "Leave the point as it is until a county record or air permit names the site.",
+   "note": "No geocoding or satellite look was done because no address was found.",
+   "refs": [
+    "https://cleanview.co/power-projects/planned/natural-gas-power-plants/ercot/30INR0077/moon-hammer"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/ercot/30INR0077/moon-hammer",
+   "used_for": [
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Lead site; passes for plant name, 1,300 and 2030."
+  },
+  {
+   "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "failed",
+   "note": "Listing page does not contain the queue number or plant name."
+  }
+ ]
+}

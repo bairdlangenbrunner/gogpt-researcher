@@ -1,0 +1,1030 @@
+{
+ "sources": {
+  "cdphe-hyland-air": {
+   "status": "searched",
+   "how": "Read the harvest output of scopes/us-co/harvest_permits.py (the Air Pollution Control Division records service, query 298 by month window from 2024-01-01), its facilities list and the unmatched facility list, and tried to list one facility by keyword. Listed query 298 of the Colorado air records portal by one week windows for all of 2026, January to May 2024 and January to April 2025, saved every row, and downloaded and read the permit, application, notice of startup, technical review and cancellation documents of each unmatched power and data center facility. The portal could not be listed for the rest of 2024 and 2025 because bulk loaded days return more than 5,000 rows. The keyword search needs keyword type names the service does not publish.",
+   "found": "The records are open with no sign-in. The harvest matched the GEM plants and lists unmatched power sites. Searching by name found one power plant GEM lacks: FOUNTAIN VALLEY POWER - BOCA RATON, AIRS ID 041-0897, Title V permit 02OPEP246, staged as an add from the EIA file. A keyword search with the facility ID is refused (a date window is required), so a facility's own documents need a month-by-month listing and the large May 2024 window kept splitting. Gap: minor source permits older than the digitizing project and confidential files are not in the system. One plant GEM lacks, Fountain Valley Power. One data center fleet to correct, QTS Aurora. One new data center fleet, Amazon DEN-22. A fleet just under the line, CoreSite DE3. The Colorado Springs Horizon permit was cancelled October 14, 2026.",
+   "read": [
+    "scopes/us-co/work/permits/_unmatched.md",
+    "scopes/us-co/work/permits/index.json",
+    "batches/us-co/harvest/facilities.json",
+    "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/CustomQuery/KeywordSearch",
+    "https://oitco.hylandcloud.com/CDPHERMPublicAccess query 298 listings for 2026, 2025-01-01 to 2025-04-22 and 2024-01-01 to 2024-05-24",
+    "scopes/us-co/work/permits/_data_centers.md"
+   ],
+   "date": "2026-12-10"
+  },
+  "cdphe-notices": {
+   "status": "searched",
+   "how": "Read batches/us-co/harvest/facilities.json notices and scopes/us-co/work/permits/_notices.md from the harvest of the notice page and its Drive folders, and verified the notice page loads. Read the 2026-12-10 public notice list in scopes/us-co/work/permits/_notices.md for data center and power plant names.",
+   "found": "The page lists open notices as Drive folders by company, facility and county. The open notices read are oil and gas well sites and similar. The harvest found no gas or oil power plant notice that GEM lacks. No data center or new gas plant notice is open. The open ones are BIV Generation Company in Brush and the Rocky Mountain Energy Center Title V renewal, which the plant agents read.",
+   "read": [
+    "https://cdphe.colorado.gov/apcd/air-permit-public-notices",
+    "scopes/us-co/work/permits/_notices.md"
+   ],
+   "date": "2026-12-10"
+  },
+  "cdphe-title-v": {
+   "status": "searched",
+   "how": "Opened the Title V operating permits page and looked for the power plants by name.",
+   "found": "The page is a script menu with no list of companies in the plain page text. The Title V permit of the one missing plant was found through the records system instead (permit 02OPEP246). The GEM plants' Title V documents come from the records system harvest.",
+   "read": [
+    "https://cdphe.colorado.gov/apcd/title-v-operating-permits"
+   ],
+   "date": "2026-12-10"
+  },
+  "cdphe-inprogress-tableau": {
+   "status": "blocked",
+   "how": "Tried every route to the dashboard: the plain page, a csv address, a sheet filter, the xlsx address, a view-server session and the picture address.",
+   "found": "The picture address works: https://cohealthviz.dphe.state.co.us/t/APCDPublic/views/Inprogresspermits/Inprogresspermits.png draws the dashboard, which reads 1,523 in-progress construction permits from February 3, 2021 to August 19, 2026, of which 119 are initial applications. Only the first rows of the table show in the picture, and the data export routes returned the accessibility sheet only or 404. So the new permits could not be listed. A person can open the dashboard, filter Service to Initial Application and download the crosstab.",
+   "read": [
+    "https://cohealthviz.dphe.state.co.us/t/APCDPublic/views/Inprogresspermits/Inprogresspermits.png"
+   ],
+   "date": "2026-12-10",
+   "access": "fetch.py on December 10, 2026 returned status 200 with a 1,275 byte page shell that redirects to the dashboard view and holds no table. The .csv address returns the accessibility sheet and the data export address returns 404. The Wayback Machine lookup for the exact address found no snapshot. Only the picture address works, and it shows a few rows. Every route is in the access ledger."
+  },
+  "puc-efilings-docket": {
+   "status": "searched",
+   "how": "Read batches/us-co/harvest/psc_dockets.json and psc_dockets.md, opened every one of the 51 generation proceedings the harvest could not match to a plant (verified each docket page), read the applications saved under scopes/us-co/work/psc for 29 of them and the decision pages for 22A-0157E and others.",
+   "found": "All 51 are settled in docket_answers of this file. None is a gas or oil plant that GEM lacks. They are transmission, batteries, solar, gas system supply, market membership, cost recovery, rule variances, complaints and retirement of coal and of the Rifle station, which GEM already holds.",
+   "read": [
+    "batches/us-co/harvest/psc_dockets.json",
+    "batches/us-co/harvest/psc_dockets.md",
+    "scopes/us-co/work/psc"
+   ],
+   "date": "2026-12-10"
+  },
+  "puc-efilings-list": {
+   "status": "searched",
+   "how": "Used the harvested list (date windows plus a number scan) and checked the unmatched dockets by exact number.",
+   "found": "Every unmatched proceeding resolved by exact number. No window failed in the harvest.",
+   "read": [
+    "batches/us-co/harvest/psc_dockets.md"
+   ],
+   "date": "2026-12-10"
+  },
+  "puc-efilings-document": {
+   "status": "searched",
+   "how": "Opened the filing documents saved for the unmatched dockets and the decision page of 22A-0157E (efi.show_document and EFI_Search_UI.Show_Decision).",
+   "found": "Documents open as PDFs or decision pages and are citable as they stand.",
+   "read": [
+    "https://www.dora.state.co.us/pls/efi/EFI_Search_UI.Show_Decision?p_dec=29374&p_session_id="
+   ],
+   "date": "2026-12-10"
+  },
+  "epa-echo": {
+   "status": "searched",
+   "how": "Read the ECHO facility list kept in the permit harvest (268 Colorado electric services rows) beside the EIA and records system lists.",
+   "found": "ECHO lists FOUNTAIN VALLEY POWER - BOCA RATON at 18693 Boca Raton Heights, Fountain, El Paso County, which led to the missing plant. Used only as a cross-check, never cited for a value.",
+   "read": [
+    "scopes/us-co/work/permits/index.json",
+    "scopes/us-co/work/permits/_unmatched.md"
+   ],
+   "date": "2026-12-10"
+  },
+  "local-planning-records": {
+   "status": "searched",
+   "how": "Read batches/us-co/harvest/local_records.md in full and opened the Pueblo and Fort Collins files it names, then checked them for turbine, natural gas, generator and data center text. Read every 2026 Morgan County commissioners agenda, packet and minutes file that is posted, 90 files. Read every 2026 agenda and minutes file of the Arapahoe County and Colorado Springs Legistar sites and Denver and Douglas County. Read the Larimer County 1041 filing for Platte River's Rawhide turbines. Read the Weld County 2026 notice pages. The Adams County and Pueblo County Legistar sites stop in 2022 and 2021. The Weld County minutes site needs a session the script could not get, and Aurora, El Paso County, Fort Lupton, Keenesburg, Platteville, Brush, Limon, Wellington and the small town boards were searched by name through news and notices, not by their own agendas.",
+   "found": "Every named lead is a false match on a common word (Front Range Village, Colorado Front Range Roofing, Tract, aligned). The one real record is the Pueblo Commission on Energy agenda of December 9, 2026, which lists a Pueblo Airport Generating Station tour and a data center discussion and names no new unit. No new power project was found. The bodies with no posted minutes are listed in scopes/us-co/coverage.json as a person's task. Morgan County has only solar and battery storage permits and data center zoning rules. Arapahoe County names QTS Phase II and Amazon as projects. Colorado Springs council members toured the proposed Horizon Power Plant sites on April 25, 2026. Platte River's Rawhide turbines are a Larimer County 1041 application for LM6000 aeroderivative turbines of at least 200 megawatts. Not every local body could be read by its own agenda files. The Weld County minutes site is Laserfiche WebLink: the fetch ladder gets a cookie error page, a session reaches its listing call but gets 401 without a login token, the file addresses return an error page, and the Wayback Machine holds no copy; Weld's 2026 notice pages were read instead. The Adams County Legistar feed ends in September 2022 and the Pueblo County feed in October 2021, and other client names answer Access Denied; Pueblo City's Commission on Energy agenda was read through CivicClerk. El Paso County, Aurora, Fort Lupton, Keenesburg, Platteville, Brush, Limon, Wellington and the small town boards were searched by name in news and county notices, not by their own agendas; the Legistar client names elpasoco and auroragov answer Access Denied. Every route tried is in scopes/us-co/access_ledger.md.",
+   "read": [
+    "batches/us-co/harvest/local_records.md",
+    "https://puebloco.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7477,plainText=false)",
+    "https://fortcollinsco.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2390,plainText=false)",
+    "https://arapahoe.legistar1.com/arapahoe/meetings/2026/9/3002_M_Board_of_County_Commissioners_Study_Session_26-09-29_Meeting_Minute_Summaries_%28Study_Session%29.pdf",
+    "https://legistar2.granicus.com/coloradosprings/meetings/2026/4/2780_M_City_Council_Work_Session_26-04-27_Meeting_Minutes.pdf",
+    "https://larimer.gov/sites/default/files/platte-river-1041-permit-application-supplemental-filing-march-28-2025.pdf",
+    "https://morgancounty.colorado.gov/elected-officials/commissioners/2026-agendas-and-minutes",
+    "https://webapi.legistar.com/v1/arapahoe/events",
+    "https://webapi.legistar.com/v1/coloradosprings/events",
+    "https://webapi.legistar.com/v1/denver/events",
+    "https://webapi.legistar.com/v1/douglascounty/events",
+    "https://www.weld.gov/Legal-and-Public-Notices/Commissioner-Notices/2026-Commissioner-Notices",
+    "batches/us-co/harvest/local_records.json"
+   ],
+   "date": "2026-12-10",
+   "walls": "Not every local body could be read by its own agenda files. The Weld County minutes site is Laserfiche WebLink: the fetch ladder gets a cookie error page, a session reaches its listing call but gets 401 without a login token, the file addresses return an error page, and the Wayback Machine holds no copy; Weld's 2026 notice pages were read instead. The Adams County Legistar feed ends in September 2022 and the Pueblo County feed in October 2021, and other client names answer Access Denied; Pueblo City's Commission on Energy agenda was read through CivicClerk. El Paso County, Aurora, Fort Lupton, Keenesburg, Platteville, Brush, Limon, Wellington and the small town boards were searched by name in news and county notices, not by their own agendas; the Legistar client names elpasoco and auroragov answer Access Denied. Every route tried is in scopes/us-co/access_ledger.md."
+  },
+  "queues-lbnl": {
+   "status": "searched",
+   "how": "Read batches/us-co/harvest/queues.json (601 Colorado rows from the Berkeley Lab workbook) and answered every needs_answer request and every unmatched gas or fuel-blank row.",
+   "found": "All 13 requests and the 3 unmatched rows are answered under queues. The file ends 2025-12-24.",
+   "read": [
+    "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+    "batches/us-co/harvest/queues.json"
+   ],
+   "date": "2026-12-10"
+  },
+  "queues-spp": {
+   "status": "searched",
+   "how": "Downloaded Southwest Power Pool's open queue file again (last updated 12/9/2026, 1,018 rows, 75 Colorado) and searched it for gas and for each request number.",
+   "found": "Three gas rows: CSUT-2025-7, CSU-2020-002 and PRPA 22-07251. Tri-State's GI-CS-2025-27 is no longer in the file.",
+   "read": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ],
+   "date": "2026-12-10"
+  },
+  "queues-utility-oasis": {
+   "status": "searched",
+   "how": "Tried every route to the utility queues: the OASIS host with and without www, folder guesses, Wayback, Southwest Power Pool's file, Berkeley Lab, and a queue tracker (interconnection.fyi) that lists requests by utility.",
+   "found": "The OASIS pages are script-drawn and could not be read. The queue tracker fills the gap for Public Service Company of Colorado through April 2026 (GI-2026-01 to GI-2026-38): it shows two new gas requests GI-2026-11 and GI-2026-13 (199.99 MW each, Ft. Lupton 230 kV, 2031), staged as an add, and a 28.5 MW gas request GI-2026-17 at Fort St Vrain, answered as an update. Black Hills, Platte River and Colorado Springs Utilities showed no gas request newer than the Berkeley Lab file. Tri-State's 2026 requests are not on the tracker or in Southwest Power Pool's file and could not be read.",
+   "read": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+    "https://www.interconnection.fyi/project/psco-gi-2026-11",
+    "https://www.interconnection.fyi/project/psco-gi-2026-13",
+    "https://www.interconnection.fyi/project/psco-gi-2026-17",
+    "https://www.oasis.oati.com/PSCO/"
+   ],
+   "date": "2026-12-10",
+   "access": "oasis.oati.com gave no reply. www.oasis.oati.com answers with a frame page and a webSmartOASIS home page but the postings load by script after sign-in. Guessed folder addresses returned 404. Wayback holds only the empty frame. Tri-State, Platte River and Black Hills OASIS queue lists for 2026 remain unread; a person can export them from a browser."
+  },
+  "csu-front-range": {
+   "status": "searched",
+   "how": "Opened Colorado Springs Utilities' Front Range power plant page and compared its queue request and the Williams Creek plant already in GEM.",
+   "found": "Front Range is already in GEM. The 412 MW CSUT-2025-7 request at Horizon Substation is the Williams Creek (Horizon) project already in GEM.",
+   "read": [
+    "https://www.csu.org/facilities/front-range-power-plant"
+   ],
+   "date": "2026-12-10"
+  },
+  "irp-plans": {
+   "status": "searched",
+   "how": "Read every plan in scopes/us-co/irp_plans.json in full text, the preferred and every alternative portfolio, from the commission e-filings system and the utility sites; found Colorado Springs Utilities' plan and CORE's Clean Energy Plan by hand.",
+   "found": "Two new units at Ray Nixon, five watch items, and ten questions. Approved gas projects already in GEM: Fort Saint Vrain 7 and 8, Fort Lupton 3, Rawhide new turbines, Williams Creek and the Shafer replacement.",
+   "read": [
+    "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1056909&p_session_id=",
+    "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1057951&p_session_id=",
+    "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1054340&p_session_id=",
+    "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1029559&p_session_id=",
+    "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1052251&p_session_id=",
+    "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1052222&p_session_id=",
+    "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1052210&p_session_id=",
+    "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1046624&p_session_id=",
+    "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074713&p_session_id=",
+    "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074581&p_session_id=",
+    "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1038782&p_session_id=",
+    "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1038826&p_session_id=",
+    "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1058979&p_session_id=",
+    "https://prpa.org/wp-content/uploads/2023/04/2024-Integrated-Resource-Plan.pdf",
+    "https://www.csu.org/hubfs/Document-Library/EIRP.pdf",
+    "https://www.holycross.com/wp-content/uploads/2024/05/HCE_PowerSupplyRoadmap2023_upload.pdf",
+    "https://core.coop/energy-resources/power-supply/natural-gas/",
+    "https://core.coop/wp-content/uploads/APCD-Clean-Energy-Plan-Verification_CORE_December-2023-1.pdf",
+    "https://core.coop/wp-content/uploads/CORE-CEP-Letter-2026.03.31.pdf",
+    "https://www.unitedpower.com/innovating-energy"
+   ],
+   "date": "2026-12-10"
+  },
+  "prpa-2024-irp": {
+   "status": "searched",
+   "how": "Read the whole plan PDF, the FAQ, the information page and the project page.",
+   "found": "Recommended portfolio adds 200 MW of aeroderivative turbines in 2028; alternatives 0, 80, 160 and 240 MW.",
+   "read": [
+    "https://prpa.org/wp-content/uploads/2023/04/2024-Integrated-Resource-Plan.pdf",
+    "https://prpa.org/2024irp/faq/",
+    "https://prpa.org/2024irp/information/",
+    "https://prpa.org/aeroderivative-turbines/"
+   ],
+   "date": "2026-12-10"
+  },
+  "tristate-resource-planning": {
+   "status": "searched",
+   "how": "Opened the resource planning page, the commission docket 23A-0585E and the status updates.",
+   "found": "The 2023 plan is current. The 307 MW Moffat gas bid is not expected to be contracted. The next plan is due by December 1, 2027.",
+   "read": [
+    "https://tristate.coop/resource-planning/",
+    "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1038782&p_session_id=",
+    "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1058979&p_session_id=",
+    "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1068999&p_session_id=",
+    "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1076465&p_session_id=",
+    "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1079602&p_session_id=",
+    "https://tristate.coop/wp-content/uploads/2019/01/resource-adequacy-2026.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "holycross-power-supply-roadmap": {
+   "status": "searched",
+   "how": "Read the whole 25-page Power Supply Roadmap 2023 and the power supply page that links it.",
+   "found": "It adds no gas or oil generation. It shows an 8 percent share of Comanche 3 on page 6 and recommends 3 to 6 MW of firm renewable power on page 22. The power supply page links no later plan.",
+   "read": [
+    "https://www.holycross.com/wp-content/uploads/2024/05/HCE_PowerSupplyRoadmap2023_upload.pdf"
+   ],
+   "date": "2026-12-10"
+  }
+ },
+ "queues": {
+  "SPP CSUT-2025-7": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001048229",
+   "evidence": "Southwest Power Pool open queue file (opsportal.spp.org/Studies/GenerateActiveCSV), row CSUT-2025-7: El Paso, owner CSU, 412 MW, thermal gas, point of interconnection Horizon Substation 230, queued 3/3/2025, in service 3/15/2028, status DISIS STAGE. Horizon is the Horizon Utility Campus, the earlier site name for Colorado Springs Utilities' new gas plant that GEM holds as Williams Creek Generating Station (other names Horizon Utility Campus and Horizons Power Plant). The board moved the project from Horizon to Williams Creek in 2026. GEM has 400 MW and a 2030 date, the request says 412 MW and 2028, so the per-plant agent should note the 412 MW request."
+  },
+  "CSU CSUT-2025-7": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001048229",
+   "evidence": "Same request as SPP CSUT-2025-7. The Berkeley Lab file and the queue tracker page (interconnection.fyi/project/colorado-springs-utilities-csut-2025-7) show gas, 412 MW, Horizon Substation. Matches Williams Creek Generating Station."
+  },
+  "SPP 22-07251": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000103813",
+   "evidence": "Southwest Power Pool open queue file, row 22-07251: Wellington, owner PRPA, 250 MW thermal gas, Rawhide 230, queued 7/25/2022, in service 3/1/2028, IA fully executed. This is Platte River Power Authority's new aeroderivative gas turbine set at Rawhide, which GEM holds as the New GT unit at Rawhide Energy Station. The request is 250 MW and GEM holds 223 MW, so the per-plant agent should compare them against the plan."
+  },
+  "PRPA 22-07251": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000103813",
+   "evidence": "Same request as SPP 22-07251, listed as Gas+Oil, 250 MW, Rawhide 230kV in the Berkeley Lab file. Matches the Rawhide New GT unit."
+  },
+  "PSCo 5RSC-2024-01": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001080899",
+   "evidence": "Berkeley Lab file row and queue tracker page interconnection.fyi/project/psco-5rsc-2024-01: gas, 200 MW, Weld County, Fort Lupton 115 kV Substation, completion May 31, 2027, active. Matches Fort Lupton 2 power station (200 MW). The request date of 2027 is earlier than the 2029 GEM date, which the per-plant agent should check."
+  },
+  "PSCo 5RSC-2024-02": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402225",
+   "evidence": "Berkeley Lab file row and queue tracker page interconnection.fyi/project/psco-5rsc-2024-02: gas, 400 MW, Weld County, Fort St Vrain 230 kV Substation, completion May 31, 2027, active. Matches Fort St Vrain units 7 and 8 (two 182 MW units, under construction); the docket for them (25A-0321E) names 400 MW."
+  },
+  "PSCo GI-2006-1a": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000409263",
+   "evidence": "Berkeley Lab file: gas, 115 MW, Jefferson County, Plains End Substation, IA executed, in service 2007. This is the existing Plains End engine plant (GEM Plains End power station, 114 MW, operating)."
+  },
+  "PSCo GI-2006-1d": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402225",
+   "evidence": "Berkeley Lab file: gas, 269 MW, Weld County, Fort St. Vrain to Niwot 230 kV line, IA executed, in service 2007. An old request for units already built at Fort St Vrain (GEM units 5 and 6 and the combined cycle block)."
+  },
+  "PSCo GI-2006-1e": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000401783",
+   "evidence": "Berkeley Lab file: gas, 483 MW, El Paso County, Comanche to Daniels Park 345 kV line, IA executed, in service 2007. The queue file matched it to Pueblo Airport only because of the county. It is a 2006 request that was built, so it is an old interconnection for the 2000s El Paso County combined cycle at Fountain, GEM's Front Range power plant. The queue gives no plant name, so this match rests on the capacity and line only."
+  },
+  "PSCo GI-2007-11": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402225",
+   "evidence": "Berkeley Lab file: gas, 380 MW, Weld County, Fort St. Vrain Substation, IA executed, in service 2009. A request for units already built at Fort St Vrain."
+  },
+  "PSCo GI-2011-4": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000103806",
+   "evidence": "Berkeley Lab file: gas, 687 MW, Denver County, Cherokee Substation, IA executed, in service 2015. This is the Cherokee Station gas combined cycle, GEM Cherokee Station units CHR0 and Unit 4 timepoint 2, operating."
+  },
+  "PSCo GI-2022-1": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100000402226",
+   "evidence": "Berkeley Lab file: gas, 52 MW, Weld County, point of interconnection Rocky Mountain Energy Center Unit 1 and Unit 2, study DISIS-2022-005, IA executed, in service 2023-04-01. This is an increase at the existing Rocky Mountain energy center (GEM 685 MW operating), not a new plant. The per-plant agent should check the air permit and the plant's capacity for a 52 MW uprate."
+  },
+  "TSGT GI-CS-2025-27": {
+   "decision": "withdrawn",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "Berkeley Lab file row: gas, 199 MW, Delta County, Starr Nelson 115kV Substation, queue date 2025-10-03, completion 2029-04-01. The queue tracker page (interconnection.fyi/project/spp-gi-cs-2025-27) now says Withdrawn, and the request is not in Southwest Power Pool's open queue file of December 9, 2026, which lists the other GI-CS-2025 Tri-State requests. A withdrawn request is not a project and no developer is named, so nothing is staged."
+  },
+  "PSCo GI-2010-22": {
+   "decision": "withdrawn",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "Berkeley Lab file: gas, 6.3 MW, Weld County, withdrawn, Hudson. Withdrawn and under 50 MW, so nothing is staged."
+  },
+  "PSCo GI-2006-1j": {
+   "decision": "withdrawn",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "Berkeley Lab file: fuel shown as Other, 50 MW, Weld County, Hudson Substation, withdrawn. Withdrawn and the fuel is not gas or oil, so nothing is staged."
+  },
+  "PSCo GI-2014-3": {
+   "decision": "withdrawn",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "Berkeley Lab file: fuel shown as Other, 15 MW, Morgan County, Pawnee Substation, withdrawn and under 50 MW, so nothing is staged."
+  },
+  "PSCo GI-2026-11": {
+   "decision": "add",
+   "record_id": "us-co:new:fort-lupton-230-kv-queue-power-station",
+   "plant_id": "",
+   "evidence": "Queue tracker page interconnection.fyi/project/psco-gi-2026-11: gas, 199.99 MW, Weld County, Ft. Lupton 230 kV Substation, queued April 24, 2026, completion April 1, 2031, active. Not in the Berkeley Lab file (ends 2025) and not in GEM."
+  },
+  "PSCo GI-2026-13": {
+   "decision": "add",
+   "record_id": "us-co:new:fort-lupton-230-kv-queue-power-station",
+   "plant_id": "",
+   "evidence": "Queue tracker page interconnection.fyi/project/psco-gi-2026-13: same facts as GI-2026-11, queued the same day. Staged as unit 2 of the same plant record."
+  },
+  "PSCo GI-2026-17": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100000402225",
+   "evidence": "Queue tracker page interconnection.fyi/project/psco-gi-2026-17: gas, 28.5 MW, Weld County, Fort Saint Vrain 230 kV Substation, queued April 27, 2026, completion May 3, 2027, summer rating 330 MW. A 28.5 MW addition at the existing Fort St Vrain plant, under the 50 MW threshold and not a new plant. The per-plant agent should check it against the Fort St Vrain permit and the Xcel dockets."
+  }
+ },
+ "ids_followup": {
+  "55453": {
+   "decision": "add",
+   "evidence": "EIA monthly generator file October 2026, sheet Operating: Fountain Valley Power Facility, owner Fountain Valley Power LLC, El Paso County, six gas combustion turbines of 38 MW (228 MW), operating since 2001. No GEM plant has this name, location or capacity. Staged as a new plant.",
+   "gem_plant_id": "",
+   "record_id": "us-co:new:fountain-valley-power-station"
+  },
+  "68705": {
+   "decision": "already_in_gem",
+   "gem_plant_id": "L100001048229",
+   "evidence": "EIA October 2026 file, sheet Planned, plant 68705 Horizon, ten 48 MW gas turbines H01 to H10, 480 MW, City of Colorado Springs. This is the Colorado Springs Utilities project GEM holds as Williams Creek Generating Station, 400 MW; the Horizon site permit 25EP0178 was cancelled on October 14, 2026 and the project moved to Williams Creek. The plant's capacity question names the 480 MW."
+  }
+ },
+ "data_centers": {
+  "amazon-amazon-data-services-den-22": {
+   "decision": "add",
+   "record_id": "us-co:new:amazon-aurora-den-22-data-center-power-station",
+   "plant_id": "",
+   "note": "The Colorado air permit 19AR0178 issuance 4 of August 31, 2026 lists 45 diesel engines at 19650 Winter Park Avenue, Aurora: 18 Caterpillar 3516C-HD, one Caterpillar 3516C and 26 Caterpillar 3516E, in the equipment table on pages 1 and 2 and Attachment B on page 17. The table gives horsepower only, about 173,000 horsepower in all, so capacity is blank.",
+   "checked": "2026-12-10"
+  },
+  "amazon-amazon-data-services-data-center": {
+   "decision": "no_generators",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The general permit 03 application of June 2025 is a land development permit for earth moving at the same Amazon DEN-22 site. It names no engine. The engines are on permit 19AR0178 and are staged as an add under the DEN-22 site. Local records: the City of Aurora council records answer Access Denied on Legistar, so the DEN-22 site was checked through the state air permits instead.",
+   "checked": "2026-12-10"
+  },
+  "colorado-state-univ-powe-colorado-state-": {
+   "decision": "not_data_center",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The site is the Colorado State University Powerhouse Energy Campus at 430 N. College Avenue in Fort Collins, an engine research laboratory. The final approval letter of March 17, 2026 for permit 18LR0104 covers three emission points. A university release says the largest engine there is a 3.5 megawatt donated turbine generator, so the site is far below 50 megawatts and is not a data center. Local records: the City of Fort Collins council and board files since June 2026 (eighteen files) do not name the Powerhouse.",
+   "checked": "2026-12-10"
+  },
+  "crusoe-energy-gregory-07-crusoe-energy-g": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The site is a cryptocurrency mining data center on a well pad in Jackson County. The Gregory permit papers add two Waukesha gas engines. A March 30, 2026 Colorado air agency letter moved this and the other pads from Crusoe Energy Systems to NYDIG DFM, LLC. Two engines of a few megawatts each are far below 50 megawatts. The rating figures in the scanned application could not be read.",
+   "checked": "2026-12-10"
+  },
+  "crusoe-energy-oxbow-pad-crusoe-energy-ox": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The Oxbow pad is one of the Crusoe cryptocurrency mining pads now held by NYDIG DFM, LLC. The March 30, 2026 transfer letter lists three emission points for it. Three gas engines on one well pad are far below 50 megawatts.",
+   "checked": "2026-12-10"
+  },
+  "crusoe-energy-surprise-s-crusoe-energy-s": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The Surprise S4 pad is a Crusoe cryptocurrency mining pad now held by NYDIG DFM, LLC. The March 30, 2026 transfer letter lists eight emission points for it, and general permit 02 limits each point to a single engine class. Eight gas engines of a few megawatts each stay below 50 megawatts.",
+   "checked": "2026-12-10"
+  },
+  "crusoe-energy-surprise-s-crusoe-energy-s-2": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The Surprise S9 pad is a Crusoe cryptocurrency mining pad now held by NYDIG DFM, LLC. The March 30, 2026 transfer letter lists three emission points for it. Three gas engines are below 50 megawatts.",
+   "checked": "2026-12-10"
+  },
+  "crusoe-energy-veneta-pad-crusoe-energy-v": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The Veneta pad is a Crusoe cryptocurrency mining pad now held by NYDIG DFM, LLC. The March 30, 2026 transfer letter lists two emission points for it. Two gas engines are below 50 megawatts. Ray Ranch North, also on that letter, has seven points and is likewise far below 50 megawatts.",
+   "checked": "2026-12-10"
+  },
+  "equinix-llc-vdc-i-llc-equinix-llc-vdc-i-": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Permit 99DG0880 issuance 5 of May 30, 2024 covers eight diesel engines at the Equinix Telecommunication network hub in Douglas County: six Cummins QSK60 of 2,922 horsepower and two of 2,919 horsepower. The horsepower totals 23,376, which is at most 17.4 megawatts of shaft power. The site is below 50 megawatts.",
+   "checked": "2026-12-10"
+  },
+  "flexential-corp-compark-flexential-corp-": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The Flexential Compark data center in Englewood filed seven notices of startup on April 25, 2024 under permit 21DG0377, each for one MTU 20V4000G94S generator. Seven generators of about 2.5 megawatts each come to about 17.5 megawatts, below 50 megawatts. The notice gives no kilowatt rating, so the per engine figure is the manufacturer's standard class and is not staged.",
+   "checked": "2026-12-10",
+   "summed_nameplate_mw": 17.5
+  },
+  "iron-mountain-data-cente-iron-mountain-d": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The Iron Mountain Fortrust data center at 4300 Brighton Boulevard in Denver sent the Colorado air agency twelve emission notices on May 14, 2024 for 12 standby generators under permits 18DE0397 to 18DE0404 and 26DE0459 to 26DE0462. A data center directory entry says the site has 2 megawatt and 2.5 megawatt generators, so twelve generators total at most 30 megawatts, below 50.",
+   "checked": "2026-12-10",
+   "summed_nameplate_mw": 30.0
+  },
+  "qts-quality-technology-services-qts-den1": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001088558",
+   "note": "Permit 22AR0210 is the QTS Aurora DEN1 permit. The earlier site list read it as having no generators because its first page is a letter. It lists 40 Kohler KD2500 engines and an application for 98 more, and GEM holds both groups as QTS Aurora Denver 1 Data Center power station. The capacity edits are on the plant's own record.",
+   "checked": "2026-12-10"
+  },
+  "qts-aurora": {
+   "decision": "update",
+   "record_id": "L100001088558:G100001100613:capacity-mw",
+   "plant_id": "L100001088558",
+   "note": "The permit and both applications give 2,500 kilowatts electric for every generator, so unit 1 is 40 engines at 2.5 megawatts, 100.0 megawatts, and unit 2 is 98 engines at 2.5 megawatts, 245.0 megawatts. GEM has 4.0 and 1.9 megawatts per engine. A question record carries the change because this lane has no updates record.",
+   "checked": "2026-12-10"
+  },
+  "coresite-real-estate-de3": {
+   "decision": "below_threshold",
+   "record_id": "us-co:plant:monitor-2",
+   "plant_id": "",
+   "note": "The CoreSite DE3 construction permit 24DE0836 allows fourteen Kohler KD3500 engines at 3,500 kilowatts each, 49.0 megawatts, just under 50. Six engines began operating on August 21, 2026. Placed on the watch list for June 2027. Searched the state air permit records for 2024 to 2026 and the Denver Legistar agendas for a second CoreSite permit; none found.",
+   "checked": "2026-12-10"
+  },
+  "sidus-group-denver-data-center": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Permit 09DE0597 issuance 6 of October 22, 2026, issued to Intelishift US LLC for the Denver Data Center at 900 South Broadway, lists six Volvo Penta TAD 1641GE engines of about 752 to 757 horsepower. That is about 4,500 horsepower in all, about 3.4 megawatts of shaft power.",
+   "checked": "2026-12-10"
+  },
+  "wal-mart-colorado-data-center-7497": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The Walmart Colorado Data Center at 10625 Federal Drive, Colorado Springs, has permit 12EP1155. On August 7, 2026 Walmart cancelled generators 13 to 18, points 019 to 024, saying they were never installed. That leaves at most twelve installed generators. The permit itself and any kilowatt ratings were not in the records the portal listing returned, and no press item gives them. Twelve generators at a typical 2 megawatts would be about 24 megawatts, but no document found states the rating. Local records: the City of Colorado Springs council and planning commission agendas from November and December 2026 (seven files) do not name the Walmart data center.",
+   "checked": "2026-12-10"
+  },
+  "lockheed-martin-denver-data-center": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The Colorado air facility record 001-0189 lists no permit number. The permit documents listed for January to May 2024, January to April 2025 and all of 2026 hold nothing filed for this facility, and no press item gives a generator fleet. Local records: facility 001-0189 is in Adams County, whose commission records on Legistar end in September 2022, and the Jefferson County meetings page and Denver council agendas read for this batch do not name it.",
+   "checked": "2026-12-10"
+  },
+  "910-generation-denver-gas-and-electric-building": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Permit 02DE0437 issuance 4 of January 24, 2025 covers four MTU Detroit T1637K36 diesel engines of 2,935 horsepower each at 910 15th Street, Denver, an electric power generation facility. That is 11,740 horsepower in all, at most 8.8 megawatts of shaft power.",
+   "checked": "2026-12-10"
+  },
+  "globalai-windsor": {
+   "decision": "no_generators",
+   "record_id": "us-co:plant:monitor-3",
+   "plant_id": "",
+   "checked": "2026-12-10",
+   "note": "Weld County approved a 41 acre data center near Windsor in September 2026. KUNC reports grid power from Poudre Valley Rural Electric Association, 27.5 MW in the first phase, with generators for emergencies only and no count. The state air permit records and Weld County notices were searched for a generator permit and none was found. Kept on the watch list."
+  },
+  "westbridge-fontus": {
+   "decision": "no_generators",
+   "record_id": "us-co:plant:monitor-4",
+   "plant_id": "",
+   "checked": "2026-12-10",
+   "note": "Westbridge's July 2025 release announces a 380 MW or larger Colorado data center with grid and natural gas connections underway but no site, county or generating plant. The energynews.pro copy is behind a bot check and the Cleanview page lacks the size, so the release is cited. The state air permit records through December 10, 2026 and the county records read hold no Fontus or Westbridge filing. Kept on the watch list."
+  }
+ },
+ "irp_plans": {
+  "plan Public Service Company of Colorado (Xcel Energy)": {
+   "evidence": "I read the 2021 Electric Resource Plan and Clean Energy Plan in docket 21A-0141E (the Phase II 120-Day Report, the updated preferred plan portfolio and the near-term procurement report and bid list), the commission decision C26-0081 of February 5, 2026 and its follow-up C26-0262, the 2024 Just Transition Solicitation in docket 24A-0442E (volume 1, Appendix G and the Phase I decision C25-0747), and the certificate filings for Fort Saint Vrain 7 and 8 and Fort Lupton 3. The approved gas additions are Fort Saint Vrain 7 and 8 at 400 MW (Bid 1000, January 2028), Fort Lupton 3 at 200 MW (Bid 099, December 2028) and the Pawnee gas conversion approved in docket 22A-0563E. Phase I of the Just Transition Solicitation names no projects, only generic gas combustion turbines, and Phase 2 results reach the commission in early 2027.",
+   "pages": "21A-0141E: 120-Day Report Table 33 page 124 and Table 42 page 155; updated preferred plan Attachment 13; near-term procurement decision C26-0081 paragraphs 63 to 64 and 80 to 82; near-term procurement report pages 16, 22 and 55 and Appendix A. 24A-0442E: Appendix G pages 1 to 6 (preferred and every alternative portfolio) and decision C25-0747 pages 76 and 194 to 197. 25A-0321E and 26A-0243E Hearing Exhibit 100.",
+   "read_by_hand": "The harvest saved only docket index pages for Xcel, so I opened the commission e-filings system myself, listed each filing and read the documents named above in full text.",
+   "newer_checked": "I looked for a newer Xcel plan on the commission e-filings system and on Xcel's Just Transition page. The newest is the Just Transition Solicitation Phase 2, launched August 2026 with a report due early 2027. No later plan is filed.",
+   "names_checked": "Every site named in the Xcel documents matched a GEM plant: Fort Saint Vrain, Fort Lupton, Alamosa, Pawnee and Cherokee.",
+   "additions": [
+    {
+     "what": "Fort Saint Vrain 7 and 8, 400 MW, January 2028 (Bid 1000, docket 25A-0321E)",
+     "plant_id": "L100000402225"
+    },
+    {
+     "what": "Fort Lupton 3 gas combustion turbine, 200 MW, December 2028 (Bid 099, docket 26A-0243E)",
+     "plant_id": "L100001080899"
+    },
+    {
+     "what": "Alamosa CT dual fuel, 28 MW, 2027 (Bid 0986, updated preferred plan)",
+     "plant_id": "L100001080902"
+    }
+   ],
+   "options": [
+    {
+     "what": "Xcel Bid 134, 190 MW gas, Weld County, purchase agreement",
+     "why_not": "Recorded as a watch item named Xcel Bid 134 Weld County gas project with a recheck date; the merge assigns its record id. The option is not committed in the plan.",
+     "watch_name": "Xcel Bid 134 Weld County gas project",
+     "record_id": "us-co:plant:monitor-5"
+    },
+    {
+     "what": "Xcel Bids 137 and 138, 200 MW each, La Plata County",
+     "why_not": "Recorded as a watch item named Xcel Bids 137 and 138 La Plata County gas projects with a recheck date; the merge assigns its record id. The option is not committed in the plan.",
+     "watch_name": "Xcel Bids 137 and 138 La Plata County gas projects",
+     "record_id": "us-co:plant:monitor-6"
+    },
+    {
+     "what": "Xcel Bid 058, 188 MW, Pueblo County",
+     "why_not": "Recorded as a watch item named Xcel Bid 058 Pueblo County gas project with a recheck date; the merge assigns its record id. The option is not committed in the plan.",
+     "watch_name": "Xcel Bid 058 Pueblo County gas project",
+     "record_id": "us-co:plant:monitor-7"
+    },
+    {
+     "what": "Pueblo Clean Energy Center combustion turbines, 612 MW and 816 MW, 2028, Bids 0384 and 0392 (2021 plan)",
+     "plant_id": "L100001080903",
+     "why_not": "The 120-Day Report Table 42 on page 155 marks both bids not recommended and neither was selected in the 2022 portfolio. The bidder is not named, so there is nothing to place in Colorado beyond the county."
+    },
+    {
+     "what": "Just Transition Solicitation generic gas combustion turbines, 875 MW to 2,625 MW by portfolio, 2025 to 2031",
+     "plant_id": "L100001080903",
+     "why_not": "Appendix G lists only generic additions with no site or bidder, and the base plan figure is 1,400 MW. The existing 1,375 MW placeholder record already carries this."
+    },
+    {
+     "what": "Fort Lupton 1 and 2, Fruita and Valmont life extensions to 2028",
+     "plant_id": "L100000402224",
+     "why_not": "These are existing plants whose retirement date moved, not additions. The plant rows already exist."
+    }
+   ]
+  },
+  "plan Black Hills Colorado Electric, LLC": {
+   "evidence": "I read the Ready to Serve Plan, the 2026 Electric Resource Plan and Clean Energy Plan in docket 26A-0333E (Hearing Exhibit 101, Attachment MJH-1, 130 pages) and the application. The preferred portfolio builds 126 MW of natural gas, 200 MW of storage and 98 MW of wind. Every scenario that allows gas picks up to 200 MW. The gas has no site and will be bid in the later all-source request for proposals. The existing Pueblo Airport plant is described on pages 64 to 65.",
+   "pages": "Page 17 (need for about 125 MW of firm gas), pages 64 to 65 (Pueblo Airport), pages 73 to 74 Table 5-5 (technology options), page 94 and page 130 (preferred and alternative portfolios, scenarios 10 to 12 and the no-gas case).",
+   "read_by_hand": "The harvest listed the plan's docket only. I opened the filing in the commission e-filings system and read the plan document in full text.",
+   "newer_checked": "The plan was filed on September 11, 2026 and the commission docket shows nothing newer.",
+   "additions": [
+    {
+     "what": "Pueblo Airport LM6000 turbine CT08, 40 MW, December 2016, pages 64 to 65",
+     "record_id": "L100000401529:new:ct08"
+    }
+   ],
+   "options": [
+    {
+     "what": "126 MW of natural gas in the preferred portfolio and up to 200 MW in the gas scenarios, no site",
+     "why_not": "Recorded as a watch item named Black Hills Colorado Electric 2026 plan gas resource with a recheck date; the merge assigns its record id. The option is not committed in the plan.",
+     "watch_name": "Black Hills Colorado Electric 2026 plan gas resource",
+     "record_id": "us-co:plant:monitor-8"
+    }
+   ]
+  },
+  "plan Tri-State Generation and Transmission Association": {
+   "evidence": "The newest plan is the 2023 Electric Resource Plan in docket 23A-0585E, approved in Phase II by decisions C25-0612 and C25-0740. I read the Phase II 120-Day Report including Table 69 and Table 134, Attachment H for the Shafer plant, the status updates of March 17, June 30 and October 30, 2026, the 2026 Annual Progress Report, the 2020 integrated resource plan for the federal power marketer, and the 2024 to 2026 resource adequacy reports. The preferred portfolio 4 adds about 700 MW of wind and solar, 650 MW of storage and 307 MW of gas (bid GG-0006-2-WCO, Moffat County). Tri-State now says that bid is not expected to be contracted. The Shafer turbine replacement by July 2031 raises the rating to 281 MW. Pyramid Generating Station in the 2020 plan is four 40 MW units in New Mexico, so it has no Colorado match. The March 17, 2026 notice, paragraph 7, is now the second source on the Moffat plant's cancelled status.",
+   "pages": "23A-0585E Phase II report Table 69 page 53 and page 97, Table 133 page 86, Table 134 page 87; Attachment H; Attachment B-8 generic options; status update paragraph 7 of March 17, 2026. 2020 plan pages 17 and 45 (generic West Colorado 300 MW combined cycle and 200 MW turbine options) and pages 186 and 191 (Pyramid).",
+   "read_by_hand": "The 2025 and 2026 resource adequacy reports did not load in the harvest. I downloaded and read both from the Tri-State site and they list only a gas and oil total of 765 MW for 2026 to 2030 and 925 MW from 2031 in the 2026 report.",
+   "newer_checked": "I looked for a later plan on Tri-State's resource planning page and the commission e-filings system. The next plan is the 2027 Electric Resource Plan, which Tri-State asked to file by December 1, 2027 in docket 26V-0395E and the commission allowed in decision C26-0785 of November 24, 2026. Nothing newer is filed yet.",
+   "names_checked": "Pyramid Generating Station on pages 186 and 191 of the 2020 plan is in New Mexico, so GEM's Colorado list has no match and none is expected.",
+   "additions": [
+    {
+     "what": "JM Shafer turbine replacement, 281 MW rating by July 2031",
+     "plant_id": "L100000402329"
+    }
+   ],
+   "options": [
+    {
+     "what": "Moffat West Colorado gas bid GG-0006-2-WCO, 307 MW, 2028 to 2029",
+     "plant_id": "L100001047680"
+    },
+    {
+     "what": "West Colorado gas back-up bid GG-0005-1-wco, four 45.325 MW turbines, 2030",
+     "why_not": "Recorded as a watch item named Tri-State West Colorado gas back-up bid GG-0005-1-wco with a recheck date; the merge assigns its record id. The option is not committed in the plan.",
+     "watch_name": "Tri-State West Colorado gas back-up bid GG-0005-1-wco",
+     "record_id": "us-co:plant:monitor-9"
+    },
+    {
+     "what": "Generic West Colorado 300 MW combined cycle for 2030 and 200 MW combustion turbine (2020 plan)",
+     "plant_id": "L100001047680",
+     "why_not": "These are generic options in a 2020 plan that the 2023 plan replaced. No site or bidder is named."
+    }
+   ]
+  },
+  "plan Platte River Power Authority": {
+   "evidence": "I read the 2024 Integrated Resource Plan, 216 pages, the plan FAQ, the information page and the aeroderivative turbine project page. The recommended optimal new carbon portfolio adds 200 MW of new aeroderivative dispatchable thermal in 2028. The alternatives are no new carbon at 0 MW, minimal new carbon at 80 MW, carbon-imposed cost at 160 MW and additional new carbon at 240 MW. The project page describes five turbines averaging 40 MW, about 200 MW, with construction to start in 2026. GEM already carries the Rawhide New GT unit at 223 MW.",
+   "pages": "Pages 148 to 149 (no new carbon), 150 to 151 (minimal), 152 to 153 (carbon-imposed cost), 154 to 155 and 163 (recommended portfolio, Table 30) and 156 to 157 (additional new carbon).",
+   "read_by_hand": "The plan's information page did not load in the harvest. I opened it by hand and it lists the same plan and its studies.",
+   "newer_checked": "The information page and the plan page show no later plan than the 2024 Integrated Resource Plan, and the utility's site names no 2026 update.",
+   "names_checked": "Rawhide matched through the harvest. The harvest note that the script matched no GEM plant is wrong: GEM has Rawhide Energy Station with the New GT unit.",
+   "additions": [
+    {
+     "what": "Rawhide new aeroderivative turbines, 200 MW, 2028",
+     "plant_id": "L100000103813"
+    }
+   ],
+   "options": [
+    {
+     "what": "Additional new carbon portfolio, 240 MW of new thermal",
+     "plant_id": "L100000103813",
+     "why_not": "An alternative portfolio the board did not recommend, no site beyond Rawhide."
+    },
+    {
+     "what": "Carbon-imposed cost portfolio, 160 MW",
+     "plant_id": "L100000103813",
+     "why_not": "An alternative portfolio the board did not recommend, no site beyond Rawhide."
+    },
+    {
+     "what": "Minimal new carbon portfolio, 80 MW",
+     "plant_id": "L100000103813",
+     "why_not": "An alternative portfolio the board did not recommend, no site beyond Rawhide."
+    }
+   ]
+  },
+  "plan Holy Cross Energy": {
+   "evidence": "I read the Power Supply Roadmap 2023, 25 pages. It adds no gas or oil generation. Its recommendations are renewables, batteries and 3 to 6 MW of firm renewable power on page 22, and it shows an 8 percent share of Comanche 3 on page 6. Holy Cross's power supply page still points to this roadmap as its newest plan.",
+   "pages": "The whole 25-page roadmap; page 6 for the Comanche 3 share and page 22 for the firm renewable recommendation.",
+   "newer_checked": "I opened the Holy Cross power supply page and it links only to the 2023 roadmap. I found no later plan or update.",
+   "additions": [],
+   "options": []
+  },
+  "plan Colorado Springs Utilities": {
+   "evidence": "The harvest read 0 documents, so I found the plan by hand: the 2026 Electric Integrated Resource Plan, final report of June 2026, 77 pages. It recommends 750 MW of solar, 425 MW of wind, 477 MW of nuclear (not before 2038) and 50 MW of geothermal, with Front Range kept online through 2045. Page 29 says an additional 400 MW of aeroderivative gas units are planned before 2030, which is the Williams Creek project in GEM. Table 4-1 lists the Ray Nixon turbines Units 2 and 3 at 33 MW each, the South Plant aeroderivative units at 150 MW, Front Range at 542 MW and Williams Creek at 400 MW. Page 59 gives the 1999 Ray Nixon turbines. Page 60 describes the South Plant set. I added the Ray Nixon turbines as two new units.",
+   "pages": "Executive Summary page 10 (recommended plan), page 29 Table 4-1 and Section 4.1, page 59 (Ray Nixon), page 60 Appendix A.3 (South Plant).",
+   "read_by_hand": "The harvest listed no loadable plan document. I found the plan address by web search and downloaded the PDF from the utility's site, which loaded in full.",
+   "newer_checked": "This is the newest plan: the Utilities Board endorsed it in August 2026 per local press. I found no later plan.",
+   "additions": [
+    {
+     "what": "Williams Creek 400 MW, before 2030",
+     "plant_id": "L100001048229"
+    },
+    {
+     "what": "South Plant aeroderivative generators, 150 MW, 2023",
+     "plant_id": "L100000103810"
+    }
+   ],
+   "options": [
+    {
+     "what": "Ray Nixon combustion turbines Unit 2 and Unit 3, 33 MW each, 1999 (EIA GT1 and GT2, 37.8 MW)",
+     "record_id": "us-co:plant:monitor-1",
+     "why_not": "Existing Frame 6B turbines under 50 MW each, not aeroderivative, so they are a watch item, not an add."
+    }
+   ]
+  },
+  "plan CORE Electric Cooperative": {
+   "evidence": "CORE is a planner. It files a voluntary Clean Energy Plan with the state air agency. I read the December 2023 plan, the March 31, 2026 update letter and the power supply and natural gas pages. CORE began procuring all supply itself in January 2026. Its gas supply is purchased from existing plants: the 120 MW Arapahoe Combined Cycle plant from 2026, the 300 MW Spindle Hill plant from spring 2027 and the 156 MW Canyon Peak Power plant that began operating in summer 2026. All three are in GEM or are named under the Arapahoe Station and Spindle Hill rows. No new CORE-owned gas is planned.",
+   "pages": "2023 plan: contents and resource summary, Contract A natural gas forecast of 203,872 megawatt hours in 2026. 2026 update letter lines on thermal and contracts. Natural gas page.",
+   "newer_checked": "The 2026 update letter is the newest. I found no later plan.",
+   "additions": [
+    {
+     "what": "Arapahoe Combined Cycle contract, 120 MW",
+     "plant_id": "L100000103804"
+    },
+    {
+     "what": "Spindle Hill purchase from 2027, 300 MW",
+     "plant_id": "L100000402025"
+    },
+    {
+     "what": "Canyon Peak Power, 156 MW",
+     "plant_id": "L100001048228"
+    }
+   ],
+   "options": []
+  },
+  "plan United Power": {
+   "evidence": "United Power is a Colorado cooperative that left Tri-State in 2024. Its Innovating Energy page says it energized Mountain Peak Power, a 162 MW natural gas peaking plant near Keenesburg. GEM has that plant as Mountain Peak Power Plant. I found no resource plan or Clean Energy Plan document on its site or in news and recorded the routes tried in the access ledger.",
+   "pages": "Innovating Energy page, home page and a search for a plan document.",
+   "newer_checked": "No plan found.",
+   "additions": [
+    {
+     "what": "Mountain Peak Power, 162 MW, energized 2025",
+     "plant_id": "L100001025813"
+    }
+   ],
+   "options": []
+  },
+  "owner Onward Energy Parent LLC": {
+   "evidence": "Not a planner. It owns the SWG Arapahoe combined cycle plant that sells to Xcel and CORE under contract. Merchant owners file no resource plan. I checked the owner against the CORE natural gas page, United Power's page and the Black Hills plan.",
+   "pages": "not applicable",
+   "additions": [],
+   "options": []
+  },
+  "owner Heorot Power Holdings LLC": {
+   "evidence": "Not a planner. A merchant owner at the Pueblo Airport site. It sells under contract and files no resource plan. I checked the owner against the CORE natural gas page, United Power's page and the Black Hills plan.",
+   "pages": "not applicable",
+   "additions": [],
+   "options": []
+  },
+  "owner Freyr Dataenergy Inc": {
+   "evidence": "Not a planner. A merchant owner at the Pueblo Airport site. It files no resource plan. I checked the owner against the CORE natural gas page, United Power's page and the Black Hills plan.",
+   "pages": "not applicable",
+   "additions": [],
+   "options": []
+  },
+  "owner Mjolnir Energy Inc": {
+   "evidence": "Not a planner. A merchant owner at the Pueblo Airport site. It files no resource plan. I checked the owner against the CORE natural gas page, United Power's page and the Black Hills plan.",
+   "pages": "not applicable",
+   "additions": [],
+   "options": []
+  },
+  "owner Canyon Peak Power LLC": {
+   "evidence": "Not a planner. Canyon Peak is a merchant plant selling to CORE under a long-term agreement, shown on CORE's natural gas page. CORE's plan covers it. I checked the owner against the CORE natural gas page, United Power's page and the Black Hills plan.",
+   "pages": "not applicable",
+   "additions": [],
+   "options": []
+  },
+  "owner CORE Electric Cooperative": {
+   "evidence": "A planner. Answered above under plan CORE Electric Cooperative. I checked the owner against the CORE natural gas page, United Power's page and the Black Hills plan.",
+   "pages": "not applicable",
+   "additions": [],
+   "options": []
+  },
+  "owner Eagle Valley Clean Energy LLC": {
+   "evidence": "Not a planner. A biomass plant that sells to Holy Cross under contract. I checked the owner against the CORE natural gas page, United Power's page and the Black Hills plan.",
+   "pages": "not applicable",
+   "additions": [],
+   "options": []
+  },
+  "owner Greenbacker Renewable Energy Co LLC": {
+   "evidence": "Not a planner. It owns the Eagle Valley biomass plant and files no resource plan. I checked the owner against the CORE natural gas page, United Power's page and the Black Hills plan.",
+   "pages": "not applicable",
+   "additions": [],
+   "options": []
+  },
+  "owner Mountain Peak Power LLC": {
+   "evidence": "Not a planner. It owns the Mountain Peak plant that United Power operates. United Power is the planner and is answered above. I checked the owner against the CORE natural gas page, United Power's page and the Black Hills plan.",
+   "pages": "not applicable",
+   "additions": [],
+   "options": []
+  },
+  "owner AIA Energy North America LLC": {
+   "evidence": "Not a planner. A merchant owner at the Pueblo Airport site that sells to Black Hills under contract. I checked the owner against the CORE natural gas page, United Power's page and the Black Hills plan.",
+   "pages": "not applicable",
+   "additions": [],
+   "options": []
+  },
+  "owner Invenergy Services LLC": {
+   "evidence": "Not a planner. It owns Spindle Hill, which sells to CORE from spring 2027. CORE's plan covers it. I checked the owner against the CORE natural gas page, United Power's page and the Black Hills plan.",
+   "pages": "not applicable",
+   "additions": [],
+   "options": []
+  },
+  "owner Invenergy LLC": {
+   "evidence": "Not a planner. The parent of Invenergy Services, a merchant developer that files no resource plan. I checked the owner against the CORE natural gas page, United Power's page and the Black Hills plan.",
+   "pages": "not applicable",
+   "additions": [],
+   "options": []
+  }
+ },
+ "dedup": {
+  "us-co:new:fountain-valley-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "GEM El Paso County plants are Front Range (38.628 latitude), Ray Nixon (38.633), Martin Drake (38.825) and Williams Creek (38.632). Fountain Valley is at 38.557, about 8 kilometers south, with six 38 MW units that match none of them. No same-county add exists in the batch. GEM holds no plant at 18693 Boca Raton Heights or called Fountain Valley. The nearby El Paso County plants are Front Range power plant, EIA plant 55283, Ray Nixon, Martin Drake and Williams Creek, all different plants. No other batch record is in Fountain. The merge searched the unfiltered export by the names Fountain and Boca and by distance: within 10 kilometers are only Front Range (8.1 km), Ray Nixon (8.7 km) and Williams Creek (9.7 km)."
+  },
+  "us-co:new:fort-lupton-230-kv-queue-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked Fort Lupton power station (2 x 50 MW, 1972), Fort Lupton 2 power station (200 MW, 115 kV queue request 5RSC-2024-01, 2029) and Fort St Vrain in Weld County. None uses the Ft. Lupton 230 kV point or a 2031 date. It may overlap the Xcel IRP 2024 placeholder, which the merge should weigh. Fort Lupton 2 power station is Xcel's Fort Lupton 3 turbine at the 115 kV substation for December 2028, a different request (5RSC-2024-01); the Xcel IRP 2024 placeholder has no site and no request numbers."
+  },
+  "us-co:new:amazon-aurora-den-22-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "The only GEM data center plant in Arapahoe County is QTS Aurora Denver 1, at 1160 N Gun Club Rd, a different operator and a different permit, 22AR0210. No other Amazon plant is in the Colorado GEM list."
+  }
+ },
+ "dockets": {
+  "26V-0399E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State petition for waiver of the rules on a public interest determination for joining the Southwest Power Pool Markets+ market. Market rules only, no plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=26V-0399E"
+  },
+  "26V-0395E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State petition to move its next electric resource plan filing date from June 1, 2027 to December 1, 2027. A schedule change, no plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=26V-0395E"
+  },
+  "26F-0330E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Formal customer complaint against Black Hills. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=26F-0330E"
+  },
+  "26A-0173E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills electric vehicle program plan for 2027 to 2029. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=26A-0173E"
+  },
+  "25A-0548E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills request to recover the cost of joining Southwest Power Pool Markets+. Market costs, no plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25A-0548E"
+  },
+  "25A-0534E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills quality of service plan for 2026 to 2029. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25A-0534E"
+  },
+  "25A-0500E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills economic development tariff. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25A-0500E"
+  },
+  "25A-0481E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills gas performance incentive mechanism for fuel buying. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25A-0481E"
+  },
+  "25A-0409E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Xcel certificate for a static compensator at Goose Creek and a synchronous condenser at May Valley substations, about 350.8 million dollars. Grid support equipment, not generation. Application read.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25A-0409E"
+  },
+  "25A-0373E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Xcel certificate for the 200 MW South Park battery project. A battery, out of scope.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25A-0373E"
+  },
+  "25A-0364E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills yearly review of energy and capacity cost recovery. A cost review, no plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25A-0364E"
+  },
+  "25F-0268E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Formal customer complaint against Black Hills. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25F-0268E"
+  },
+  "25A-0266E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State request for a public interest determination to join Southwest Power Pool's Western regional transmission organization. Application read. Market membership, no new plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25A-0266E"
+  },
+  "25V-0264E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills petition for a rule variance or waiver on tariffs or planning rules. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25V-0264E"
+  },
+  "25AL-0124E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills advice letter on a rate sheet. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25AL-0124E"
+  },
+  "25A-0044EG": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Xcel Mountain Energy Project: a gas supply fix for the Eastern Mountain gas system using demand savings, electrification and compressed and liquefied natural gas supply. Application read. It adds no electric generator.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25A-0044EG"
+  },
+  "24A-0405E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills sharing of off-system sales revenue. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0405E"
+  },
+  "24A-0371E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills yearly review of energy and capacity cost recovery. A cost review, no plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0371E"
+  },
+  "24A-0341E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Xcel certificate for customer-funded Coyote transmission facilities serving a defense customer in Arapahoe County. Application read. Transmission only.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0341E"
+  },
+  "24V-0246E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills petition for a rule variance or waiver on tariffs or planning rules. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24V-0246E"
+  },
+  "24M-0208E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State community assistance plan for Craig and Moffat County workers. Coal retirement planning, no new plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24M-0208E"
+  },
+  "24A-0131E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Xcel certificate for the 345 kV Sandstone switching station. Application read. Transmission only.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0131E"
+  },
+  "23A-0628E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills cost allocation manual. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23A-0628E"
+  },
+  "23A-0548E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State certificate for Colorado solar projects totaling 255 MW. Application read. Solar, out of scope.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23A-0548E"
+  },
+  "23A-0494E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Xcel certificate for a 10 MW iron-air battery at the Comanche station. Application read. A battery, out of scope.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23A-0494E"
+  },
+  "23V-0396E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills petition for a rule variance or waiver on tariffs or planning rules. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23V-0396E"
+  },
+  "23A-0377FE": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills town franchise agreement. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23A-0377FE"
+  },
+  "23A-0244E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills transportation electrification plan for 2024 to 2026. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23A-0244E"
+  },
+  "23M-0195E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State organized market update. Market membership, no plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23M-0195E"
+  },
+  "23F-0170EG": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Formal customer complaint against Black Hills. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23F-0170EG"
+  },
+  "23A-0086FE": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills town franchise agreement. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23A-0086FE"
+  },
+  "23V-0072E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills petition for a rule variance or waiver on tariffs or planning rules. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23V-0072E"
+  },
+  "23V-0050E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State petition for waiver. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23V-0050E"
+  },
+  "23A-0025E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills alternative electric vehicle charging rate. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23A-0025E"
+  },
+  "22A-0545E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills energy payment plan for customers. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=22A-0545E"
+  },
+  "22D-0446E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State petition for a declaratory order that certain transmission improvements are ordinary business. Transmission, decided February 8, 2023.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=22D-0446E"
+  },
+  "22A-0408E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Xcel certificate for the first decommissioning work at Comanche Unit 1, a coal unit retired at the end of 2022. Application read. No gas conversion. GEM already holds Comanche Unit 1 as retired.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=22A-0408E"
+  },
+  "22A-0157E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State application to retire the Rifle Generating Station. Recommended decision R22-0536 of September 9, 2022 approved the retirement under a settlement. GEM already holds Rifle generating station CC1 as retired (L100000402479). Decision page read.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=22A-0157E"
+  },
+  "22L-0141E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills filing titled EGCRR/LSN. The title names a rate or notice matter and no plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=22L-0141E"
+  },
+  "22V-0090E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills petition for a rule variance or waiver on tariffs or planning rules. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=22V-0090E"
+  },
+  "22I-0086E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Commission inquiry into the Comanche 3 outage. A coal unit, no new plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=22I-0086E"
+  },
+  "21A-0545E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State certificate for the Valent 230 kV switchyard, granted January 5, 2022 in decision C22-0006. A switchyard, not generation.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0545E"
+  },
+  "21A-0347E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills sharing of off-system sales revenue. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0347E"
+  },
+  "21V-0342E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills petition for a rule variance or waiver on tariffs or planning rules. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21V-0342E"
+  },
+  "21A-0298E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Xcel certificate for transmission investment tied to the Colorado Energy Plan, settled in 2022. Transmission, not generation.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0298E"
+  },
+  "21V-0300E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills petition for a rule variance or waiver on tariffs or planning rules. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21V-0300E"
+  },
+  "21V-0243E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills petition for a rule variance or waiver on tariffs or planning rules. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21V-0243E"
+  },
+  "21A-0214E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills transfer of land, approved July 23, 2021. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0214E"
+  },
+  "21A-0153E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State internal reorganization, declaratory order of July 21, 2021. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0153E"
+  },
+  "21A-0096E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Xcel Colorado Power Pathway transmission certificate. Transmission only.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0096E"
+  },
+  "21V-0051EG": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills gas petition for variance. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21V-0051EG"
+  }
+ }
+}

@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "lane": "monitor",
+    "scope": {
+      "country": "United States",
+      "state": "Tennessee",
+      "postal": "tn",
+      "kind": "state",
+      "slug": "tennessee",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-10T13:16:29-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 5
+    }
+  },
+  "records": [
+    {
+      "plant_name": "Meta Gallatin Data Center power station",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Woolhawk LLC [100%]",
+      "capacity_mw": "45.5",
+      "refs": {
+        "links": [
+          "https://dataviewers.tdec.tn.gov/dataviewers/BGAPC.GET_DOCUMENTS?p_file=615244303598874104",
+          "https://dataviewers.tdec.tn.gov/dataviewers/BGAPC.GET_DOCUMENTS?p_file=615495340600259800"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://dataviewers.tdec.tn.gov/dataviewers/BGAPC.GET_DOCUMENTS?p_file=615244303598874104",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Tennessee Division of Air Pollution Control permit 482434 of October 4, 2024 for Woolhawk LLC, One Meta Loop, Gallatin. Section V, source 01, says 15 emergency generator engines (12 in Group 1, 1 in Group 2, 2 in Group 3) back up the data center and burn diesel or renewable diesel. Table 2 on page 11 gives each engine's carbon monoxide limit of 25.04, 8.53 and 20.95 pounds per hour at 3.5 grams per kilowatt hour."
+        },
+        {
+          "url": "https://dataviewers.tdec.tn.gov/dataviewers/BGAPC.GET_DOCUMENTS?p_file=615495340600259800",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Permit summary of October 4, 2024. The first page says Group 1 falls from 21 to 12 engines, Group 2 from 2 to 1, and two Group 3 engines are added. The emission table lists 12 Group 1, one Group 2 and two Group 3 engines."
+        }
+      ],
+      "researcher_notes": "This is a data center backup engine fleet at the Meta campus in Gallatin, Sumner County. Permit 482434 of October 4, 2024 covers 15 diesel emergency engines (Section V, source 01). The permit keeps each engine's rating confidential, so the nameplate is worked out from Table 2 on page 11. Each engine's carbon monoxide limit divided by the 3.5 grams per kilowatt hour standard gives 3,245 kilowatts for each of the 12 Group 1 engines, 1,105 kilowatts for the Group 2 engine and 2,715 kilowatts for each of the 2 Group 3 engines. The sum is about 45.5 megawatts. That figure is derived from the emission limits; the permit states no rating. That is engine output, so the electrical figure is a little lower. It is under the 50 megawatt line, so the site is watched, not added. A first permit allowed 23 engines but 10 were never installed and were dropped in 2024. The campus is built in stages, with 4 of up to 12 buildings reported, so a later permit could take the sum over 50 megawatts. Recheck the Tennessee air permit viewer for facility 83-0526 in June 2027. Searched the viewer by the names Meta Platforms and Woolhawk. The permit page is https://dataviewers.tdec.tn.gov/dataviewers/f?p=19031:34051:::::P34051_PERMIT_ID:99205.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-tn:plant:monitor-1",
+      "monitor_reason": "This is a data center backup engine fleet at the Meta campus in Gallatin, Sumner County."
+    },
+    {
+      "plant_name": "Hixson Data Center power station",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "",
+      "capacity_mw": "25",
+      "refs": {
+        "links": [
+          "https://baxtel.com/news/25mw-ai-data-center-planned-for-mcminnville",
+          "https://tennesseelookout.com/2026/06/15/local-tennessee-officials-are-putting-data-center-plans-on-ice-to-consider-regulations/",
+          "https://cms2.revize.com/revize/mcminnville/Minutes%2006%2009%202026.pdf?t=202606261801300"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://baxtel.com/news/25mw-ai-data-center-planned-for-mcminnville",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Baxtel news story on the 25 MW Hixson Data Center in McMinnville, Warren County. It says the campus will include diesel backup generators and 30 MW of Bloom Energy solid oxide fuel cells that run on natural gas."
+        },
+        {
+          "url": "https://tennesseelookout.com/2026/06/15/local-tennessee-officials-are-putting-data-center-plans-on-ice-to-consider-regulations/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Tennessee Lookout story of June 15, 2026. It says the McMinnville data center would have a 25 megawatt output powered by natural gas and diesel generators and that McMinnville passed an 18 month moratorium on June 9."
+        },
+        {
+          "url": "https://cms2.revize.com/revize/mcminnville/Minutes%2006%2009%202026.pdf?t=202606261801300",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "City of McMinnville Board of Mayor and Aldermen minutes of June 9, 2026, page 1, item d: Ordinance No. 2026-09, a temporary moratorium on land use, zoning, building, site plan and conditional use permits for data centers, second and final reading, carried."
+        }
+      ],
+      "researcher_notes": "The Hixson Data Center is a proposed 25 MW campus in McMinnville. The developer's site, as quoted by Baxtel, names natural gas and diesel generators and fuel cells, but no generator count or size. The campus is under 50 MW, has no air permit (searched the Tennessee air permit viewer for Hixson, none) and McMinnville passed an 18 month moratorium on data center permits on June 9, 2026. Recheck in June 2027 for a generator count, an air permit or the end of the moratorium. The City of McMinnville minutes of June 9, 2026, page 1, record the moratorium ordinance, No. 2026-09, on second and final reading; no city agenda or minutes item names Hixson, a generator count or a site plan. Warren County holds no air permit for the site.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-tn:plant:monitor-2",
+      "monitor_reason": "The Hixson Data Center is a proposed 25 MW campus in McMinnville."
+    },
+    {
+      "plant_name": "xAI Colossus 2 Southaven power station",
+      "gem_plant_id": "",
+      "watch_case": "other_scope",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "X.AI Corp",
+      "capacity_mw": "1200",
+      "refs": {
+        "links": [
+          "https://www.datacenterdynamics.com/en/news/musks-xai-gets-go-ahead-for-41-natural-gas-turbines-in-mississippi-to-power-colossus-data-centers"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.datacenterdynamics.com/en/news/musks-xai-gets-go-ahead-for-41-natural-gas-turbines-in-mississippi-to-power-colossus-data-centers",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Data Center Dynamics, March 11, 2026. It says xAI got permission to install 41 natural gas turbines at a former Duke Energy plant site in Southaven, Mississippi, generating 1.2GW, to power the Colossus 2 data center a few hundred meters from Tulane Road in the Whitehaven district of Memphis."
+        }
+      ],
+      "researcher_notes": "The second xAI data center in Memphis, at 5420 Tulane Road, has no Shelby County turbine permit. Its power comes from 41 gas turbines permitted in March 2026 at Stanton Road in Southaven, Mississippi, per the Data Center Dynamics story of March 11, 2026, second paragraph. The plant is in Mississippi, so it belongs to the Mississippi batch. Recheck in June 2027 that the Mississippi batch holds it.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-tn:plant:monitor-3",
+      "monitor_reason": "The second xAI data center in Memphis, at 5420 Tulane Road, has no Shelby County turbine permit."
+    },
+    {
+      "plant_name": "TVA 2026 IRP combined cycle additions through 2040",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-08",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Tennessee Valley Authority",
+      "capacity_mw": "13000",
+      "refs": {
+        "links": [
+          "https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/environmental-stewardship/integrated-resource-plan/2026-final-irp/final-2026-irp-(vol-1).pdf?sfvrsn=f9e7519b_3",
+          "https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/environmental-stewardship/integrated-resource-plan/2026-final-irp/3---tva-final-2026-irp_incremental-capacity-tables_r1.xlsx?sfvrsn=6c321d39_1"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/environmental-stewardship/integrated-resource-plan/2026-final-irp/final-2026-irp-(vol-1).pdf?sfvrsn=f9e7519b_3",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Final 2026 Integrated Resource Plan volume 1, 246 pages. Page 5 says the plan does not identify specific sites. Page 14 and page 105 to 106, Table 4-1, give CC 4 to 13 GW with 2 GW being added by 2028 and CT 3 to 13 GW with 2 GW of Frame and Aero being added by 2028. Page 53 says conventional gas is available beginning 2032 and combined cycle with carbon capture beginning 2033. Page 55, Table 2-4, lists the modeled gas options: combined cycle 3x1x1 2,145 MW, combined cycle with carbon capture 2x1x1 1,430 MW, frame combustion turbine 4x2 884 MW, aeroderivative 20x2 1,060 MW and reciprocating engine 12x2 432 MW. Page 68 says combined cycle with carbon capture was not selected in any scenario."
+        },
+        {
+          "url": "https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/environmental-stewardship/integrated-resource-plan/2026-final-irp/3---tva-final-2026-irp_incremental-capacity-tables_r1.xlsx?sfvrsn=6c321d39_1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Incremental capacity tables workbook of the Final 2026 plan. Each block is one portfolio, 1A to 3C, with rows Gas CC, Frame CT, Aero and RICE by year in megawatts of summer net dependable capacity. Every block shows Gas CC 1,431 MW in 2027 and 715 MW more in 2028, Frame CT 492 MW in 2028 and 820 MW by 2030, and Aero 199.8 MW in 2027 and 1,047.8 MW by 2028. These match the projects already building."
+        }
+      ],
+      "researcher_notes": "The Final 2026 plan, volume 1 Table 4-1 on PDF pages 105 and 106, gives combined cycle additions of 4 to 13 GW through 2040, which includes the 2 GW already being added by 2028. The portfolios add blocks of 2,145 MW from 2032 on. No project or site is named and the plan says it does not identify sites. The high end is recorded. The first 1,550 MW for 2032 is already approved and sits on TVA 2026 IRP power station 1.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-tn:plant:monitor-4",
+      "monitor_reason": "The Final 2026 plan, volume 1 Table 4-1 on PDF pages 105 and 106, gives combined cycle additions of 4 to 13 GW through 2040, which includes the 2 GW already being added by 2028."
+    },
+    {
+      "plant_name": "TVA 2026 IRP combustion turbine additions through 2040",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-08",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Tennessee Valley Authority",
+      "capacity_mw": "13000",
+      "refs": {
+        "links": [
+          "https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/environmental-stewardship/integrated-resource-plan/2026-final-irp/final-2026-irp-(vol-1).pdf?sfvrsn=f9e7519b_3",
+          "https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/environmental-stewardship/integrated-resource-plan/2026-final-irp/3---tva-final-2026-irp_incremental-capacity-tables_r1.xlsx?sfvrsn=6c321d39_1"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/environmental-stewardship/integrated-resource-plan/2026-final-irp/final-2026-irp-(vol-1).pdf?sfvrsn=f9e7519b_3",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Final 2026 Integrated Resource Plan volume 1, 246 pages. Page 5 says the plan does not identify specific sites. Page 14 and page 105 to 106, Table 4-1, give CC 4 to 13 GW with 2 GW being added by 2028 and CT 3 to 13 GW with 2 GW of Frame and Aero being added by 2028. Page 53 says conventional gas is available beginning 2032 and combined cycle with carbon capture beginning 2033. Page 55, Table 2-4, lists the modeled gas options: combined cycle 3x1x1 2,145 MW, combined cycle with carbon capture 2x1x1 1,430 MW, frame combustion turbine 4x2 884 MW, aeroderivative 20x2 1,060 MW and reciprocating engine 12x2 432 MW. Page 68 says combined cycle with carbon capture was not selected in any scenario."
+        },
+        {
+          "url": "https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/environmental-stewardship/integrated-resource-plan/2026-final-irp/3---tva-final-2026-irp_incremental-capacity-tables_r1.xlsx?sfvrsn=6c321d39_1",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Incremental capacity tables workbook of the Final 2026 plan. Each block is one portfolio, 1A to 3C, with rows Gas CC, Frame CT, Aero and RICE by year in megawatts of summer net dependable capacity. Every block shows Gas CC 1,431 MW in 2027 and 715 MW more in 2028, Frame CT 492 MW in 2028 and 820 MW by 2030, and Aero 199.8 MW in 2027 and 1,047.8 MW by 2028. These match the projects already building."
+        }
+      ],
+      "researcher_notes": "The Final 2026 plan, volume 1 Table 4-1 on PDF pages 105 and 106, gives combustion turbine additions of 3 to 13 GW through 2040, which includes the 2 GW of frame and aeroderivative turbines already being added by 2028. The incremental capacity tables also show reciprocating engines of up to 1,296 MW by 2050. No project or site is named. The high end is recorded.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-tn:plant:monitor-5",
+      "monitor_reason": "The Final 2026 plan, volume 1 Table 4-1 on PDF pages 105 and 106, gives combustion turbine additions of 3 to 13 GW through 2040, which includes the 2 GW of frame and aeroderivative turbines already being added by 2028."
+    }
+  ]
+}

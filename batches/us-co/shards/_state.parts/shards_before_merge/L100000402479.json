@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "plant_id": "L100000402479",
+  "plant_name": "Rifle generating station",
+  "state": "Colorado",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:57:26-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401609",
+   "unit_name": "CC1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://tristate.coop/tri-state-filing-colorado-public-utilities-commission-would-result-retirement-rifle-station"
+     ],
+     "verifications": [
+      {
+       "url": "https://tristate.coop/tri-state-filing-colorado-public-utilities-commission-would-result-retirement-rifle-station",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Rifle was a grid resource, not a backup unit. The unit is retired.\n\nWhere to look:\n- Open the Tri-State press release at https://tristate.coop/tri-state-filing-colorado-public-utilities-commission-would-result-retirement-rifle-station. It says the station 'has run infrequently' because Tri-State has 'sufficient and lower-cost resources' to serve its members. That is the duty of a utility system resource, not backup power for one site.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Retired, plant 10755, lists unit CC1 as combined cycle with a Retirement Year of 2022, serving the utility's members, with no site customer.\n- No document calls the station a backup or black start unit."
+    }
+   },
+   "not_found": [],
+   "notes": "The unit is still retired. The EIA-860M table for October 2026 lists all four generators in the CC1 block with a retirement date of September 2022, which matches the status. The commission retirement docket 22A-0157E is listed in the harvest but has no readable filings. Backup Power stays no."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://tristate.coop/tri-state-filing-colorado-public-utilities-commission-would-result-retirement-rifle-station",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Tri-State press release on the retirement filing."
+  },
+  {
+   "url": "https://tristate.coop/tri-state-reaches-unanimous-settlement-retire-rifle-station",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Tri-State press release on the settlement."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Retired sheet, plant 10755."
+  }
+ ]
+}

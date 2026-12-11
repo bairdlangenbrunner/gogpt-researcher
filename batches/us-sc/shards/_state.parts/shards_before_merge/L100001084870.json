@@ -1,0 +1,128 @@
+{
+ "meta": {
+  "plant_id": "L100001084870",
+  "plant_name": "Project Ballast Power Plant",
+  "state": "South Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T13:43:26-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001096428",
+   "unit_name": "1",
+   "findings": {
+    "Start year": {
+     "value": "2031",
+     "refs": [
+      "https://bethuneenergy.com/faq"
+     ],
+     "verifications": [
+      {
+       "url": "https://bethuneenergy.com/faq",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Developer FAQ at https://bethuneenergy.com/faq. In the section Construction, Noise, and Aesthetics, the answer to 'What would construction on the project entail and when would it begin?' says construction will likely begin in 2028-29 with completion by 2030-31. The home page https://bethuneenergy.com/ says the facility targets operation in the 2030 to 2031 timeframe. This matches the 2031 that Amalia Llano set. The human adds this as a scheduled event with Source Year 2026."
+    },
+    "Capacity (MW)": {
+     "value": "500.0",
+     "refs": [
+      "https://bethuneenergy.com/faq"
+     ],
+     "verifications": [
+      {
+       "url": "https://bethuneenergy.com/faq",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The FAQ answer to 'What is Bethune Energy?' says the project is planned as 500 megawatts. This matches the value Amalia Llano set."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://bethuneenergy.com/faq"
+     ],
+     "verifications": [
+      {
+       "url": "https://bethuneenergy.com/faq",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The FAQ at https://bethuneenergy.com/faq answers 'Is Bethune Energy a Data Center?' with 'No. Bethune Energy is planned as a power plant, not a data center.' It describes a grid power plant for South Carolina. It does not state the engines' duty in so many words, so this is a medium confidence call."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Operator(s)",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "CHP",
+    "Latest Activity"
+   ],
+   "notes": "Status stays pre-construction. The developer is still presenting the project to the public in July and August 2026, so Latest Activity is left alone. I found no turbine make or model, no operator and no air permit filing. The state air permit harvest matched no facility by name and the Kershaw County council pages list no dated files. The Santee Cooper queue file and utility queues show no match."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001096428",
+   "concern_type": "Owner(s)",
+   "question": "Is Bethune Energy the right owner name for this plant?",
+   "finding": "The developer site https://bethuneenergy.com/faq says the developer is Beaufort Rosemary. The county announcement at https://kershawcountysc.org/news/article/beaufort-rosemary-selects-kershaw-county-for-900-million-energy-infrastructure-investment names BRNG LLC with its affiliate Beaufort Rosemary.",
+   "recommendation": "Leave Bethune Energy [100%] as is unless a filing names a different legal project company. Check the entity list for BRNG LLC if a permit names it.",
+   "note": "No filing naming the project company was found.",
+   "refs": [
+    "https://kershawcountysc.org/news/article/beaufort-rosemary-selects-kershaw-county-for-900-million-energy-infrastructure-investment"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://bethuneenergy.com/",
+   "used_for": [
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Says a proposed 500-megawatt facility targeting operation in 2030 to 2031."
+  },
+  {
+   "url": "https://bethuneenergy.com/faq",
+   "used_for": [
+    "Start year",
+    "Capacity (MW)",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Developer FAQ."
+  },
+  {
+   "url": "https://kershawcountysc.org/news/article/beaufort-rosemary-selects-kershaw-county-for-900-million-energy-infrastructure-investment",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "County announcement from July 15, 2026."
+  }
+ ]
+}

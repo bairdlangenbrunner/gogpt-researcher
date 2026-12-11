@@ -1,0 +1,753 @@
+<main> is shrink-wrapping to its content, so the
+     1140px container sits flush left on wide screens. Force the wrapper
+     chain to full width so margin:auto can center. :has() keeps this to
+     the rows/cols that actually contain <main> on this page. */
+  .row:has(> [class*="col-"] > main#skip) {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+  .row > [class*="col-"]:has(> main#skip) {
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+  header.header .container.container-wide {
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  main#skip .main-body p,
+  main#skip .sidebar p {
+    font-family: inherit !important;
+    font-size: 1rem !important;
+    line-height: 1.6 !important;
+    color: var(--tva-charcoal, #2f2f2e);
+  }
+
+  /* ── Layout fallback (v1.1) ───────────────────────────────────────────
+     The Bootstrap 4 grid isn't applying on this page: .container isn't
+     centered, .row isn't flex, so the sidebar column drops below the
+     main column. Re-assert just the grid this page uses, scoped to main. */
+  main#skip .container {
+    width: 100% !important;
+    max-width: 1140px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    box-sizing: border-box;
+  }
+  main#skip .row {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    margin-left: -15px !important;
+    margin-right: -15px !important;
+  }
+  main#skip .row > [class*="col-"] {
+    position: relative;
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    min-width: 0;                    /* lets long filenames wrap instead of widening the column */
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+    margin-left: 0 !important;
+    box-sizing: border-box;
+  }
+  @media (min-width: 992px) {
+    main#skip .row > .col-lg-8   { flex: 0 0 66.666667% !important; max-width: 66.666667% !important; }
+    main#skip .row > .col-lg-3   { flex: 0 0 25% !important;        max-width: 25% !important; }
+    main#skip .row > .offset-lg-1 { margin-left: 8.333333% !important; }
+  }
+
+  /* Links: distinguishable without color (1.4.1), dark blue, visible focus */
+  main#skip a {
+    color: var(--tva-dark-blue, #003a70) !important;
+    text-decoration: underline !important;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+  main#skip a:hover {
+    color: var(--tva-dark-blue, #003a70) !important;
+    text-decoration-thickness: 2px;
+  }
+  main#skip a:focus-visible {
+    outline: 3px solid var(--tva-dark-blue, #003a70) !important;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 5px #fff !important;
+    border-radius: 2px;
+  }
+
+  /* ── Breadcrumb ───────────────────────────────────────────────────────── */
+  main#skip .breadcrumb {
+    background: transparent !important;
+    padding: 1rem 0 0 !important;
+    margin: 0 !important;
+    font-size: 0.875rem !important;
+    line-height: 1.5;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    list-style: none !important;
+    padding-left: 0 !important;
+  }
+  main#skip .breadcrumb-item {
+    display: inline-flex !important;
+    color: #4a4a48;
+    padding-left: 0 !important;
+    text-transform: none !important;
+    letter-spacing: normal !important;
+    font-size: 0.875rem !important;
+  }
+  main#skip .breadcrumb-item a { text-decoration: none !important; }
+  main#skip .breadcrumb-item a:hover { text-decoration: underline !important; }
+  main#skip .breadcrumb-item + .breadcrumb-item::before {
+    content: "\203A" !important;
+    color: #4a4a48 !important;
+    padding: 0 0.5rem !important;
+  }
+  main#skip .breadcrumb-item.active { color: #4a4a48 !important; }
+
+  /* ── Headings (TVA scale: H1 28 / H2 24 / H3 20 / H4 18, all bold) ─────── */
+  main#skip .main-body h1 {
+    font-family: inherit !important;
+    font-size: 1.75rem !important;
+    font-weight: 700 !important;
+    line-height: 1.25 !important;
+    color: var(--tva-dark-blue, #003a70) !important;
+    margin: 1.5rem 0 0.5rem !important;
+  }
+  main#skip .main-body h2 {
+    font-family: inherit !important;
+    font-size: 1.5rem !important;
+    font-weight: 700 !important;
+    line-height: 1.3 !important;
+    color: var(--tva-charcoal, #2f2f2e) !important;
+    margin: 0 0 1.5rem !important;
+    padding-bottom: 0.75rem;
+    border-bottom: 4px solid var(--tva-orange, #e56027) !important;
+    display: inline-block;
+  }
+
+  /* Section headers (the inline-styled uppercase H3s) */
+  main#skip .main-body div > p:first-child:has(+ h3) { display: none !important; } /* drop &nbsp; spacers */
+  main#skip .main-body h3 {
+    font-family: inherit !important;
+    font-size: 1.25rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.04em;
+    line-height: 1.3 !important;
+    color: var(--tva-dark-blue, #003a70) !important;
+    margin: 2.75rem 0 0.25rem !important;
+    padding-top: 1.25rem !important;
+    border-top: 2px solid var(--tva-dark-blue, #003a70) !important;
+  }
+  main#skip .main-body h3 strong { font-weight: inherit; }
+
+  main#skip .main-body h4 {
+    font-family: inherit !important;
+    font-size: 1.125rem !important;
+    font-weight: 700 !important;
+    line-height: 1.35 !important;
+    color: var(--tva-charcoal, #2f2f2e) !important;
+    margin: 1.75rem 0 0.5rem !important;
+  }
+
+  /* ── Document lists ───────────────────────────────────────────────────── */
+  main#skip .main-body ul {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 0 0.5rem !important;
+    border-top: 1px solid #e5e5e3;
+  }
+  main#skip .main-body ul > li {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.75rem 1fr;
+    column-gap: 0.875rem;
+    align-items: start;
+    min-height: 44px;              /* 2.5.5 AAA target size */
+    padding: 0.75rem 0.75rem 0.75rem 0.5rem;
+    border-bottom: 1px solid #e5e5e3;
+    border-radius: 0;
+    transition: background-color 0.15s ease;
+  }
+  main#skip .main-body ul > li::before {
+    content: "";
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    width: 1.5rem;
+    height: 1.5rem;
+    margin-top: 0.1rem;
+    background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23003a70' d='M14 4h24l16 16v36a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4zm22 4v14h14zM19 34h26v5H19zm0 10h26v5H19z'/%3E%3C/svg%3E");
+  }
+  main#skip .main-body ul > li > * { grid-column: 2; }
+  main#skip .main-body ul > li > a {
+    font-weight: 500;
+    line-height: 1.45;
+    overflow-wrap: anywhere;       /* long underscore filenames wrap on mobile */
+  }
+  /* Stretch the link across the whole row so the full row is the target */
+  main#skip .main-body ul > li > a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+  main#skip .main-body ul > li:hover { background: var(--tva-light-gray-20, #f7f6f5); }
+  main#skip .main-body ul > li > a:focus-visible { outline: none !important; box-shadow: none !important; }
+  main#skip .main-body ul > li:has(> a:focus-visible) {
+    outline: 3px solid var(--tva-dark-blue, #003a70);
+    outline-offset: -3px;
+    background: var(--tva-light-gray-20, #f7f6f5);
+  }
+  main#skip .main-body ul > li > .text-muted {
+    font-size: 0.875rem;
+    color: #4a4a48 !important;     /* AAA on white and on hover tint; Bootstrap's #6c757d is AA only */
+    margin-top: 0.125rem;
+  }
+
+  /* Empty states — the page's own script hides the empty <ul> and inserts a <p> */
+  main#skip .main-body ul[style*="none"] + p,
+  main#skip .main-body ul > em {
+    display: block;
+    font-style: italic !important;
+    font-size: 0.9375rem !important;
+    color: #4a4a48 !important;
+    margin: 0 0 0.5rem !important;
+    padding: 0.75rem 1rem;
+    background: var(--tva-light-gray-20, #f7f6f5);
+    border-left: 4px solid #d7d2cb;
+  }
+
+  /* ── Sidebar ──────────────────────────────────────────────────────────── */
+  main#skip .sidebar { padding-top: 1.5rem; }
+  main#skip .sidebar > div > div:empty,
+  main#skip .sidebar > div:has(> div:empty) { display: none !important; }
+  main#skip .sidebar > div > div {
+    background: var(--tva-light-gray-20, #f7f6f5);
+    border-top: 4px solid var(--tva-dark-blue, #003a70);
+    border-radius: 0 0 8px 8px;
+    padding: 1.25rem 1.25rem 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  main#skip .sidebar h3 {
+    font-family: inherit !important;
+    font-size: 1.125rem !important;
+    font-weight: 700 !important;
+    line-height: 1.35 !important;
+    color: var(--tva-dark-blue, #003a70) !important;
+    margin: 0 0 0.75rem !important;
+  }
+  main#skip .sidebar h3:not(:first-child) {
+    margin-top: 1.5rem !important;
+    padding-top: 1.25rem;
+    border-top: 1px solid #d7d2cb;
+  }
+  main#skip .sidebar p { font-size: 0.9375rem !important; margin-bottom: 0.875rem !important; }
+  main#skip .sidebar img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #d7d2cb;
+    border-radius: 4px;
+    background: #fff;
+  }
+
+  /* ── Utilities ────────────────────────────────────────────────────────── */
+  main#skip .ccr-sr {
+    position: absolute !important;
+    width: 1px; height: 1px;
+    padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0 0 0 0);
+    white-space: nowrap; border: 0;
+  }
+
+  /* ── Responsive ───────────────────────────────────────────────────────── */
+  @media (max-width: 767.98px) {
+    main#skip .main-body h1 { font-size: 1.5rem !important; }
+    main#skip .main-body h2 { font-size: 1.25rem !important; display: block; }
+    main#skip .main-body h3 { font-size: 1.125rem !important; margin-top: 2rem !important; }
+    main#skip .main-body h4 { font-size: 1rem !important; }
+    main#skip .sidebar { padding-top: 2rem; }
+  }
+  @media (min-width: 1920px) {
+    main#skip .container { max-width: 1400px !important; }
+    main#skip .main-body ul > li { padding-top: 0.875rem; padding-bottom: 0.875rem; }
+  }
+  @media (min-width: 2560px) {
+    main#skip .container { max-width: 1680px !important; }
+    main#skip { font-size: 1.125rem; }
+  }
+  @media (min-width: 3840px) {
+    main#skip .container { max-width: 2200px !important; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    main#skip .main-body ul > li { transition: none; }
+  }
+
+  @media print {
+    main#skip .main-body ul > li { break-inside: avoid; }
+    main#skip .main-body ul > li > a::after { content: none; }
+    main#skip .sidebar > div > div { background: none; border: 1px solid #999; }
+  }
+</style>
+
+
+<a class="skip-nav" href="#skip">Skip to main content</a><div id="Contentplaceholder1_T0982884A001_Col00" class="sf_colsIn site-wrapper" data-sf-element="Container" data-placeholder-label="Container"><header class="header" data-sf-element="Row">
+    <div id="Contentplaceholder1_T0982884A017_Col00" class="sf_colsIn" data-sf-element="Column 1" data-placeholder-label="Column 1"><div id="Contentplaceholder1_T0982884A042_Col00" class="sf_colsIn container container-wide" data-sf-element="Container" data-placeholder-label="Container"><div class="row header-row" data-sf-element="Row">
+    <div id="Contentplaceholder1_T0982884A002_Col00" class="sf_colsIn col-8 col-lg-2" data-sf-element="Column 1" data-placeholder-label="Brand Identity">
+                  <a href="/" class="tva-logo">
+                    <img alt="Tennessee Valley Authority" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' viewBox='0 0 190 65'%3E%3Cdefs%3E%3Cpath d='M26.873.789l4.895 33.502L36.73.79l3.395.008-6.72 45.353-8.534-.01-6.34-41.904h-4.687V46.14H5.296V4.236H.194V.789h26.68zm24.939 0l6.894 45.352H50.03l-1.247-8.54h-7.347l-1.271 8.549h-3.393L43.487.799l8.325-.01zm-6.678 11.857l-3.188 21.508h6.33l-3.142-21.508z' id='a'/%3E%3C/defs%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cpath d='M89.144 23v-9.312h3.424v-2.112h-9.36v2.112h3.424V23h2.512zm14.836 0v-2.112h-6.16v-2.8h5.536v-1.952H97.82v-2.448h6.032v-2.112h-8.544V23h8.672zm5.475 0v-7.648h.032L114.24 23h2.512V11.576H114.4v7.664h-.032l-4.768-7.664h-2.496V23h2.352zm13.284 0v-7.648h.032L127.523 23h2.512V11.576h-2.352v7.664h-.032l-4.768-7.664h-2.496V23h2.352zm19.603 0v-2.112h-6.16v-2.8h5.536v-1.952h-5.536v-2.448h6.032v-2.112h-8.544V23h8.672zm7.268.256c.778 0 1.464-.09 2.056-.272.592-.181 1.088-.435 1.488-.76.4-.325.701-.712.904-1.16a3.49 3.49 0 00.304-1.456c0-.64-.136-1.165-.408-1.576a3.408 3.408 0 00-.968-.984 4.255 4.255 0 00-1.128-.536c-.379-.112-.675-.19-.888-.232-.715-.181-1.294-.33-1.736-.448a6.44 6.44 0 01-1.04-.352c-.251-.117-.419-.245-.504-.384-.086-.139-.128-.32-.128-.544 0-.245.053-.448.16-.608a1.39 1.39 0 01.408-.4c.165-.107.349-.181.552-.224.202-.043.405-.064.608-.064.309 0 .594.027.856.08.261.053.493.144.696.272.202.128.365.304.488.528.122.224.194.507.216.848h2.432c0-.661-.126-1.224-.376-1.688a3.278 3.278 0 00-1.016-1.144 4.29 4.29 0 00-1.464-.648 7.268 7.268 0 00-1.72-.2c-.512 0-1.024.07-1.536.208-.512.139-.971.352-1.376.64a3.407 3.407 0 00-.984 1.08c-.251.432-.376.941-.376 1.528 0 .523.098.968.296 1.336.197.368.456.675.776.92s.682.445 1.088.6c.405.155.821.285 1.248.392.416.117.826.224 1.232.32.405.096.768.208 1.088.336.32.128.578.288.776.48.197.192.296.443.296.752 0 .288-.075.525-.224.712a1.57 1.57 0 01-.56.44 2.505 2.505 0 01-.72.216 5.004 5.004 0 01-.72.056c-.331 0-.651-.04-.96-.12a2.39 2.39 0 01-.808-.368 1.818 1.818 0 01-.552-.648c-.139-.267-.208-.592-.208-.976h-2.432c-.011.704.117 1.312.384 1.824.266.512.626.933 1.08 1.264.453.33.976.573 1.568.728a7.217 7.217 0 001.832.232zm11.811 0c.779 0 1.464-.09 2.056-.272.592-.181 1.088-.435 1.488-.76.4-.325.702-.712.904-1.16a3.49 3.49 0 00.304-1.456c0-.64-.136-1.165-.408-1.576a3.408 3.408 0 00-.968-.984 4.255 4.255 0 00-1.128-.536c-.378-.112-.674-.19-.888-.232-.714-.181-1.293-.33-1.736-.448a6.44 6.44 0 01-1.04-.352c-.25-.117-.418-.245-.504-.384-.085-.139-.128-.32-.128-.544 0-.245.054-.448.16-.608a1.39 1.39 0 01.408-.4c.166-.107.35-.181.552-.224.203-.043.406-.064.608-.064.31 0 .595.027.856.08.262.053.494.144.696.272.203.128.366.304.488.528.123.224.195.507.216.848h2.432c0-.661-.125-1.224-.376-1.688a3.278 3.278 0 00-1.016-1.144 4.29 4.29 0 00-1.464-.648 7.268 7.268 0 00-1.72-.2c-.512 0-1.024.07-1.536.208-.512.139-.97.352-1.376.64a3.407 3.407 0 00-.984 1.08c-.25.432-.376.941-.376 1.528 0 .523.099.968.296 1.336.198.368.456.675.776.92s.683.445 1.088.6c.406.155.822.285 1.248.392.416.117.827.224 1.232.32.406.096.768.208 1.088.336.32.128.579.288.776.48.198.192.296.443.296.752 0 .288-.074.525-.224.712a1.57 1.57 0 01-.56.44 2.505 2.505 0 01-.72.216 5.004 5.004 0 01-.72.056c-.33 0-.65-.04-.96-.12a2.39 2.39 0 01-.808-.368 1.818 1.818 0 01-.552-.648c-.138-.267-.208-.592-.208-.976h-2.432c-.01.704.118 1.312.384 1.824.267.512.627.933 1.08 1.264.454.33.976.573 1.568.728a7.217 7.217 0 001.832.232zm16.34-.256v-2.112h-6.16v-2.8h5.536v-1.952H171.6v-2.448h6.032v-2.112h-8.544V23h8.672zm11.795 0v-2.112h-6.16v-2.8h5.536v-1.952h-5.536v-2.448h6.032v-2.112h-8.544V23h8.672zM89.416 38l3.792-11.424h-2.592l-2.576 8.032h-.032l-2.544-8.032h-2.576L86.584 38h2.832zm6.788 0l.896-2.544h4.272l.864 2.544h2.608l-4.272-11.424h-2.576L93.676 38h2.528zm4.512-4.416h-2.96l1.488-4.192h.032l1.44 4.192zM115.343 38v-2.112h-5.568v-9.312h-2.512V38h8.08zm10.916 0v-2.112h-5.568v-9.312h-2.512V38h8.08zm11.507 0v-2.112h-6.16v-2.8h5.536v-1.952h-5.536v-2.448h6.032v-2.112h-8.544V38h8.672zm8.596 0v-4.384l4.24-7.04h-2.8l-2.656 4.512-2.672-4.512h-2.816l4.192 6.976V38h2.512zm-60.93 15l.896-2.544H90.6L91.464 53h2.608L89.8 41.576h-2.576L82.904 53h2.528zm4.512-4.416h-2.96l1.488-4.192h.032l1.44 4.192zm11.364 4.672c1.525 0 2.72-.376 3.584-1.128.864-.752 1.296-1.901 1.296-3.448v-7.104h-2.512v7.104c0 .853-.171 1.48-.512 1.88-.342.4-.96.6-1.856.6-.512 0-.92-.072-1.224-.216a1.854 1.854 0 01-.712-.56 1.851 1.851 0 01-.336-.792 5.178 5.178 0 01-.08-.912v-7.104h-2.512v7.104c0 1.557.424 2.71 1.272 3.456.848.747 2.045 1.12 3.592 1.12zM114.815 53v-9.312h3.424v-2.112h-9.36v2.112h3.424V53h2.512zm8.676 0v-4.928h4.624V53h2.512V41.576h-2.512v4.384h-4.624v-4.384h-2.512V53h2.512zm15.891.256c.885 0 1.675-.152 2.368-.456a5.075 5.075 0 001.76-1.256 5.56 5.56 0 001.104-1.88 6.9 6.9 0 00.384-2.328c0-.853-.128-1.645-.384-2.376a5.707 5.707 0 00-1.104-1.912 5.066 5.066 0 00-1.76-1.28c-.693-.31-1.483-.464-2.368-.464-.875 0-1.661.155-2.36.464a5.048 5.048 0 00-1.768 1.28 5.707 5.707 0 00-1.104 1.912 7.138 7.138 0 00-.384 2.376 6.9 6.9 0 00.384 2.328 5.56 5.56 0 001.104 1.88c.48.533 1.07.952 1.768 1.256.699.304 1.485.456 2.36.456zm0-2.096c-.565 0-1.045-.11-1.44-.328a2.747 2.747 0 01-.96-.872 3.783 3.783 0 01-.536-1.224 5.815 5.815 0 01-.168-1.4c0-.501.056-.987.168-1.456.112-.47.29-.888.536-1.256.245-.368.565-.661.96-.88.395-.219.875-.328 1.44-.328s1.045.11 1.44.328c.395.219.715.512.96.88s.424.787.536 1.256c.112.47.168.955.168 1.456 0 .48-.056.947-.168 1.4-.112.453-.29.861-.536 1.224a2.747 2.747 0 01-.96.872c-.395.219-.875.328-1.44.328zM150.65 53v-4.464h2.512c.629 0 1.082.139 1.36.416.277.277.458.715.544 1.312.064.459.112.939.144 1.44.032.501.117.933.256 1.296h2.512a1.681 1.681 0 01-.264-.584 5.045 5.045 0 01-.128-.728 12.5 12.5 0 01-.056-.752c-.011-.245-.022-.459-.032-.64a6.866 6.866 0 00-.12-.864 2.905 2.905 0 00-.28-.792 2.174 2.174 0 00-.496-.624 1.938 1.938 0 00-.768-.392v-.032c.64-.256 1.101-.63 1.384-1.12.282-.49.424-1.072.424-1.744 0-.437-.078-.845-.232-1.224a2.952 2.952 0 00-.672-1 3.185 3.185 0 00-1.056-.68 3.677 3.677 0 00-1.384-.248h-6.16V53h2.512zm2.752-6.256h-2.752v-3.216h2.752c.576 0 1.008.125 1.296.376.288.25.432.653.432 1.208 0 .576-.144.992-.432 1.248-.288.256-.72.384-1.296.384zM163.629 53V41.576h-2.512V53h2.512zm8.676 0v-9.312h3.424v-2.112h-9.36v2.112h3.424V53h2.512zm11.635 0v-4.384l4.24-7.04h-2.8l-2.656 4.512-2.672-4.512h-2.816l4.192 6.976V53h2.512z' fill='%233F3F3F' fill-rule='nonzero'/%3E%3Cg transform='translate(3 9)'%3E%3Cmask id='b' fill='%23fff'%3E%3Cuse xlink:href='%23a'/%3E%3C/mask%3E%3Cuse fill='%23414141' xlink:href='%23a'/%3E%3Cg mask='url(%23b)' fill='%23414141'%3E%3Cpath d='M-160-170h300v300h-300z'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
+                  </a>
+
+    </div>
+    <div id="Contentplaceholder1_T0982884A002_Col01" class="sf_colsIn col-3 col-lg-9 col-xl-8 d-flex justify-content-end" data-sf-element="Column 2" data-placeholder-label="Top Navigation">
+                  <button class="nav-control" aria-label="toggle navigation">
+                    <div class="line"></div>
+                    <div class="line"></div>
+                    <div class="line"></div>
+                  </button>
+                  <nav>
+                    <div class="nav-item-group cat-energy">
+                      <div class="nav-row-icon">
+                        
+                      </div>
+                      <p class="nav-item nav-heading">Energy</p>
+                      <a class="nav-item nav-heading-link" href="/energy">Energy</a>
+                      <div class="sub-nav">
+                        <div
+                          class="sub-nav-image"
+                          style="
+                            background-image: url(https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/images/default-source/homepage/nav-menu-energy2x.jpg?sfvrsn=ee8bdb83_3);
+                          "
+                        ></div>
+                        <ul
+                          class="sub-nav-list"
+                        >
+                          <li class="nav-item nav-item-overview">
+                            <a href="/energy">Overview</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/energy/our-power-system">Our Power System</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/energy/transmission">Transmission</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/energy/public-power-partnerships">Public Power for the Valley</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/energy/valley-renewable-energy">Valley Renewable Energy</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/energy/technology-innovation">Technology Innovation</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="https://www.energyright.com" rel="noopener" target="_blank">EnergyRight</a>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="nav-item-group cat-env">
+                      <div class="nav-row-icon">
+                        
+                      </div>
+                      <p class="nav-item nav-heading">Environment</p>
+                      <a class="nav-item nav-heading-link" href="/environment">Environment</a>
+                      <div class="sub-nav">
+                        <div
+                          class="sub-nav-image"
+                          style="
+                            background-image: url(https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/images/default-source/homepage/nav-menu-environment2x.jpg?sfvrsn=4c583a5e_3);
+                          "
+                        ></div>
+                        <ul
+                          class="sub-nav-list"
+                        >
+                          <li class="nav-item nav-item-overview">
+                            <a href="/environment">Overview</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/environment/lake-levels">Lake Levels</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/environment/environmental-stewardship">Environmental Stewardship</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/environment/coal-ash">Coal Ash</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/environment/managing-the-river">Managing The River</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/environment/recreation">Recreation</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/environment/shoreline-construction-permits">Shoreline Permits</a>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="nav-item-group cat-econ">
+                      <div class="nav-row-icon">
+                        
+                      </div>
+                      <p class="nav-item nav-heading">Economic Development</p>
+                      <a class="nav-item nav-heading-link" href="/economic-development">Economic Development</a>
+                      <div class="sub-nav">
+                        <div
+                          class="sub-nav-image"
+                          style="
+                            background-image: url(https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/images/default-source/homepage/nav-menu-econ2x.jpg?sfvrsn=74c60e37_3);
+                          "
+                        ></div>
+                        <ul
+                          class="sub-nav-list"
+                        >
+                          <li class="nav-item nav-item-overview">
+                            <a href="/economic-development">Overview</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="https://tvasites.com/industries-main-page/" target="_blank">Industries</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="https://tvasites.com/programs-services/" target="_blank">Programs and Services</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="https://tvasites.giswebtechguru.com/?sorting=featured&showpropertyonmap=true&activebasemap2d=World%20Navigation%20Map%20(Places)&mapextent=-8758600.029343378,4752428.367982562,-10387625.976156622,3575909.6286174404&mapzoom=5.999999999999999"  target="_blank">Available Properties</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="https://tvasites.com/resources/" target="_blank">Resources</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="https://tvasites.com/about-us-main-page/" target="_blank">About TVA Economic Development</a>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="nav-item-group cat-about">
+                      <div class="nav-row-icon">
+                        
+                      </div>
+                      <p class="nav-item nav-heading">About TVA</p>
+                      <a class="nav-item nav-heading-link" href="/about-tva">About TVA</a>
+                      <div class="sub-nav sub-nav-align-right">
+                        <div
+                          class="sub-nav-image"
+                          style="
+                            background-image: url(https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/images/default-source/homepage/nav-menu-tva2x.jpg?sfvrsn=e4822233_3);
+                          "
+                        ></div>
+                        <ul
+                          class="sub-nav-list"
+                        >
+                          <li class="nav-item nav-item-overview">
+                            <a href="/about-tva">Overview</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/about-tva/our-history">TVA History</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/about-tva/our-leadership/our-executive-leadership">Executive Leadership</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/about-tva/our-leadership/board-of-directors">Board of Directors</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/about-tva/our-public-advisory-councils">Our Advisory Councils</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/about-tva/reports">Reports</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/about-tva/tva-police">TVA Police</a>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="nav-item-group">
+                      <div class="nav-row-icon">
+                        
+                      </div>
+                      <p class="nav-item nav-heading">News</p>
+                      <a class="nav-item nav-heading-link" href="/newsroom">News</a>
+                      <div class="sub-nav sub-nav-align-right">
+                        <div
+                          class="sub-nav-image"
+                          style="
+                            background-image: url(https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/images/default-source/homepage/nav-menu-news2x.jpg?sfvrsn=c3b227c_3);
+                          "
+                        ></div>
+                        <ul
+                          class="sub-nav-list"
+                        >
+                          <li class="nav-item nav-item-overview">
+                            <a href="/newsroom">Overview</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/the-powerhouse">The Powerhouse</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/news-media">Media Relations</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/about-tva/get-involved-stay-involved">Public Meetings & Input</a>
+                          </li>                                                  
+                          <li class="nav-item">
+                            <a href="/newsroom/regional-mountain-dams-safety-initiative">Regional Mountain Dams Safety Initiative</a>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="nav-item-group">
+                      <div class="nav-row-icon">
+                        
+                      </div>
+                      <p class="nav-item nav-heading">Careers</p>
+                      <a class="nav-item nav-heading-link" href="/careers">Careers</a>
+                      <div class="sub-nav sub-nav-align-right">
+                        <div
+                          class="sub-nav-image"
+                          style="
+                            background-image: url(https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/images/default-source/homepage/nav-menu-careers-v2.jpg?sfvrsn=9411cb6a_4);
+                          "
+                        ></div>
+                        <ul
+                          class="sub-nav-list"
+                        >
+                          <li class="nav-item nav-item-overview">
+                            <a href="/careers">Overview</a>
+                          </li>
+                           <li class="nav-item">
+                            <a href="/careers">Work for TVA</a>
+                          </li>                                                                                                                                                                                                   
+                          <li class="nav-item">
+                            <a href="/careers/entry-level-opportunities">Entry-level Jobs / Training</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/careers/professional-careers">Professional Careers</a>
+                          </li>
+                                                  <li class="nav-item">
+                            <a href="/careers/veterans-careers">Veteran Opportunities</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="/careers/internship-opportunities">Student Opportunities</a>
+                          </li>                                                  
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="nav-item-group">
+                      <div class="nav-row-icon">
+                        
+                      </div>
+                      <p class="nav-item nav-heading">Investors</p>
+                      <a class="nav-item nav-heading-link" href="https://tva.q4ir.com/overview/default.aspx" rel="noopener" target="_blank">Investors</a>
+                      <div class="sub-nav sub-nav-align-right">
+                        <div
+                          class="sub-nav-image"
+                          style="
+                            background-image: url(https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/images/default-source/homepage/nav-menu-investors2x.jpg?sfvrsn=714c849_3);
+                          "
+                        ></div>
+                        <ul
+                          class="sub-nav-list"
+                        >
+                          <li class="nav-item nav-item-overview">
+                            <a href="https://tva.q4ir.com/overview/default.aspx"rel="noopener" target="_blank">Overview</a>
+                          </li>
+                          <li class="nav-item">
+                            <a href="https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/investors/tva-at-a-glance-august-2026.pdf?sfvrsn=64f89f62_1" rel="noopener" target="_blank">TVA at a Glance</a>
+                                                  </li>
+                          <li class="nav-item">
+                            <a href="https://tva.q4ir.com/financial-information/sec-filings/default.aspx" rel="noopener" target="_blank">SEC Filings</a>
+                          </li>
+               
+                          <li class="nav-item">
+                            <a href="https://tva.q4ir.com/news-events-and-presentations/news/default.aspx" rel="noopener" target="_blank">News, Events &amp; Presentations</a>
+                          </li>             
+                          <li class="nav-item">
+                            <a href="https://tva.q4ir.com/investment-opportunities/default.aspx" rel="noopener" target="_blank">Investment Opportunities</a>
+                          </li>                                                  
+                        </ul>
+                      </div>
+                    </div>
+                  </nav>
+    </div>
+    <div id="Contentplaceholder1_T0982884A002_Col02" class="sf_colsIn col-1 col-xl-2 d-flex justify-content-end" data-sf-element="Column 3" data-placeholder-label="Search">
+                  <button class="search-control" aria-label="toggle search bar">
+										
+									</button>
+									<div class="search-form">
+										<button class="close-control" aria-label="close search bar">
+											
+										</button>
+
+<div class="form-inline">
+<div class="form-group sf-search-input-wrapper" role="search">
+    <input type="search" title="Search input" placeholder="Search" id="4e36469c-8a35-4fda-a986-0813dea99fd0" class="form-control" value="" aria-autocomplete="both" aria-describedby='SearchInfo-1' />
+    <button type="button" class="btn btn-primary ml-2" id="3d504cd1-f4a9-464b-90f8-7a3b7b520c09" >Search</button>
+    <span id='SearchInfo-1' aria-hidden="true" hidden>When autocomplete results are available use up and down arrows to review and enter to select.</span>
+</div>
+
+<input type="hidden" data-sf-role="resultsUrl" value="/about-tva/our-leadership/board-of-directors-/meetings-archive" />
+<input type="hidden" data-sf-role="indexCatalogue" value="content-search-no-documents" />
+<input type="hidden" data-sf-role="disableSuggestions" value='false' />
+<input type="hidden" data-sf-role="minSuggestionLength" value="3" />
+<input type="hidden" data-sf-role="suggestionFields" value="Title,Content" />
+<input type="hidden" data-sf-role="language" value="en" />
+<input type="hidden" data-sf-role="siteId" value="5eeb3c46-b2c9-4550-89e8-4c4a52a3599d" />
+<input type="hidden" data-sf-role="suggestionsRoute" value="/restapi/search/suggestions" />
+<input type="hidden" data-sf-role="searchTextBoxId" value='#4e36469c-8a35-4fda-a986-0813dea99fd0' />
+<input type="hidden" data-sf-role="searchButtonId" value='#3d504cd1-f4a9-464b-90f8-7a3b7b520c09' />
+<input type="hidden" data-sf-role="scoringSettings" value='' />
+<input type="hidden" data-sf-role="searchInAllSitesInTheIndex" value='' />
+</div>
+
+
+
+
+
+</div>
+    </div>
+</div>
+
+</div>
+
+    </div>
+</header>
+<div class="row" data-sf-element="Row">
+    <div id="Contentplaceholder1_T0982884A003_Col00" class="sf_colsIn col-lg-12" data-sf-element="Column 1" data-placeholder-label="Main Navigation">
+<main id="skip"><div id="Contentplaceholder1_T0982884A019_Col00" class="sf_colsIn" data-sf-element="Container" data-placeholder-label="Main Content"><div id="Contentplaceholder1_T0982884A020_Col00" class="sf_colsIn container" data-sf-element="Container" data-placeholder-label="Body Container"><div class="row" data-sf-element="Row">
+    <div id="Contentplaceholder1_TA1C0242E011_Col00" class="sf_colsIn col-lg-12" data-sf-element="Column 1" data-placeholder-label="Column 1">
+<div class=".d-none .d-sm-block">
+    <nav aria-label="Full path to the current page">
+        <ol class="sf-breadscrumb breadcrumb">
+                    <li class="breadcrumb-item"><a href="/">Home </a></li>
+                    <li class="breadcrumb-item"><a href="/about-tva">About TVA </a></li>
+                    <li class="breadcrumb-item"><a href="/about-tva/our-leadership/board-of-directors">Board of Directors </a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Meetings Archive</li>
+        </ol>
+    </nav>
+</div>
+    </div>
+</div>
+<div class="row" data-sf-element="Row">
+    <div id="Contentplaceholder1_TA1C0242E001_Col00" class="sf_colsIn col-lg-8 main-body" data-sf-element="Column 1" data-placeholder-label="Main Body"><h1>Meetings Archive</h1>
+<div >
+    <div ></div>    
+</div>
+<div >
+    <h3 class="sf-event-title">
+        <span >TVA Board Meeting - May 21, 2026</span>
+    </h3>
+    <span class="sf-event-type" style="background: #C0C0C0"></span>
+
+        <p>
+            <time>21 May, 2026, 3 PM-5 PM</time>
+        </p>
+
+
+    <div>
+
+
+
+
+    </div>
+
+
+
+    <p>
+        
+    </p>
+
+        <div>
+            <span>Add to:</span>
+            <ul>
+                <li><a href="/Sitefinity/Public/Services/ICalanderService/file.ics/?id=e28cb85b-268e-41bf-bcb0-3c1526d2487a&amp;provider=&amp;uiculture=en" target="_blank">Outlook</a>,</li>
+                <li><a href="/Sitefinity/Public/Services/ICalanderService/file.ics/?id=e28cb85b-268e-41bf-bcb0-3c1526d2487a&amp;provider=&amp;uiculture=en" target="_blank">ICal</a>,</li>
+                <li><a href="http://www.google.com/calendar/event?action=TEMPLATE&amp;text=TVA+Board+Meeting+-+May+21%2c+2026&amp;dates=20260521T190000Z/20260521T210000Z&amp;location=&amp;sprop=website:https://www.tva.com&amp;sprop=name:TVA+Board+Meeting+-+May+21%2c+2026&amp;details=TVA+Board+Meeting+Recap+%e2%80%94+May+21%2c+2026The+Tennessee+Valley+Authority+Board+of+Directors+met+May+21+in+Guntersville%2c+Alabama%2c+to+review+progress+on+one+of+the+largest+generation+construction+programs+in+the+agency%e2%80%99s+history+and+to+reinforce+TVA%e2%80%99s+role+in+keeping+the+region+%e2%80%93+and+the+nation+%e2%80%93+energy+secure%2c+economically+competitive+and+positioned+for+long-term+leadership.The+Board+reported+that+TVA%27s+state+is+strong+and+that+it+has+a+clear+growth+plan.+They+noted+that+TVA%e2%80%99s+dedicated+employees+remain+at+the+heart+of+delivering+its+mission%2c+providing+affordable%2c+reliable+energy+to+approximately+10+million+people+across+seven+states+as+the+region+experiences+historic+economic+growth.%e2%80%9cTVA+employees+have+continued+to+deliver+on+our+mission+of+service%2c+providing+reliable+electricity+during+rising+demand%2c+keeping+our+region%e2%80%99s+electricity+rates+nationally+competitive%2c+and+helping+to+grow+our+regional+economy%2c%e2%80%9d+said+Interim+President+and+CEO+Mike+Skaggs.To+meet+rapidly+rising+demand%2c+the+Board+affirmed+that+3%2c770+megawatts+of+new+generation+capacity+are+under+construction+%e2%80%93+enough+to+power+more+than+2.1+million+homes.AgendaListening+Session+RecapMinutes+PresentationStreaming+VideoPress+Release&amp;recur=" target="_blank">Google Calendar</a></li>
+            </ul>
+        </div>
+
+
+        <p ><div class="embed-responsive embed-responsive-16by9"><iframe src="https://players.brightcove.net/605538292001/default_default/index.html?videoId=6396297218112" class="embed-responsive-item" sandbox="allow-scripts allow-same-origin allow-presentation allow-popups"></iframe></div><br><br><h3>TVA Board Meeting Recap — May 21, 2026</h3><p>The Tennessee Valley Authority Board of Directors met May 21 in Guntersville, Alabama, to review progress on one of the largest generation construction programs in the agency’s history and to reinforce TVA’s role in keeping the region – and the nation – energy secure, economically competitive and positioned for long-term leadership.</p><p>The Board reported that TVA's state is strong and that it has a clear growth plan. They noted that TVA’s dedicated employees remain at the heart of delivering its mission, providing affordable, reliable energy to approximately 10 million people across seven states as the region experiences historic economic growth.</p><p>“TVA employees have continued to deliver on our mission of service, providing reliable electricity during rising demand, keeping our region’s electricity rates nationally competitive, and helping to grow our regional economy,” said Interim President and CEO Mike Skaggs.</p><p>To meet rapidly rising demand, the Board affirmed that 3,770 megawatts of new generation capacity are under construction – enough to power more than 2.1 million homes.</p><p><a data-sf-ec-immutable="" href="https://www.tva.com/news-media/releases/tva-board-of-directors-to-host-public-session-and-quarterly-meeting-in-guntersville--alabama---may-21--2026">Agenda</a></p><p><a target="_blank" href="https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/about-tva/board-of-directors/may-21--2026/may-2026-board-listening-session-updated.pdf?sfvrsn=1f5f2441_1">Listening Session Recap</a></p><p><a target="_blank" href="https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/about-tva/board-of-directors/may-21--2026/may-21-2026-board-meeting-minutes.pdf?sfvrsn=376ab7e5_1">Minutes </a></p><p><a target="_blank" href="https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/about-tva/board-of-directors/may-21--2026/may-2026-board-presentation.pdf?sfvrsn=b1ad1c4a_1">Presentation</a></p><p><a href="https://players.brightcove.net/605538292001/default_default/index.html?videoId=6396297218112" target="_blank" data-sf-ec-immutable="">Streaming Video</a></p><p><a data-sf-ec-immutable="" href="https://www.tva.com/news-media/releases/tva-s-3-770-megawatt-construction-build-positions-valley-for-long-term-growth">Press Release</a></p></p>
+
+    
+
+</div>
+    </div>
+    <div id="Contentplaceholder1_TA1C0242E001_Col01" class="sf_colsIn col-lg-3 offset-lg-1 sidebar" data-sf-element="Column 2" data-placeholder-label="Sidebar">
+<div >
+    <div ></div>    
+</div>
+    </div>
+</div>
+
+</div>
+
+</div>
+
+    </div>
+</div>
+
+</main><footer class="row" data-sf-element="Row">
+    <div id="Contentplaceholder1_T0982884A018_Col00" class="sf_colsIn col-lg-12" data-sf-element="Column 1" data-placeholder-label="Column 1"><div id="Contentplaceholder1_T0982884A043_Col00" class="sf_colsIn container" data-sf-element="Container" data-placeholder-label="Container"><div class="row" data-sf-element="Row">
+    <div id="Contentplaceholder1_T0982884A005_Col00" class="sf_colsIn col-lg-3" data-sf-element="Column 1" data-placeholder-label="Information Links">
+                  <div class="tva-logo">
+                    <img alt="Tennessee Valley Authority" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' viewBox='0 0 190 65'%3E%3Cdefs%3E%3Cpath d='M26.873.789l4.895 33.502L36.73.79l3.395.008-6.72 45.353-8.534-.01-6.34-41.904h-4.687V46.14H5.296V4.236H.194V.789h26.68zm24.939 0l6.894 45.352H50.03l-1.247-8.54h-7.347l-1.271 8.549h-3.393L43.487.799l8.325-.01zm-6.678 11.857l-3.188 21.508h6.33l-3.142-21.508z' id='a'/%3E%3C/defs%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cpath d='M89.144 23v-9.312h3.424v-2.112h-9.36v2.112h3.424V23h2.512zm14.836 0v-2.112h-6.16v-2.8h5.536v-1.952H97.82v-2.448h6.032v-2.112h-8.544V23h8.672zm5.475 0v-7.648h.032L114.24 23h2.512V11.576H114.4v7.664h-.032l-4.768-7.664h-2.496V23h2.352zm13.284 0v-7.648h.032L127.523 23h2.512V11.576h-2.352v7.664h-.032l-4.768-7.664h-2.496V23h2.352zm19.603 0v-2.112h-6.16v-2.8h5.536v-1.952h-5.536v-2.448h6.032v-2.112h-8.544V23h8.672zm7.268.256c.778 0 1.464-.09 2.056-.272.592-.181 1.088-.435 1.488-.76.4-.325.701-.712.904-1.16a3.49 3.49 0 00.304-1.456c0-.64-.136-1.165-.408-1.576a3.408 3.408 0 00-.968-.984 4.255 4.255 0 00-1.128-.536c-.379-.112-.675-.19-.888-.232-.715-.181-1.294-.33-1.736-.448a6.44 6.44 0 01-1.04-.352c-.251-.117-.419-.245-.504-.384-.086-.139-.128-.32-.128-.544 0-.245.053-.448.16-.608a1.39 1.39 0 01.408-.4c.165-.107.349-.181.552-.224.202-.043.405-.064.608-.064.309 0 .594.027.856.08.261.053.493.144.696.272.202.128.365.304.488.528.122.224.194.507.216.848h2.432c0-.661-.126-1.224-.376-1.688a3.278 3.278 0 00-1.016-1.144 4.29 4.29 0 00-1.464-.648 7.268 7.268 0 00-1.72-.2c-.512 0-1.024.07-1.536.208-.512.139-.971.352-1.376.64a3.407 3.407 0 00-.984 1.08c-.251.432-.376.941-.376 1.528 0 .523.098.968.296 1.336.197.368.456.675.776.92s.682.445 1.088.6c.405.155.821.285 1.248.392.416.117.826.224 1.232.32.405.096.768.208 1.088.336.32.128.578.288.776.48.197.192.296.443.296.752 0 .288-.075.525-.224.712a1.57 1.57 0 01-.56.44 2.505 2.505 0 01-.72.216 5.004 5.004 0 01-.72.056c-.331 0-.651-.04-.96-.12a2.39 2.39 0 01-.808-.368 1.818 1.818 0 01-.552-.648c-.139-.267-.208-.592-.208-.976h-2.432c-.011.704.117 1.312.384 1.824.266.512.626.933 1.08 1.264.453.33.976.573 1.568.728a7.217 7.217 0 001.832.232zm11.811 0c.779 0 1.464-.09 2.056-.272.592-.181 1.088-.435 1.488-.76.4-.325.702-.712.904-1.16a3.49 3.49 0 00.304-1.456c0-.64-.136-1.165-.408-1.576a3.408 3.408 0 00-.968-.984 4.255 4.255 0 00-1.128-.536c-.378-.112-.674-.19-.888-.232-.714-.181-1.293-.33-1.736-.448a6.44 6.44 0 01-1.04-.352c-.25-.117-.418-.245-.504-.384-.085-.139-.128-.32-.128-.544 0-.245.054-.448.16-.608a1.39 1.39 0 01.408-.4c.166-.107.35-.181.552-.224.203-.043.406-.064.608-.064.31 0 .595.027.856.08.262.053.494.144.696.272.203.128.366.304.488.528.123.224.195.507.216.848h2.432c0-.661-.125-1.224-.376-1.688a3.278 3.278 0 00-1.016-1.144 4.29 4.29 0 00-1.464-.648 7.268 7.268 0 00-1.72-.2c-.512 0-1.024.07-1.536.208-.512.139-.97.352-1.376.64a3.407 3.407 0 00-.984 1.08c-.25.432-.376.941-.376 1.528 0 .523.099.968.296 1.336.198.368.456.675.776.92s.683.445 1.088.6c.406.155.822.285 1.248.392.416.117.827.224 1.232.32.406.096.768.208 1.088.336.32.128.579.288.776.48.198.192.296.443.296.752 0 .288-.074.525-.224.712a1.57 1.57 0 01-.56.44 2.505 2.505 0 01-.72.216 5.004 5.004 0 01-.72.056c-.33 0-.65-.04-.96-.12a2.39 2.39 0 01-.808-.368 1.818 1.818 0 01-.552-.648c-.138-.267-.208-.592-.208-.976h-2.432c-.01.704.118 1.312.384 1.824.267.512.627.933 1.08 1.264.454.33.976.573 1.568.728a7.217 7.217 0 001.832.232zm16.34-.256v-2.112h-6.16v-2.8h5.536v-1.952H171.6v-2.448h6.032v-2.112h-8.544V23h8.672zm11.795 0v-2.112h-6.16v-2.8h5.536v-1.952h-5.536v-2.448h6.032v-2.112h-8.544V23h8.672zM89.416 38l3.792-11.424h-2.592l-2.576 8.032h-.032l-2.544-8.032h-2.576L86.584 38h2.832zm6.788 0l.896-2.544h4.272l.864 2.544h2.608l-4.272-11.424h-2.576L93.676 38h2.528zm4.512-4.416h-2.96l1.488-4.192h.032l1.44 4.192zM115.343 38v-2.112h-5.568v-9.312h-2.512V38h8.08zm10.916 0v-2.112h-5.568v-9.312h-2.512V38h8.08zm11.507 0v-2.112h-6.16v-2.8h5.536v-1.952h-5.536v-2.448h6.032v-2.112h-8.544V38h8.672zm8.596 0v-4.384l4.24-7.04h-2.8l-2.656 4.512-2.672-4.512h-2.816l4.192 6.976V38h2.512zm-60.93 15l.896-2.544H90.6L91.464 53h2.608L89.8 41.576h-2.576L82.904 53h2.528zm4.512-4.416h-2.96l1.488-4.192h.032l1.44 4.192zm11.364 4.672c1.525 0 2.72-.376 3.584-1.128.864-.752 1.296-1.901 1.296-3.448v-7.104h-2.512v7.104c0 .853-.171 1.48-.512 1.88-.342.4-.96.6-1.856.6-.512 0-.92-.072-1.224-.216a1.854 1.854 0 01-.712-.56 1.851 1.851 0 01-.336-.792 5.178 5.178 0 01-.08-.912v-7.104h-2.512v7.104c0 1.557.424 2.71 1.272 3.456.848.747 2.045 1.12 3.592 1.12zM114.815 53v-9.312h3.424v-2.112h-9.36v2.112h3.424V53h2.512zm8.676 0v-4.928h4.624V53h2.512V41.576h-2.512v4.384h-4.624v-4.384h-2.512V53h2.512zm15.891.256c.885 0 1.675-.152 2.368-.456a5.075 5.075 0 001.76-1.256 5.56 5.56 0 001.104-1.88 6.9 6.9 0 00.384-2.328c0-.853-.128-1.645-.384-2.376a5.707 5.707 0 00-1.104-1.912 5.066 5.066 0 00-1.76-1.28c-.693-.31-1.483-.464-2.368-.464-.875 0-1.661.155-2.36.464a5.048 5.048 0 00-1.768 1.28 5.707 5.707 0 00-1.104 1.912 7.138 7.138 0 00-.384 2.376 6.9 6.9 0 00.384 2.328 5.56 5.56 0 001.104 1.88c.48.533 1.07.952 1.768 1.256.699.304 1.485.456 2.36.456zm0-2.096c-.565 0-1.045-.11-1.44-.328a2.747 2.747 0 01-.96-.872 3.783 3.783 0 01-.536-1.224 5.815 5.815 0 01-.168-1.4c0-.501.056-.987.168-1.456.112-.47.29-.888.536-1.256.245-.368.565-.661.96-.88.395-.219.875-.328 1.44-.328s1.045.11 1.44.328c.395.219.715.512.96.88s.424.787.536 1.256c.112.47.168.955.168 1.456 0 .48-.056.947-.168 1.4-.112.453-.29.861-.536 1.224a2.747 2.747 0 01-.96.872c-.395.219-.875.328-1.44.328zM150.65 53v-4.464h2.512c.629 0 1.082.139 1.36.416.277.277.458.715.544 1.312.064.459.112.939.144 1.44.032.501.117.933.256 1.296h2.512a1.681 1.681 0 01-.264-.584 5.045 5.045 0 01-.128-.728 12.5 12.5 0 01-.056-.752c-.011-.245-.022-.459-.032-.64a6.866 6.866 0 00-.12-.864 2.905 2.905 0 00-.28-.792 2.174 2.174 0 00-.496-.624 1.938 1.938 0 00-.768-.392v-.032c.64-.256 1.101-.63 1.384-1.12.282-.49.424-1.072.424-1.744 0-.437-.078-.845-.232-1.224a2.952 2.952 0 00-.672-1 3.185 3.185 0 00-1.056-.68 3.677 3.677 0 00-1.384-.248h-6.16V53h2.512zm2.752-6.256h-2.752v-3.216h2.752c.576 0 1.008.125 1.296.376.288.25.432.653.432 1.208 0 .576-.144.992-.432 1.248-.288.256-.72.384-1.296.384zM163.629 53V41.576h-2.512V53h2.512zm8.676 0v-9.312h3.424v-2.112h-9.36v2.112h3.424V53h2.512zm11.635 0v-4.384l4.24-7.04h-2.8l-2.656 4.512-2.672-4.512h-2.816l4.192 6.976V53h2.512z' fill='%23FFF' fill-rule='nonzero'/%3E%3Cg transform='translate(3 9)'%3E%3Cmask id='b' fill='%23fff'%3E%3Cuse xlink:href='%23a'/%3E%3C/mask%3E%3Cuse fill='%23FFF' xlink:href='%23a'/%3E%3Cg mask='url(%23b)' fill='%23FFF'%3E%3Cpath d='M-157-175h300v300h-300z'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
+                  </div>
+
+    </div>
+     <div id="Contentplaceholder1_T0982884A005_Col01" class="sf_colsIn col-lg-3 order-lg-last" data-sf-element="Column 2" data-placeholder-label="Main Links">
+<div >
+    <div ><h3>Contact:</h3><ul><li>400 West Summit Hill Drive</li><li>Knoxville, TN 37902</li><li>(865) 632-2101</li><li><a href="/cdn-cgi/l/email-protection#30444651595e565f704446511e575f46"><span class="__cf_email__" data-cfemail="2f5b594e464149406f5b594e01484059">[email&#160;protected]</span></a></li></ul></div>    
+</div>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<p style="margin-left:-6px;">
+<a href="https://www.facebook.com/TVA" target="_blank"><span class="circle-icon-footer"><i class="fab fa-facebook-f fa-med" title="TVA Facebook"></i></span></a>
+<a href="https://www.instagram.com/tva" target="_blank"><span class="circle-icon-footer"><i class="fab fa-instagram fa-med" title="TVA Instagram"></i></span></a>
+<a href="https://www.linkedin.com/company/tva" target="_blank"><span class="circle-icon-footer"><i class="fab fa-linkedin fa-med" title="TVA LinkIn"></i></span></a>
+<a href="https://twitter.com/tvanews" target="_blank"><span class="circle-icon-footer"><i class="fab fa-x-twitter fa-med" title="TVA Twitter/X"></i></span></a>
+<a href="https://www.youtube.com/user/TVANewsVideo" target="_blank"><span class="circle-icon-footer"><i class="fab fa-youtube fa-med" title="TVA YouTube"></i></span></a>
+</p>
+<div >
+    <div ><br><br><h3>Issues / Suggestions:</h3><ul><li><a href="/information/information-quality">Information Quality</a></li><li><a href="/information/website-issues">Website Feedback</a>
+ </li></ul></div>    
+</div>
+    </div>
+     <div id="Contentplaceholder1_T0982884A005_Col02" class="sf_colsIn col-lg-3" data-sf-element="Column 3" data-placeholder-label="Social Links">
+<div >
+    <div ><h3>Tools and Resources:</h3><ul><li><a href="/information/doing-business-with-tva">Doing Business With TVA</a></li><li><a href="/information/employees-and-retirees">Employees and Retirees</a></li><li><a href="https://www.tvaoig.gov" target="_blank" rel="noopener" data-sf-ec-immutable="" data-sf-marked="">Inspector General</a></li><li><a href="/energy/transmission/safety-around-transmission-lines-equipment">Safety</a></li><li><a href="/kids">TVA Kids</a></li><li><a href="/about-tva/tva-police">TVA Police</a></li><li><a href="/stem">TVA STEM</a></li></ul></div>    
+</div>
+    </div>
+     <div id="Contentplaceholder1_T0982884A005_Col03" class="sf_colsIn col-lg-3" data-sf-element="Column 4" data-placeholder-label="TVA Address">
+<div >
+    <div ><h3>Policies:</h3><ul><li><a href="/information/accessibility-information">Accessibility Information</a></li><li><a data-sf-ec-immutable="" href="/ai">Artificial Intelligence</a></li><li><a href="/information/equal-employment-opportunity-policy">Equal Employment Opportunity Policy</a></li><li><a href="/information/freedom-of-information">Freedom of Information Act</a><br></li><li><a href="/information/legal-notices">Legal Notices</a></li><li><a href="/information/no-fear-act-data">No Fear Act Data</a></li><li><a href="/information/tva-privacy-policy">Privacy Policy</a></li><li><a href="/ra" target="_blank" data-sf-ec-immutable="">Reasonable Accommodation</a></li><li><a href="/information/vulnerability-disclosure-policy">Vulnerability Disclosure Policy</a></li></ul></div>    
+</div>
+    </div>
+</div>
+
+</div>
+
+    </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+</div>
+
+
+ </div>   </body> </html>

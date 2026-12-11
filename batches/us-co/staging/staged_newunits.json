@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "lane": "newunits",
+    "scope": {
+      "country": "United States",
+      "state": "Colorado",
+      "postal": "co",
+      "kind": "state",
+      "slug": "colorado",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-10T13:58:58-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 1
+    }
+  },
+  "records": [
+    {
+      "gem_plant_id": "L100000401529",
+      "plant_name": "Pueblo Airport generating station",
+      "unit_name": "CT08",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "operating",
+        "Capacity (MW)": "40.0",
+        "Start year": "2016",
+        "Turbine/Engine Technology": "gas turbine",
+        "Equipment Manufacturer/Model": "GE: LM6000",
+        "Owner(s)": "Black Hills Colorado Electric LLC [100%]",
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Status Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074581&p_session_id="
+        ],
+        "Capacity Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Start Year Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074581&p_session_id="
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Turbine/Engine Equipment Data Source": [
+          "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074581&p_session_id="
+        ],
+        "Owners Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074581&p_session_id="
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA monthly generator file for October 2026, sheet Operating, plant 56998 Pueblo Airport Generating Station, generator CT08: 40 MW nameplate, Natural Gas Fired Combustion Turbine, prime mover GT, fuel NG, operating month 12 of 2016, status Operating, entity Black Hills Service Company LLC."
+        },
+        {
+          "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074581&p_session_id=",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Black Hills Ready to Serve Plan, Hearing Exhibit 101 Attachment MJH-1 in proceeding 26A-0333E, section 5.1.2 on pages 64 to 65: the Company owns two LMS100 turbines at the plant from January 1, 2012 and one LM6000 that began commercial operation on December 29, 2016; together about 220 MW."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "operating",
+          "year": 2016,
+          "period": "December",
+          "sources": [
+            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+            "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1074581&p_session_id="
+          ]
+        }
+      ],
+      "not_found": {},
+      "researcher_notes": "A third Black Hills turbine at Pueblo Airport that GEM lacks. The EIA October 2026 file, sheet Operating, plant 56998, row CT08, gives 40 MW, gas turbine, operating since December 2016. The Black Hills plan, section 5.1.2 on pages 64 to 65, says the utility owns two LMS100 turbines and one LM6000 that began commercial operation on December 29, 2016, about 220 MW together, which is GT1, GT2 and this unit. The unit is under 50 MW alone, but it is an aeroderivative turbine at a plant whose turbines sum far above 50 MW, so it is added. The owner follows GT1 and GT2, which the plan says the utility owns. The plan calls the plant a firm, dispatchable resource for the grid, so Backup Power is no. EIA's other rows, four 40 MW turbines and two 20 MW steam turbines from 2012, are the 200 MW combined cycle GEM holds as PB4 and PB5.",
+      "irp": true,
+      "country": "United States",
+      "record_id": "L100000401529:new:ct08"
+    }
+  ]
+}

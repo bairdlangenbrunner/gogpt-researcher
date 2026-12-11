@@ -1,0 +1,108 @@
+{
+ "meta": {
+  "plant_id": "L100001047870",
+  "plant_name": "Maypearl Generation Plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:13:40-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054664",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Capacity (MW)",
+    "Fuel",
+    "Turbine/Engine Technology",
+    "Start year",
+    "Backup Power",
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "No document could be read this run. TCEQ declared a cyber incident and its own sites were down on December 10, 2026. The TCEQ Records Online links already in the database returned no page. The Wayback availability lookup returned no saved copy for dID 8874332, 8646230, 8646223, 9669700 or 8874336. The TCEQ Central Registry page for RN112134531 also gave no response and has no saved copy. The permit for this site is registration 179078, and the permit list shows the customer Wise Asset No 3 Ltd as affiliated with the site. The permit harvest shows 24 engines at 9,370 kilowatts in the Notes against 70 engines at 9.4 MW in GEM. That could not be checked."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001054664",
+   "concern_type": "validation",
+   "question": "Which document gives the date the unit reached pre-construction?",
+   "finding": "I searched for a dated step for this unit and found none. TCEQ declared a cyber incident and its own sites were down on December 10, 2026. The TCEQ Records Online links already in the database returned no page. The Wayback availability lookup returned no saved copy for dID 8874332, 8646230, 8646223, 9669700 or 8874336. The TCEQ Central Registry page for RN112134531 also gave no response and has no saved copy. The DataCenterDynamics article at https://www.datacenterdynamics.com/en/news/rpower-and-wise-asset-to-offer-natural-gas-powered-land-to-data-center-developers-in-texas/ from September 2024 announces the RPower and Wise Asset partnership but names no date for this plant.",
+   "recommendation": "Once TCEQ is back online, open the Records Online search for RN112134531 and read the application date for registration 179078. Then add that date to Status Detail and as a pre-construction milestone.",
+   "note": "The search for the plant name on the ERCOT queue report at https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933 did not show the word Maypearl. Entries 33INR0005 and 33INR0006 were not matched to this plant. A web search for the plant found only an Aterio listing, which is a lead site and was not cited.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/rpower-and-wise-asset-to-offer-natural-gas-powered-land-to-data-center-developers-in-texas/"
+   ],
+   "proposed_value": {},
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100001054664",
+   "concern_type": "Backup Power",
+   "question": "Is Backup Power no or yes for this plant?",
+   "finding": "No document was readable. The permit is registration 179078 at TCEQ, which was offline.",
+   "recommendation": "Leave Backup Power as no until the permit can be opened. Then check whether the 70 engines are routine power or backups.",
+   "note": "Where I looked: TCEQ Records Online and the Central Registry, with no Wayback copy. The harvest shows no permit text for this plant.",
+   "refs": [],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001054664",
+   "concern_type": "Capacity (MW)",
+   "question": "Do the existing links for capacity, fuel, status and start year still hold, and is the engine count 24 or 70?",
+   "finding": "The five TCEQ Records Online links in the database could not be opened or recovered. The Notes line says 24 engines at 9,370 kilowatts, and GEM shows 70 engines at 9.4 MW.",
+   "recommendation": "Ask a person to open TCEQ Records Online for RN112134531 when it is back and confirm the engine count and capacity. Do not delete the existing links.",
+   "note": "This is a saved-copy gap, not a dead link. A person can also file a TCEQ public information request for the registration 179078 file.",
+   "refs": [],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/rpower-and-wise-asset-to-offer-natural-gas-powered-land-to-data-center-developers-in-texas/",
+   "used_for": [
+    "Captive industry use"
+   ],
+   "outcome": "verified",
+   "note": "Existing Captive Data Source. Passes for Wise Asset and data center. Does not name the Maypearl plant."
+  },
+  {
+   "url": "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933",
+   "used_for": [
+    "lead"
+   ],
+   "outcome": "not relevant",
+   "note": "The page loads but does not contain the word Maypearl."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN112134531",
+   "used_for": [
+    "RN"
+   ],
+   "outcome": "blocked",
+   "note": "No response on December 10, 2026 during the TCEQ outage. Tried fetch.py and the Wayback lookup. No saved copy."
+  },
+  {
+   "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8874332&Rendition=Web",
+   "used_for": [
+    "Capacity (MW)",
+    "Status",
+    "Fuel"
+   ],
+   "outcome": "blocked",
+   "note": "No response during the TCEQ outage. No Wayback snapshot. Other dID links gave the same result in the Wayback lookup."
+  }
+ ]
+}

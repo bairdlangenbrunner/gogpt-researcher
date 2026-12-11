@@ -1,0 +1,50 @@
+{
+ "_about": "Queue settings for pull_queues.py --state MT. name is the State/Province value in the GEM export. Montana has no ISO market of its own. NorthWestern Energy (balancing area NWMT, almost all of western and central Montana, 533 Montana rows in the Berkeley Lab file through 2025, 30 active) and Bonneville Power Administration (BPA), PacifiCorp (Rocky Mountain Power, a few western Montana rows), Avista (the Colstrip share and northwest Montana), and the Western Area Power Administration (WAPA, entity WAPA-IS, eastern Montana) each run their own queue; they are read from the Berkeley Lab Queued Up file (lbnl_entities maps each market name to the file's entity code). The file runs about a year behind, so each utility's own OATI OASIS queue (NorthWestern at oasis.oati.com/NWMT, PacifiCorp and BPA on their own pages; no reader here, the pages are script shells) is read by hand and answered as market NWMT, PACE or BPA (see human_wall on coverage entries nwe-oasis-queue and bpa-queue). Eastern Montana is also in the Southwest Power Pool (Basin Electric, Culbertson) and the Midcontinent ISO (Montana-Dakota Utilities at Glendive and Lewis and Clark), so the SPP active list and the MISO queue are read for Montana rows; owner keeps state-blank MISO entries of Montana-Dakota Utilities as leads. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer; every match still says check. Set 2026-12-10 from the Berkeley Lab rows (NWMT queue 378 at Laurel substation, active 2020; NWMT 324, 370 at the Billings Steam Plant switchyard; NWMT 322 on the Mill Creek to South Butte line; MISO G256 and J405 at Glendive and Lewis and Clark), so correct them from the first run's points of interconnection.",
+ "state": "MT",
+ "name": "Montana",
+ "markets": [
+  "NWMT",
+  "BPA",
+  "PACE",
+  "AVA",
+  "WAPA",
+  "SPP",
+  "MISO"
+ ],
+ "lbnl_entities": {
+  "NWMT": "NWMT",
+  "BPA": "BPA",
+  "PACE": "PacifiCorp",
+  "AVA": "Avista",
+  "WAPA": "WAPA-IS"
+ },
+ "owner": "montana|montana-dakota|\\bmdu\\b",
+ "shared_owner": "",
+ "pjm_states": [],
+ "known": {
+  "L100000408876": [
+   "laurel",
+   "yellowstone county generating",
+   "ycgs"
+  ],
+  "L100000402141": [
+   "dave gates",
+   "mill creek",
+   "anaconda"
+  ],
+  "L100000409201": [
+   "basin creek",
+   "silver bow"
+  ],
+  "L100001047714": [
+   "glendive"
+  ],
+  "L100000401737": [
+   "culbertson"
+  ],
+  "L100000409222": [
+   "billings steam",
+   "yellowstone energy"
+  ]
+ }
+}

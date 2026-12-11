@@ -1,0 +1,225 @@
+[
+ {
+  "id": "deq-air-permits",
+  "role": "permit_record",
+  "name": "Montana DEQ Air Quality Bureau permit files (Permitting and Operator Assistance page, ARMpermits folder)",
+  "url": "https://deq.mt.gov/air/assistance",
+  "what": "The complete record of Montana air quality permits (MAQP numbers, OP Title V operating permits, technical review documents, environmental assessments, preliminary determinations, drafts and decisions). scopes/us-mt/harvest_permits.py reads the page's list of every permit file, reads one document of each permit for its company and site, and reads up to three documents per permit for every GEM plant, lead and power-like facility; each is searched by name for every GEM plant and every lead. Results are in scopes/us-mt/work/permits/*.md and batches/us-mt/harvest/facilities.json.",
+  "proof": {
+   "kind": "html",
+   "expect": "Air Quality"
+  },
+  "gap": "DEQ posts permit files by number with no name search. The harvester learns each facility's name from its cover letter; a permit not yet linked on the page is found from the DEQ news feed notice or by building the file address from its number (deq.mt.gov/files/Air/AirQuality/Documents/ARMpermits/<number>.pdf)."
+ },
+ {
+  "id": "deq-permit-docs",
+  "role": "permit_record",
+  "name": "DEQ air permit document folder (deq.mt.gov/files/Air/AirQuality/Documents/ARMpermits)",
+  "url": "https://deq.mt.gov/files/Air/AirQuality/Documents/ARMpermits/5261-00.pdf",
+  "what": "The permit, technical review, operating permit and environmental assessment files themselves, saved by scopes/us-mt/harvest_permits.py under scopes/us-mt/work/permits/docs/. Read for every GEM plant and every lead by permit number. The folder cannot be listed; file names follow the permit number.",
+  "proof": {
+   "kind": "pdf",
+   "sample": "https://deq.mt.gov/files/Air/AirQuality/Documents/ARMpermits/5261-00.pdf"
+  }
+ },
+ {
+  "id": "deq-notices-feed",
+  "role": "permit_notices",
+  "name": "DEQ news feed: air quality public notices and decisions",
+  "url": "https://deq.mt.gov/News/article_source.json",
+  "what": "Every DEQ press release and public notice as JSON with tags (the page's own data call, the Air and Public Notice tagged entries are the permit notices). scopes/us-mt/harvest_permits.py reads each notice page for the permit number, county and document links.",
+  "proof": {
+   "kind": "json",
+   "expect": "publicnotices-folder"
+  }
+ },
+ {
+  "id": "deq-public-notice-page",
+  "role": "permit_notices",
+  "name": "DEQ Public Participation, Air and open public comment pages",
+  "url": "https://deq.mt.gov/public/publiccomment",
+  "what": "The open comment periods and the air notice list (articles built from the news feed above). Opened to confirm the harvest saw every open notice.",
+  "proof": {
+   "kind": "html",
+   "expect": "Public Comment"
+  }
+ },
+ {
+  "id": "deq-mepa-ea",
+  "name": "DEQ environmental assessments under the Montana Environmental Policy Act (MEPA)",
+  "url": "https://deq.mt.gov/public/mepa",
+  "what": "MEPA documents for energy development air permits (the Laurel Generating Station supplemental assessments of 2023, 2025 and October 2026 are the reference). Read for any gas plant or data center permit that carries one.",
+  "proof": {
+   "kind": "html",
+   "expect": "MEPA"
+  }
+ },
+ {
+  "id": "deq-data-center-faq",
+  "name": "DEQ data center regulation guide",
+  "url": "https://deq.mt.gov/files/Energy/Data%20Centers/Montana_DEQ_Data_Center_Regulation.pdf",
+  "what": "DEQ's statement of which permits a data center and its power plant need (air quality, water, MFSA, subdivision). Read first to know what record to open for a data center lead.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "deq-mfsa",
+  "name": "DEQ Major Facility Siting Act (MFSA) applications and certificates",
+  "url": "https://deq.mt.gov/energy/Programs/renewable",
+  "what": "Siting certificates under the Major Facility Siting Act (a 69 kV or larger line or a 50 MW or larger generating facility needs one). Searched by name for every lead; DEQ's energy pages list applications and the MEPA documents.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "DEQ has no list page for MFSA applications that a script found: deq.mt.gov/energy/Programs/MFSA answers 404 and the energy pages carry only decommissioning and impact fee notes. A person asks DEQ Energy (DEQEnergy@mt.gov) for the list of MFSA applications and certificates since 2023, or opens the MEPA page for a facility named in a lead."
+ },
+ {
+  "id": "reddi-dockets",
+  "name": "Montana Public Service Commission REDDI docket system (guest view)",
+  "url": "https://reddi.mt.gov/prweb/PRAuth2/PSCWebUnAuth",
+  "what": "Every docket and filing of the commission. scopes/us-mt/harvest_psc.py opens each docket the commission features on psc.mt.gov as a guest through a full Chrome load and lists its filings (the 2026 NorthWestern plan, the large load tariff, the data center resource adequacy dockets).",
+  "proof": {
+   "kind": "html",
+   "expect": "Login"
+  },
+  "human_wall": "REDDI is a Pega application: its docket search and a filing's attached documents need clicks inside a browser page, and the encoded deep links work only for the dockets psc.mt.gov features. A person (or a supervised Chrome session) opens REDDI as a guest, searches Dockets and Filings for NorthWestern, Quantica, large load and generating, and saves the filings the research names. The public plan PDFs are read directly from NorthWestern's site."
+ },
+ {
+  "id": "psc-home",
+  "name": "Montana PSC home page and news",
+  "url": "https://psc.mt.gov",
+  "what": "Lists the featured dockets (the deep links harvest_psc.py reads) and the commission's news, including the 2026 resource plan listening sessions.",
+  "proof": {
+   "kind": "html",
+   "expect": "Public Service Commission"
+  }
+ },
+ {
+  "id": "nwe-irp",
+  "name": "NorthWestern Energy Montana electric supply planning (2026 integrated resource plan)",
+  "url": "https://northwesternenergy.com/docs/default-source/default-document-library/about-us/erp-irp/2026-mt-irp-public.pdf",
+  "what": "The public version of the 2026 Montana plan (filed April 30, 2026; revised November 30, 2026) and the planning page for later volumes. scopes/us-mt/irp_plans.json lists it; scripts/irp_plans.py reads it in full.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "irp-plans",
+  "name": "Resource plans of every planning utility serving Montana load (list in scopes/us-mt/irp_plans.json)",
+  "url": "https://montana-dakota.com/wp-content/uploads/PDFs/Rates-Tariffs/2024-MT-IRP-Vol-1-nonprint.pdf",
+  "what": "Montana-Dakota Utilities' 2024 Montana plan, PacifiCorp's 2025 plan and update, Avista's 2025 plan; every plan is read in full by scripts/irp_plans.py.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "legislature-etic-irp",
+  "name": "Energy and Telecommunications Interim Committee: NorthWestern 2026 IRP draft briefing",
+  "url": "https://archive.legmt.gov/content/Committees/Interim/2025-2026/ETIC/January-2026/3.%20NWE_2026IRPDRAFT_ETIC.pdf",
+  "what": "NorthWestern's January 2026 briefing to the legislature on the draft plan: resource needs, new gas peaking units and data center load. A second source for the plan's gas additions.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "queues-lbnl",
+  "name": "Berkeley Lab Queued Up interconnection data (NorthWestern, BPA, PacifiCorp, Avista, WAPA rows for Montana)",
+  "url": "https://emp.lbl.gov/queues",
+  "what": "pull_queues.py --state MT reads the Berkeley Lab file for the five Montana queues and the MISO and SPP lists for eastern Montana (scopes/us-mt/queues.json).",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "nwe-oasis-queue",
+  "name": "NorthWestern Energy transmission interconnection queue (OATI OASIS, NWMT)",
+  "url": "https://www.oasis.oati.com/NWMT/",
+  "what": "The utility's own live generation interconnection queue. The Berkeley Lab file lags by up to a year, so this page is read for requests filed in 2026 and answered as market NWMT.",
+  "proof": {
+   "kind": "html",
+   "insecure": true
+  },
+  "human_wall": "oasis.oati.com/NWMT answers only with an untrusted certificate (curl succeeds with the certificate check off) and returns a one-line frame that loads the OATI webSmartOASIS ExtJS application; the queue lists load by script inside a browser session, and the plain, impersonated and Chrome routes record no queue rows (checked 2026-12-10). A person opens the NWMT OASIS Generation Interconnection Queue in a browser, exports the list, and saves it in scopes/us-mt/work/queues/; or asks NorthWestern Transmission for the active queue."
+ },
+ {
+  "id": "bpa-queue",
+  "name": "Bonneville Power Administration generator interconnection queue and cluster study",
+  "url": "https://www.bpa.gov/energy-and-services/transmission/interconnection",
+  "what": "BPA's interconnection pages and the cluster study request list for Montana (the Colstrip area and western Montana substations). Answered as market BPA.",
+  "proof": {
+   "kind": "html",
+   "expect": "nterconnection"
+  }
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA 860M monthly generator inventory (Montana)",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "Planned and operating generators in Montana; read by match_ids.py and the ID follow-up.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "echo",
+  "name": "EPA ECHO air facilities in Montana (SIC 4911, 4931, 7374)",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=MT&p_sic=4911&p_act=Y",
+  "what": "Coordinates and a second list of Montana power and data center facilities, read by harvest_permits.py.",
+  "proof": {
+   "kind": "json",
+   "expect": "Results"
+  }
+ },
+ {
+  "id": "local-records-yellowstone",
+  "role": "local_records",
+  "name": "Yellowstone County commissioners agendas and packets (and Billings and Laurel)",
+  "url": "https://www.yellowstonecountymt.gov/Commissioners/BOCC_Agenda.asp",
+  "what": "County and city planning, zoning, rezoning, special use, subdivision, tax abatement and development agreement records, opened for every lead and every in-development plant: scopes/us-mt/harvest_local.py reads Yellowstone County (the Laurel Generating Station and the Quantica Big Sky Campus near Broadview), the City of Laurel (CivicClerk), Butte-Silver Bow, Cascade, Gallatin, Lewis and Clark and Missoula counties and Rosebud County, and lists the bodies it cannot read.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  },
+  "human_wall": "Billings (billingsmt.gov AgendaCenter holds no files; its Legistar answers an error), Big Horn, Helena and the Lewis and Clark agendas (calendar entries only), Richland (no connection), Golden Valley and Musselshell counties and Great Falls are listed in batches/us-mt/harvest/local_records.md with the clerk to ask; a person asks each clerk for agendas and packets since 2025 naming Quantica, Big Sky Campus, a data center, NYDIG, Crusoe or NorthWestern generation."
+ },
+ {
+  "id": "local-records-civicclerk",
+  "role": "local_records",
+  "name": "CivicClerk portals: City of Laurel and Missoula County",
+  "url": "https://laurelmt.api.civicclerk.com/v1/Events",
+  "what": "City of Laurel and Missoula County agendas, packets and minutes through CivicClerk's open API; opened for every lead and every in-development plant by scopes/us-mt/harvest_local.py.",
+  "proof": {
+   "kind": "json",
+   "expect": "value"
+  }
+ },
+ {
+  "id": "local-records-agendacenter",
+  "role": "local_records",
+  "name": "CivicPlus AgendaCenter: Butte-Silver Bow, Gallatin and Cascade",
+  "url": "https://www.bsbmt.gov/AgendaCenter",
+  "what": "Butte-Silver Bow (the Butte data center and Basin Creek sites), Gallatin and Cascade county agendas, searched by lead term and opened for every lead and every in-development plant by scopes/us-mt/harvest_local.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "mt-corp-search",
+  "name": "Montana Secretary of State business search (owner and project LLC names)",
+  "url": "https://biz.sosmt.gov/search",
+  "what": "Looks up the project companies behind a lead (Quantica, NYDIG DFM, Crusoe site LLCs) for the owner field. Opens through fetch.py's full Chrome load (the plain routes answer 403).",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "state-news",
+  "name": "Montana news on data centers and gas plants (Billings Gazette, Montana Free Press, Northern Plains Resource Council)",
+  "url": "https://montanafreepress.org/",
+  "what": "Lead sites for data center and gas plant projects (a lead, never a citation for a value unless it quotes a document).",
+  "proof": {
+   "kind": "html"
+  }
+ }
+]

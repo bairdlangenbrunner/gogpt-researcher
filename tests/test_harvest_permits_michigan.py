@@ -183,3 +183,14 @@ def test_doc_ranking_and_cap():
     ptis = [{"pti": "8-17", "approved": "2017-03-01", "url": "u5"}]
     read, rest = h.fac_docs(site, [], ptis, 2)
     assert [d["url"] for d in read] == ["u3", "u2"] and [d["url"] for d in rest] == ["u5"]
+
+
+def test_save_text_keeps_the_document_text_and_logs_the_download(tmp_path, monkeypatch):
+    """The Stage A rule: every saved document goes through harvest_lib.log_download, so clean_work.py knows its address."""
+    mod = load_scope_module("us-mi", "harvest_permits")
+    logged = []
+    monkeypatch.setattr(mod, "scope_work", lambda tag: tmp_path)
+    monkeypatch.setattr(mod, "log_download", lambda path, url, route="": logged.append((path, url, route)))
+    p = mod.save_text("https://mienviro.michigan.gov/ncore/downloadpdf/123", "Permit to Install 12-26 text", "test route")
+    assert p.read_text() == "Permit to Install 12-26 text" and p.parent == tmp_path / "permits" / "docs"
+    assert logged == [(p, "https://mienviro.michigan.gov/ncore/downloadpdf/123", "test route")]

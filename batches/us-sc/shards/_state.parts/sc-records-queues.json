@@ -1,0 +1,1137 @@
+{
+ "meta": {
+  "task": "sc-records-queues",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-10T13:51:42",
+  "done": true,
+  "urls_attempted": 52,
+  "urls_verified": 52,
+  "searched": [
+   "Read every queue request in needs_answer against the Berkeley Lab workbook, the public Duke cluster reports, interconnection.fyi pages, Santee Cooper pages and Dominion's 2026 plan.",
+   "Read the EIA-860M October 2026 file for South Carolina gas and oil units.",
+   "Opened every generation docket in the Commission index and the Rainey, Winyah, Anderson and Canadys filings.",
+   "Read the SCDES decisions page, the ECHO list and the open notices.",
+   "Searched the saved county texts and news for gas projects."
+  ]
+ },
+ "newplants": [],
+ "newunits": [],
+ "monitor": [],
+ "qa": [
+  {
+   "gem_plant_id": "L100000104182",
+   "plant_name": "Winyah Generating Station",
+   "concern_type": "other",
+   "question": "Is the 100 MW gas request SANTEE 292 in Georgetown County, due March 2030, a third Winyah machine or another project?",
+   "finding": "Santee Cooper's two Winyah aeroderivative turbines are requests 293 and 294, each 55.6 MW and due January 2028. Request 292 is a separate 100 MW gas request in the same county, still active, with no project name. No resource plan, docket or board document found names a 100 MW gas unit in Georgetown County.",
+   "recommendation": "Ask Santee Cooper, or read its 2026 board packets, for what request 292 is, and add a unit only when a document names one. Leave GEM unchanged for now.",
+   "researcher_notes": "Santee Cooper's own queue is not public and its provider code could not be found, so the workbook and interconnection.fyi are the only sources. The interconnection.fyi page for request 292 says gas, 100 MW, Georgetown County, active, due March 1, 2030.",
+   "refs": [
+    "https://www.interconnection.fyi/project/santee-cooper-292"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/santee-cooper-292",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Page text says this is a gas project with 100 MW in Georgetown County, active, completion March 1, 2030."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Santee Cooper 50 MW oil unit, Horry County (queue entry SANTEE 6)",
+   "concern_type": "other",
+   "question": "Which plant is the 50 MW oil unit in Horry County that Santee Cooper's queue lists as in service since May 25, 2005?",
+   "finding": "The Berkeley Lab workbook lists SANTEE 6 as a 50 MW oil request owned by Santee Cooper, agreement signed April 1, 2001 and in service May 25, 2005. The EIA file has no Horry County oil unit from 2005, and Myrtle Beach units date from 1962 to 1976. Related Horry County requests are SANTEE 3 (22 MW gas and oil) and SANTEE 10 (35 MW oil, likely Myrtle Beach unit 5), both under 50 MW.",
+   "recommendation": "Check Santee Cooper's Horry County generation list or its air permit for a 2005 oil unit near Myrtle Beach and add it as a unit only if one is named at 50 MW or more.",
+   "researcher_notes": "Only the workbook and interconnection.fyi list it. The interconnection.fyi page says oil, 50 MW, Horry County, operational, owned by SCPSA.",
+   "refs": [
+    "https://www.interconnection.fyi/project/santee-cooper-6"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/santee-cooper-6",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Page text says this is an oil project with 50 MW in Horry County, operational, owned by SCPSA."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "scdes-decisions": {
+    "status": "searched",
+    "how": "Read the whole decisions page and compared every listed decision with GEM plants and leads.",
+    "found": "The page lists three power decisions: the Duke Energy Carolinas Anderson County Combined Cycle Station (decision date November 19, 2026, two combined cycle power trains, a PSD construction permit), Dominion Energy South Carolina's Canadys Station and the Valara Holdings high performance compute center (five 17 MW and six 54 MW simple cycle gas turbines, which equal GEM's units 1 and 2 of 85 and 324 MW). The harvest matched none of the first two to GEM plants by name, so the per-plant agents for Anderson and Canadys should read those decision folders. The other decisions are scrap, quarry, concrete and similar plants with no generators.",
+    "read": [
+     "https://des.sc.gov/programs/bureau-air-quality/air-quality-department-decisions",
+     "batches/us-sc/harvest/facilities.json"
+    ],
+    "date": "2026-12-10"
+   },
+   "scdes-decision-pdf": {
+    "status": "searched",
+    "how": "Opened the Valara statement of basis through the harvest.",
+    "found": "The statement of basis downloads with a text layer and describes five simple cycle 17 MW gas turbines for construction permit CP-50000422.",
+    "read": [
+     "https://des.sc.gov/sites/des/files/Documents/BAQ/Valara/StatementofBasis.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "scdes-epermitting-notices": {
+    "status": "searched",
+    "how": "Read scopes/us-sc/work/permits/_notices.md and _unmatched.md from the harvest of the open notice feed.",
+    "found": "Five air notices are open: Ambiopharm, Nucor Berkeley, Suniva Laurens, Marex and Swiss Krono. None is a power plant or has a generator fleet above 50 MW; they are a peptide plant, a steel mill, a solar cell factory, a composites plant and a fiberboard plant.",
+    "read": [
+     "batches/us-sc/harvest/facilities.json",
+     "scopes/us-sc/work/permits/_unmatched.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "scdes-epermitting-search": {
+    "status": "searched",
+    "how": "Opened the Angular search page for notices and used its JSON call through the harvest.",
+    "found": "Same result as the notice feed above.",
+    "read": [
+     "https://epermitting.des.sc.gov/ext/ncore/external/publicnotice/search"
+    ],
+    "date": "2026-12-10"
+   },
+   "scdes-nsite-explorer": {
+    "status": "blocked",
+    "how": "Fetched the nSITE shell, tried its facility search call, and used the decisions page and the EPA ECHO facility list as the other records.",
+    "found": "The shell loads but its search call answers 401 outside a signed-in session. No permit-by-permit record could be read for the named plants and leads. The decisions page, open notices and ECHO were read in full instead.",
+    "access": "fetch.py returned the 1,222 byte Angular shell. The facility search call returned 401. The Wayback Machine was offline on 2026-12-10. A person must search each plant and lead in a browser at https://epermitting.des.sc.gov/ext/nsite/ or ask SCDES Bureau of Air Quality for the files.",
+    "read": [
+     "https://epermitting.des.sc.gov/ext/nsite/"
+    ],
+    "date": "2026-12-10"
+   },
+   "epa-echo-air-sc": {
+    "status": "searched",
+    "how": "Read the 45-facility ECHO list and checked the five power names in the scope note against EIA-860M, the Duke and Santee Cooper documents and web searches.",
+    "found": "Gen Power Anderson LLC (Anderson County) is a project of 626.8 MW in three combined cycle units that the developer withdrew on December 31, 2008 according to the Energy Justice Map, so it is not a current project and not the Duke site on the same road. Greenville Generating Company, Fork Shoals Energy and Greenville County Power (Greenville County) and Palmetto Energy Center (York County) appear in no EIA file, resource plan, commission docket, news story or queue entry; they are old air registrations with no project to add and ECHO shows no violation record. Decision for all five: not added, nothing current found.",
+    "read": [
+     "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=SC&p_sic=4911",
+     "https://ejmap.org/displayfacility-68957.htm",
+     "scopes/us-sc/work/permits/lists.json"
+    ],
+    "date": "2026-12-10"
+   },
+   "scdes-tracker": {
+    "status": "searched",
+    "how": "Read the note about the tracker from stage A.",
+    "found": "The tracker holds no air rows; there is nothing to add.",
+    "read": [
+     "https://apps.dhec.sc.gov/Environment/EnvironmentalApplicationTracker/"
+    ],
+    "date": "2026-12-10"
+   },
+   "scdes-public-notices-map": {
+    "status": "searched",
+    "how": "Compared the map list with the ePermitting notice list.",
+    "found": "Same five air notices as the ePermitting feed; none is a power plant.",
+    "read": [
+     "https://apps.des.sc.gov/PublicNotices/"
+    ],
+    "date": "2026-12-10"
+   },
+   "psc-dms": {
+    "status": "searched",
+    "how": "Read the harvest index of 290 electric dockets, then opened the generation dockets 2024-264-E, 2023-103-E, 2026-111-E, 2026-192-E and 2026-30-E by hand.",
+    "found": "Gas or oil generation dockets are 2025-250-E Anderson, 2025-323-E Canadys, 2025-246-E Winyah turbines, 2024-264-E Rainey steam turbine, 2023-189-E Cherokee County Cogeneration purchase, and 2026-30-E Duke's Person and Catawba County plants in North Carolina. Each is in GEM or belongs to the North Carolina batch. 2026-192-E covers four solar facilities in North Carolina. 2026-111-E is a BMW customer-generator agreement. Battery, solar and hydro dockets were not pursued. No generation docket names a gas or oil project GEM lacks; Valara is not before the commission.",
+    "read": [
+     "https://dms.psc.sc.gov/Web/Dockets/Detail/119120",
+     "https://dms.psc.sc.gov/Web/Dockets/Detail/119593",
+     "https://dms.psc.sc.gov/Web/Dockets/Detail/119773",
+     "https://dms.psc.sc.gov/Web/Dockets/Detail/118531",
+     "https://dms.psc.sc.gov/Web/Dockets/Detail/119692",
+     "batches/us-sc/harvest/psc_index.json"
+    ],
+    "date": "2026-12-10"
+   },
+   "psc-dms-canadys": {
+    "status": "searched",
+    "how": "Read the harvest's summary of the docket.",
+    "found": "The application describes three combined cycle blocks of about 2,180 MW in all; the commission granted the certificate in Order 2026-350 of June 12, 2026. Santee Cooper's projects page gives 1,090 MW as its half. The per-plant agent settles unit sizes.",
+    "read": [
+     "https://dms.psc.sc.gov/Web/Dockets/Detail/119564",
+     "https://www.santeecooper.com/community/generation-projects/"
+    ],
+    "date": "2026-12-10"
+   },
+   "psc-dms-anderson": {
+    "status": "searched",
+    "how": "Read the harvest's summary of the docket and the decisions page.",
+    "found": "The docket is the 1,365 MW Anderson County combined cycle plant, certificate granted in Order 2026-244 of April 24, 2026. SCDES granted the air construction permit on November 19, 2026 for two combined cycle power trains.",
+    "read": [
+     "https://dms.psc.sc.gov/Web/Dockets/Detail/119473",
+     "https://des.sc.gov/programs/bureau-air-quality/air-quality-department-decisions"
+    ],
+    "date": "2026-12-10"
+   },
+   "psc-dms-attachment": {
+    "status": "searched",
+    "how": "Used the proof file saved by the access check.",
+    "found": "Filed attachments download with no sign-in; the Rainey application at https://dms.psc.sc.gov/Attachments/Matter/9624c6a7-4b73-4a17-8354-bb8acadfd843 was read the same way.",
+    "read": [
+     "https://dms.psc.sc.gov/Attachments/Matter/1a10534e-5720-452d-bc62-864d891bdb5d"
+    ],
+    "date": "2026-12-10"
+   },
+   "psc-ors": {
+    "status": "searched",
+    "how": "Opened the Office of Regulatory Staff site through the access check.",
+    "found": "The site loads. Its generation cases are the same dockets found in the Commission system; none adds a plant.",
+    "read": [
+     "https://ors.sc.gov/"
+    ],
+    "date": "2026-12-10"
+   },
+   "santee-board": {
+    "status": "searched",
+    "how": "Opened the board meetings page and read Santee Cooper's projects page and rate study report for named generation projects.",
+    "found": "Projects named are the Canadys partnership, the Rainey combined cycle conversion (184 MW), the Winyah aeroderivative turbines and a 300 MW battery. Board packets were not opened one by one; the projects page lists no other gas plant.",
+    "read": [
+     "https://www.santeecooper.com/about/leadership/board-meetings/",
+     "https://www.santeecooper.com/community/generation-projects/",
+     "https://www.santeecooper.com/Rates/Rate-Study/_pdfs/RatesDocuments2026/Generation-Transmission-and-Distribution-Report.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "santee-canadys": {
+    "status": "searched",
+    "how": "Read the project site.",
+    "found": "The site says Canadys Station will deliver 2,200 MW with high performance natural gas turbines; no unit list is given.",
+    "read": [
+     "https://canadysstation.com/"
+    ],
+    "date": "2026-12-10"
+   },
+   "santee-generation-projects": {
+    "status": "searched",
+    "how": "Read the page in full.",
+    "found": "Lists Canadys (1,090 MW Santee Cooper portion), Rainey conversion (184 MW, 250 MW total new), Winyah two aeroderivative turbines, a 200 MW solar plant and a 300 MW battery. Nothing new for GEM.",
+    "read": [
+     "https://www.santeecooper.com/community/generation-projects/"
+    ],
+    "date": "2026-12-10"
+   },
+   "cepc": {
+    "status": "searched",
+    "how": "Read the home page and the project news.",
+    "found": "The cooperative's news centers on its share of the Anderson County plant; no other gas plant is named.",
+    "read": [
+     "https://cepci.org/"
+    ],
+    "date": "2026-12-10"
+   },
+   "pmpa": {
+    "status": "searched",
+    "how": "Read the home page.",
+    "found": "The agency names members and no generation project; nothing to add.",
+    "read": [
+     "https://www.pmpa.com/"
+    ],
+    "date": "2026-12-10"
+   },
+   "lbnl-queued-up": {
+    "status": "searched",
+    "how": "Read the 45 required queue rows and the 15 unmatched gas and oil rows from the harvest, and compared them with interconnection.fyi pages and Duke cluster reports.",
+    "found": "All 45 are answered under queues. Duke's one real new project is Anderson (matched), Santee Cooper's Chester and Aiken requests are withdrawn, and two Santee Cooper requests, 292 and 6, are staged as questions. The workbook ends in December 2025.",
+    "read": [
+     "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+     "batches/us-sc/harvest/queues.json"
+    ],
+    "date": "2026-12-10"
+   },
+   "duke-oasis": {
+    "status": "searched",
+    "how": "Tried the OASIS home page and its framed application, found the public document server, read the 2024 and 2025 Duke Energy Carolinas cluster reports, and guessed Duke Energy Progress report names.",
+    "found": "The Duke Energy Carolinas 2024 phase 2 report, the 2025 phase 1 report of December 22, 2025 and the phase 2 report of May 22, 2026 name every South Carolina request. The only gas request is ID 957264, Anderson; ID 978030 is a 24 MW summer, 20 MW winter uprate at W S Lee combined cycle that is pending and under the add threshold. No Duke Energy Progress cluster report could be found, so its requests came from interconnection.fyi, which shows them as solar.",
+    "access": "Queue lists need a sign-in. Four file name guesses for Progress reports returned 404.",
+    "read": [
+     "https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2024_DEC_Definitive_Interconnection_System_Impact_Study_Cluster_(Phase_2)_Report.pdf",
+     "https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2025_DEC_Cluster_Study_(Phase_1)_Report_rev1.pdf",
+     "https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2025_DEC_Cluster_Study_(Phase_2)_Report.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "desc-oasis": {
+    "status": "blocked",
+    "how": "Fetched the OASIS page and the SCEG document folder, tried the Wayback Machine, and read Dominion's 2026 plan and the Berkeley Lab rows.",
+    "found": "Dominion's queue is not public. The workbook's 17 gas requests all sit at Jasper, Columbia, Parr, Urquhart, Bushy Park and Canadys, all tracked plants.",
+    "access": "fetch.py returned a 456 byte stub that loads a signed-in frame. The SCEG document folder lists no files. Wayback was offline on 2026-12-10. A person with a Dominion OASIS login can export the queue.",
+    "read": [
+     "https://www.oasis.oati.com/SCEG/index.html"
+    ],
+    "date": "2026-12-10"
+   },
+   "santee-oasis": {
+    "status": "blocked",
+    "how": "Tried provider codes SCPA and SCPSA for the page and document folder, and read Santee Cooper's request pages on interconnection.fyi.",
+    "found": "The provider code is not found, so the live queue could not be opened. Every Santee Cooper gas request was answered from the workbook and interconnection.fyi.",
+    "access": "Both codes answered 404 on the page and on the document server. A person must find the OASIS provider name from Santee Cooper.",
+    "read": [
+     "https://www.oasis.oati.com/SCPA/index.html",
+     "https://www.oasis.oati.com/SCPSA/"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-records": {
+    "status": "searched",
+    "how": "Read local_records.md and searched the saved county and city texts for generation words.",
+    "found": "The saved records show data center ordinances in Beaufort and Pickens counties, fee in lieu of tax items, and the Anderson County fee in lieu ordinance for the Duke gas plant (March 3, 2026 packet). No county record names a gas or oil plant GEM lacks. Valara, York County QTS and other data center leads are left to the data center agent. Lexington, Kershaw, Fairfield and Calhoun counties and three city councils still have no script.",
+    "read": [
+     "batches/us-sc/harvest/local_records.md",
+     "scopes/us-sc/work/local/"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-berkeley": {
+    "status": "blocked",
+    "how": "Fetched the meeting list page.",
+    "found": "Nothing read from Berkeley County agendas.",
+    "access": "The site answers a captcha page to plain requests; a Chrome step is needed and the harvester did not save an agenda. A person can open https://agendas.berkeleycountysc.gov/meeting_list.php.",
+    "read": [
+     "https://agendas.berkeleycountysc.gov/meeting_list.php"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-colleton": {
+    "status": "searched",
+    "how": "Opened the Colleton County agenda page and the saved council packets.",
+    "found": "The saved packets are from 2022 and mention fee in lieu items only; nothing names a new power plant beyond the Canadys docket.",
+    "read": [
+     "https://colletoncounty.org/county-council/agendas-minutes"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-anderson": {
+    "status": "searched",
+    "how": "Searched the saved Anderson County packets for gas plant words.",
+    "found": "The March 3, 2026 packet carries the fee in lieu ordinance for the natural gas fired generating facility, which is Duke's Anderson plant. Nothing else.",
+    "read": [
+     "https://www.andersoncountysc.org/wp-content/uploads/2026/03/3.3.2026-Agenda-Packet.pdf"
+    ],
+    "date": "2026-12-10"
+   },
+   "sc-news": {
+    "status": "searched",
+    "how": "Searched for each lead and named plant.",
+    "found": "News confirms the Anderson plant (approved March 2026), Canadys (approved May 2026) and Winyah turbines; no unknown gas project turned up.",
+    "read": [
+     "https://scdailygazette.com/",
+     "https://www.live5news.com/2026/05/14/sc-regulators-approve-2200-megawatt-canadys-station-gas-plant-critics-warn-impacts/"
+    ],
+    "date": "2026-12-10"
+   },
+   "eia-860m": {
+    "status": "searched",
+    "how": "Read the October 2026 file's Operating, Planned and Canceled sheets for every South Carolina gas, oil and landfill gas unit.",
+    "found": "The only plant GEM lacks that has units of note is Myrtle Beach (answered under ids_followup). Planned sheet shows only Winyah 5 and 6 (57 MW oil, the aeroderivative turbines). Canceled sheet shows old Dominion, Rainey and Sediver units, all before 2020.",
+    "read": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "date": "2026-12-10"
+   }
+  },
+  "queues": {
+   "DUKE 956747": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000104073",
+    "evidence": "The 2024 Duke Energy Carolinas cluster report says ID 956747 is a proposed 455 MW natural gas facility connecting to the Buck Tie 100 kV point in Rowan County. The report prints the state as SC, but Buck Tie is the Buck plant in Rowan County, North Carolina, so this is not a South Carolina project. The North Carolina batch holds it under GEM plant L100000104073 (https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2024_DEC_Definitive_Interconnection_System_Impact_Study_Cluster_(Phase_2)_Report.pdf)."
+   },
+   "DUKE 957264": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001047688",
+    "evidence": "The 2024 Duke Energy Carolinas cluster report says ID 957264 is a proposed 1450 MW natural gas facility connecting at a new switching station on the Chickasaw 230 kV line in Anderson County, South Carolina, with an Anderson Tie rebuild. This is Duke's Anderson County combined cycle plant that GEM holds as Anderson Natural Gas Plant Project. The queue figure is the winter output at the request; the commission filing in docket 2025-250-E gives 1,365 MW. (https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2024_DEC_Definitive_Interconnection_System_Impact_Study_Cluster_(Phase_2)_Report.pdf)"
+   },
+   "DUKE PP00029": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab workbook gives the fuel as Other. The interconnection.fyi page for Duke Energy Progress request PP00029 in Marion County lists it as a solar project. The PP numbers are the Duke Energy Progress queue for purchase power and small solar requests. No gas or oil generator is named. (https://www.interconnection.fyi/project/duke-energy-progress-pp00029)"
+   },
+   "DUKE PP00034": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab workbook gives the fuel as Other. The interconnection.fyi page for Duke Energy Progress request PP00034 in Lee County lists it as a solar project. The PP numbers are the Duke Energy Progress queue for purchase power and small solar requests. No gas or oil generator is named. (https://www.interconnection.fyi/project/duke-energy-progress-pp00034)"
+   },
+   "DUKE PP00055": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab workbook gives the fuel as Other. The interconnection.fyi page for Duke Energy Progress request PP00055 in Marlboro County lists it as a solar project. The PP numbers are the Duke Energy Progress queue for purchase power and small solar requests. No gas or oil generator is named. (https://www.interconnection.fyi/project/duke-energy-progress-pp00055)"
+   },
+   "DUKE PP00056": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab workbook gives the fuel as Other. The interconnection.fyi page for Duke Energy Progress request PP00056 in Marion County lists it as a solar project. The PP numbers are the Duke Energy Progress queue for purchase power and small solar requests. No gas or oil generator is named. (https://www.interconnection.fyi/project/duke-energy-progress-pp00056)"
+   },
+   "DUKE PP00057": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab workbook gives the fuel as Other. The interconnection.fyi page for Duke Energy Progress request PP00057 in Marlboro County lists it as a solar project. The PP numbers are the Duke Energy Progress queue for purchase power and small solar requests. No gas or oil generator is named. (https://www.interconnection.fyi/project/duke-energy-progress-pp00057)"
+   },
+   "DESC 20211104001": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000401850",
+    "evidence": "The Berkeley Lab workbook lists a 158 MW gas request at the Jasper 230 kV substation, cluster study, queue date 2022-12-01. It sits at an existing or already tracked site, so it is GEM plant Jasper power station. Dominion's own queue is a signed-in OATI page that no script can open, so the workbook is the only list. (https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx)"
+   },
+   "DESC 20230829006": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000401850",
+    "evidence": "The Berkeley Lab workbook lists a 76 MW gas request at the Jasper 230 kV substation, D23 cluster, queue date 2023-09-01. It sits at an existing or already tracked site, so it is GEM plant Jasper power station. Dominion's own queue is a signed-in OATI page that no script can open, so the workbook is the only list. (https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx)"
+   },
+   "DESC 20211117001": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000401848",
+    "evidence": "The Berkeley Lab workbook lists a 50 MW gas request at the Columbia Energy Center 230 kV substation, cluster study, queue date 2022-12-01. It sits at an existing or already tracked site, so it is GEM plant Columbia energy center (SC). Dominion's own queue is a signed-in OATI page that no script can open, so the workbook is the only list. (https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx)"
+   },
+   "DESC 20211118002": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000408055",
+    "evidence": "The Berkeley Lab workbook lists a 57.8 MW gas request at the Parr Steam Plant 115 kV substation, cluster study. Dominion's 2026 resource plan says the two new Parr combustion turbines entered commercial operation on December 1, 2025. It sits at an existing or already tracked site, so it is GEM plant Parr GT power station. Dominion's own queue is a signed-in OATI page that no script can open, so the workbook is the only list. (https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx)"
+   },
+   "DESC 20211118003": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000104178",
+    "evidence": "The Berkeley Lab workbook lists a 64.9 MW gas request at the Urquhart 115 kV substation, cluster study. No public document ties it to a named unit. Dominion's 2026 plan names only Urquhart CT 7 as new at Urquhart. It sits at an existing or already tracked site, so it is GEM plant Urquhart Station. Dominion's own queue is a signed-in OATI page that no script can open, so the workbook is the only list. (https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx)"
+   },
+   "DESC 20211118004": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000104178",
+    "evidence": "The Berkeley Lab workbook lists a 65.9 MW gas request at the Urquhart 115 kV substation, cluster study. No public document ties it to a named unit. Dominion's 2026 plan names only Urquhart CT 7 as new at Urquhart. It sits at an existing or already tracked site, so it is GEM plant Urquhart Station. Dominion's own queue is a signed-in OATI page that no script can open, so the workbook is the only list. (https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx)"
+   },
+   "DESC 20211118005": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000409268",
+    "evidence": "The Berkeley Lab workbook lists a 65.4 MW gas request at the Bushy Park CT 115 kV tap. Dominion's 2026 plan says Bushy Park CT 1 is in commercial operation. The 65.4 MW matches the unit's nameplate in the EIA file; GEM shows 52 MW, the summer rating the plan also uses. It sits at an existing or already tracked site, so it is GEM plant Bushy Park Combustion Turbine Facility. Dominion's own queue is a signed-in OATI page that no script can open, so the workbook is the only list. (https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx)"
+   },
+   "DESC 20240829009": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001046954",
+    "evidence": "The Berkeley Lab workbook lists a 337.5 MW gas request at the Canadys 230 kV substation, D24 cluster, due 2029-12-31. Three such requests make 1,012.5 MW, Dominion's half of the Canadys plant. It sits at an existing or already tracked site, so it is GEM plant Canadays power station. Dominion's own queue is a signed-in OATI page that no script can open, so the workbook is the only list. (https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx)"
+   },
+   "DESC 20240829010": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001046954",
+    "evidence": "The Berkeley Lab workbook lists a 337.5 MW gas request at the Canadys 230 kV substation, D24 cluster, due 2029-12-31. It sits at an existing or already tracked site, so it is GEM plant Canadays power station. Dominion's own queue is a signed-in OATI page that no script can open, so the workbook is the only list. (https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx)"
+   },
+   "DESC 20240829011": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001046954",
+    "evidence": "The Berkeley Lab workbook lists a 337.5 MW gas request at the Canadys 230 kV substation, D24 cluster, due 2029-12-31. It sits at an existing or already tracked site, so it is GEM plant Canadays power station. Dominion's own queue is a signed-in OATI page that no script can open, so the workbook is the only list. (https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx)"
+   },
+   "SANTEE 18": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402276",
+    "evidence": "The workbook lists an 882 MW gas facility owned by Santee Cooper, interconnection agreement signed 2001-04-01, in service 2002-03-01, county shown as Abbeville. The dates and size match the Rainey Generating Station, whose commission application says it began commercial operation in 2002 and provides 1,150 MW of winter peaking capacity. The county in the workbook looks wrong. (https://www.interconnection.fyi/project/santee-cooper-18; https://dms.psc.sc.gov/Attachments/Matter/9624c6a7-4b73-4a17-8354-bb8acadfd843)"
+   },
+   "SANTEE 19": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402276",
+    "evidence": "The workbook lists a 273 MW gas facility owned by Santee Cooper, agreement signed 2001-04-01, in service 2004-01-01, county shown as Abbeville. With request 18 it makes the 1,155 MW Rainey Generating Station, which Santee Cooper's commission application describes as 1,150 MW of winter capacity. (https://www.interconnection.fyi/project/santee-cooper-19)"
+   },
+   "SANTEE 200": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402276",
+    "evidence": "A 209 MW winter, 189 MW summer gas request in Anderson County in the 2023 cluster. Santee Cooper's commission application for the Rainey combined cycle conversion adds a steam turbine of about 178 MW winter capacity for winter 2028; Santee Cooper's projects page gives 184 MW. This is the same Rainey steam unit that GEM holds as ST2C at 184 MW. (https://www.interconnection.fyi/project/santee-cooper-200; https://dms.psc.sc.gov/Attachments/Matter/9624c6a7-4b73-4a17-8354-bb8acadfd843; https://www.santeecooper.com/community/generation-projects/)"
+   },
+   "SANTEE 28": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000200361",
+    "evidence": "A 51 MW waste or other fuel request owned by Domtar in Marlboro County, in service 2010-11-01. It is the Marlboro Mill unit MG1 of 51 MW that GEM already holds, and it is not a gas or oil request. (https://www.interconnection.fyi/project/santee-cooper-28)"
+   },
+   "SANTEE 33": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 65 MW biomass request owned by IPCO in Georgetown County, in service 2012-03-31. The interconnection.fyi page lists the fuel as biomass. (https://www.interconnection.fyi/project/santee-cooper-33)"
+   },
+   "SANTEE 6": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 50 MW oil request owned by Santee Cooper in Horry County, agreement signed 2001-04-01, in service 2005-05-25. No Horry County oil plant in the EIA file has a 2005 unit; Myrtle Beach units date from 1962 to 1976. A question is staged because the plant cannot be named. (https://www.interconnection.fyi/project/santee-cooper-6)"
+   },
+   "SANTEE 283": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001046954",
+    "evidence": "An 819.4 MW gas request in Colleton County, cluster study, in service 2029-12-31. Canadys Station is about 2,180 MW to 2,200 MW in three blocks and Dominion's separate full-facility request is 2,400 MW; the three 819.4 MW requests are the Santee Cooper side of the same plant, GEM's Canadays power station. (https://www.interconnection.fyi/project/santee-cooper-283; https://canadysstation.com/)"
+   },
+   "SANTEE 284": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001046954",
+    "evidence": "An 819.4 MW gas request in Colleton County, cluster study, in service 2029-12-31. Canadys Station is about 2,180 MW to 2,200 MW in three blocks and Dominion's separate full-facility request is 2,400 MW; the three 819.4 MW requests are the Santee Cooper side of the same plant, GEM's Canadays power station. (https://www.interconnection.fyi/project/santee-cooper-283; https://canadysstation.com/)"
+   },
+   "SANTEE 285": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001046954",
+    "evidence": "An 819.4 MW gas request in Colleton County, cluster study, in service 2029-12-31. Canadys Station is about 2,180 MW to 2,200 MW in three blocks and Dominion's separate full-facility request is 2,400 MW; the three 819.4 MW requests are the Santee Cooper side of the same plant, GEM's Canadays power station. (https://www.interconnection.fyi/project/santee-cooper-283; https://canadysstation.com/)"
+   },
+   "SANTEE 295": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 55.6 MW gas request in Colleton County due 2032-12-31. The interconnection.fyi page, newer than the Berkeley Lab workbook, shows it withdrawn. (https://www.interconnection.fyi/project/santee-cooper-295)"
+   },
+   "SANTEE 296": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 55.6 MW gas request in Colleton County due 2032-12-31. The interconnection.fyi page, newer than the Berkeley Lab workbook, shows it withdrawn. (https://www.interconnection.fyi/project/santee-cooper-296)"
+   },
+   "SANTEE 297": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 55.6 MW gas request in Colleton County due 2032-12-31. The interconnection.fyi page, newer than the Berkeley Lab workbook, shows it withdrawn. (https://www.interconnection.fyi/project/santee-cooper-297)"
+   },
+   "SANTEE 298": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 55.6 MW gas request in Colleton County due 2032-12-31. The interconnection.fyi page, newer than the Berkeley Lab workbook, shows it withdrawn. (https://www.interconnection.fyi/project/santee-cooper-298)"
+   },
+   "SANTEE 300": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 457.6 MW gas request in Colleton County due 2032-12-31. The interconnection.fyi page, newer than the workbook, shows it withdrawn. (https://www.interconnection.fyi/project/santee-cooper-300)"
+   },
+   "SANTEE 301": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 207.5 MW gas request in Colleton County due 2032-12-31. The interconnection.fyi page shows it withdrawn. (https://www.interconnection.fyi/project/santee-cooper-301)"
+   },
+   "SANTEE 302": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 457.6 MW gas request in Colleton County due 2032-12-31. The interconnection.fyi page shows it withdrawn. (https://www.interconnection.fyi/project/santee-cooper-302)"
+   },
+   "SANTEE 303": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 207.5 MW gas request in Colleton County due 2032-12-31. The interconnection.fyi page shows it withdrawn. (https://www.interconnection.fyi/project/santee-cooper-303)"
+   },
+   "SANTEE 288": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 55.6 MW gas request in Chester County due 2030-12-31. The interconnection.fyi page shows it withdrawn. No public document names a Santee Cooper gas project in Chester County. (https://www.interconnection.fyi/project/santee-cooper-288)"
+   },
+   "SANTEE 289": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 55.6 MW gas request in Chester County due 2030-12-31. The interconnection.fyi page shows it withdrawn. No public document names a Santee Cooper gas project in Chester County. (https://www.interconnection.fyi/project/santee-cooper-289)"
+   },
+   "SANTEE 290": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 55.6 MW gas request in Chester County due 2030-12-31. The interconnection.fyi page shows it withdrawn. No public document names a Santee Cooper gas project in Chester County. (https://www.interconnection.fyi/project/santee-cooper-290)"
+   },
+   "SANTEE 291": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 55.6 MW gas request in Chester County due 2030-12-31. The interconnection.fyi page shows it withdrawn. No public document names a Santee Cooper gas project in Chester County. (https://www.interconnection.fyi/project/santee-cooper-291)"
+   },
+   "SANTEE 304": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 55.6 MW gas request in Aiken County due 2029-12-31. The interconnection.fyi page shows it withdrawn. No public document names a Santee Cooper gas project in Aiken County. (https://www.interconnection.fyi/project/santee-cooper-304)"
+   },
+   "SANTEE 305": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 55.6 MW gas request in Aiken County due 2029-12-31. The interconnection.fyi page shows it withdrawn. No public document names a Santee Cooper gas project in Aiken County. (https://www.interconnection.fyi/project/santee-cooper-305)"
+   },
+   "SANTEE 306": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 55.6 MW gas request in Aiken County due 2029-12-31. The interconnection.fyi page shows it withdrawn. No public document names a Santee Cooper gas project in Aiken County. (https://www.interconnection.fyi/project/santee-cooper-306)"
+   },
+   "SANTEE 307": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 55.6 MW gas request in Aiken County due 2029-12-31. The interconnection.fyi page shows it withdrawn. No public document names a Santee Cooper gas project in Aiken County. (https://www.interconnection.fyi/project/santee-cooper-307)"
+   },
+   "SANTEE 293": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000104182",
+    "evidence": "A 55.6 MW gas request in Georgetown County due 2028-01-31, still active. With request 294 it is the pair of GE LM6000 aeroderivative turbines at Winyah that Santee Cooper's commission docket 2025-246-E covers; GEM holds them as Winyah CT 1 and CT 2 at 53.5 MW each. (https://www.interconnection.fyi/project/santee-cooper-293; https://www.santeecooper.com/Rates/Rate-Study/_pdfs/RatesDocuments2026/Generation-Transmission-and-Distribution-Report.pdf)"
+   },
+   "SANTEE 294": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000104182",
+    "evidence": "A 55.6 MW gas request in Georgetown County due 2028-01-31. It is the second Winyah aeroderivative turbine, GEM's Winyah CT 2. (https://www.interconnection.fyi/project/santee-cooper-294)"
+   },
+   "SANTEE 292": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 100 MW gas request in Georgetown County due 2030-03-01, still active. Santee Cooper's two Winyah turbines are requests 293 and 294, so this is a third request that no document names. A question is staged. (https://www.interconnection.fyi/project/santee-cooper-292)"
+   },
+   "SANTEE 10": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 35 MW oil request owned by Santee Cooper in Horry County, in service and operational. It is under 50 MW and likely Myrtle Beach unit 5 (35.3 MW nameplate in EIA-860M), a plant answered below the threshold under ids_followup. (https://www.interconnection.fyi/project/santee-cooper-10)"
+   },
+   "SANTEE 3": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 22 MW gas and oil request owned by Santee Cooper in Horry County, operational. It is under 50 MW. (https://www.interconnection.fyi/project/santee-cooper-3)"
+   },
+   "SANTEE 153": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 113.3 MW gas request in Horry County, shown withdrawn on interconnection.fyi. (https://www.interconnection.fyi/project/santee-cooper-153)"
+   },
+   "SANTEE 27": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 252 MW gas request in Abbeville County, shown withdrawn. (https://www.interconnection.fyi/project/santee-cooper-27)"
+   },
+   "SANTEE 314": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 635 MW gas request in Barnwell County, shown withdrawn. (https://www.interconnection.fyi/project/santee-cooper-314)"
+   },
+   "SANTEE 315": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 148.8 MW gas request in Florence County, shown withdrawn. (https://www.interconnection.fyi/project/santee-cooper-315)"
+   },
+   "SANTEE 69": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "A 1,212 MW gas request in Newberry County, shown withdrawn. (https://www.interconnection.fyi/project/santee-cooper-69)"
+   }
+  },
+  "ids_followup": {
+   "3320": {
+    "decision": "below_threshold",
+    "gem_plant_id": "",
+    "evidence": "EIA-860M for October 2026 lists Myrtle Beach (Horry County, South Carolina Public Service Authority) as five distillate oil combustion turbines in service since 1962 to 1976 with nameplates of 11.5, 11.5, 26.6, 26.6 and 35.3 MW, 111.5 MW in all (sheet Operating, rows for plant 3320). Every unit is under 50 MW and the units are different old turbines, not an engine set. GEM's Hilton Head plant likewise tracks only its 64.7 MW unit 3 and not its two 26.6 MW units. If the team wants plants whose units sum over 50 MW, this is the case to decide. (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx)"
+   }
+  },
+  "data_centers": {},
+  "irp_plans": {}
+ },
+ "source_log": [
+  {
+   "url": "https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2024_DEC_Definitive_Interconnection_System_Impact_Study_Cluster_(Phase_2)_Report.pdf",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2025_DEC_Cluster_Study_(Phase_1)_Report_rev1.pdf",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://dms.psc.sc.gov/Attachments/Matter/9624c6a7-4b73-4a17-8354-bb8acadfd843",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.santeecooper.com/community/generation-projects/",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.santeecooper.com/Rates/Rate-Study/_pdfs/RatesDocuments2026/Generation-Transmission-and-Distribution-Report.pdf",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-288",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-304",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-300",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-293",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-292",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-200",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/duke-energy-progress-pp00055",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/duke-energy-progress-pp00034",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://ejmap.org/displayfacility-68957.htm",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://des.sc.gov/programs/bureau-air-quality/air-quality-department-decisions",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://dms.psc.sc.gov/Web/Dockets/Detail/119773",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://dms.psc.sc.gov/Web/Dockets/Detail/119593",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://dms.psc.sc.gov/Web/Dockets/Detail/119120",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://canadysstation.com/",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/eia/plant/3320",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-289",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-290",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-291",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-295",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-296",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-297",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-298",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-301",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-302",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-303",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-305",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-306",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-307",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-294",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-283",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-18",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-6",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-28",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-33",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/projects/transmission-owner/duke-energy-progress",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/duke-energy-progress-pp00057",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/duke-energy-progress-pp00029",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/duke-energy-progress-pp00056",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-10",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-153",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-27",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-3",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-314",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-315",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/santee-cooper-69",
+   "used_for": [
+    "queues",
+    "sources"
+   ],
+   "outcome": "verified",
+   "note": "Read and run through the verifier."
+  }
+ ]
+}

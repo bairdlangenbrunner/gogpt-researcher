@@ -1,0 +1,99 @@
+### 10:55:21 python worklist.py --state Ohio --all
+worklist for united states / ohio: 138 rows -> work/worklist_us-oh.csv
+  priority 1: 59
+  priority 2: 1
+  priority 5: 75
+  priority 9: 3
+### exit 0 10:55:22
+### 10:55:22 python validation_report.py --state Ohio
+state: Ohio  plants: 41  with errors: 16
+fix: 38  person: 0  exception (ignored, coal-only): 34
+wrote work/validation_us-ohio.json
+wrote work/validation_us-ohio.md
+### exit 0 10:55:23
+### 10:55:23 python no_tracker.py --state Ohio
+Ohio: 0 unit(s) with no tracker. Wrote no_tracker_us-ohio.json and no_tracker_us-ohio.md in work/.
+### exit 0 10:55:24
+### 10:55:24 python assigned_comments.py --state Ohio
+state: Ohio  threads: 4  open: 0
+wrote work/comments_us-ohio.json
+wrote work/comments_us-ohio.md
+### exit 0 10:55:25
+### 10:55:25 python match_ids.py --state Ohio
+state: Ohio  plants: 49  EIA file: october_generator2026.xlsx  EIP tab: EIP 07/28/26 data filtered
+tasks: 15  ids to add: 2  sheet fills: 0 SC / 1 EIP  leads: 1  problems: 2
+wrote work/ids_us-ohio.json
+wrote work/ids_us-ohio.md
+### exit 0 10:55:43
+### 10:55:43 python irp_sheet.py --state Ohio --save-json ../work/irp_tab.json
+Ohio: 1 utility row(s), 0 GEM plant(s) matched, 0 plant task(s), 0 unit(s) with the IRP box ticked. Wrote work/irp_us-ohio.json and work/irp_us-ohio.md
+  AEP Ohio (Electric Security Plan V (ESP V)): no GEM plant matched
+### exit 0 10:55:47
+### 10:55:47 python captive_lng.py --state Ohio
+~/miniconda3/lib/python3.11/site-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+WARNING: 2 sheet Terminal ID(s) not in the LNG tracker download: T100001084182, T100001083032; their country and state come from the sheet alone
+Ohio: 0 sheet row(s) in scope (0 qualifying at 50 MW, 0 excluded); 0 plant task(s) on 0 GEM plant(s); 0 qualifying terminal(s) GEM lacks; 0 GEM LNG-looking plant(s) with no sheet row; 15 data-center plant(s) already in GEM. Wrote work/captive_us-ohio.json and work/captive_us-ohio.md
+### exit 0 10:55:53
+### 10:55:53 python location_candidates.py --state Ohio
+49 plants checked, 2 candidates; wrote work/location_us-oh.json and .md
+### exit 0 10:56:14
+### 10:56:14 python pull_queues.py --state OH
+[queues]   Tait Electric generating station: 7
+[queues]   Troy Energy power station: 8
+[queues]   Trumbull Energy Center power station: 6
+[queues]   Washington energy facility (OH): 7
+[queues]   Waterford power station: 6
+[queues]   Woodsdale power station: 9
+### exit 0 10:56:44
+### 10:56:44 python irp_plans.py --state OH
+Buckeye Power: 2 of 2 documents read, 5 gas lines, 0 named sites not in GEM
+American Municipal Power: 2 of 2 documents read, 1 gas lines, 0 named sites not in GEM
+City of Hamilton (Ohio) electric utility: 0 of 0 documents read, 0 gas lines, 0 named sites not in GEM
+owners_unlisted: 23 (fix scopes/us-oh/irp_plans.json)
+sheet_unlisted: 1 (fix scopes/us-oh/irp_plans.json)
+Wrote batches/us-oh/harvest/irp_plans.json and .md
+### exit 0 10:57:30
+### 10:57:30 python check_existing_links.py --state Ohio
+  checked 125/159
+  checked 150/159
+distinct URLs: 159  live: 152  blocked: 3  unclear: 1  dead: 3 (verified snapshot: 2, without: 1)
+staged 6 saved-copy record(s) (0 already there) in batches/us-oh/staging/staged_updates.json
+wrote batches/us-oh/existing_links.json
+wrote batches/us-oh/existing_links.md
+### exit 0 11:03:14
+2026-09: 327 documents
+2026-10: 370 documents
+2026-11: 324 documents
+2026-12: 121 documents
+eDocument air permit documents: 11047 records
+ECHO: 52 records
+wrote batches/us-oh/harvest/facilities.json: 3703 facilities, 40 plants matched, 219 unmatched
+### 11:28:01 harvest_permits exit 0
+[harvest-oh-psc]   Oregon Clean energy center: 23-0936-EL-BGA
+[harvest-oh-psc]   Portsmouth Powered Land Project: 26-0746-EL-BGN, 26-1070-EL-BGN
+[harvest-oh-psc]   PowerConneX Ashville Energy Center: 26-0196-EL-BGN
+[harvest-oh-psc]   PowerConneX New Albany 3 Energy Center: 26-0361-EL-BGN
+[harvest-oh-psc]   Socrates North Power Generation Project: 25-0188-EL-BGN, 26-1094-EL-BGA, 25-1026-EL-BLN, 26-0574-EL-BLN
+[harvest-oh-psc]   Trumbull Energy Center power station: 23-0757-EL-BLN
+[harvest-oh-psc]   Woodsdale power station: 26-0382-EL-BLN
+### 10:58:05 harvest_psc exit 0
+### 10:56:14 harvest_local start
+### 12:12:06 harvest_local exit 143
+### 12:12:06 python data_center_fleets.py --state Ohio
+reading CYRUSONE NEW ALBANY (8 documents)
+reading EDGECONNEX NEW ALBANY ENERGY CENTER (3 documents)
+reading EDGECONNEX NEW ALBANY NORTH (3 documents)
+Ohio: 28 sites, threshold 50 MW: in_gem 15, no_generators 8, unknown_capacity 5
+wrote scopes/us-oh/work/permits/_data_centers.json
+wrote scopes/us-oh/work/permits/_data_centers.md
+### exit 0 12:14:14
+### 12:14:14 python access_check.py --scope us-oh
+| pjm-queue | yes | curl | 200 | html | 23243331 |  |
+| pjm-rtep-ohio | yes | curl | 200 | pdf | 2797395 |  |
+| puco-bulletins | yes | curl | 200 | html | 19704 |  |
+
+Samples are under the scope's work folder (`access/`), never committed. A NO with no PERSON line blocks the batch: fix the route (fetch.py --render, a harvester, the real document's address) and run the check again.
+
+### exit 0 12:15:30
+### STAGE B DONE 12:15:30

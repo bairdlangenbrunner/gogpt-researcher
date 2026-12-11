@@ -1382,8 +1382,8 @@ class Assembler:
             rec["record_id"] = f"{pid}:{uid or 'plant'}:monitor-{i + 1}"
             reason = ws(rec.get("monitor_reason")) or ws(rec.pop("item", ""))
             if not reason:
-                first = re.split(r"(?<=[.!?])\s+", ws(rec.get("researcher_notes")), 1)[0]
-                reason = first[:200]
+                # the note's whole first sentence, never clipped mid-word (Baird 2026-12-10)
+                reason = re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])", ws(rec.get("researcher_notes")), 1)[0]
             rec.pop("item", None)
             rec["monitor_reason"] = reason
             rec.setdefault("recheck_by", "")

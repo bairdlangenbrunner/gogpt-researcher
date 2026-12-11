@@ -1,13 +1,13 @@
 {
- "generated": "2026-10-30",
+ "generated": "2026-12-10",
  "sources": [
   {
    "name": "SPP generator interconnection active queue (includes ERAS rows)",
    "market": "SPP",
    "url": "https://opsportal.spp.org/Studies/GIActive",
-   "how": "open CSV https://opsportal.spp.org/Studies/GenerateActiveCSV, plain GET; last updated 2026-10-29; 1020 requests, 185 in Kansas, 17 gas or oil, 8 thermal with no fuel shown",
+   "how": "open CSV https://opsportal.spp.org/Studies/GenerateActiveCSV, plain GET; last updated 2026-12-09; 1018 requests, 185 in Kansas, 17 gas or oil, 8 thermal with no fuel shown",
    "reached": true,
-   "rows_read": 1020,
+   "rows_read": 1018,
    "min_rows": 500,
    "short": false,
    "state_rows": 185,
@@ -245,7 +245,7 @@
    "fuel": "Battery/Storage",
    "facility_type": "Battery/Storage",
    "mw": 300.0,
-   "status": "SPECIAL STUDY",
+   "status": "FACILITY STUDY STAGE",
    "stage": "Surplus",
    "queue_date": "2026-02-16",
    "in_service": "",
@@ -267,7 +267,7 @@
    "fuel": "Battery/Storage",
    "facility_type": "Battery/Storage",
    "mw": 100.0,
-   "status": "FACILITY STUDY STAGE",
+   "status": "IA PENDING",
    "stage": "Surplus",
    "queue_date": "2025-11-07",
    "in_service": "",
@@ -322,7 +322,13 @@
    "url": "https://opsportal.spp.org/Studies/GIActive",
    "gas_oil": false,
    "fuel_unknown": true,
-   "matched": []
+   "matched": [
+    {
+     "plant_id": "L100000401615",
+     "plant": "Clifton power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
   },
   {
    "source": "SPP",
@@ -410,7 +416,13 @@
    "url": "https://opsportal.spp.org/Studies/GIActive",
    "gas_oil": false,
    "fuel_unknown": true,
-   "matched": []
+   "matched": [
+    {
+     "plant_id": "L100000103927",
+     "plant": "Riverton Power Plant",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
   },
   {
    "source": "SPP",
@@ -612,7 +624,7 @@
     {
      "plant_id": "L100000103922",
      "plant": "Jeffrey Energy Center",
-     "how": "same county, gas or oil, check it is this plant"
+     "how": "point of interconnection or name matches the plant"
     }
    ]
   },
@@ -911,14 +923,14 @@
    "fuel": "Solar",
    "facility_type": "Solar",
    "mw": 300.0,
-   "status": "IA PENDING",
+   "status": "IA FULLY EXECUTED/ON SCHEDULE",
    "stage": "DISIS-2023-001",
    "queue_date": "2023-10-02",
    "in_service": "2030-08-30",
    "withdrawn": "",
    "poi": "Jeffery Energy Center 345 kV Substation",
    "owner": "WERE",
-   "note": "Commercial operation date 2030-12-31",
+   "note": "Commercial operation date 2031-10-31",
    "url": "https://opsportal.spp.org/Studies/GIActive",
    "gas_oil": false,
    "fuel_unknown": false,
@@ -955,7 +967,7 @@
    "fuel": "Solar",
    "facility_type": "Solar",
    "mw": 330.0,
-   "status": "FACILITY STUDY STAGE",
+   "status": "IA FULLY EXECUTED/ON SCHEDULE",
    "stage": "DISIS-2023-001",
    "queue_date": "2023-10-02",
    "in_service": "2026-05-04",
@@ -2884,7 +2896,7 @@
     {
      "plant_id": "L100000409209",
      "plant": "Goodman Energy Center",
-     "how": "same county, gas or oil, check it is this plant"
+     "how": "point of interconnection or name matches the plant"
     }
    ]
   },
@@ -2956,7 +2968,7 @@
     {
      "plant_id": "L100000409259",
      "plant": "Rubart power station",
-     "how": "same county, gas or oil, check it is this plant"
+     "how": "point of interconnection or name matches the plant"
     }
    ]
   },
@@ -3408,7 +3420,7 @@
     {
      "plant_id": "L100000401930",
      "plant": "Emporia energy center",
-     "how": "same county, gas or oil, check it is this plant"
+     "how": "point of interconnection or name matches the plant"
     }
    ]
   },
@@ -3436,7 +3448,7 @@
     {
      "plant_id": "L100000401930",
      "plant": "Emporia energy center",
-     "how": "same county, gas or oil, check it is this plant"
+     "how": "point of interconnection or name matches the plant"
     }
    ]
   },
@@ -3526,7 +3538,13 @@
    "url": "https://opsportal.spp.org/Studies/GIActive",
    "gas_oil": true,
    "fuel_unknown": false,
-   "matched": []
+   "matched": [
+    {
+     "plant_id": "L100000103927",
+     "plant": "Riverton Power Plant",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
   },
   {
    "source": "SPP",
@@ -3706,7 +3724,7 @@
     {
      "plant_id": "L100000401782",
      "plant": "Chanute 2 power station",
-     "how": "same county, gas or oil, check it is this plant"
+     "how": "point of interconnection or name matches the plant"
     }
    ]
   },
@@ -3719,14 +3737,14 @@
    "fuel": "Solar/Storage",
    "facility_type": "Hybrid",
    "mw": 153.22,
-   "status": "IA PENDING",
+   "status": "IA FULLY EXECUTED/ON SCHEDULE",
    "stage": "ERAS-2025-001",
    "queue_date": "2025-10-01",
    "in_service": "2027-03-15",
    "withdrawn": "",
    "poi": "Fort Dodge 115 kV Substation",
    "owner": "SEPC",
-   "note": "Commercial operation date 2027-05-01; Nameplate 153.22 MW, capacity 150 MW",
+   "note": "Commercial operation date 2027-01-15; Nameplate 153.22 MW, capacity 150 MW",
    "url": "https://opsportal.spp.org/Studies/GIActive",
    "gas_oil": false,
    "fuel_unknown": false,
@@ -3774,7 +3792,13 @@
    "url": "https://opsportal.spp.org/Studies/GIActive",
    "gas_oil": true,
    "fuel_unknown": false,
-   "matched": []
+   "matched": [
+    {
+     "plant_id": "L100000103926",
+     "plant": "Quindaro power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
   },
   {
    "source": "SPP",
@@ -3807,7 +3831,7 @@
    "fuel": "Photovoltaic",
    "facility_type": "Solar",
    "mw": 81.6,
-   "status": "IA PENDING",
+   "status": "IA FULLY EXECUTED/ON SCHEDULE",
    "stage": "ERAS-2025-001",
    "queue_date": "2025-10-02",
    "in_service": "2028-10-02",
@@ -3840,7 +3864,13 @@
    "url": "https://opsportal.spp.org/Studies/GIActive",
    "gas_oil": true,
    "fuel_unknown": false,
-   "matched": []
+   "matched": [
+    {
+     "plant_id": "L100001088900",
+     "plant": "Sherlock Generation Project",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
   },
   {
    "source": "SPP",
@@ -3884,7 +3914,13 @@
    "url": "https://opsportal.spp.org/Studies/GIActive",
    "gas_oil": true,
    "fuel_unknown": false,
-   "matched": []
+   "matched": [
+    {
+     "plant_id": "L100001043000",
+     "plant": "Chisholm Trail Energy Center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
   },
   {
    "source": "SPP",
@@ -3908,14 +3944,9 @@
    "fuel_unknown": false,
    "matched": [
     {
-     "plant_id": "L100000401931",
-     "plant": "Hutchinson energy center",
-     "how": "same county, gas or oil, check it is this plant"
-    },
-    {
      "plant_id": "L100001023601",
      "plant": "McNew Generating Station",
-     "how": "same county, gas or oil, check it is this plant"
+     "how": "point of interconnection or name matches the plant"
     }
    ]
   },
@@ -3943,12 +3974,12 @@
     {
      "plant_id": "L100000401799",
      "plant": "McPherson 2 power station",
-     "how": "same county, gas or oil, check it is this plant"
+     "how": "point of interconnection or name matches the plant"
     },
     {
      "plant_id": "L100000401800",
      "plant": "McPherson 3 power station",
-     "how": "same county, gas or oil, check it is this plant"
+     "how": "point of interconnection or name matches the plant"
     }
    ]
   },
@@ -4082,7 +4113,13 @@
    "url": "https://opsportal.spp.org/Studies/GIActive",
    "gas_oil": false,
    "fuel_unknown": true,
-   "matched": []
+   "matched": [
+    {
+     "plant_id": "L100000402306",
+     "plant": "Garden City power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
   },
   {
    "source": "SPP",
@@ -4156,25 +4193,29 @@
   "L100000401782": [
    "GEN-2001-018"
   ],
-  "L100001043000": [],
+  "L100001043000": [
+   "ERAS-2025-008"
+  ],
   "L100000401614": [],
-  "L100000401615": [],
+  "L100000401615": [
+   "GEN-2026-GR1"
+  ],
   "L100001088911": [],
   "L100000401930": [
    "GEN-2006-028",
    "GEN-2006-027"
   ],
   "L100000401616": [],
-  "L100000402306": [],
+  "L100000402306": [
+   "ASGI-2013-004"
+  ],
   "L100000409209": [
    "GEN-2013-033",
    "GEN-2006-031"
   ],
   "L100000401933": [],
   "L100000401617": [],
-  "L100000401931": [
-   "ERAS-2025-006"
-  ],
+  "L100000401931": [],
   "L100000103922": [
    "GEN-2024-249"
   ],
@@ -4191,12 +4232,19 @@
   ],
   "L100000103925": [],
   "L100000401935": [],
-  "L100000103926": [],
-  "L100000103927": [],
+  "L100000103926": [
+   "ERAS-2025-031"
+  ],
+  "L100000103927": [
+   "GEN-2024-GR4",
+   "GEN-2004-017"
+  ],
   "L100000409259": [
    "GEN-2012-007"
   ],
-  "L100001088900": [],
+  "L100001088900": [
+   "ERAS-2025-017"
+  ],
   "L100001023564": [],
   "L100000401936": []
  },
@@ -4204,11 +4252,7 @@
   "GEN-2024-129",
   "GEN-2020-003",
   "GEN-2019-018",
-  "GEN-2012-044",
-  "GEN-2004-017",
-  "ERAS-2025-031",
-  "ERAS-2025-017",
-  "ERAS-2025-008"
+  "GEN-2012-044"
  ],
  "hidden_fuel_leads": [
   "GEN-2026-GR1",
@@ -4225,7 +4269,6 @@
   "SPP GEN-2024-249",
   "SPP GEN-2024-129",
   "SPP GEN-2020-003",
-  "SPP GEN-2004-017",
   "SPP ERAS-2025-031",
   "SPP ERAS-2025-017",
   "SPP ERAS-2025-008",

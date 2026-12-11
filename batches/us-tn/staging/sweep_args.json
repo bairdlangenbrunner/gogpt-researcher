@@ -1,0 +1,141 @@
+{
+  "repo": ".",
+  "batch": "batches/us-tn",
+  "where": {
+    "kind": "state",
+    "name": "Tennessee",
+    "slug": "tennessee",
+    "country": "United States",
+    "postal": "tn"
+  },
+  "state": "Tennessee",
+  "postal": "tn",
+  "mode": "update",
+  "model": "sonnet",
+  "csv": "scripts/gem_export_gogpt_scoped.csv",
+  "plants": [
+    {
+      "plant_id": "L100000104184",
+      "plant_name": "Allen Fossil Plant",
+      "brief_path": "batches/us-tn/briefs/L100000104184.md",
+      "unit_ids": [
+        "G100001053454",
+        "G100000401666",
+        "G100000403582",
+        "G100000403583",
+        "G100000403584",
+        "G100000403585"
+      ],
+      "shard_path": "batches/us-tn/shards/L100000104184.json"
+    },
+    {
+      "plant_id": "L100000104186",
+      "plant_name": "Cumberland Steam Plant",
+      "brief_path": "batches/us-tn/briefs/L100000104186.md",
+      "unit_ids": [
+        "G100000410562",
+        "G100001053372"
+      ],
+      "shard_path": "batches/us-tn/shards/L100000104186.json"
+    },
+    {
+      "plant_id": "L100001047059",
+      "plant_name": "Kingston Energy Complex",
+      "brief_path": "batches/us-tn/briefs/L100001047059.md",
+      "unit_ids": [
+        "G100001053424",
+        "G100001053433",
+        "G100001053434",
+        "G100001053435",
+        "G100001053436",
+        "G100001053437",
+        "G100001053438",
+        "G100001053439",
+        "G100001053425",
+        "G100001053426",
+        "G100001053427",
+        "G100001053428",
+        "G100001053429",
+        "G100001053430",
+        "G100001053431",
+        "G100001053432",
+        "G100001053423"
+      ],
+      "shard_path": "batches/us-tn/shards/L100001047059.json"
+    },
+    {
+      "plant_id": "L100000402321",
+      "plant_name": "Lagoon Creek power station",
+      "brief_path": "batches/us-tn/briefs/L100000402321.md",
+      "unit_ids": [
+        "G100000402176",
+        "G100000403633",
+        "G100000403634",
+        "G100000403635",
+        "G100000403636",
+        "G100001101774",
+        "G100001101777",
+        "G100001101778",
+        "G100001101779",
+        "G100000403637",
+        "G100000403638",
+        "G100000403639",
+        "G100000403640",
+        "G100000403641",
+        "G100000403642",
+        "G100000403643",
+        "G100000403644"
+      ],
+      "shard_path": "batches/us-tn/shards/L100000402321.json"
+    },
+    {
+      "plant_id": "L100001025926",
+      "plant_name": "Cheatham County power plant",
+      "brief_path": "batches/us-tn/briefs/L100001025926.md",
+      "unit_ids": [
+        "G100001031084"
+      ],
+      "shard_path": "batches/us-tn/shards/L100001025926.json"
+    },
+    {
+      "plant_id": "L100001023646",
+      "plant_name": "Johnsonville Combustion Turbine Plant 2",
+      "brief_path": "batches/us-tn/briefs/L100001023646.md",
+      "unit_ids": [
+        "G100001028287",
+        "G100001028296",
+        "G100001028288",
+        "G100001028289",
+        "G100001028290",
+        "G100001028291",
+        "G100001028292",
+        "G100001028293",
+        "G100001028294",
+        "G100001028295"
+      ],
+      "shard_path": "batches/us-tn/shards/L100001023646.json"
+    }
+  ],
+  "groups": [
+    [
+      "L100000104184"
+    ],
+    [
+      "L100000104186"
+    ],
+    [
+      "L100001047059"
+    ],
+    [
+      "L100000402321"
+    ],
+    [
+      "L100001025926"
+    ],
+    [
+      "L100001023646"
+    ]
+  ],
+  "extra_brief": "# Second pass: the first pass on this plant was too thin\n\nThe first agent on this plant stopped early and left tasks undone (its file is in `batches/us-tn/shards/_first_pass/`; read it, keep what it verified, and finish the rest). Work every task in the plant brief to the end. Specifically:\n\n- Every unit gets each field the brief asks for, with a verified source, or a `not_found` sentence saying what was searched. \"Not researched\" or \"time-limited\" is never acceptable.\n- TVA documents: read the TVA environmental review for this plant (the environmental assessment or impact statement and the finding or record of decision), the TVA plant page and the TVA Board items that name it. The harvest under `scopes/us-tn/work/` and `batches/us-tn/harvest/psc_dockets.json` holds saved copies and their addresses. The statewide plans agent reads the full resource plan, so you need only the plan pages that name this plant.\n- Permits: the TDEC viewer is behind a firewall. Read the permit through EPA ECHO (facility report and its permit links), the TVA review's air quality section, the Shelby County Health Department for Memphis plants, or news that attaches the permit. Record each route with `python scripts/access_ledger.py --scope us-tn --add ...`.\n- Backup Power: a plant page that says nothing is not a source. State \"no\" only from a document that describes the units' duty (peaking, baseload, combined cycle), and say where.\n- Kingston: the federal court ruling reported in September 2026 on TVA's Kingston review. Find the order (CourtListener, the court's site, the parties' posted copies) and say what it does to the gas plant's status.\n",
+  "review": ""
+}

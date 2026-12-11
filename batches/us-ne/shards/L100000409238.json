@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "plant_id": "L100000409238",
+  "plant_name": "McCook power station",
+  "state": "Nebraska",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:49:27-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414082",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status check:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. The row reads: Plant 2271, generator 1, status OP, nameplate 56.7 MW, operating June 1973, no planned retirement.\n- The 2026 Load and Capability Report at https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf also lists the unit as existing (Status E).\n- A web search found no retirement, mothballing or owner change announced for this unit."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power stays no.\n\nSource:\n- Open the 2026 Load and Capability Report from the Nebraska Power Review Board at https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf and go to PDF page 103, the utility appendix table of existing resources.\n- The row reads: NPPD McCook   E   P   GT   DFO   1973. The Duty Cycle column shows P. The legend on PDF page 110 says P means Peaking.\n- A unit that serves the grid as a peaking resource and is listed as an existing market resource is not backup power for a site."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The unit is still operating as a peaking unit. No retirement notice was found in the EIA table, the 2026 Load and Capability Report or a web search."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://powerreview.nebraska.gov/sites/default/files/doc/2026%20Load%20%26%20Capability%20Report%20%28FINAL%29.pdf",
+   "used_for": [
+    "Backup Power",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Fetched through the repo fetcher. The text names the plant and the Peaking duty cycle."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly with pandas."
+  }
+ ]
+}

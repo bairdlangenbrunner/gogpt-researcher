@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "plant_id": "L100000401664",
+  "plant_name": "Saguaro power (NV) station",
+  "state": "Nevada",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T08:51:50-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401746",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Last check that the unit is still operating.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Rows for plant 54271: generators CTG1 (45.1 MW), CTG2 (45.1 MW) and STG (37.0 MW), status OP, operating September 1991."
+    },
+    "Planned retire": {
+     "value": "2032",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Planned retirement:\n- In the same table, all three Saguaro rows show Planned Retirement Month 12 and Planned Retirement Year 2032.\n- The human adds a new scheduled retirement event for December 2032 with the source year 2026.\n- I found no resource plan, commission filing or owner statement that explains the date. A web search turned up nothing on it."
+    },
+    "Owner(s)": {
+     "value": "Nightpeak Energy [100%]",
+     "refs": [
+      "https://prnewswire.com/news-releases/nightpeak-energy-closes-acquisition-of-90-mw-natural-gas-power-plant-near-las-vegas-302006183.html",
+      "https://ippjournal.com/update/acquisition-closed-of-90-mw-combined-cycle-power-plant-near-las-vegas"
+     ],
+     "verifications": [
+      {
+       "url": "https://prnewswire.com/news-releases/nightpeak-energy-closes-acquisition-of-90-mw-natural-gas-power-plant-near-las-vegas-302006183.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Nightpeak Energy press release of December 5, 2023, 'Nightpeak Energy closes acquisition of 90 MW natural gas power plant near Las Vegas'. It says Nightpeak closed its purchase of Saguaro Power Company. Verifier passed on Nightpeak and Saguaro."
+      },
+      {
+       "url": "https://ippjournal.com/update/acquisition-closed-of-90-mw-combined-cycle-power-plant-near-las-vegas",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "IPP Journal news item 'Acquisition closed of 90 MW combined cycle power plant near Las Vegas' reporting that Nightpeak Energy closed the Saguaro acquisition. Verifier passed on Nightpeak and Saguaro."
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Owner:\n- GEM shows Paragon Assets [100%].\n- A Nightpeak Energy press release of December 5, 2023 at https://prnewswire.com/news-releases/nightpeak-energy-closes-acquisition-of-90-mw-natural-gas-power-plant-near-las-vegas-302006183.html says Nightpeak closed its purchase of Saguaro Power Company, owner of the Henderson plant.\n- A trade news item in IPP Journal at https://ippjournal.com/update/acquisition-closed-of-90-mw-combined-cycle-power-plant-near-las-vegas reports the same closed purchase.\n- Nightpeak Energy is an existing GEM entity. The sale is closed, so the owner changes."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "I could not find a document that states whether this unit is backup power. The EIA table for October 2026 does not carry that field, and no owner page was found. The unit sells to the grid, so the current value of no stands."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet for plant 54271."
+  },
+  {
+   "url": "https://prnewswire.com/news-releases/nightpeak-energy-closes-acquisition-of-90-mw-natural-gas-power-plant-near-las-vegas-302006183.html",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Press release on the Saguaro sale."
+  }
+ ]
+}

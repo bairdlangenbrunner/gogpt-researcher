@@ -1,0 +1,110 @@
+### 12:17:49 python worklist.py --state Indiana --all
+  priority 1: 50
+  priority 2: 1
+  priority 3: 2
+  priority 4: 1
+  priority 5: 61
+  priority 9: 1
+### exit 0 12:17:49
+### 12:17:49 python validation_report.py --state Indiana
+state: Indiana  plants: 49  with errors: 32
+fix: 44  person: 0  exception (ignored, coal-only): 139
+wrote work/validation_us-indiana.json
+wrote work/validation_us-indiana.md
+### exit 0 12:17:51
+### 12:17:51 python no_tracker.py --state Indiana
+Indiana: 0 unit(s) with no tracker. Wrote no_tracker_us-indiana.json and no_tracker_us-indiana.md in work/.
+### exit 0 12:17:52
+### 12:17:52 python assigned_comments.py --state Indiana
+state: Indiana  threads: 5  open: 1
+wrote work/comments_us-indiana.json
+wrote work/comments_us-indiana.md
+### exit 0 12:17:53
+### 12:17:53 python match_ids.py --state Indiana
+state: Indiana  plants: 57  EIA file: october_generator2026.xlsx  EIP tab: EIP 07/28/26 data filtered
+tasks: 24  ids to add: 6  sheet fills: 1 SC / 2 EIP  leads: 4  problems: 8
+wrote work/ids_us-indiana.json
+wrote work/ids_us-indiana.md
+### exit 0 12:18:15
+### 12:18:15 python irp_sheet.py --state Indiana --save-json ../work/irp_tab.json
+  Northern Indiana Public Service Company (NIPSCO) (2024 IRP (p.16)): Malden Project power station, NIPSCO 2024 IRP power station 1, NIPSCO 2024 IRP power station 2, Schahfer Generating Station, Sugar Creek power station
+  Indiana Michigan Power (AEP/I&M) (2024 IRP): Indiana Michigan Power Company IRP EGR Settlement power station, Rockport Plant
+  CenterPoint Energy Indiana South (formerly Vectren South) (2025 Draft IRP, draft): A. B. Brown power station, F. B. Culley power station
+  Hoosier Energy Rural Electric Cooperative (2023 IRP): Hoosier Energy 2023 IRP power station 1, Hoosier Energy 2023 IRP power station 2, Hoosier Energy 2023 IRP power station 3, Hoosier Energy 2023 IRP power station 4, Lawrence County Station, St Joseph energy center, Worthington Generation power station
+  Wabash Valley Power Association (WVPA) (2023 IRP): St Joseph energy center, Vermillion energy facility, Wabash River Generating Station, WVPA 2023 IRP power station 1, WVPA 2023 IRP power station 2
+  Indiana Municipal Power Agency (IMPA) (2023 IRP): Anderson power station, IMPA 2023 IRP power station 2, IMPA 2023 IRP power station 3, IMPA 2023 IRP power station 4
+### exit 0 12:18:18
+### 12:18:18 python captive_lng.py --state Indiana
+~/miniconda3/lib/python3.11/site-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+WARNING: 2 sheet Terminal ID(s) not in the LNG tracker download: T100001084182, T100001083032; their country and state come from the sheet alone
+Indiana: 0 sheet row(s) in scope (0 qualifying at 50 MW, 0 excluded); 0 plant task(s) on 0 GEM plant(s); 0 qualifying terminal(s) GEM lacks; 0 GEM LNG-looking plant(s) with no sheet row; 14 data-center plant(s) already in GEM. Wrote work/captive_us-indiana.json and work/captive_us-indiana.md
+### exit 0 12:18:26
+### 12:18:26 python location_candidates.py --state Indiana
+57 plants checked, 23 candidates; wrote work/location_us-in.json and .md
+### exit 0 12:18:52
+### 12:18:52 python pull_queues.py --state IN
+[queues]   Sycamore Riverside Energy Center: 7
+[queues]   Vermillion energy facility: 0
+[queues]   Wabash River Generating Station: 0
+[queues]   Wheatland generating facility: 0
+[queues]   Whiting Clean Energy power station: 1
+[queues]   Worthington Generation power station: 0
+### exit 0 12:19:30
+### 12:19:30 python irp_plans.py --state IN
+Indiana Michigan Power Company: 5 of 5 documents read, 395 gas lines, 0 named sites not in GEM, NEWER PLAN HINT
+Hoosier Energy Rural Electric Cooperative, Inc.: 4 of 4 documents read, 124 gas lines, 0 named sites not in GEM
+Indiana Municipal Power Agency: 2 of 2 documents read, 80 gas lines, 0 named sites not in GEM
+Wabash Valley Power Association, Inc.: 3 of 3 documents read, 106 gas lines, 0 named sites not in GEM, NEWER PLAN HINT, OVERDUE
+unlisted_cases: 1 (fix scopes/us-in/irp_plans.json)
+Wrote batches/us-in/harvest/irp_plans.json and .md
+### exit 0 12:23:02
+### 12:23:02 python check_existing_links.py --state Indiana
+  checked 100/128
+  checked 125/128
+distinct URLs: 128  live: 120  blocked: 0  unclear: 2  dead: 6 (verified snapshot: 3, without: 3)
+staged 30 saved-copy record(s) (0 already there) in batches/us-in/staging/staged_updates.json
+wrote batches/us-in/existing_links.json
+wrote batches/us-in/existing_links.md
+### exit 0 12:24:53
+                          [--no-sweep] [--since SINCE]
+                          [--docs-per-facility DOCS_PER_FACILITY]
+                          [--sweep-read SWEEP_READ] [--sweep-from SWEEP_FROM]
+                          [--pages PAGES]
+harvest_permits.py: error: the following arguments are required: --scope
+### 12:18:53 harvest_permits exit 2
+### 13:45:56 harvest_permits restart --scope us-in
+### 14:52:52 harvest_permits exit 0
+[harvest-in-psc]   Sugar Creek power station: 45772, 45947, 45891, 46489, 46473
+[harvest-in-psc]   Sycamore Riverside Energy Center: 46295, 46301 GRS 3, 46301 GRS 1, 46389
+[harvest-in-psc]   Vermillion energy facility: 45656, 45812, 45891, 46473
+[harvest-in-psc]   WVPA 2023 IRP power station 1: 45868, 46067, 46505
+[harvest-in-psc]   WVPA 2023 IRP power station 2: 45868, 46067, 46505
+[harvest-in-psc]   Wabash River Generating Station: 45749
+[harvest-in-psc]   Worthington Generation power station: 46036, 46327, 46266, 46489
+### 17:21:20 harvest_psc exit 0
+[harvest-in-local] noblesville-city: 410 documents listed since 2025-01-01, 39 read (6 by OCR), newest 40 only; 6 with findings
+[harvest-in-local] greene-county: 1 documents listed since 2025-01-01, 1 read (1 by OCR); 0 with findings
+[harvest-in-local] vigo-county: 0 documents listed since 2025-01-01, 0 read; no dated documents found on the index, check the address; 0 with findings
+[harvest-in-local] terre-haute-city: 225 documents listed since 2025-01-01, 40 read, newest 40 only; 0 with findings
+[harvest-in-local] wells-county: 269 documents listed since 2025-01-01, 40 read (5 by OCR), newest 40 only; 1 with findings
+[harvest-in-local] morgan-county: 132 documents listed since 2025-01-01, 40 read (7 by OCR), newest 40 only; 7 with findings
+[harvest-in-local] 94 records with findings; outputs in batches/us-in/harvest
+### 14:30:10 harvest_local exit 0
+### 17:21:20 python data_center_fleets.py --state Indiana
+reading Amazon Data Services Incorporated (23 documents)
+reading Amazon Data Services Incorporated (71 documents)
+reading Amazon Data Services Incorporated (55 documents)
+Indiana: 20 sites, threshold 50 MW: at_threshold 2, in_gem 16, no_documents 1, unknown_capacity 1
+wrote scopes/us-in/work/permits/_data_centers.json
+wrote scopes/us-in/work/permits/_data_centers.md
+### exit 0 17:25:51
+### 17:25:51 python access_check.py --scope us-in
+| sec-edgar | yes | sec_declared_ua | 200 | json | 65102 |  |
+| state-news | yes | cf_impersonate | 200 | html | 212203 |  |
+| wvpa | yes | curl | 200 | html | 62117 |  |
+
+Samples are under the scope's work folder (`access/`), never committed. A NO with no PERSON line blocks the batch: fix the route (fetch.py --render, a harvester, the real document's address) and run the check again.
+
+### exit 0 17:26:51
+### STAGE B DONE 17:26:51

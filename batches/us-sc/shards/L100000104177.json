@@ -1,0 +1,309 @@
+{
+ "meta": {
+  "plant_id": "L100000104177",
+  "plant_name": "McMeekin Station",
+  "state": "South Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001017974",
+   "unit_name": "Unit 1, timepoint 2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The unit is still operating.\n\nEIA monthly generator table for October 2026:\n- Download https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and open the Operating sheet. Plant 3287, generator 1, status '(OP) Operating', nameplate 146.8 MW.\n\nDominion 2026 resource plan:\n- Open https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb and go to page 32. The row 'McMeekin \u2013 Irmo, SC' under Gas-Fired Steam lists the plant with a probable retirement date of 2038.\n- Page 122, Appendix J, shows capacity factors for 2025, so the unit ran last year.\n- No retirement, mothballing or change of owner is announced in either document.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2016,
+       "period": "",
+       "period_note": "The Columbia television station story at https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/ says that in 2016 the station was converted from coal to natural gas. It gives no month.",
+       "sources": [
+        "https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/"
+       ],
+       "note": "The unit began operating on natural gas in 2016, per the WIS story."
+      }
+     ]
+    },
+    "Planned retire": {
+     "value": "2038",
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The 2038 retirement date still stands.\n\nPlanned retirement:\n- Open https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb and go to page 32. The table row 'McMeekin \u2013 Irmo, SC' under Gas-Fired Steam reads 'McMeekin \u2013 Irmo, SC 1958 2038 250 250'. The 2038 is the probable retirement date.\n- The plan says probable retirement dates come from the 2024 depreciation study.\n- The date is a scheduled event. The human adds a new scheduled retirement event with a source year of 2026 and never changes an existing one."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A news story confirms the unit is a conversion from coal to gas.\n\nConversion:\n- Open https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/. The article text reads 'In 2016, the McMeekin Station was converted from a coal-fired plant to a natural gas-fired generating plant'.\n- It adds that McMeekin Station is one of two plants converted to natural gas because gas prices had fallen.\n- The article covers both units of the plant. It does not name them separately."
+    },
+    "Start year": {
+     "value": "2016",
+     "refs": [
+      "https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The start year of 2016 is right for this record. The EIA table's 1958 is the year the original coal unit began.\n\nStart year:\n- Open https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/. The article says 'In 2016, the McMeekin Station was converted from a coal-fired plant to a natural gas-fired generating plant'.\n- The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3287 generator 1, shows operating year 1958 and month 7. That is the year the plant first began burning coal.\n- GEM records this unit as a conversion, and for a conversion the start year is the year it began on the new fuel. So 2016 stays."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power:\n- Open the Dominion 2026 resource plan at https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb and go to page 122, Appendix J, the table titled 'Annual Capacity Factor'.\n- The rows 'MCMEEKIN #1' and 'MCMEEKIN #2' show the unit ran at between 8.8 and 57.5 percent of its capacity in 2021 to 2025. That is routine grid service, not standby.\n- Page 32 lists McMeekin in Columbia as a gas-fired steam plant of the system, not as an emergency unit.\n- So the value stays no."
+    }
+   },
+   "not_found": [
+    "Operator(s)",
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "The unit is operating and is a coal to gas conversion. Neither document names an operator, so that field stays blank."
+  },
+  {
+   "gem_unit_id": "G100001017975",
+   "unit_name": "Unit 2, timepoint 2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The unit is still operating.\n\nEIA monthly generator table for October 2026:\n- Download https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and open the Operating sheet. Plant 3287, generator 2, status '(OP) Operating', nameplate 146.8 MW.\n\nDominion 2026 resource plan:\n- Open https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb and go to page 32. The row 'McMeekin \u2013 Irmo, SC' under Gas-Fired Steam lists the plant with a probable retirement date of 2038.\n- Page 122, Appendix J, shows capacity factors for 2025, so the unit ran last year.\n- No retirement, mothballing or change of owner is announced in either document.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2016,
+       "period": "",
+       "period_note": "The Columbia television station story at https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/ says that in 2016 the station was converted from coal to natural gas. It gives no month.",
+       "sources": [
+        "https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/"
+       ],
+       "note": "The unit began operating on natural gas in 2016, per the WIS story."
+      }
+     ]
+    },
+    "Planned retire": {
+     "value": "2038",
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The 2038 retirement date still stands.\n\nPlanned retirement:\n- Open https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb and go to page 32. The table row 'McMeekin \u2013 Irmo, SC' under Gas-Fired Steam reads 'McMeekin \u2013 Irmo, SC 1958 2038 250 250'. The 2038 is the probable retirement date.\n- The plan says probable retirement dates come from the 2024 depreciation study.\n- The date is a scheduled event. The human adds a new scheduled retirement event with a source year of 2026 and never changes an existing one."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A news story confirms the unit is a conversion from coal to gas.\n\nConversion:\n- Open https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/. The article text reads 'In 2016, the McMeekin Station was converted from a coal-fired plant to a natural gas-fired generating plant'.\n- It adds that McMeekin Station is one of two plants converted to natural gas because gas prices had fallen.\n- The article covers both units of the plant. It does not name them separately."
+    },
+    "Start year": {
+     "value": "2016",
+     "refs": [
+      "https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The start year of 2016 is right for this record. The EIA table's 1958 is the year the original coal unit began.\n\nStart year:\n- Open https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/. The article says 'In 2016, the McMeekin Station was converted from a coal-fired plant to a natural gas-fired generating plant'.\n- The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3287 generator 2, shows operating year 1958 and month 12. That is the year the plant first began burning coal.\n- GEM records this unit as a conversion, and for a conversion the start year is the year it began on the new fuel. So 2016 stays."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb"
+     ],
+     "verifications": [
+      {
+       "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power:\n- Open the Dominion 2026 resource plan at https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb and go to page 122, Appendix J, the table titled 'Annual Capacity Factor'.\n- The rows 'MCMEEKIN #1' and 'MCMEEKIN #2' show the unit ran at between 8.8 and 57.5 percent of its capacity in 2021 to 2025. That is routine grid service, not standby.\n- Page 32 lists McMeekin in Columbia as a gas-fired steam plant of the system, not as an emergency unit.\n- So the value stays no."
+    }
+   },
+   "not_found": [
+    "Operator(s)",
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "The unit is operating and is a coal to gas conversion. Neither document names an operator, so that field stays blank."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001017974",
+   "concern_type": "Start year",
+   "question": "Should the McMeekin start year stay 2016 although EIA shows 1958?",
+   "finding": "The EIA table for October 2026 gives operating year 1958 for both units. A WIS news story says the plant was converted from coal to gas in 2016.",
+   "recommendation": "Leave the start year as 2016 on both units, because they are recorded as conversions. If the team prefers the original coal start, change both to 1958 and keep the conversion fields.",
+   "note": "EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3287, generators 1 and 2. News story: https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "EIA monthly generator table for October 2026. Plant 3287, generators 1 and 2, operating, 146.8 MW, operating year 1958."
+  },
+  {
+   "url": "https://dms.psc.sc.gov/Attachments/Matter/d0102f97-ca7f-4cd3-a26c-b8ca087bd4fb",
+   "used_for": [
+    "Status",
+    "Planned retire",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Dominion 2026 resource plan. Page 32 shows McMeekin retiring 2038. Page 122 shows capacity factors."
+  },
+  {
+   "url": "https://www.wistv.com/story/37407064/why-was-smoke-pouring-from-an-old-coal-fired-generating-plant-on-lake-murray/",
+   "used_for": [
+    "Conversion/replacement?",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "News story says the station was converted from coal to gas in 2016."
+  }
+ ]
+}

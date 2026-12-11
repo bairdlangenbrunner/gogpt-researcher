@@ -1,0 +1,102 @@
+{
+ "meta": {
+  "plant_id": "L100001080787",
+  "plant_name": "Rock House Draw Generating Station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T13:00:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001090724",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Fuel source",
+    "Capacity source",
+    "Status source",
+    "Turbine/Engine Technology source",
+    "Equipment Manufacturer/Model source",
+    "Captive industry use source",
+    "Owner(s) source",
+    "Location accuracy source",
+    "Backup Power",
+    "Status date for pre-construction",
+    "Operator(s)"
+   ],
+   "notes": "The permit documents that back this unit sit on TCEQ Records Online, which was down on December 10, 2026 and has no saved copy. I could not replace those sources today."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001090724",
+   "concern_type": "source",
+   "question": "Can the TCEQ permit documents for Rock House Draw be replaced with a live source?",
+   "finding": "The two TCEQ Records Online documents on file are permit 181521 for Longfellow Power LLC. They could not be opened because TCEQ declared a cyber incident on December 10, 2026, and Wayback has no copy of either address.",
+   "recommendation": "Keep the links. Re-open permit 181521 at TCEQ Records Online when the site is back, then confirm 16 engines, 576 MW, fuel, owner and location from it.",
+   "note": "Wayback availability returned no snapshot for dID 9207929 or dID 9209881. The pending notice address pattern for 181521 on tceq.texas.gov returned not found. The Central Registry entry is https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN112283874 and it ties Longfellow Power LLC to permit 181521 since September 15, 2025. I did not open it in this pass.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100001090724",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a dated pre-construction step for Rock House Draw unit 1?",
+   "finding": "No dated document was reachable. The harvest shows Longfellow Power LLC has been tied to air permit 181521 since September 15, 2025, which may be about when the application was filed.",
+   "recommendation": "Use the permit application date from TCEQ Records Online once it is readable. Do not use September 2025 until it is checked.",
+   "note": "Where I looked:\n- The harvest index for the plant, which lists RN112283874 and permit 181521.\n- The ERCOT queue lead at https://www.interconnection.fyi/project/ercot-27inr0653 which shows entry 27INR0653, Rock House Draw Gas, 523 MW, queued June 25, 2026. That is a lead site and not a permit date.\n- A web search for Rock House Draw found no news or filing.",
+   "refs": [
+    "https://www.interconnection.fyi/project/ercot-27inr0653"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001090724",
+   "concern_type": "Backup Power",
+   "question": "Is Rock House Draw backup power or routine power for a data center?",
+   "finding": "The record shows 16 TM2500 sets summing to 576 MW with Backup Power no. No readable permit or news story says which. The ERCOT queue lists a 523 MW gas request from Longfellow Power LLC, which suggests grid-connected routine power.",
+   "recommendation": "Leave Backup Power as no until the permit can be read.",
+   "note": "The ERCOT lead is https://www.interconnection.fyi/project/ercot-27inr0653 and is not proof. A web search linked Longfellow to the Longfellow Ranch where Poolside's Horizon is planned, but no source says Rock House Draw serves Horizon.",
+   "refs": [
+    "https://www.interconnection.fyi/project/ercot-27inr0653"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=9207929&Rendition=Web&SearchID=15238976&searchType=External",
+   "used_for": [
+    "Fuel",
+    "Capacity (MW)",
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ down on 2026-12-10. Wayback availability lookup returned no snapshot."
+  },
+  {
+   "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=9209881&Rendition=Web&SearchID=15238976&searchType=External",
+   "used_for": [
+    "Fuel",
+    "Capacity (MW)",
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ down on 2026-12-10. Wayback availability lookup returned no snapshot."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/ercot-27inr0653",
+   "used_for": [],
+   "outcome": "verified",
+   "note": "Lead site. Shows Rock House Draw Gas, 523 MW, Longfellow Power LLC."
+  }
+ ]
+}

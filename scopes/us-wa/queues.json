@@ -1,0 +1,82 @@
+{
+ "_about": "Queue settings for pull_queues.py --state WA. name is the State/Province value in the GEM export. Washington has no regional transmission organization market: Bonneville Power Administration (BPA), Puget Sound Energy, Avista, PacifiCorp (Pacific Power), Grant PUD, Chelan PUD, Tacoma Power and Portland General each run their own transmission queue (Puget, Avista, PacifiCorp and Portland General on OATI OASIS). pull_queues.py has no reader for any of them, so the requests are read from the Berkeley Lab Queued Up file through lbnl_entities (market name to the file's entity code: BPA 388 Washington rows, Avista 143, PSE 134, PacifiCorp 96, GrantPUD 9, CPUD 3, PGE 2, TPU 1). The file ends 2025-12-24, so newer requests are read by hand and answered in coverage.json under queues. BPA's own workbook is public and current to the day: scopes/us-wa/harvest_bpa_queue.py reads it (https://www.bpa.gov/-/media/Aep/transmission-media-documents/InterconnectionQueueOutput.xlsx, linked from bpa.gov/energy-and-services/transmission/interconnection) and writes batches/us-wa/harvest/bpa_queue.json and .md with the gas, oil and fuel-not-shown generator requests and the large line and load requests (data center loads show here as connection type LL, fuel Other); answer those under market BPA (current workbook). Puget Sound Energy's queue is on its OASIS site (oasis.oati.com/PSEI, a script shell that answered a 444 character frame on 2026-12-10; the queue page on pse.com loads but names the OASIS address only) so the PSE requests after 2025-12-24 are read by hand: open oasis.oati.com/psei in a browser, choose Generator Interconnection under the interconnection menu (public) and export the table. Avista (oasis.oati.com/AVAT) and PacifiCorp (oasis.oati.com/ppw) are the same kind of shell. Seattle City Light posts a one page generator interconnection queue PDF (seattle.gov/documents/Departments/CityLight/About/GeneratorInterconnectionQueue.pdf, 2,489 characters of text on 2026-12-10). owner, shared_owner and pjm_states are empty because they only matter for MISO and PJM. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer; every match still says check. The patterns were set 2026-12-10 from the plant names and the BPA workbook before the first run (the BPA workbook already names Clark Public Utilities River Road, request G1008, and Grays Harbor Energy, request G0622), so correct them from the first run's points of interconnection. Look specifically for the gas projects the research must settle: PSE-152 (188 MW gas, Whatcom County, cluster study, from a third-party tracker: confirm on OASIS), PSE queue 113 (218.78 MW gas, Lewis County, suspended), and any request near Quincy, Wenatchee, Moses Lake or Pasco with fuel Other or Natural Gas.",
+ "state": "WA",
+ "name": "Washington",
+ "markets": [
+  "BPA",
+  "PSE",
+  "AVA",
+  "PACE",
+  "GCPD",
+  "CPUD",
+  "PGE",
+  "TPU"
+ ],
+ "lbnl_entities": {
+  "BPA": "BPA",
+  "PSE": "PSE",
+  "AVA": "Avista",
+  "PACE": "PacifiCorp",
+  "GCPD": "GrantPUD",
+  "CPUD": "CPUD",
+  "PGE": "PGE",
+  "TPU": "TPU"
+ },
+ "owner": "",
+ "shared_owner": "",
+ "pjm_states": [],
+ "known": {
+  "L100000104247": [
+   "centralia",
+   "transalta"
+  ],
+  "L100000402185": [
+   "chehalis"
+  ],
+  "L100000402239": [
+   "encogen",
+   "bellingham"
+  ],
+  "L100000402240": [
+   "ferndale"
+  ],
+  "L100000401559": [
+   "frederickson"
+  ],
+  "L100000402241": [
+   "frederickson"
+  ],
+  "L100000402242": [
+   "fredonia",
+   "mount vernon|mt\\.? vernon"
+  ],
+  "L100000402243": [
+   "goldendale"
+  ],
+  "L100000402022": [
+   "grays harbor"
+  ],
+  "L100001047723": [
+   "anacortes",
+   "march point"
+  ],
+  "L100000402244": [
+   "mint farm",
+   "longview"
+  ],
+  "L100000401735": [
+   "northeast",
+   "\\bnect\\b"
+  ],
+  "L100000402237": [
+   "river road"
+  ],
+  "L100000402245": [
+   "sumas"
+  ],
+  "L100000402246": [
+   "whitehorn",
+   "birch bay"
+  ]
+ }
+}

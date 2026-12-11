@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "plant_id": "L100000401664",
+  "plant_name": "Saguaro power (NV) station",
+  "state": "Nevada",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T08:51:50-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401746",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Last check that the unit is still operating.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Rows for plant 54271: generators CTG1 (45.1 MW), CTG2 (45.1 MW) and STG (37.0 MW), status OP, operating September 1991."
+    },
+    "Planned retire": {
+     "value": "2032",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Planned retirement:\n- In the same table, all three Saguaro rows show Planned Retirement Month 12 and Planned Retirement Year 2032.\n- The human adds a new scheduled retirement event for December 2032 with the source year 2026.\n- I found no resource plan, commission filing or owner statement that explains the date. A web search turned up nothing on it."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "I could not find a document that states whether this unit is backup power. The EIA table for October 2026 does not carry that field, and no owner page was found. The unit sells to the grid, so the current value of no stands."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401746",
+   "concern_type": "Owner(s)",
+   "question": "Is Nightpeak Energy now the owner of Saguaro instead of Paragon Assets?",
+   "finding": "A Nightpeak Energy press release from December 2023 at https://prnewswire.com/news-releases/nightpeak-energy-closes-acquisition-of-90-mw-natural-gas-power-plant-near-las-vegas-302006183.html says Nightpeak closed its purchase of Saguaro Power Company. GEM lists Paragon Assets at 100 percent.",
+   "recommendation": "Check the sale in a second source, such as a Nevada commission or Clark County permit filing. If it is confirmed as closed, change the owner to the entity that holds the plant.",
+   "note": "Only one publisher was found, so I did not stage a change. The press release is the only document I opened on this. A closed sale needs two independent publishers.",
+   "refs": [
+    "https://prnewswire.com/news-releases/nightpeak-energy-closes-acquisition-of-90-mw-natural-gas-power-plant-near-las-vegas-302006183.html"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Nightpeak Energy"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet for plant 54271."
+  },
+  {
+   "url": "https://prnewswire.com/news-releases/nightpeak-energy-closes-acquisition-of-90-mw-natural-gas-power-plant-near-las-vegas-302006183.html",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Press release on the Saguaro sale."
+  }
+ ]
+}

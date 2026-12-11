@@ -1,0 +1,116 @@
+{
+ "meta": {
+  "plant_id": "L100000409242",
+  "plant_name": "Burlington (CO) power station",
+  "state": "Colorado",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T13:00:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414088",
+   "unit_name": "1",
+   "findings": {
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power:\n- The EIA-860M table for October 2026, at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 6619, generators 1 and 2, gives each unit as 64.7 MW, technology petroleum liquids, prime mover GT, operating 1977, and status '(SB) Standby/Backup: available for service but not normally used'.\n- That is a document that states the duty of the units, so Backup Power yes fits. GEM shows no.\n\nWhy this is only about Backup Power:\n- The unit status question is raised separately."
+    }
+   },
+   "not_found": [
+    "Retired year"
+   ],
+   "notes": "Both units are still listed by the EIA as standby units, not retired. No retirement, return to service or owner change was found."
+  },
+  {
+   "gem_unit_id": "G100000414087",
+   "unit_name": "2",
+   "findings": {
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power:\n- The EIA-860M table for October 2026, at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 6619, generators 1 and 2, gives each unit as 64.7 MW, technology petroleum liquids, prime mover GT, operating 1977, and status '(SB) Standby/Backup: available for service but not normally used'.\n- That is a document that states the duty of the units, so Backup Power yes fits. GEM shows no.\n\nWhy this is only about Backup Power:\n- The unit status question is raised separately."
+    }
+   },
+   "not_found": [
+    "Retired year"
+   ],
+   "notes": "Both units are still listed by the EIA as standby units, not retired. No retirement, return to service or owner change was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000414088",
+   "concern_type": "Status",
+   "question": "Should Burlington units 1 and 2 stay mothballed when EIA lists them as standby?",
+   "finding": "The EIA-860M table for October 2026 lists both units with status 'Standby/Backup: available for service but not normally used'. It does not call them retired or out of service. Only one publisher was found, so a status change is not supported.",
+   "recommendation": "Leave both units mothballed for now. Ask the project manager whether standby units that are available for service should be shown as operating with Backup Power yes instead.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, rows for plant 6619, generators 1 and 2, column Status. The 2015 Tri-State document at https://www.wapa.gov/wp-content/uploads/2023/04/TriState2015.pdf is already cited. No newer Tri-State statement, Colorado commission filing or news story about the units was found. The harvested commission dockets 26A-0486E and 23A-0607E are member withdrawal and transfer cases and do not address these units.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Status": "operating"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Backup Power",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 6619 rows read in the file."
+  },
+  {
+   "url": "https://www.wapa.gov/wp-content/uploads/2023/04/TriState2015.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, loads and names Burlington."
+  },
+  {
+   "url": "https://www.gridinfo.com/plant/burlington-co/6619",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Lead site only, not cited."
+  }
+ ]
+}

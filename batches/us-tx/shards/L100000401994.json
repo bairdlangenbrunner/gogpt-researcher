@@ -1,0 +1,196 @@
+{
+ "meta": {
+  "plant_id": "L100000401994",
+  "plant_name": "Guadalupe generating station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:08:17-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001051846",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Status Detail",
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Backup Power data source",
+    "Owner(s)"
+   ],
+   "notes": "I found no document with a new status, a start year of 2027 or a turbine model for this 450 MW unit. The only new public item is a Power Engineering article saying Calpine plans a 425 MW gas plant near the Guadalupe Energy Center. The EIP page is drawn by scripts and showed no data to a plain fetch."
+  },
+  {
+   "gem_unit_id": "G100000401818",
+   "unit_name": "STG1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 55153, generators CTG1, CTG2 and STG1 are listed with status (OP) Operating, operating year 2000 and no planned retirement year. No retirement, mothballing or owner change was found."
+    }
+   },
+   "not_found": [
+    "Backup Power data source"
+   ],
+   "notes": "The unit is still listed as operating with no planned retirement. I found no document that states Backup Power, so that value is left as it is."
+  },
+  {
+   "gem_unit_id": "G100000401819",
+   "unit_name": "STG2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 55153, generators CTG3, CTG4 and STG2 are listed with status (OP) Operating, operating year 2000 and no planned retirement year. No retirement, mothballing or owner change was found."
+    }
+   },
+   "not_found": [
+    "Backup Power data source"
+   ],
+   "notes": "The unit is still listed as operating with no planned retirement. I found no document that states Backup Power, so that value is left as it is."
+  },
+  {
+   "gem_unit_id": "G100000411225",
+   "unit_name": "CTGP1",
+   "findings": {
+    "Status": {
+     "value": "cancelled",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the sheet Canceled or Postponed. Plant 55153, generator CTGP1, nameplate 160.0 MW, natural gas combustion turbine, is listed there. This matches the current status. It replaces the dead Calpine link, which no longer opens."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power data source",
+    "Cancellation year new source"
+   ],
+   "notes": "The EIA table lists the unit as canceled or postponed. It gives no turbine maker, no backup power value and no cancellation year. The owner change flagged by the Sierra Club list was not found in a public source."
+  },
+  {
+   "gem_unit_id": "G100000411224",
+   "unit_name": "CTGP2",
+   "findings": {
+    "Status": {
+     "value": "cancelled",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the sheet Canceled or Postponed. Plant 55153, generator CTGP2, nameplate 160.0 MW, natural gas combustion turbine, is listed there. This matches the current status. It replaces the dead Calpine link, which no longer opens."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power data source",
+    "Cancellation year new source"
+   ],
+   "notes": "The EIA table lists the unit as canceled or postponed. It gives no turbine maker, no backup power value and no cancellation year. The owner change flagged by the Sierra Club list was not found in a public source."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001051846",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a dated pre-construction step for Guadalupe unit 1?",
+   "finding": "I searched the EIA-860M table for October 2026, a Power Engineering article on Calpine's Texas plans, and a web search for the project. None gives a date when unit 1 reached pre-construction.",
+   "recommendation": "Leave the status history as it is. Look in the ERCOT interconnection report for project 24INR0145 and in the TCEQ air permit record for RN100225820 once TCEQ pages are back.",
+   "note": "The Power Engineering article is at https://www.power-eng.com/gas/turbines/calpine-affirms-plan-to-build-more-natural-gas-plants-in-texas/. It says 'a 425 MW gas-fired plant near the Guadalupe Energy Center in Guadalupe County. Permitting and interconnection efforts are underway.' It gives no date. The EIP page at https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53b30 is built by scripts and I could not read its status or 2027 date. The EIP on hold status, the 2027 start and the Sierra Club owner change flag were therefore not settled. TCEQ was down for a cyber incident on December 10, 2026, so I did not search its records. The RN number RN100225820 and ERCOT number 24INR0145 are the ones for the Notes line.",
+   "refs": [
+    "https://www.power-eng.com/gas/turbines/calpine-affirms-plan-to-build-more-natural-gas-plants-in-texas/"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, read from the local file."
+  },
+  {
+   "url": "https://www.power-eng.com/gas/turbines/calpine-affirms-plan-to-build-more-natural-gas-plants-in-texas/",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Page names the Guadalupe Energy Center and 425 MW."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53b30",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "blocked",
+   "note": "fetch.py loaded only an empty script-built page. Not tried further within budget."
+  },
+  {
+   "url": "https://www.calpine.com/About-Us/News/CALPINE-AFFIRMS-AMBITIOUS-TEXAS-POWER-DEVELOPMENT-PROGRAM",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "dead",
+   "note": "Listed as gone in the brief. Replaced by the EIA table; Power Engineering carries the same release content."
+  }
+ ]
+}

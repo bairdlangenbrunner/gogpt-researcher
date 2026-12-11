@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "lane": "newunits",
+    "scope": {
+      "country": "United States",
+      "state": "Tennessee",
+      "postal": "tn",
+      "kind": "state",
+      "slug": "tennessee",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-10T13:16:29-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 1
+    }
+  },
+  "records": [
+    {
+      "gem_plant_id": "L100001023646",
+      "plant_name": "Johnsonville Combustion Turbine Plant 2",
+      "unit_name": "TC25-034",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "announced",
+        "Capacity (MW)": "276.0",
+        "Start year": "2028",
+        "Turbine/Engine Technology": "unknown"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+        ],
+        "Status Data Source": [
+          "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+        ],
+        "Capacity Data Source": [
+          "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+        ],
+        "Start Year Data Source": [
+          "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Berkeley Lab Queued Up workbook. Tab 03, TVA request 636: Humphreys County, gas, 276 MW, active, queued 2024-07-05, forecast in service 2028-01-01, point of interconnection Johnsonville Fossil Plant Station, current cluster TC25-034, study stage Cluster Study."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2024",
+          "period": "July",
+          "sources": [
+            "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+          ]
+        }
+      ],
+      "not_found": {
+        "Turbine/Engine Technology": "Searched the queue row, TVA's Johnsonville environmental reviews, TVA's news and power trade press; none describes a 2028 Johnsonville addition or names its design.",
+        "Owner(s)": "The queue row shows no applicant. The plant's owner in GEM is TVA."
+      },
+      "researcher_notes": "TVA queue request 636 is a 276 MW gas request that connects at the Johnsonville Fossil Plant station, in the 2025 cluster study, with a target date of January 1, 2028. It is not one of the ten aeroderivative units already built, which are requests 401 and 426 and are in GEM as units 1 to 10 of this plant. The Berkeley Lab file does not say whether it is more aeroderivative turbines, and no other document was found, so the technology is left blank. News in 2025 said TVA once considered moving the Cheatham County plant to New Johnsonville, which may be related but is not confirmed.",
+      "country": "United States",
+      "record_id": "L100001023646:new:tc25-034"
+    }
+  ]
+}

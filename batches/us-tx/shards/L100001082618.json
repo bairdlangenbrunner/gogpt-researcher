@@ -1,0 +1,120 @@
+{
+ "meta": {
+  "plant_id": "L100001082618",
+  "plant_name": "ONE Nuclear power station 2",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:19:14-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001093028",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "October 23, 2025: ONE Nuclear Energy said in a Business Wire release that it has picked two first sites, one in East Texas and one in Oklahoma, where it plans up to 2 GW of gas generation by 2028. It has no rights to either site until it signs definitive agreements with the site developers.\n\nhttps://finance.yahoo.com/news/one-nuclear-energy-become-public-110000799.html",
+     "refs": [
+      "https://finance.yahoo.com/news/one-nuclear-energy-become-public-110000799.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://finance.yahoo.com/news/one-nuclear-energy-become-public-110000799.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a dated entry for the announced step.\n\nSource:\n- A Business Wire release from October 23, 2025, shown on Yahoo Finance at https://finance.yahoo.com/news/one-nuclear-energy-become-public-110000799.html. The release says ONE Nuclear Energy has identified its first two priority development sites, one in Oklahoma and one in East Texas, to develop up to 2 GW of gas generation by 2028. It names MSB Global Services as the East Texas site developer and says the company has no rights to the site until definitive agreements are signed.\n\nWhat was not found:\n- I found no later report of a signed East Texas site agreement. A web search for ONE Nuclear and MSB Global Services returned nothing newer. Other ONE Nuclear news in 2026 concerns a Louisiana project and a West Texas partnership, not this site.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "October",
+       "sources": [
+        "https://finance.yahoo.com/news/one-nuclear-energy-become-public-110000799.html"
+       ],
+       "note": "ONE Nuclear Energy named East Texas as one of two first gas sites in a release dated October 23, 2025"
+      }
+     ]
+    },
+    "Latest Activity": {
+     "value": "Year: 2025, Month: 10, Day: 23",
+     "refs": [
+      "https://finance.yahoo.com/news/one-nuclear-energy-become-public-110000799.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://finance.yahoo.com/news/one-nuclear-energy-become-public-110000799.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The newest report I found about the East Texas site is the Business Wire release of October 23, 2025 at https://finance.yahoo.com/news/one-nuclear-energy-become-public-110000799.html. That is more than a year old, and no later report on this site turned up, so the project looks quiet."
+    }
+   },
+   "not_found": [
+    "Start year (2028 is the company's stated target for 2 GW across both sites, already in the database)",
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Backup Power",
+    "City",
+    "Owner(s)"
+   ],
+   "notes": "The only document found is the October 2025 release. It says up to 2 GW across two states and does not say how it splits, so the 1,000 MW figure in the database is an assumption by an earlier researcher. The release names Rolls-Royce Solutions America as a non-binding source of gas generators and does not say the engines are reciprocating. It does not say whether the power is routine or backup, so the Backup Power source could not be filled."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001093028",
+   "concern_type": "location",
+   "question": "Can the East Texas site be placed any better than the current approximate point?",
+   "finding": "The October 2025 release at https://finance.yahoo.com/news/one-nuclear-energy-become-public-110000799.html names East Texas and the developer MSB Global Services but gives no address, county or parcel. No county or city record, permit or queue entry naming the site turned up.",
+   "recommendation": "Leave the point at 30.86803, -95.38595 as approximate and leave City blank until a document names the site.",
+   "note": "I did not run the satellite step because there is no address or named neighbor to check. The TCEQ registry returned no match for this plant name (the permit harvest lists no regulated entity number).",
+   "refs": [
+    "https://finance.yahoo.com/news/one-nuclear-energy-become-public-110000799.html"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001093028",
+   "concern_type": "Capacity (MW)",
+   "question": "Is 1,000 MW the right size for the East Texas site?",
+   "finding": "The release at https://finance.yahoo.com/news/one-nuclear-energy-become-public-110000799.html says up to 2 GW of gas generation by 2028 across the two sites. The existing note in the database says the 2 GW was split evenly between Texas and Oklahoma. The release does not say that.",
+   "recommendation": "Keep 1,000 MW only if the project manager accepts the even split. Otherwise blank the capacity and note that the release gives 2 GW for both sites together.",
+   "note": "No site-level capacity was found in any later report.",
+   "refs": [
+    "https://finance.yahoo.com/news/one-nuclear-energy-become-public-110000799.html"
+   ]
+  }
+ ],
+ "newunits": [],
+ "monitor": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://finance.yahoo.com/news/one-nuclear-energy-become-public-110000799.html",
+   "used_for": [
+    "Status Detail",
+    "Latest Activity"
+   ],
+   "outcome": "verified",
+   "note": "Passed with East Texas, 2028, Oklahoma, 2 GW, MSB Global and Rolls-Royce."
+  },
+  {
+   "url": "https://www.barchart.com/story/news/2490909/one-nuclear-announces-strategic-collaboration-with-sunshine-partners-to-develop-joint-power-projects-in-west-texas",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "West Texas partnership, a different site."
+  }
+ ]
+}

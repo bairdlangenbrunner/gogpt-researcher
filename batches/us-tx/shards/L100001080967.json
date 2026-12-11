@@ -1,0 +1,142 @@
+{
+ "meta": {
+  "plant_id": "L100001080967",
+  "plant_name": "Titus data center power park",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:40:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001090989",
+   "unit_name": "Phase 1",
+   "findings": {
+    "Equipment Manufacturer/Model": {
+     "value": "INNIO Jenbacher: J620",
+     "refs": [
+      "https://www.datacenterdynamics.com/en/news/titus-signs-673mw-gas-engine-supply-deal-with-ab-energy-for-texas-data-center-parks/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.datacenterdynamics.com/en/news/titus-signs-673mw-gas-engine-supply-deal-with-ab-energy-for-texas-data-center-parks/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A Data Center Dynamics article from September 12, 2025 at https://www.datacenterdynamics.com/en/news/titus-signs-673mw-gas-engine-supply-deal-with-ab-energy-for-texas-data-center-parks/ says AB's units are 'powered by Jenbacher J620 engines'. This restates the current value with a link that is already in the database."
+    }
+   },
+   "not_found": [
+    "City",
+    "Backup Power",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Latest Activity",
+    "Operator(s)"
+   ],
+   "notes": "The article says the first 400 MW is to be commissioned by Q4 2027. I found no permit application, so I cannot date the pre-construction step."
+  },
+  {
+   "gem_unit_id": "G100001090990",
+   "unit_name": "Phase 2",
+   "findings": {
+    "Equipment Manufacturer/Model": {
+     "value": "INNIO Jenbacher: J620",
+     "refs": [
+      "https://www.datacenterdynamics.com/en/news/titus-signs-673mw-gas-engine-supply-deal-with-ab-energy-for-texas-data-center-parks/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.datacenterdynamics.com/en/news/titus-signs-673mw-gas-engine-supply-deal-with-ab-energy-for-texas-data-center-parks/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A Data Center Dynamics article from September 12, 2025 at https://www.datacenterdynamics.com/en/news/titus-signs-673mw-gas-engine-supply-deal-with-ab-energy-for-texas-data-center-parks/ says AB's units are 'powered by Jenbacher J620 engines'. This restates the current value with a link that is already in the database."
+    }
+   },
+   "not_found": [
+    "City",
+    "Backup Power",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Latest Activity",
+    "Operator(s)"
+   ],
+   "notes": "The article says the remaining capacity is online by mid-2028. I found no permit application, so I cannot date the pre-construction step."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001090989",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there any document that dates the pre-construction step for Titus Phase 1 and Phase 2?",
+   "finding": "I searched the Data Center Dynamics article from September 12, 2025, the Titus press release on PR Newswire, and the permit harvest for the state air permit system. None gives a permit application, a site, or a pre-construction date.",
+   "recommendation": "Leave Status Detail as it is. Search again once Titus names a site or files an air permit application.",
+   "note": "Opened: https://www.datacenterdynamics.com/en/news/titus-signs-673mw-gas-engine-supply-deal-with-ab-energy-for-texas-data-center-parks/ and https://www.prnewswire.com/news-releases/titus-low-carbon-ventures-secures-initial-673-mw-toward-multi-gigawatt-thermal-program-for-texas-data-center-sites-302554465.html. Both describe a 673 MW engine supply deal and name no county or address. The harvest found no matching permit. The state sites were down on December 10, 2026, so a records request could settle it.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/titus-signs-673mw-gas-engine-supply-deal-with-ab-energy-for-texas-data-center-parks/",
+    "https://www.prnewswire.com/news-releases/titus-low-carbon-ventures-secures-initial-673-mw-toward-multi-gigawatt-thermal-program-for-texas-data-center-sites-302554465.html"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001090989",
+   "concern_type": "location",
+   "question": "Where will the Titus power park be built?",
+   "finding": "No source I opened names a county, city or address. The database point near 31.42769, -99.28905 is approximate.",
+   "recommendation": "Leave the point and the blank City as they are until Titus names a site.",
+   "note": "Opened the same two documents. The company is based in Fort Worth. The release says it is in talks with tenants for planned campuses.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/titus-signs-673mw-gas-engine-supply-deal-with-ab-energy-for-texas-data-center-parks/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001090989",
+   "concern_type": "Backup Power",
+   "question": "Is Backup Power no correct for Titus?",
+   "finding": "The article describes behind-the-meter generation for routine power, with batteries. It does not use the words backup power.",
+   "recommendation": "Leave Backup Power as no. No document states it directly.",
+   "note": "Source: https://www.datacenterdynamics.com/en/news/titus-signs-673mw-gas-engine-supply-deal-with-ab-energy-for-texas-data-center-parks/.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/titus-signs-673mw-gas-engine-supply-deal-with-ab-energy-for-texas-data-center-parks/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/titus-signs-673mw-gas-engine-supply-deal-with-ab-energy-for-texas-data-center-parks/",
+   "used_for": [
+    "Equipment Manufacturer/Model",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Names the engines and the commissioning dates."
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/titus-low-carbon-ventures-secures-initial-673-mw-toward-multi-gigawatt-thermal-program-for-texas-data-center-sites-302554465.html",
+   "used_for": [
+    "Location",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "No site named."
+  }
+ ]
+}

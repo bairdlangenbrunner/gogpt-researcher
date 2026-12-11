@@ -1,0 +1,747 @@
+[
+ {
+  "id": "dep-apds",
+  "role": "permit_record",
+  "name": "Florida DEP Air Permit Documents Search (every state air permit by facility, with the zipped permit documents)",
+  "url": "https://fldep.dep.state.fl.us/air/emission/apds/default.asp",
+  "what": "The complete record of Florida air permits and projects: construction (AC), FESOP (AF), operation (AO) and Title V (AV) versions, each with a final, proposed and draft zip. The form posts to listpermits.asp, which paints a progress bar; the real call is the GET to listpermits_get_data.asp (next entry). scopes/us-fl/harvest_permits.py searches SIC 49 and SIC 73 county by county, then data center, utility and project words, then matches every facility to a GEM plant by name and county, and searches by name for every GEM plant and every lead. A statewide SIC search is cut off, so the harvester goes county by county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Air Permit Documents Search"
+  }
+ },
+ {
+  "id": "dep-apds-results",
+  "role": "permit_record",
+  "name": "Florida DEP Air Permit Documents Search results call (listpermits_get_data.asp, sample: Shady Hills)",
+  "url": "https://fldep.dep.state.fl.us/air/emission/apds/listpermits_get_data.asp?form_name=frm_facility&selCounty=0&txtFacilityID=&txtSIC=&txtSite=Shady+Hills&txtCity=&txtOwner=",
+  "what": "The GET behind the search form (fields txtFacilityID, txtSIC, selCounty, txtCity, txtSite, txtOwner). It returns every matching facility with each project number (0310047-025-AV), name and the final, proposed and draft zip addresses at https://arm-permit2k.dep.state.fl.us/adh/prod/pdf_permit_zip_files/. A zip is slow (about 6 MB a minute) and holds the permit, final determination, notice and appendices as PDFs. Read by scopes/us-fl/harvest_permits.py for every GEM plant and every lead.",
+  "proof": {
+   "kind": "html",
+   "expect": "SHADY HILLS GENERATING STATION"
+  }
+ },
+ {
+  "id": "dep-apds-drafts",
+  "role": "permit_notices",
+  "name": "Florida DEP draft and proposed permits (the public notice stage inside the permit search)",
+  "url": "https://fldep.dep.state.fl.us/air/emission/apds/listpermits_get_data.asp?form_name=frm_facility&selCounty=0&txtFacilityID=&txtSIC=&txtSite=Shady+Hills&txtCity=&txtOwner=",
+  "what": "Each project in the permit search carries its Draft and Proposed versions beside the Final, posted when the notice of intent is published, so a project with only a draft or proposed row is an application at public notice. harvest_permits.py lists them in work/permits/_applications.md. This is a notice feed only for permits that go to public notice; the permit search above is the record. Newspaper notices are mirrored at floridapublicnotices.com.",
+  "proof": {
+   "kind": "html",
+   "expect": "Draft"
+  }
+ },
+ {
+  "id": "floridapublicnotices",
+  "role": "permit_notices",
+  "name": "Florida Public Notices (newspaper legal notices, including DEP notices of intent to issue air permits)",
+  "url": "https://floridapublicnotices.com/",
+  "what": "Newspaper legal notices statewide: DEP Notices of Intent to Issue Air Permit with the draft permit address, county rezoning and zoning notices, and utility notices. Searched by county and by 'Department of Environmental Protection' for each lead; it lists only what was advertised.",
+  "proof": {
+   "kind": "html",
+   "expect": "Florida Public Notices"
+  }
+ },
+ {
+  "id": "dep-airinfo",
+  "role": "other",
+  "name": "Florida DEP AirInfo facility page (compliance and emissions by facility, sample: Shady Hills)",
+  "url": "https://prodapps.dep.state.fl.us/darm-aircom/public/showPIFacInformationAction?armsFacilityId=6750",
+  "what": "Compliance and emissions information for one facility, linked from each facility in the permit search by armsFacilityId: emission units, annual operating reports and inspections. Used to confirm unit counts and fuel for a permitted plant.",
+  "proof": {
+   "kind": "html",
+   "expect": "Facility"
+  }
+ },
+ {
+  "id": "dep-oculus",
+  "role": "permit_record",
+  "name": "Florida DEP Oculus electronic document system (permit applications, engineering reviews, correspondence)",
+  "url": "https://depedms.dep.state.fl.us/Oculus/servlet/login",
+  "what": "DEP's document repository for permitting records beyond the permit zips: applications, engineering reports, correspondence and compliance files, searched by facility ID or name. It goes read-only on 2026-12-02 and is replaced by a Laserfiche system on 2026-12-08 (see dep-edms-transition); a direct file link keeps working and redirects, a parameterized search link does not. The sweep opens it by facility name for each lead after harvest_permits.py names the facility ID. searched by name for every GEM plant and every lead.",
+  "proof": {
+   "kind": "html",
+   "expect": "Oculus"
+  }
+ },
+ {
+  "id": "dep-edms-transition",
+  "role": "other",
+  "name": "Florida DEP notice of the Oculus replacement (Laserfiche EDMS, 2026-12-08)",
+  "url": "https://floridadep.gov/otis/otis/content/information-edms-transition",
+  "what": "Oculus goes read-only 2026-12-02 and the new document system goes live 2026-12-08. The new public search address was not found on 2026-12-10 (the page says only that Oculus links redirect). Check this page and the DEP public records page for the new address before the sweep reads engineering documents.",
+  "proof": {
+   "kind": "html",
+   "expect": "Laserfiche"
+  }
+ },
+ {
+  "id": "dep-siting-in-process",
+  "role": "commission_docket",
+  "name": "Florida DEP Siting Coordination Office: power plant applications and modifications in process",
+  "url": "https://floridadep.gov/water/siting-coordination-office/content/projects-process",
+  "what": "Power Plant Siting Act (75 MW and up) applications and modifications in process: on 2026-12-10 JEA St. Johns River Power Park Unit 3 and the Tampa Electric Big Bend Unit 4 modification (Mod V, petition 2026-06-08). Read by scopes/us-fl/harvest_psc.py, which downloads every linked petition.",
+  "proof": {
+   "kind": "html",
+   "expect": "Applications in Process"
+  }
+ },
+ {
+  "id": "dep-siting-certified",
+  "role": "commission_docket",
+  "name": "Florida DEP certified power plant facilities and their conditions of certification",
+  "url": "https://floridadep.gov/water/siting-coordination-office/content/conditions-certification",
+  "what": "Every certified plant by siting case number (PA74-02 and later) with the conditions of certification, which name units and fuels (Shady Hills PA18-59 2025, Okeechobee PA15-58, Big Bend PA79-12, Stanton PA81-14 and others). Opened for every GEM plant on the list.",
+  "proof": {
+   "kind": "html",
+   "expect": "Conditions of Certification"
+  }
+ },
+ {
+  "id": "dep-siting-bigbend-petition",
+  "role": "commission_docket",
+  "name": "Tampa Electric Big Bend Unit 4 modification petition (Siting Act Mod V, 2026-06-08)",
+  "url": "https://publicfiles.dep.state.fl.us/Siting/Outgoing/TECO_Big_Bend/Mod_V_Unit4_Modernization/20260608_BB_Unit4_Mod_V_Petition.pdf",
+  "what": "The petition to rebuild Big Bend unit 4 as a combined cycle unit, filed after the April 2026 plan. A sample of the publicfiles.dep.state.fl.us documents the siting page links.",
+  "proof": {
+   "kind": "pdf",
+   "expect": "Big Bend"
+  },
+  "human_wall": "The petition PDF is a scan with no text layer. A person opens it from the publicfiles.dep.state.fl.us address and reads the unit 4 rebuild details, or the stage-B agent OCRs it. The siting page text and the April 2026 Tampa Electric plan carry the same facts."
+ },
+ {
+  "id": "local-air-pinellas",
+  "role": "permit_record",
+  "name": "Pinellas County Air Quality (local air permits, Bayboro and P L Bartow area)",
+  "url": "https://pinellas.gov/air-quality/",
+  "what": "Pinellas County runs its own air program under a DEP delegation; its permit list is searched by name for every GEM plant and every lead in the county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Air Quality"
+  }
+ },
+ {
+  "id": "local-air-duval",
+  "role": "permit_record",
+  "name": "City of Jacksonville Environmental Quality Division (local air permits, Duval County)",
+  "url": "https://www.coj.net/departments/neighborhoods/environmental-quality",
+  "what": "Jacksonville runs its own air permits; searched by name for every GEM plant in Duval County and every lead (Northside, Kennedy, Brandy Branch, Greenland, Power Island).",
+  "proof": {
+   "kind": "html",
+   "expect": "Environmental Quality"
+  }
+ },
+ {
+  "id": "local-air-hillsborough",
+  "role": "permit_record",
+  "name": "Hillsborough County Environmental Protection Commission air permits (Big Bend, Bayside, South Tampa)",
+  "url": "https://www.epchc.org/service-areas/air-quality",
+  "what": "The EPC issues air permits in Hillsborough County; searched by name for every GEM plant and every lead there. The site answers 403 to plain curl; the fetch ladder is tried at run time.",
+  "proof": {
+   "kind": "html",
+   "expect": "Air"
+  },
+  "human_wall": "The EPC site answers a 403 to curl and the fetch ladder. A person opens epchc.org Air Management permit documents in a browser and exports the permit list for Hillsborough County, or asks the EPC records office for permits at Big Bend, Bayside and South Tampa since 2023."
+ },
+ {
+  "id": "local-air-miamidade",
+  "role": "permit_record",
+  "name": "Miami-Dade DERM air permits (Turkey Point area and county data centers)",
+  "url": "https://www.miamidade.gov/global/economy/environment/air-quality.page",
+  "what": "Miami-Dade Environmental Resources Management issues air permits; searched by name for every GEM plant and every lead in the county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Air"
+  },
+  "human_wall": "miamidade.gov answers a 403 to curl and the fetch ladder. A person opens the DERM air permit search in a browser and exports Turkey Point and any generator or data center permits since 2023, or emails DERM for them."
+ },
+ {
+  "id": "local-air-broward",
+  "role": "permit_record",
+  "name": "Broward County Environmental Permitting air program",
+  "url": "https://www.broward.org/Environment",
+  "what": "Broward County keeps its own air permit records; searched by name for every GEM plant (Lauderdale, Port Everglades) and every lead in the county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Air"
+  }
+ },
+ {
+  "id": "local-air-orange",
+  "role": "permit_record",
+  "name": "Orange County Environmental Protection Division (air permits, Stanton and Sand Lake area)",
+  "url": "https://www.orangecountyfl.net/",
+  "what": "Orange County runs its own air program; searched by name for every GEM plant and every lead in the county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Orange County"
+  }
+ },
+ {
+  "id": "epa-echo-fl",
+  "role": "permit_record",
+  "name": "EPA ECHO air facility list for Florida (SIC 4911)",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=FL&p_sic=4911",
+  "what": "A second facility list by state and SIC code (4911 electric services, 7374 data processing) as JSON, searched by name for every GEM plant as a cross-check on the DEP list. get_facilities returns a query id; get_qid pages the rows.",
+  "proof": {
+   "kind": "json"
+  }
+ },
+ {
+  "id": "psc-docket-api",
+  "role": "commission_docket",
+  "name": "Florida PSC docket API: docket title and schedule (sample: JEA need case 20260087)",
+  "url": "https://pscweb.floridapsc.com/api/ClerkOffice/DocketDetailsByDocketsNo?pageNumber=1&pageSize=1&sortFieldName=&sortingOrder=&docketNo=20260087&searchKey=",
+  "what": "The open JSON behind floridapsc.com (an Angular site). SearchDocketsByDocketNumber?docketNumber=<prefix> lists docket numbers (100 at most); DocketDetailsByDocketsNo gives the title and events; the title search misses some dockets (the JEA case), so scopes/us-fl/harvest_psc.py scans numbers from 2023 on. The suffix (-EM municipal or cooperative, -EI investor-owned) is not in the API.",
+  "proof": {
+   "kind": "json"
+  }
+ },
+ {
+  "id": "psc-filings-api",
+  "role": "commission_docket",
+  "name": "Florida PSC docket filings API (every filing with its PDF link)",
+  "url": "https://pscweb.floridapsc.com/api/ClerkOffice/PSCDocketFilingsDetails?pageNumber=1&pageSize=50&sortFieldName=&sortingOrder=&docketNumber=20260087&documentType=",
+  "what": "Every filing in a docket: document number, date, description and the file link at https://www.floridapsc.com/pscfiles/library/filings/<year>/<doc>/<doc>.pdf. harvest_psc.py downloads the petition, testimony, orders and staff recommendations of each generation, need, large load and purchase docket.",
+  "proof": {
+   "kind": "json"
+  }
+ },
+ {
+  "id": "psc-docket-page",
+  "role": "commission_docket",
+  "name": "Florida PSC Clerk's Office docket page (human view)",
+  "url": "https://www.floridapsc.com/ClerkOffice/DocketFiling?docketNo=20260087",
+  "what": "The docket page citations use. The page is an Angular shell for the fetch tool; the facts come from the API entries above.",
+  "proof": {
+   "kind": "html",
+   "expect": "Florida PSC"
+  }
+ },
+ {
+  "id": "psc-order-pdf",
+  "role": "commission_docket",
+  "name": "Florida PSC final order approving JEA's need determination (sample filing)",
+  "url": "https://www.floridapsc.com/pscfiles/library/filings/2026/06239-2026/06239-2026.pdf",
+  "what": "Order PSC-2026-0323-FOF-EM of 2026-09-09: need found for St. Johns River Power Park unit 3, 675 MW (check the figures in the order).",
+  "proof": {
+   "kind": "pdf",
+   "expect": "Power Park"
+  }
+ },
+ {
+  "id": "psc-dockets-scan",
+  "role": "commission_docket",
+  "name": "Florida PSC docket numbers 2023 to 2026 (scan list)",
+  "url": "https://pscweb.floridapsc.com/api/ClerkOffice/SearchDocketsByDocketNumber?docketNumber=202601",
+  "what": "The list of docket numbers by prefix, used by the scan. Generation dockets since 2023 are few: 20260087 (JEA need), 20260053 (Bayside unit 2 outage review), 20250036 and 20230129 (Tampa Electric purchased power with Hillsborough and Pasco counties), the large load tariff dockets 20250113, 20260064, 20260146, 20260148 and 20260149, and the transmission need cases 20250078, 20260020 and 20260143.",
+  "proof": {
+   "kind": "json"
+  }
+ },
+ {
+  "id": "psc-tysp-directory",
+  "role": "resource_plan",
+  "name": "Florida PSC Ten-Year Site Plan directory 2026 (open listing: every utility's plan, the staff review, Appendix A, FRCC plans)",
+  "url": "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/",
+  "what": "An open directory listing of the 2026 filings: FPL, Duke Energy Florida (and DEF-revised), Tampa Electric, JEA, OUC, FMPA (two), Seminole, Lakeland, Gainesville (and GRU-revised), Tallahassee, Review.pdf (commission staff review), AppendixA.pdf and the FRCC load and resource plans. Earlier years are the same path with 2025, 2024 and so on. Read by scripts/irp_plans.py from scopes/us-fl/irp_plans.json.",
+  "proof": {
+   "kind": "html",
+   "expect": "AppendixA"
+  }
+ },
+ {
+  "id": "tysp-fpl",
+  "role": "resource_plan",
+  "name": "2026 Ten-Year Site Plan: Florida Power & Light",
+  "url": "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf",
+  "what": "The newest filing of Florida Power & Light (see scopes/us-fl/irp_plans.json). Read from start to end by irp_plans.py, including every table of generating units, planned additions and retirements.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "tysp-def",
+  "role": "resource_plan",
+  "name": "2026 Ten-Year Site Plan: Duke Energy Florida",
+  "url": "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf",
+  "what": "The newest filing of Duke Energy Florida (see scopes/us-fl/irp_plans.json). Read from start to end by irp_plans.py, including every table of generating units, planned additions and retirements.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "tysp-tampa-electric",
+  "role": "resource_plan",
+  "name": "2026 Ten-Year Site Plan: Tampa Electric",
+  "url": "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf",
+  "what": "The newest filing of Tampa Electric (see scopes/us-fl/irp_plans.json). Read from start to end by irp_plans.py, including every table of generating units, planned additions and retirements.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "tysp-jea",
+  "role": "resource_plan",
+  "name": "2026 Ten-Year Site Plan: JEA",
+  "url": "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/JEA.pdf",
+  "what": "The newest filing of JEA (see scopes/us-fl/irp_plans.json). Read from start to end by irp_plans.py, including every table of generating units, planned additions and retirements.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "tysp-ouc",
+  "role": "resource_plan",
+  "name": "2026 Ten-Year Site Plan: Orlando Utilities Commission",
+  "url": "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Orlando%20Utilities%20Commission.pdf",
+  "what": "The newest filing of Orlando Utilities Commission (see scopes/us-fl/irp_plans.json). Read from start to end by irp_plans.py, including every table of generating units, planned additions and retirements.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "tysp-fmpa",
+  "role": "resource_plan",
+  "name": "2026 Ten-Year Site Plan: Florida Municipal Power Agency",
+  "url": "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Municipal%20Power%20Agency.pdf",
+  "what": "The newest filing of Florida Municipal Power Agency (see scopes/us-fl/irp_plans.json). Read from start to end by irp_plans.py, including every table of generating units, planned additions and retirements.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "tysp-seminole",
+  "role": "resource_plan",
+  "name": "2026 Ten-Year Site Plan: Seminole Electric Cooperative",
+  "url": "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Seminole%20Electric%20Cooperative.pdf",
+  "what": "The newest filing of Seminole Electric Cooperative (see scopes/us-fl/irp_plans.json). Read from start to end by irp_plans.py, including every table of generating units, planned additions and retirements.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "tysp-lakeland",
+  "role": "resource_plan",
+  "name": "2026 Ten-Year Site Plan: Lakeland Electric",
+  "url": "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Lakeland%20Electric.pdf",
+  "what": "The newest filing of Lakeland Electric (see scopes/us-fl/irp_plans.json). Read from start to end by irp_plans.py, including every table of generating units, planned additions and retirements.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "tysp-gru",
+  "role": "resource_plan",
+  "name": "2026 Ten-Year Site Plan: Gainesville Regional Utilities",
+  "url": "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/GRU-revised.pdf",
+  "what": "The newest filing of Gainesville Regional Utilities (see scopes/us-fl/irp_plans.json). Read from start to end by irp_plans.py, including every table of generating units, planned additions and retirements.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "tysp-tallahassee",
+  "role": "resource_plan",
+  "name": "2026 Ten-Year Site Plan: City of Tallahassee",
+  "url": "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/City%20of%20Tallahassee.pdf",
+  "what": "The newest filing of City of Tallahassee (see scopes/us-fl/irp_plans.json). Read from start to end by irp_plans.py, including every table of generating units, planned additions and retirements.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "tysp-psc-review",
+  "role": "resource_plan",
+  "name": "2026 Ten-Year Site Plan: commission staff Review of the 2026 Ten-Year Site Plans",
+  "url": "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Review.pdf",
+  "what": "The newest filing of commission staff Review of the 2026 Ten-Year Site Plans (see scopes/us-fl/irp_plans.json). Read from start to end by irp_plans.py, including every table of generating units, planned additions and retirements.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "tysp-appendix-a",
+  "role": "resource_plan",
+  "name": "2026 Ten-Year Site Plan: Appendix A, unit tables for every plan",
+  "url": "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/AppendixA.pdf",
+  "what": "The newest filing of Appendix A, unit tables for every plan (see scopes/us-fl/irp_plans.json). Read from start to end by irp_plans.py, including every table of generating units, planned additions and retirements.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "lbnl-queued-up",
+  "role": "queue",
+  "name": "Berkeley Lab Queued Up interconnection queue file (FPL, Duke, TEC, JEA, OUC, SEC and Gulf rows for Florida)",
+  "url": "https://emp.lbl.gov/queues",
+  "what": "The open workbook (through the end of 2025) with every Florida utility queue; read by scripts/pull_queues.py through scopes/us-fl/queues.json (908 Florida rows on 2026-12-10, 14 live gas or oil requests to answer). Requests filed in 2026 are missing.",
+  "proof": {
+   "kind": "html",
+   "expect": "Queued Up"
+  }
+ },
+ {
+  "id": "oasis-fpl",
+  "role": "queue",
+  "name": "Florida Power and Light generator interconnection queue (OATI OASIS)",
+  "url": "https://www.oasis.oati.com/FPL/index.html",
+  "what": "The utility's own queue posting on OATI OASIS. The page is a framed application that answers a 455 byte stub (insecure certificate); no public file address is known.",
+  "proof": {
+   "kind": "html",
+   "expect": "OASIS",
+   "insecure": true
+  },
+  "human_wall": "The Florida Power and Light queue sits behind the OATI OASIS framed application with no public file. Tried 2026-12-10: the fetch ladder (455 byte frame), guessed document folders under /woa/docs (404), Wayback (templates only) and interconnection.fyi (a lead list only). A person opens the queue in a browser and exports it, or asks the utility for the list. The Berkeley Lab file covers requests through 2025."
+ },
+ {
+  "id": "oasis-duke",
+  "role": "queue",
+  "name": "Duke Energy Florida generator interconnection queue (OATI OASIS)",
+  "url": "https://www.oasis.oati.com/DUK/index.html",
+  "what": "The utility's own queue posting on OATI OASIS. The page is a framed application that answers a 455 byte stub (insecure certificate); no public file address is known.",
+  "proof": {
+   "kind": "html",
+   "expect": "OASIS",
+   "insecure": true
+  },
+  "human_wall": "The Duke Energy Florida queue sits behind the OATI OASIS framed application with no public file. Tried 2026-12-10: the fetch ladder (455 byte frame), guessed document folders under /woa/docs (404), Wayback (templates only) and interconnection.fyi (a lead list only). A person opens the queue in a browser and exports it, or asks the utility for the list. The Berkeley Lab file covers requests through 2025."
+ },
+ {
+  "id": "oasis-tec",
+  "role": "queue",
+  "name": "Tampa Electric generator interconnection queue (OATI OASIS)",
+  "url": "https://www.oasis.oati.com/TEC/index.html",
+  "what": "The utility's own queue posting on OATI OASIS. The page is a framed application that answers a 455 byte stub (insecure certificate); no public file address is known.",
+  "proof": {
+   "kind": "html",
+   "expect": "OASIS",
+   "insecure": true
+  },
+  "human_wall": "The Tampa Electric queue sits behind the OATI OASIS framed application with no public file. Tried 2026-12-10: the fetch ladder (455 byte frame), guessed document folders under /woa/docs (404), Wayback (templates only) and interconnection.fyi (a lead list only). A person opens the queue in a browser and exports it, or asks the utility for the list. The Berkeley Lab file covers requests through 2025."
+ },
+ {
+  "id": "oasis-jea",
+  "role": "queue",
+  "name": "JEA generator interconnection queue (OATI OASIS)",
+  "url": "https://www.oasis.oati.com/JEA/index.html",
+  "what": "The utility's own queue posting on OATI OASIS. The page is a framed application that answers a 455 byte stub (insecure certificate); no public file address is known.",
+  "proof": {
+   "kind": "html",
+   "expect": "OASIS",
+   "insecure": true
+  },
+  "human_wall": "The JEA queue sits behind the OATI OASIS framed application with no public file. Tried 2026-12-10: the fetch ladder (455 byte frame), guessed document folders under /woa/docs (404), Wayback (templates only) and interconnection.fyi (a lead list only). A person opens the queue in a browser and exports it, or asks the utility for the list. The Berkeley Lab file covers requests through 2025."
+ },
+ {
+  "id": "oasis-seminole",
+  "role": "queue",
+  "name": "Seminole Electric generator interconnection queue (OATI OASIS)",
+  "url": "https://www.oasis.oati.com/SEC/index.html",
+  "what": "The utility's own queue posting on OATI OASIS. The page is a framed application that answers a 455 byte stub (insecure certificate); no public file address is known.",
+  "proof": {
+   "kind": "html",
+   "expect": "OASIS",
+   "insecure": true
+  },
+  "human_wall": "The Seminole Electric queue sits behind the OATI OASIS framed application with no public file. Tried 2026-12-10: the fetch ladder (455 byte frame), guessed document folders under /woa/docs (404), Wayback (templates only) and interconnection.fyi (a lead list only). A person opens the queue in a browser and exports it, or asks the utility for the list. The Berkeley Lab file covers requests through 2025."
+ },
+ {
+  "id": "local-legistar",
+  "role": "local_records",
+  "name": "Legistar open API (Jacksonville, Miami-Dade, Broward, Polk, Alachua, Palm Beach, Fort Lauderdale and Martin)",
+  "url": "https://webapi.legistar.com/v1/jaxcityc/events?$top=1",
+  "what": "Local planning records are opened for every lead and every in-development plant: agendas, packets, minutes, rezonings, special exceptions, development agreements and tax abatements of the county and city where the site is. Eight Florida bodies answer https://webapi.legistar.com/v1/<client>/events with a browser User-Agent: jaxcityc, miamidade, broward, polkcountyfl, alachua, pbc, fortlauderdale and martin. Read by scopes/us-fl/harvest_local.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "EventAgendaFile"
+  }
+ },
+ {
+  "id": "local-civicclerk",
+  "role": "local_records",
+  "name": "CivicClerk open API (Seminole, Lake and Okeechobee counties)",
+  "url": "https://seminolefl.api.civicclerk.com/v1/Events?$top=1",
+  "what": "Local planning records are opened for every lead and every in-development plant: agendas, packets, minutes, rezonings, special exceptions, development agreements and tax abatements of the county and city where the site is. Read by scopes/us-fl/harvest_local.py (tenants seminolefl, lakecountyfl, okeechobeefl).",
+  "proof": {
+   "kind": "json"
+  }
+ },
+ {
+  "id": "local-desoto",
+  "role": "local_records",
+  "name": "DeSoto County Commission agenda center (DCIP data center on the former Arcadia plant site)",
+  "url": "https://www.desotobocc.com/AgendaCenter",
+  "what": "Local planning records are opened for every lead and every in-development plant: agendas, packets, minutes, rezonings, special exceptions, development agreements and tax abatements of the county and city where the site is. DeSoto County voted in March 2026 to rezone 34 acres at the decommissioned power plant for DCIP Group's first data center; the commission and planning board agendas are read for every item on it.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "local-santarosa",
+  "role": "local_records",
+  "name": "Santa Rosa County Commission agenda center",
+  "url": "https://www.santarosa.fl.gov/AgendaCenter",
+  "what": "Local planning records are opened for every lead and every in-development plant: agendas, packets, minutes, rezonings, special exceptions, development agreements and tax abatements of the county and city where the site is. Read by harvest_local.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "local-sumter",
+  "role": "local_records",
+  "name": "Sumter County Commission agenda center (data center leads)",
+  "url": "https://www.sumtercountyfl.gov/AgendaCenter",
+  "what": "Local planning records are opened for every lead and every in-development plant: agendas, packets, minutes, rezonings, special exceptions, development agreements and tax abatements of the county and city where the site is. Read by harvest_local.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "local-pinellas",
+  "role": "local_records",
+  "name": "Pinellas County Commission (Granicus)",
+  "url": "https://pinellas.granicus.com/ViewPublisher.php?view_id=2",
+  "what": "Local planning records are opened for every lead and every in-development plant: agendas, packets, minutes, rezonings, special exceptions, development agreements and tax abatements of the county and city where the site is. Read by harvest_local.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "Pinellas"
+  }
+ },
+ {
+  "id": "local-tampa",
+  "role": "local_records",
+  "name": "City of Tampa Clerk (council agendas)",
+  "url": "https://www.tampa.gov/city-clerk",
+  "what": "Local planning records are opened for every lead and every in-development plant: agendas, packets, minutes, rezonings, special exceptions, development agreements and tax abatements of the county and city where the site is. Read by harvest_local.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "Clerk"
+  }
+ },
+ {
+  "id": "local-manatee",
+  "role": "local_records",
+  "name": "Manatee County government (commission agendas)",
+  "url": "https://www.mymanatee.org/",
+  "what": "Local planning records are opened for every lead and every in-development plant: agendas, packets, minutes, rezonings, special exceptions, development agreements and tax abatements of the county and city where the site is. Read by harvest_local.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "Manatee"
+  }
+ },
+ {
+  "id": "local-other-counties",
+  "role": "local_records",
+  "name": "Other county and city bodies read by name search (Orange, Osceola, Brevard, Volusia, Hillsborough, Lee, Collier, Leon, Marion, Pasco, Citrus, Hernando, Highlands, Hardee, Putnam, Escambia, St. Lucie, Suwannee)",
+  "url": "https://www.hardeecounty.net/",
+  "what": "Local planning records are opened for every lead and every in-development plant: agendas, packets, minutes, rezonings, special exceptions, development agreements and tax abatements of the county and city where the site is. Each body's own agenda site is tried by harvest_local.py through the fetch ladder; the bodies it cannot read are in the harvest's not-scripted list and the sweep name-searches them by county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Hardee"
+  },
+  "human_wall": "Several county agenda sites answer 403 or build the file list by script (Orange, Osceola, Brevard, Volusia, Hillsborough, Lee, Collier, Leon, Marion). The harvest lists each with what was tried; the sweep reads their agendas by name search, and a person emails the clerk for any agenda that names a data center generator or a gas plant. This is a list of bodies, not one site."
+ },
+ {
+  "id": "fpl-site",
+  "role": "resource_plan",
+  "name": "Florida Power & Light company site (plans, projects, Vandolah purchase)",
+  "url": "https://www.fpl.com/",
+  "what": "The utility's own pages, searched for newer plans, board packets, project announcements and press releases than the 2026 Ten-Year Site Plan.",
+  "proof": {
+   "kind": "html",
+   "expect": "FPL"
+  }
+ },
+ {
+  "id": "jea-site",
+  "role": "resource_plan",
+  "name": "JEA (board agendas and Power Island project pages)",
+  "url": "https://www.jea.com/",
+  "what": "The utility's own pages, searched for newer plans, board packets, project announcements and press releases than the 2026 Ten-Year Site Plan.",
+  "proof": {
+   "kind": "html",
+   "expect": "JEA"
+  },
+  "human_wall": "www.jea.com answers the fetch ladder with a 5 KB script challenge page. A person opens jea.com in a browser for board agendas and Power Island news newer than the 2026 Ten-Year Site Plan; the plan PDF is the read copy."
+ },
+ {
+  "id": "ouc-site",
+  "role": "resource_plan",
+  "name": "Orlando Utilities Commission",
+  "url": "https://www.ouc.com/",
+  "what": "The utility's own pages, searched for newer plans, board packets, project announcements and press releases than the 2026 Ten-Year Site Plan.",
+  "proof": {
+   "kind": "html",
+   "expect": "OUC"
+  }
+ },
+ {
+  "id": "tampaelectric-site",
+  "role": "resource_plan",
+  "name": "Tampa Electric (Big Bend modernization, Polk, Bayside)",
+  "url": "https://www.tampaelectric.com/",
+  "what": "The utility's own pages, searched for newer plans, board packets, project announcements and press releases than the 2026 Ten-Year Site Plan.",
+  "proof": {
+   "kind": "html",
+   "expect": "Tampa Electric"
+  }
+ },
+ {
+  "id": "fmpa-site",
+  "role": "resource_plan",
+  "name": "Florida Municipal Power Agency (Executive Committee and Board)",
+  "url": "https://www.fmpa.com/",
+  "what": "The utility's own pages, searched for newer plans, board packets, project announcements and press releases than the 2026 Ten-Year Site Plan.",
+  "proof": {
+   "kind": "html",
+   "expect": "FMPA"
+  }
+ },
+ {
+  "id": "lakeland-site",
+  "role": "resource_plan",
+  "name": "Lakeland Electric",
+  "url": "https://www.lakelandelectric.com/",
+  "what": "The utility's own pages, searched for newer plans, board packets, project announcements and press releases than the 2026 Ten-Year Site Plan.",
+  "proof": {
+   "kind": "html",
+   "expect": "Lakeland"
+  }
+ },
+ {
+  "id": "gru-site",
+  "role": "resource_plan",
+  "name": "Gainesville Regional Utilities (Deerhaven)",
+  "url": "https://www.gru.com/",
+  "what": "The utility's own pages, searched for newer plans, board packets, project announcements and press releases than the 2026 Ten-Year Site Plan.",
+  "proof": {
+   "kind": "html",
+   "expect": "Gainesville"
+  }
+ },
+ {
+  "id": "kua-site",
+  "role": "resource_plan",
+  "name": "Kissimmee Utility Authority (Cane Island co-owner)",
+  "url": "https://www.kua.com/",
+  "what": "The utility's own pages, searched for newer plans, board packets, project announcements and press releases than the 2026 Ten-Year Site Plan.",
+  "proof": {
+   "kind": "html",
+   "expect": "Kissimmee"
+  }
+ },
+ {
+  "id": "duke-florida-site",
+  "role": "resource_plan",
+  "name": "Duke Energy Florida power plants and projects",
+  "url": "https://www.duke-energy.com/our-company/about-us/power-plants",
+  "what": "Duke Energy Florida's plant list and project pages; the carolinas resource plan covers other states only (scopes/us-nc/duke_lib.py reads that, not needed here).",
+  "proof": {
+   "kind": "html",
+   "expect": "Power Plants"
+  }
+ },
+ {
+  "id": "seminole-site",
+  "role": "resource_plan",
+  "name": "Seminole Electric Cooperative",
+  "url": "https://www.seminole-electric.com/",
+  "what": "Seminole's own pages (board materials, new generation announcements); the site answers a 403 to curl, so the fetch ladder is tried.",
+  "proof": {
+   "kind": "html",
+   "expect": "Seminole"
+  }
+ },
+ {
+  "id": "sec-edgar-nextera",
+  "role": "other",
+  "name": "SEC EDGAR filings for NextEra Energy (FPL)",
+  "url": "https://data.sec.gov/submissions/CIK0000753308.json",
+  "what": "10-K and 8-K filings that name FPL generating plans, the Vandolah purchase and new gas. Needs a declared user agent.",
+  "proof": {
+   "kind": "json"
+  }
+ },
+ {
+  "id": "sunbiz",
+  "role": "other",
+  "name": "Florida Division of Corporations business search (Sunbiz)",
+  "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByName",
+  "what": "Owner and registered agent for a project LLC named in a permit or agenda.",
+  "proof": {
+   "kind": "html",
+   "expect": "Sunbiz"
+  }
+ },
+ {
+  "id": "floridaphoenix",
+  "role": "other",
+  "name": "Florida Phoenix coverage",
+  "url": "https://floridaphoenix.com/",
+  "what": "News on Florida plants, need cases and data center projects; a lead only.",
+  "proof": {
+   "kind": "html",
+   "expect": "Florida Phoenix"
+  }
+ },
+ {
+  "id": "tampabay",
+  "role": "other",
+  "name": "Tampa Bay Times coverage",
+  "url": "https://www.tampabay.com/",
+  "what": "News on Florida plants, need cases and data center projects; a lead only.",
+  "proof": {
+   "kind": "html",
+   "expect": "Tampa Bay"
+  }
+ },
+ {
+  "id": "wusf",
+  "role": "other",
+  "name": "WUSF coverage",
+  "url": "https://www.wusf.org/",
+  "what": "News on Florida plants, need cases and data center projects; a lead only.",
+  "proof": {
+   "kind": "html",
+   "expect": "WUSF"
+  }
+ },
+ {
+  "id": "news4jax",
+  "role": "other",
+  "name": "News4JAX (JEA coverage) coverage",
+  "url": "https://www.news4jax.com/",
+  "what": "News on Florida plants, need cases and data center projects; a lead only.",
+  "proof": {
+   "kind": "html",
+   "expect": "News4JAX"
+  }
+ },
+ {
+  "id": "utilitydive-fl",
+  "role": "other",
+  "name": "Utility Dive coverage",
+  "url": "https://www.utilitydive.com/",
+  "what": "News on Florida plants, need cases and data center projects; a lead only.",
+  "proof": {
+   "kind": "html",
+   "expect": "Utility Dive"
+  }
+ },
+ {
+  "id": "mysuncoast",
+  "role": "other",
+  "name": "My Suncoast (DeSoto data center coverage) coverage",
+  "url": "https://www.mysuncoast.com/2026/05/26/developers-push-massive-data-center-complex-desoto-county-amid-backlash/",
+  "what": "News on Florida plants, need cases and data center projects; a lead only.",
+  "proof": {
+   "kind": "html",
+   "expect": "DeSoto"
+  }
+ }
+]

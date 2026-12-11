@@ -1,0 +1,1180 @@
+{
+ "meta": {
+  "task": "co-records-queues",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-10T13:01:56-05:00",
+  "done": true,
+  "urls_attempted": 72,
+  "urls_verified": 71,
+  "searched": [
+   "Read all 13 queue requests Colorado needs answered plus the 3 unmatched gas or fuel-blank rows in queues.json and _harvest.md.",
+   "Downloaded the Southwest Power Pool open queue file and searched it for every request.",
+   "Read the queue tracker interconnection.fyi pages for 209 Colorado requests of Public Service Company of Colorado, Black Hills, Colorado Springs Utilities, Platte River and Tri-State filed since 2022.",
+   "Tried OASIS host variants, folder guesses and Wayback for the utility queues.",
+   "Read the EIA monthly generator file row for the one plant GEM lacks and the 2001 Black Hills news release.",
+   "Opened all 51 unmatched commission proceedings and read the applications saved for 29 of them.",
+   "Read the local records harvest and the Pueblo and Fort Collins files it names.",
+   "Tried the in-progress permits dashboard by every route and read its picture."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Fountain Valley power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Colorado",
+    "Local area (taluk, county)": "El Paso",
+    "City": "Fountain",
+    "Other Name(s)": "Fountain Valley Power Facility",
+    "Latitude": "38.5569",
+    "Longitude": "-104.6875",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Fountain Valley Power [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=38.5569,-104.6875"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EIA monthly generator file for October 2026, sheet Operating. Six rows for plant 55453, Fountain Valley Power Facility, owner Fountain Valley Power LLC, county El Paso, generators S1 to S6, nameplate 38 MW each, technology Natural Gas Fired Combustion Turbine, energy source NG, operating months 7 (S1 to S5) and 8 (S6) of 2001, latitude 38.5569, longitude -104.6875."
+    },
+    {
+     "url": "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Black Hills Energy Ventures news release of August 17, 2001, reprinted by Power Engineering. It says the Fountain Valley power generation facility near Colorado Springs is now in operation and calls it a 240 MW gas-fired plant under a ten-year contract with Public Service of Colorado."
+    },
+    {
+     "url": "https://www.google.com/maps?q=38.5569,-104.6875",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at 38.5569, -104.6875, the coordinates in the EIA file rows. The point is not checked in imagery, so the accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2001",
+     "period": "August",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Equipment": "Searched the EIA file, the 2001 news release and the Colorado Public Utilities Commission and air permit records the harvest listed; none names a turbine maker or model.",
+    "Equipment Manufacturer and Model": "The EIA file and the 2001 release name no turbine maker or model, so the cells stay blank."
+   },
+   "researcher_notes": "This plant is in the EIA monthly generator file as plant 55453, Fountain Valley Power Facility, with six gas turbines of 38 MW each, 228 MW in all, operating since 2001, in El Paso County near Fountain. No GEM plant matches it. GEM's Front Range power plant and Ray Nixon plant are about 8 kilometers north at 38.63 latitude and are different plants. The 2001 news release says Black Hills Energy Ventures built it and called it 240 MW. The EIA file now names Fountain Valley Power LLC as owner, and the entity Fountain Valley Power already exists in the entity list (entity 100002008568), so that name is used. The file does not say when ownership changed, and no source read says who owns the company today. The air permit record system lists a facility FOUNTAIN VALLEY POWER - BOCA RATON, AIRS ID 041-0897, company FOUNTAIN VALLEY POWER, LLC, with a Title V permit numbered 02OPEP246 at 18693 Boca Raton Heights, Fountain. That page was found in the permit harvest list of unmatched facilities. Its documents could not be opened as text this run, so capacity and technology rest on the EIA file. The capacity differs between the EIA file (6 x 38 = 228 MW) and the 2001 release (240 MW). The EIA nameplate is used. The coordinates come from the EIA file and are approximate.",
+   "action": "Create the Fountain Valley power station with the six unit rows below. Put the EIA file link in the capacity, status, fuel, technology, start year and owner source boxes and the news release link in the start year source box.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.0",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA monthly generator file for October 2026, sheet Operating. Six rows for plant 55453, Fountain Valley Power Facility, owner Fountain Valley Power LLC, county El Paso, generators S1 to S6, nameplate 38 MW each, technology Natural Gas Fired Combustion Turbine, energy source NG, operating months 7 (S1 to S5) and 8 (S6) of 2001, latitude 38.5569, longitude -104.6875."
+      },
+      {
+       "url": "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Black Hills Energy Ventures news release of August 17, 2001, reprinted by Power Engineering. It says the Fountain Valley power generation facility near Colorado Springs is now in operation and calls it a 240 MW gas-fired plant under a ten-year contract with Public Service of Colorado."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is generator S1 in the EIA monthly file for October 2026, sheet Operating, plant 55453. The row gives 38 MW nameplate, Natural Gas Fired Combustion Turbine, fuel NG, status Operating and operating month 7 of 2001. The 2001 news release gives August 2001 as the month the plant came into operation. The file names no turbine model, so Equipment Manufacturer and Model are left blank."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.0",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA monthly generator file for October 2026, sheet Operating. Six rows for plant 55453, Fountain Valley Power Facility, owner Fountain Valley Power LLC, county El Paso, generators S1 to S6, nameplate 38 MW each, technology Natural Gas Fired Combustion Turbine, energy source NG, operating months 7 (S1 to S5) and 8 (S6) of 2001, latitude 38.5569, longitude -104.6875."
+      },
+      {
+       "url": "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Black Hills Energy Ventures news release of August 17, 2001, reprinted by Power Engineering. It says the Fountain Valley power generation facility near Colorado Springs is now in operation and calls it a 240 MW gas-fired plant under a ten-year contract with Public Service of Colorado."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 2 is generator S2 in the EIA monthly file for October 2026, sheet Operating, plant 55453. The row gives 38 MW nameplate, Natural Gas Fired Combustion Turbine, fuel NG, status Operating and operating month 7 of 2001. The 2001 news release gives August 2001 as the month the plant came into operation. The file names no turbine model, so Equipment Manufacturer and Model are left blank."
+    },
+    {
+     "unit_name": "3",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.0",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA monthly generator file for October 2026, sheet Operating. Six rows for plant 55453, Fountain Valley Power Facility, owner Fountain Valley Power LLC, county El Paso, generators S1 to S6, nameplate 38 MW each, technology Natural Gas Fired Combustion Turbine, energy source NG, operating months 7 (S1 to S5) and 8 (S6) of 2001, latitude 38.5569, longitude -104.6875."
+      },
+      {
+       "url": "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Black Hills Energy Ventures news release of August 17, 2001, reprinted by Power Engineering. It says the Fountain Valley power generation facility near Colorado Springs is now in operation and calls it a 240 MW gas-fired plant under a ten-year contract with Public Service of Colorado."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 3 is generator S3 in the EIA monthly file for October 2026, sheet Operating, plant 55453. The row gives 38 MW nameplate, Natural Gas Fired Combustion Turbine, fuel NG, status Operating and operating month 7 of 2001. The 2001 news release gives August 2001 as the month the plant came into operation. The file names no turbine model, so Equipment Manufacturer and Model are left blank."
+    },
+    {
+     "unit_name": "4",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.0",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA monthly generator file for October 2026, sheet Operating. Six rows for plant 55453, Fountain Valley Power Facility, owner Fountain Valley Power LLC, county El Paso, generators S1 to S6, nameplate 38 MW each, technology Natural Gas Fired Combustion Turbine, energy source NG, operating months 7 (S1 to S5) and 8 (S6) of 2001, latitude 38.5569, longitude -104.6875."
+      },
+      {
+       "url": "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Black Hills Energy Ventures news release of August 17, 2001, reprinted by Power Engineering. It says the Fountain Valley power generation facility near Colorado Springs is now in operation and calls it a 240 MW gas-fired plant under a ten-year contract with Public Service of Colorado."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 4 is generator S4 in the EIA monthly file for October 2026, sheet Operating, plant 55453. The row gives 38 MW nameplate, Natural Gas Fired Combustion Turbine, fuel NG, status Operating and operating month 7 of 2001. The 2001 news release gives August 2001 as the month the plant came into operation. The file names no turbine model, so Equipment Manufacturer and Model are left blank."
+    },
+    {
+     "unit_name": "5",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.0",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA monthly generator file for October 2026, sheet Operating. Six rows for plant 55453, Fountain Valley Power Facility, owner Fountain Valley Power LLC, county El Paso, generators S1 to S6, nameplate 38 MW each, technology Natural Gas Fired Combustion Turbine, energy source NG, operating months 7 (S1 to S5) and 8 (S6) of 2001, latitude 38.5569, longitude -104.6875."
+      },
+      {
+       "url": "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Black Hills Energy Ventures news release of August 17, 2001, reprinted by Power Engineering. It says the Fountain Valley power generation facility near Colorado Springs is now in operation and calls it a 240 MW gas-fired plant under a ten-year contract with Public Service of Colorado."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 5 is generator S5 in the EIA monthly file for October 2026, sheet Operating, plant 55453. The row gives 38 MW nameplate, Natural Gas Fired Combustion Turbine, fuel NG, status Operating and operating month 7 of 2001. The 2001 news release gives August 2001 as the month the plant came into operation. The file names no turbine model, so Equipment Manufacturer and Model are left blank."
+    },
+    {
+     "unit_name": "6",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.0",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA monthly generator file for October 2026, sheet Operating. Six rows for plant 55453, Fountain Valley Power Facility, owner Fountain Valley Power LLC, county El Paso, generators S1 to S6, nameplate 38 MW each, technology Natural Gas Fired Combustion Turbine, energy source NG, operating months 7 (S1 to S5) and 8 (S6) of 2001, latitude 38.5569, longitude -104.6875."
+      },
+      {
+       "url": "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Black Hills Energy Ventures news release of August 17, 2001, reprinted by Power Engineering. It says the Fountain Valley power generation facility near Colorado Springs is now in operation and calls it a 240 MW gas-fired plant under a ten-year contract with Public Service of Colorado."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period": "August",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 6 is generator S6 in the EIA monthly file for October 2026, sheet Operating, plant 55453. The row gives 38 MW nameplate, Natural Gas Fired Combustion Turbine, fuel NG, status Operating and operating month 8 of 2001. The 2001 news release gives August 2001 as the month the plant came into operation. The file names no turbine model, so Equipment Manufacturer and Model are left blank."
+    }
+   ],
+   "record_id": "us-co:new:fountain-valley-power-station"
+  },
+  {
+   "plant_name": "Fort Lupton 230 kV queue power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Colorado",
+    "Local area (taluk, county)": "Weld",
+    "City": "Fort Lupton",
+    "Latitude": "40.0922",
+    "Longitude": "-104.796",
+    "Location accuracy": "approximate"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=40.0922,-104.796"
+    ],
+    "links": [
+     "https://www.interconnection.fyi/project/psco-gi-2026-11",
+     "https://www.interconnection.fyi/project/psco-gi-2026-13"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/psco-gi-2026-11",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Queue tracker page for Public Service Company of Colorado request GI-2026-11. It says: gas project with 199.99 MW, Weld County, active, queue date April 24, 2026, proposed completion April 1, 2031, point of interconnection Ft. Lupton 230 kV Substation. The developer field is locked."
+    },
+    {
+     "url": "https://www.interconnection.fyi/project/psco-gi-2026-13",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Queue tracker page for request GI-2026-13. Same facts as GI-2026-11: gas, 199.99 MW, Weld County, queued April 24, 2026, completion April 1, 2031, Ft. Lupton 230 kV Substation."
+    },
+    {
+     "url": "https://www.google.com/maps?q=40.0922,-104.796",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps pin at 40.0922, -104.796, the coordinates GEM holds for the existing Fort Lupton power station beside the Fort Lupton substations. It stands in for the 230 kV substation, so the accuracy is approximate."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/psco-gi-2026-11",
+      "https://www.interconnection.fyi/project/psco-gi-2026-13"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the queue tracker pages, the Berkeley Lab file (it ends in 2025), the Southwest Power Pool queue file, the Colorado commission docket list and the harvested local records; none describes the design.",
+    "Owner(s)": "Searched the same sources; none names the developer or owner. The queue tracker locks the developer field and the utility's own queue page could not be opened.",
+    "Latitude and Longitude": "The substation point is not published in the sources read, so the Fort Lupton plant point stands in."
+   },
+   "researcher_notes": "Public Service Company of Colorado queue requests GI-2026-11 and GI-2026-13 were both filed April 24, 2026 for 199.99 MW of gas at the Ft. Lupton 230 kV Substation in Weld County, with completion April 1, 2031. They are not in the Berkeley Lab file, which ends in 2025, and they are not in GEM. The two requests may be one project asked for twice, once for energy and once for network service, or two units. They are staged as two units so the reviewer can merge them. They may also be the same projects as the gas that Xcel selected in its Just Transition Solicitation, which GEM holds as the placeholder Xcel IRP 2024 power stations (1,375 MW, announced 2031). The documents read do not say. Nearby GEM plants are Fort Lupton power station (two 50 MW units, 1972), Fort Lupton 2 power station (200 MW, pre-construction, queue request 5RSC-2024-01 at the 115 kV substation) and Fort St Vrain, none of which uses the 230 kV point or a 2031 date. The name is a placeholder taken from the point of interconnection; rename it when a project name is known. Only a queue tracker page supports this add, so confidence is low.",
+   "action": "Create the Fort Lupton 230 kV queue power station with two announced gas units of 199.99 MW and leave owner and technology as unknown. Rename it when the project name is found.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "199.99",
+      "Start year": "2031"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/psco-gi-2026-11"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/psco-gi-2026-11"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/psco-gi-2026-11"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.interconnection.fyi/project/psco-gi-2026-11"
+      ],
+      "Start Year Data Source": [
+       "https://www.interconnection.fyi/project/psco-gi-2026-11"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.interconnection.fyi/project/psco-gi-2026-11",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Queue tracker page for Public Service Company of Colorado request GI-2026-11. It says: gas project with 199.99 MW, Weld County, active, queue date April 24, 2026, proposed completion April 1, 2031, point of interconnection Ft. Lupton 230 kV Substation. The developer field is locked."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://www.interconnection.fyi/project/psco-gi-2026-11"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is queue request GI-2026-11. The queue tracker page lists gas, 199.99 MW, queued April 24, 2026 and proposed completion April 1, 2031. The page also gives summer and winter ratings of 295.4 MW, which are not used."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "199.99",
+      "Start year": "2031"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/psco-gi-2026-13"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/psco-gi-2026-13"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/psco-gi-2026-13"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.interconnection.fyi/project/psco-gi-2026-13"
+      ],
+      "Start Year Data Source": [
+       "https://www.interconnection.fyi/project/psco-gi-2026-13"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.interconnection.fyi/project/psco-gi-2026-13",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Queue tracker page for request GI-2026-13. Same facts as GI-2026-11: gas, 199.99 MW, Weld County, queued April 24, 2026, completion April 1, 2031, Ft. Lupton 230 kV Substation."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://www.interconnection.fyi/project/psco-gi-2026-13"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 2 is queue request GI-2026-13. The queue tracker page lists gas, 199.99 MW, queued April 24, 2026 and proposed completion April 1, 2031. The page also gives summer and winter ratings of 295.4 MW, which are not used."
+    }
+   ],
+   "record_id": "us-co:new:fort-lupton-230-kv-queue-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [],
+ "qa": [],
+ "coverage": {
+  "sources": {
+   "cdphe-hyland-air": {
+    "status": "searched",
+    "how": "Read the harvest output of scopes/us-co/harvest_permits.py (the Air Pollution Control Division records service, query 298 by month window from 2024-01-01), its facilities list and the unmatched facility list, and tried to list one facility by keyword.",
+    "found": "The records are open with no sign-in. The harvest matched the GEM plants and lists unmatched power sites. Searching by name found one power plant GEM lacks: FOUNTAIN VALLEY POWER - BOCA RATON, AIRS ID 041-0897, Title V permit 02OPEP246, staged as an add from the EIA file. A keyword search with the facility ID is refused (a date window is required), so a facility's own documents need a month-by-month listing and the large May 2024 window kept splitting. Gap: minor source permits older than the digitizing project and confidential files are not in the system.",
+    "read": [
+     "scopes/us-co/work/permits/_unmatched.md",
+     "scopes/us-co/work/permits/index.json",
+     "batches/us-co/harvest/facilities.json",
+     "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/CustomQuery/KeywordSearch"
+    ],
+    "date": "2026-12-10"
+   },
+   "cdphe-notices": {
+    "status": "searched",
+    "how": "Read batches/us-co/harvest/facilities.json notices and scopes/us-co/work/permits/_notices.md from the harvest of the notice page and its Drive folders, and verified the notice page loads.",
+    "found": "The page lists open notices as Drive folders by company, facility and county. The open notices read are oil and gas well sites and similar. The harvest found no gas or oil power plant notice that GEM lacks.",
+    "read": [
+     "https://cdphe.colorado.gov/apcd/air-permit-public-notices",
+     "scopes/us-co/work/permits/_notices.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "cdphe-title-v": {
+    "status": "searched",
+    "how": "Opened the Title V operating permits page and looked for the power plants by name.",
+    "found": "The page is a script menu with no list of companies in the plain page text. The Title V permit of the one missing plant was found through the records system instead (permit 02OPEP246). The GEM plants' Title V documents come from the records system harvest.",
+    "read": [
+     "https://cdphe.colorado.gov/apcd/title-v-operating-permits"
+    ],
+    "date": "2026-12-10"
+   },
+   "cdphe-inprogress-tableau": {
+    "status": "blocked",
+    "how": "Tried every route to the dashboard: the plain page, a csv address, a sheet filter, the xlsx address, a view-server session and the picture address.",
+    "found": "The picture address works: https://cohealthviz.dphe.state.co.us/t/APCDPublic/views/Inprogresspermits/Inprogresspermits.png draws the dashboard, which reads 1,523 in-progress construction permits from February 3, 2021 to August 19, 2026, of which 119 are initial applications. Only the first rows of the table show in the picture, and the data export routes returned the accessibility sheet only or 404. So the new permits could not be listed. A person can open the dashboard, filter Service to Initial Application and download the crosstab.",
+    "read": [
+     "https://cohealthviz.dphe.state.co.us/t/APCDPublic/views/Inprogresspermits/Inprogresspermits.png"
+    ],
+    "date": "2026-12-10",
+    "access": "Plain fetch of the dashboard returns only the page shell. The .csv address returns the accessibility sheet. The view server session opened but the underlying data export returned 404. Only the picture route worked and shows a few rows. Recorded in the access ledger with every route."
+   },
+   "puc-efilings-docket": {
+    "status": "searched",
+    "how": "Read batches/us-co/harvest/psc_dockets.json and psc_dockets.md, opened every one of the 51 generation proceedings the harvest could not match to a plant (verified each docket page), read the applications saved under scopes/us-co/work/psc for 29 of them and the decision pages for 22A-0157E and others.",
+    "found": "All 51 are settled in docket_answers of this file. None is a gas or oil plant that GEM lacks. They are transmission, batteries, solar, gas system supply, market membership, cost recovery, rule variances, complaints and retirement of coal and of the Rifle station, which GEM already holds.",
+    "read": [
+     "batches/us-co/harvest/psc_dockets.json",
+     "batches/us-co/harvest/psc_dockets.md",
+     "scopes/us-co/work/psc"
+    ],
+    "date": "2026-12-10"
+   },
+   "puc-efilings-list": {
+    "status": "searched",
+    "how": "Used the harvested list (date windows plus a number scan) and checked the unmatched dockets by exact number.",
+    "found": "Every unmatched proceeding resolved by exact number. No window failed in the harvest.",
+    "read": [
+     "batches/us-co/harvest/psc_dockets.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "puc-efilings-document": {
+    "status": "searched",
+    "how": "Opened the filing documents saved for the unmatched dockets and the decision page of 22A-0157E (efi.show_document and EFI_Search_UI.Show_Decision).",
+    "found": "Documents open as PDFs or decision pages and are citable as they stand.",
+    "read": [
+     "https://www.dora.state.co.us/pls/efi/EFI_Search_UI.Show_Decision?p_dec=29374&p_session_id="
+    ],
+    "date": "2026-12-10"
+   },
+   "epa-echo": {
+    "status": "searched",
+    "how": "Read the ECHO facility list kept in the permit harvest (268 Colorado electric services rows) beside the EIA and records system lists.",
+    "found": "ECHO lists FOUNTAIN VALLEY POWER - BOCA RATON at 18693 Boca Raton Heights, Fountain, El Paso County, which led to the missing plant. Used only as a cross-check, never cited for a value.",
+    "read": [
+     "scopes/us-co/work/permits/index.json",
+     "scopes/us-co/work/permits/_unmatched.md"
+    ],
+    "date": "2026-12-10"
+   },
+   "local-planning-records": {
+    "status": "searched",
+    "how": "Read batches/us-co/harvest/local_records.md in full and opened the Pueblo and Fort Collins files it names, then checked them for turbine, natural gas, generator and data center text.",
+    "found": "Every named lead is a false match on a common word (Front Range Village, Colorado Front Range Roofing, Tract, aligned). The one real record is the Pueblo Commission on Energy agenda of December 9, 2026, which lists a Pueblo Airport Generating Station tour and a data center discussion and names no new unit. No new power project was found. The bodies with no posted minutes are listed in scopes/us-co/coverage.json as a person's task.",
+    "read": [
+     "batches/us-co/harvest/local_records.md",
+     "https://puebloco.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7477,plainText=false)",
+     "https://fortcollinsco.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2390,plainText=false)"
+    ],
+    "date": "2026-12-10"
+   },
+   "queues-lbnl": {
+    "status": "searched",
+    "how": "Read batches/us-co/harvest/queues.json (601 Colorado rows from the Berkeley Lab workbook) and answered every needs_answer request and every unmatched gas or fuel-blank row.",
+    "found": "All 13 requests and the 3 unmatched rows are answered under queues. The file ends 2025-12-24.",
+    "read": [
+     "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+     "batches/us-co/harvest/queues.json"
+    ],
+    "date": "2026-12-10"
+   },
+   "queues-spp": {
+    "status": "searched",
+    "how": "Downloaded Southwest Power Pool's open queue file again (last updated 12/9/2026, 1,018 rows, 75 Colorado) and searched it for gas and for each request number.",
+    "found": "Three gas rows: CSUT-2025-7, CSU-2020-002 and PRPA 22-07251. Tri-State's GI-CS-2025-27 is no longer in the file.",
+    "read": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ],
+    "date": "2026-12-10"
+   },
+   "queues-utility-oasis": {
+    "status": "searched",
+    "how": "Tried every route to the utility queues: the OASIS host with and without www, folder guesses, Wayback, Southwest Power Pool's file, Berkeley Lab, and a queue tracker (interconnection.fyi) that lists requests by utility.",
+    "found": "The OASIS pages are script-drawn and could not be read. The queue tracker fills the gap for Public Service Company of Colorado through April 2026 (GI-2026-01 to GI-2026-38): it shows two new gas requests GI-2026-11 and GI-2026-13 (199.99 MW each, Ft. Lupton 230 kV, 2031), staged as an add, and a 28.5 MW gas request GI-2026-17 at Fort St Vrain, answered as an update. Black Hills, Platte River and Colorado Springs Utilities showed no gas request newer than the Berkeley Lab file. Tri-State's 2026 requests are not on the tracker or in Southwest Power Pool's file and could not be read.",
+    "read": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+     "https://www.interconnection.fyi/project/psco-gi-2026-11",
+     "https://www.interconnection.fyi/project/psco-gi-2026-13",
+     "https://www.interconnection.fyi/project/psco-gi-2026-17",
+     "https://www.oasis.oati.com/PSCO/"
+    ],
+    "date": "2026-12-10",
+    "access": "oasis.oati.com gave no reply. www.oasis.oati.com answers with a frame page and a webSmartOASIS home page but the postings load by script after sign-in. Guessed folder addresses returned 404. Wayback holds only the empty frame. Tri-State, Platte River and Black Hills OASIS queue lists for 2026 remain unread; a person can export them from a browser."
+   },
+   "csu-front-range": {
+    "status": "searched",
+    "how": "Opened Colorado Springs Utilities' Front Range power plant page and compared its queue request and the Williams Creek plant already in GEM.",
+    "found": "Front Range is already in GEM. The 412 MW CSUT-2025-7 request at Horizon Substation is the Williams Creek (Horizon) project already in GEM.",
+    "read": [
+     "https://www.csu.org/facilities/front-range-power-plant"
+    ],
+    "date": "2026-12-10"
+   }
+  },
+  "queues": {
+   "SPP CSUT-2025-7": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001048229",
+    "evidence": "Southwest Power Pool open queue file (opsportal.spp.org/Studies/GenerateActiveCSV), row CSUT-2025-7: El Paso, owner CSU, 412 MW, thermal gas, point of interconnection Horizon Substation 230, queued 3/3/2025, in service 3/15/2028, status DISIS STAGE. Horizon is the Horizon Utility Campus, the earlier site name for Colorado Springs Utilities' new gas plant that GEM holds as Williams Creek Generating Station (other names Horizon Utility Campus and Horizons Power Plant). The board moved the project from Horizon to Williams Creek in 2026. GEM has 400 MW and a 2030 date, the request says 412 MW and 2028, so the per-plant agent should note the 412 MW request."
+   },
+   "CSU CSUT-2025-7": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001048229",
+    "evidence": "Same request as SPP CSUT-2025-7. The Berkeley Lab file and the queue tracker page (interconnection.fyi/project/colorado-springs-utilities-csut-2025-7) show gas, 412 MW, Horizon Substation. Matches Williams Creek Generating Station."
+   },
+   "SPP 22-07251": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000103813",
+    "evidence": "Southwest Power Pool open queue file, row 22-07251: Wellington, owner PRPA, 250 MW thermal gas, Rawhide 230, queued 7/25/2022, in service 3/1/2028, IA fully executed. This is Platte River Power Authority's new aeroderivative gas turbine set at Rawhide, which GEM holds as the New GT unit at Rawhide Energy Station. The request is 250 MW and GEM holds 223 MW, so the per-plant agent should compare them against the plan."
+   },
+   "PRPA 22-07251": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000103813",
+    "evidence": "Same request as SPP 22-07251, listed as Gas+Oil, 250 MW, Rawhide 230kV in the Berkeley Lab file. Matches the Rawhide New GT unit."
+   },
+   "PSCo 5RSC-2024-01": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080899",
+    "evidence": "Berkeley Lab file row and queue tracker page interconnection.fyi/project/psco-5rsc-2024-01: gas, 200 MW, Weld County, Fort Lupton 115 kV Substation, completion May 31, 2027, active. Matches Fort Lupton 2 power station (200 MW). The request date of 2027 is earlier than the 2029 GEM date, which the per-plant agent should check."
+   },
+   "PSCo 5RSC-2024-02": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402225",
+    "evidence": "Berkeley Lab file row and queue tracker page interconnection.fyi/project/psco-5rsc-2024-02: gas, 400 MW, Weld County, Fort St Vrain 230 kV Substation, completion May 31, 2027, active. Matches Fort St Vrain units 7 and 8 (two 182 MW units, under construction); the docket for them (25A-0321E) names 400 MW."
+   },
+   "PSCo GI-2006-1a": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000409263",
+    "evidence": "Berkeley Lab file: gas, 115 MW, Jefferson County, Plains End Substation, IA executed, in service 2007. This is the existing Plains End engine plant (GEM Plains End power station, 114 MW, operating)."
+   },
+   "PSCo GI-2006-1d": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402225",
+    "evidence": "Berkeley Lab file: gas, 269 MW, Weld County, Fort St. Vrain to Niwot 230 kV line, IA executed, in service 2007. An old request for units already built at Fort St Vrain (GEM units 5 and 6 and the combined cycle block)."
+   },
+   "PSCo GI-2006-1e": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000401783",
+    "evidence": "Berkeley Lab file: gas, 483 MW, El Paso County, Comanche to Daniels Park 345 kV line, IA executed, in service 2007. The queue file matched it to Pueblo Airport only because of the county. It is a 2006 request that was built, so it is an old interconnection for the 2000s El Paso County combined cycle at Fountain, GEM's Front Range power plant. The queue gives no plant name, so this match rests on the capacity and line only."
+   },
+   "PSCo GI-2007-11": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402225",
+    "evidence": "Berkeley Lab file: gas, 380 MW, Weld County, Fort St. Vrain Substation, IA executed, in service 2009. A request for units already built at Fort St Vrain."
+   },
+   "PSCo GI-2011-4": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000103806",
+    "evidence": "Berkeley Lab file: gas, 687 MW, Denver County, Cherokee Substation, IA executed, in service 2015. This is the Cherokee Station gas combined cycle, GEM Cherokee Station units CHR0 and Unit 4 timepoint 2, operating."
+   },
+   "PSCo GI-2022-1": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402226",
+    "evidence": "Berkeley Lab file: gas, 52 MW, Weld County, point of interconnection Rocky Mountain Energy Center Unit 1 and Unit 2, study DISIS-2022-005, IA executed, in service 2023-04-01. This is an increase at the existing Rocky Mountain energy center (GEM 685 MW operating), not a new plant. The per-plant agent should check the air permit and the plant's capacity for a 52 MW uprate."
+   },
+   "TSGT GI-CS-2025-27": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Berkeley Lab file row: gas, 199 MW, Delta County, Starr Nelson 115kV Substation, queue date 2025-10-03, completion 2029-04-01. The queue tracker page (interconnection.fyi/project/spp-gi-cs-2025-27) now says Withdrawn, and the request is not in Southwest Power Pool's open queue file of December 9, 2026, which lists the other GI-CS-2025 Tri-State requests. A withdrawn request is not a project and no developer is named, so nothing is staged."
+   },
+   "PSCo GI-2010-22": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Berkeley Lab file: gas, 6.3 MW, Weld County, withdrawn, Hudson. Withdrawn and under 50 MW, so nothing is staged."
+   },
+   "PSCo GI-2006-1j": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Berkeley Lab file: fuel shown as Other, 50 MW, Weld County, Hudson Substation, withdrawn. Withdrawn and the fuel is not gas or oil, so nothing is staged."
+   },
+   "PSCo GI-2014-3": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Berkeley Lab file: fuel shown as Other, 15 MW, Morgan County, Pawnee Substation, withdrawn and under 50 MW, so nothing is staged."
+   },
+   "PSCo GI-2026-11": {
+    "decision": "add",
+    "record_id": "us-co:new:fort-lupton-230-kv-queue-power-station",
+    "plant_id": "",
+    "evidence": "Queue tracker page interconnection.fyi/project/psco-gi-2026-11: gas, 199.99 MW, Weld County, Ft. Lupton 230 kV Substation, queued April 24, 2026, completion April 1, 2031, active. Not in the Berkeley Lab file (ends 2025) and not in GEM."
+   },
+   "PSCo GI-2026-13": {
+    "decision": "add",
+    "record_id": "us-co:new:fort-lupton-230-kv-queue-power-station",
+    "plant_id": "",
+    "evidence": "Queue tracker page interconnection.fyi/project/psco-gi-2026-13: same facts as GI-2026-11, queued the same day. Staged as unit 2 of the same plant record."
+   },
+   "PSCo GI-2026-17": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402225",
+    "evidence": "Queue tracker page interconnection.fyi/project/psco-gi-2026-17: gas, 28.5 MW, Weld County, Fort Saint Vrain 230 kV Substation, queued April 27, 2026, completion May 3, 2027, summer rating 330 MW. A 28.5 MW addition at the existing Fort St Vrain plant, under the 50 MW threshold and not a new plant. The per-plant agent should check it against the Fort St Vrain permit and the Xcel dockets."
+   }
+  },
+  "ids_followup": {
+   "55453": {
+    "decision": "add",
+    "evidence": "EIA monthly generator file October 2026, sheet Operating: Fountain Valley Power Facility, owner Fountain Valley Power LLC, El Paso County, six gas combustion turbines of 38 MW (228 MW), operating since 2001. No GEM plant has this name, location or capacity. Staged as a new plant.",
+    "gem_plant_id": "",
+    "record_id": "us-co:new:fountain-valley-power-station"
+   }
+  },
+  "data_centers": {},
+  "irp_plans": {},
+  "dedup": {
+   "us-co:new:fountain-valley-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM El Paso County plants are Front Range (38.628 latitude), Ray Nixon (38.633), Martin Drake (38.825) and Williams Creek (38.632). Fountain Valley is at 38.557, about 8 kilometers south, with six 38 MW units that match none of them. No same-county add exists in the batch."
+   },
+   "us-co:new:fort-lupton-230-kv-queue-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked Fort Lupton power station (2 x 50 MW, 1972), Fort Lupton 2 power station (200 MW, 115 kV queue request 5RSC-2024-01, 2029) and Fort St Vrain in Weld County. None uses the Ft. Lupton 230 kV point or a 2031 date. It may overlap the Xcel IRP 2024 placeholder, which the merge should weigh."
+   }
+  }
+ },
+ "docket_answers": {
+  "26V-0399E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State petition for waiver of the rules on a public interest determination for joining the Southwest Power Pool Markets+ market. Market rules only, no plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=26V-0399E"
+  },
+  "26V-0395E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State petition to move its next electric resource plan filing date from June 1, 2027 to December 1, 2027. A schedule change, no plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=26V-0395E"
+  },
+  "26F-0330E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Formal customer complaint against Black Hills. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=26F-0330E"
+  },
+  "26A-0173E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills electric vehicle program plan for 2027 to 2029. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=26A-0173E"
+  },
+  "25A-0548E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills request to recover the cost of joining Southwest Power Pool Markets+. Market costs, no plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25A-0548E"
+  },
+  "25A-0534E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills quality of service plan for 2026 to 2029. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25A-0534E"
+  },
+  "25A-0500E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills economic development tariff. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25A-0500E"
+  },
+  "25A-0481E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills gas performance incentive mechanism for fuel buying. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25A-0481E"
+  },
+  "25A-0409E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Xcel certificate for a static compensator at Goose Creek and a synchronous condenser at May Valley substations, about 350.8 million dollars. Grid support equipment, not generation. Application read.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25A-0409E"
+  },
+  "25A-0373E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Xcel certificate for the 200 MW South Park battery project. A battery, out of scope.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25A-0373E"
+  },
+  "25A-0364E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills yearly review of energy and capacity cost recovery. A cost review, no plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25A-0364E"
+  },
+  "25F-0268E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Formal customer complaint against Black Hills. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25F-0268E"
+  },
+  "25A-0266E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State request for a public interest determination to join Southwest Power Pool's Western regional transmission organization. Application read. Market membership, no new plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25A-0266E"
+  },
+  "25V-0264E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills petition for a rule variance or waiver on tariffs or planning rules. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25V-0264E"
+  },
+  "25AL-0124E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills advice letter on a rate sheet. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25AL-0124E"
+  },
+  "25A-0044EG": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Xcel Mountain Energy Project: a gas supply fix for the Eastern Mountain gas system using demand savings, electrification and compressed and liquefied natural gas supply. Application read. It adds no electric generator.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25A-0044EG"
+  },
+  "24A-0405E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills sharing of off-system sales revenue. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0405E"
+  },
+  "24A-0371E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills yearly review of energy and capacity cost recovery. A cost review, no plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0371E"
+  },
+  "24A-0341E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Xcel certificate for customer-funded Coyote transmission facilities serving a defense customer in Arapahoe County. Application read. Transmission only.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0341E"
+  },
+  "24V-0246E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills petition for a rule variance or waiver on tariffs or planning rules. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24V-0246E"
+  },
+  "24M-0208E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State community assistance plan for Craig and Moffat County workers. Coal retirement planning, no new plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24M-0208E"
+  },
+  "24A-0131E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Xcel certificate for the 345 kV Sandstone switching station. Application read. Transmission only.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0131E"
+  },
+  "23A-0628E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills cost allocation manual. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23A-0628E"
+  },
+  "23A-0548E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State certificate for Colorado solar projects totaling 255 MW. Application read. Solar, out of scope.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23A-0548E"
+  },
+  "23A-0494E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Xcel certificate for a 10 MW iron-air battery at the Comanche station. Application read. A battery, out of scope.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23A-0494E"
+  },
+  "23V-0396E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills petition for a rule variance or waiver on tariffs or planning rules. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23V-0396E"
+  },
+  "23A-0377FE": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills town franchise agreement. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23A-0377FE"
+  },
+  "23A-0244E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills transportation electrification plan for 2024 to 2026. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23A-0244E"
+  },
+  "23M-0195E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State organized market update. Market membership, no plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23M-0195E"
+  },
+  "23F-0170EG": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Formal customer complaint against Black Hills. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23F-0170EG"
+  },
+  "23A-0086FE": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills town franchise agreement. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23A-0086FE"
+  },
+  "23V-0072E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills petition for a rule variance or waiver on tariffs or planning rules. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23V-0072E"
+  },
+  "23V-0050E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State petition for waiver. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23V-0050E"
+  },
+  "23A-0025E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills alternative electric vehicle charging rate. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=23A-0025E"
+  },
+  "22A-0545E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills energy payment plan for customers. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=22A-0545E"
+  },
+  "22D-0446E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State petition for a declaratory order that certain transmission improvements are ordinary business. Transmission, decided February 8, 2023.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=22D-0446E"
+  },
+  "22A-0408E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Xcel certificate for the first decommissioning work at Comanche Unit 1, a coal unit retired at the end of 2022. Application read. No gas conversion. GEM already holds Comanche Unit 1 as retired.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=22A-0408E"
+  },
+  "22A-0157E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State application to retire the Rifle Generating Station. Recommended decision R22-0536 of September 9, 2022 approved the retirement under a settlement. GEM already holds Rifle generating station CC1 as retired (L100000402479). Decision page read.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=22A-0157E"
+  },
+  "22L-0141E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills filing titled EGCRR/LSN. The title names a rate or notice matter and no plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=22L-0141E"
+  },
+  "22V-0090E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills petition for a rule variance or waiver on tariffs or planning rules. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=22V-0090E"
+  },
+  "22I-0086E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Commission inquiry into the Comanche 3 outage. A coal unit, no new plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=22I-0086E"
+  },
+  "21A-0545E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State certificate for the Valent 230 kV switchyard, granted January 5, 2022 in decision C22-0006. A switchyard, not generation.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0545E"
+  },
+  "21A-0347E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills sharing of off-system sales revenue. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0347E"
+  },
+  "21V-0342E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills petition for a rule variance or waiver on tariffs or planning rules. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21V-0342E"
+  },
+  "21A-0298E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Xcel certificate for transmission investment tied to the Colorado Energy Plan, settled in 2022. Transmission, not generation.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0298E"
+  },
+  "21V-0300E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills petition for a rule variance or waiver on tariffs or planning rules. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21V-0300E"
+  },
+  "21V-0243E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills petition for a rule variance or waiver on tariffs or planning rules. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21V-0243E"
+  },
+  "21A-0214E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills transfer of land, approved July 23, 2021. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0214E"
+  },
+  "21A-0153E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Tri-State internal reorganization, declaratory order of July 21, 2021. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0153E"
+  },
+  "21A-0096E": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Xcel Colorado Power Pathway transmission certificate. Transmission only.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0096E"
+  },
+  "21V-0051EG": {
+   "decision": "no_gas_or_oil_plant",
+   "evidence": "Black Hills gas petition for variance. No plant.",
+   "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21V-0051EG"
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Fountain Valley add",
+    "ids_followup 55453"
+   ],
+   "outcome": "verified",
+   "note": "Sheet Operating, six rows for plant 55453."
+  },
+  {
+   "url": "https://www.power-eng.com/operations-maintenance/black-hills-corporations-fountain-valley-power-plant-operational/",
+   "used_for": [
+    "Fountain Valley add"
+   ],
+   "outcome": "verified",
+   "note": "2001 Black Hills release."
+  },
+  {
+   "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+   "used_for": [
+    "queues"
+   ],
+   "outcome": "verified",
+   "note": "Rows CSUT-2025-7 and 22-07251 found."
+  },
+  {
+   "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+   "used_for": [
+    "queues"
+   ],
+   "outcome": "verified",
+   "note": "Workbook tab Complete Queue Data, row GI-2006-1e."
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/psco-gi-2026-11",
+   "used_for": [
+    "Fort Lupton 230 kV add"
+   ],
+   "outcome": "verified",
+   "note": "Lead site, so confidence is low."
+  },
+  {
+   "url": "https://www.oasis.oati.com/PSCO/",
+   "used_for": [
+    "queues-utility-oasis"
+   ],
+   "outcome": "blocked",
+   "note": "Frame page only. Routes in the access ledger."
+  },
+  {
+   "url": "https://cohealthviz.dphe.state.co.us/t/APCDPublic/views/Inprogresspermits/Inprogresspermits.png",
+   "used_for": [
+    "cdphe-inprogress-tableau"
+   ],
+   "outcome": "blocked",
+   "note": "Picture shows only first rows."
+  }
+ ]
+}

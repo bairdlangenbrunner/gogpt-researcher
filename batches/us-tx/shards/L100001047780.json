@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "plant_id": "L100001047780",
+  "plant_name": "Williamson County Power Plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:29:21-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054497",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Backup Power",
+    "Status Detail",
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "Operator(s)",
+    "Replacement source for the dead TCEQ link on Fuel, Capacity, Status, Technology, Owner and Location"
+   ],
+   "notes": "The ERCOT queue entry 27INR0606 is a gas project of 448.98 MW, Active, in service December 15, 2028. Cleanview at https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0606/big-watt-mustang-power lists the project as Big Watt Mustang Power with expected operation in September 2027. No document naming the unit split, the date the air permit was applied for, or Backup Power was found."
+  },
+  {
+   "gem_unit_id": "G100001054498",
+   "unit_name": "2",
+   "findings": {},
+   "not_found": [
+    "Backup Power",
+    "Status Detail",
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "Operator(s)",
+    "Replacement source for the dead TCEQ link on Fuel, Capacity, Status, Technology, Owner and Location"
+   ],
+   "notes": "The ERCOT queue entry 27INR0606 is a gas project of 448.98 MW, Active, in service December 15, 2028. Cleanview at https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0606/big-watt-mustang-power lists the project as Big Watt Mustang Power with expected operation in September 2027. No document naming the unit split, the date the air permit was applied for, or Backup Power was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001054497",
+   "concern_type": "Start year",
+   "question": "Is the start year 2027 right when the ERCOT queue says December 2028?",
+   "finding": "The ERCOT queue entry 27INR0606 lists 448.98 MW, gas, in service December 15, 2028. Cleanview at https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0606/big-watt-mustang-power says September 2027. GEM shows two units of 223 MW with a 2027 start year.",
+   "recommendation": "Keep 2027 for now and ask the project manager whether to move it to 2028 once a company or permit source is found.",
+   "note": "The Texas Commission on Environmental Quality Central Registry page for RN112127402 (https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN112127402) lists Fort Worth Power Core LLC as a customer of air permit 178989 since January 28, 2025. That page could not be opened in this run because TCEQ sites were down, and no saved copy exists. Web search tools hit their usage limit, so the dockets, county records and the company site were not searched.",
+   "refs": [
+    "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0606/big-watt-mustang-power"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001054497",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Could the undated pre-construction step and the empty Backup Power source be cleared?",
+   "finding": "I looked at Cleanview, the ERCOT queue lead and the harvest's permit index. None gives the date the permit was applied for or any statement about backup power.",
+   "recommendation": "Search the TCEQ permit 178989 file once TCEQ sites are back, and use the application date as the pre-construction date.",
+   "note": "The harvest's permit index lists Central Registry data only. The Records Online link in the brief for this plant was not reachable.",
+   "refs": [
+    "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0606/big-watt-mustang-power"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0606/big-watt-mustang-power",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Lead site, project name and date only."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN112127402",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ down on 2026-12-10, fetch ladder returned no response and no Wayback copy."
+  },
+  {
+   "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8638715&Rendition=Web",
+   "used_for": [
+    "Fuel",
+    "Capacity (MW)",
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "Existing link not reached because TCEQ was down; not marked dead."
+  }
+ ]
+}

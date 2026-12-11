@@ -1,0 +1,212 @@
+[
+ {
+  "id": "dem-operating-permits",
+  "role": "permit_record",
+  "name": "RI DEM Office of Air Resources, Operating Permits page (every Title V and State operating permit)",
+  "url": "https://dem.ri.gov/environmental-protection-bureau/air-resources/air-permits/operating-permits",
+  "what": "The complete public list of operating permits: facility, permit number, issue and renewal dates, type and the permit PDF. scopes/us-ri/harvest_permits.py reads the table, downloads the permit of every matched plant (Ocean State Power RI-15-12, Dominion Energy Manchester Street RI-22-13, Pawtucket Power RI-18-12, Rhode Island State Energy Center RI-46-15) and of every power-like or data-center-like facility, and searches it by name for every GEM plant and every lead. Output is scopes/us-ri/work/permits/*.md and batches/us-ri/harvest/facilities.json. The site is behind Cloudflare and opens through fetch.py's browser-fingerprint step.",
+  "proof": {
+   "kind": "html",
+   "expect": "Ocean State Power"
+  }
+ },
+ {
+  "id": "dem-preconstruction-permits",
+  "role": "permit_record",
+  "name": "RI DEM preconstruction permits: Major Source Permit Listing and the minor source approvals by year (2002 to 2016)",
+  "url": "https://dem.ri.gov/environmental-protection-bureau/air-resources/air-permits/preconstruction-permits",
+  "what": "The Major Source Permit Listing PDF (every RI-PSD approval since 1984, including Ocean State Power, Rhode Island State Energy Center, Tiverton Power, Manchester Street and the landfill gas engines) and one page per year of minor source approvals with company, town, approval number, date and description (emergency generators are listed as GPEG numbers). scopes/us-ri/harvest_permits.py reads every year page and every approval that names a generator, engine, turbine or data center, searched by name for every GEM plant and every lead.",
+  "proof": {
+   "kind": "html",
+   "expect": "Major Source Permit Listing"
+  },
+  "gap": "DEM stopped posting approvals after 2016. Approvals from 2017 on are only findable by project number through ePlover (dem-eplover) and by a file review request to the Office of Air Resources (dem-file-review)."
+ },
+ {
+  "id": "dem-major-source-list",
+  "role": "permit_record",
+  "name": "RI DEM Major Source Permit Listing (PDF)",
+  "url": "https://dem.ri.gov/programs/benviron/air/preperms/mjrlist.pdf",
+  "what": "The one-page list of major source preconstruction approvals with approval number, date, last revision and description. Read by harvest_permits.py for every plant and lead by name.",
+  "proof": {
+   "kind": "pdf",
+   "expect": "Major Source Permit Listing"
+  }
+ },
+ {
+  "id": "dem-eplover",
+  "role": "permit_record",
+  "name": "RI DEM ePlover site search (facilities by name, town and program, with preconstruction project numbers and status)",
+  "url": "https://eplover.dem.ri.gov/ploverpublic/search.aspx",
+  "what": "An ASP.NET form that returns facilities by name, town and program. Each facility page lists Pre-Construction projects (PCMIN and GPEG numbers, status, permit number), Emissions Inventory years and compliance records. scopes/us-ri/harvest_permits.py posts the form for every plant owner name and for the Pre-Construction program in every town, and reads each power-like facility page. Searched by name for every GEM plant and every lead.",
+  "proof": {
+   "kind": "html",
+   "expect": "Enviro Site Search"
+  },
+  "gap": "ePlover shows project numbers and status but not the permit document. A project that is not on the DEM year pages needs a file review request (dem-file-review)."
+ },
+ {
+  "id": "dem-file-review",
+  "name": "RI DEM file review request (records requests) for air permit files",
+  "url": "https://dem.ri.gov/environmental-protection/environmental-protection-offices/customer-and-technical-assistance/file",
+  "what": "Where a person asks DEM for the file of an air approval or application that is not posted: minor source approvals after 2016 and drafts for the Energy Center, Clear River Energy Center and any data center engine fleet found in ePlover. Not scripted.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "DEM answers file review requests by email or in person at 235 Promenade Street, Providence. A person sends the request with the ePlover project number, or asks the Office of Air Resources (contact page https://dem.ri.gov/environmental-protection-bureau/air-resources/contact-us)."
+ },
+ {
+  "id": "dem-air-notices",
+  "role": "permit_notices",
+  "name": "RI DEM Office of Air Resources page, Public Notices block (current air permit drafts and notices)",
+  "url": "https://dem.ri.gov/environmental-protection-bureau/air-resources-oar",
+  "what": "The Public Notices block lists current drafts (Part 19 and the Senvias cap in October and December 2026). harvest_permits.py reads it into _notices.md and matches notices to GEM plants. Older notices are not listed; the notices found by search are Ocean State Power operating permit renewal (August 2026), Rhode Island State Energy Center renewal (June 2025) and Pastore Center (November 2025).",
+  "proof": {
+   "kind": "html",
+   "expect": "Public Notices"
+  }
+ },
+ {
+  "id": "dem-events",
+  "name": "RI DEM events list (public hearings and meetings, including air permit hearings)",
+  "url": "https://dem.ri.gov/events",
+  "what": "Public hearings on air permits (for example the 2024 Algonquin Burrillville hearing) are events. harvest_permits.py keeps the air-related entries into _notices.md.",
+  "proof": {
+   "kind": "html",
+   "expect": "Events"
+  }
+ },
+ {
+  "id": "ripuc-dockets",
+  "name": "Rhode Island Public Utilities Commission docket menu (every docket since 2020)",
+  "url": "https://ripuc.ri.gov/events-and-actions/commission-dockets",
+  "what": "One table of every Commission docket with party, title and filing date. scopes/us-ri/harvest_psc.py reads it, keeps the generation, supply, procurement, siting and plan dockets, reads each docket page and its filed PDFs, and matches each to a GEM plant. Output is batches/us-ri/harvest/psc_dockets.json. Docket 26-46-NG (firm gas service for Manchester Street) and 26-26-NG (gas long-range plan) are two to read.",
+  "proof": {
+   "kind": "html",
+   "expect": "26-46-NG"
+  }
+ },
+ {
+  "id": "ripuc-efsb",
+  "name": "Rhode Island Energy Facility Siting Board dockets (SB-2012-01 to SB-2026-03)",
+  "url": "https://ripuc.ri.gov/general-information/efsb",
+  "what": "The Siting Board licenses every major energy facility (40 MW and up). A table of SB-2022 to SB-2026 dockets and links to older ones back to SB-2012. harvest_psc.py reads the list and every kept docket page and its PDFs. Includes Clear River Energy Center (SB-2015-06, license denied 2019) and the 208 MW Quonset storage application SB-2026-02 (a battery, never staged).",
+  "proof": {
+   "kind": "html",
+   "expect": "Docket Number"
+  }
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO air facility list for Rhode Island, as a cross-check",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=RI&p_sic=4911&p_act=Y",
+  "what": "harvest_permits.py reads the Rhode Island power facility list (SIC 4911). A cross-check on the state record, never the only record.",
+  "proof": {
+   "kind": "json",
+   "expect": "Results"
+  }
+ },
+ {
+  "id": "market ISO-NE",
+  "name": "ISO New England interconnection request queue (public cluster queue file and the IRTT report)",
+  "url": "https://www.iso-ne.com/system-planning/interconnection-service/interconnection-request-queue/",
+  "what": "pull_queues.py has no ISO-NE reader. Use python scopes/us-ri/isone_queue.py --state RI, which reads the IRTT report (see irtt-public-queue) and writes scopes/us-ri/work/isone_queue_ri.md and .json. On 2026-12-10 the IRTT report listed 123 Rhode Island requests; none is a live gas, oil or fuel-not-shown request. Two gas uprates were built: Ocean State Power uprate QP 758 (73.2 MW, in service 2026-05-27) and Tiverton Uprate QP 954 (2021). The cluster file https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx holds 47 rows in the 2026 engagement window and none is in Rhode Island. Answer in coverage.json under queues as 'market ISO-NE'. Batteries are never staged.",
+  "proof": {
+   "kind": "html",
+   "expect": "Interconnection"
+  }
+ },
+ {
+  "id": "irtt-public-queue",
+  "name": "ISO New England IRTT public queue report (every request since 1996, with status)",
+  "url": "https://irtt.iso-ne.com/reports/external",
+  "what": "The full request table. The page sets a cookie and redirects once, so scopes/us-ri/isone_queue.py reads it with a session. Output: work/isone_queue_ri.json and .md.",
+  "proof": {
+   "kind": "html",
+   "expect": "IRTT",
+   "warm": "https://irtt.iso-ne.com/reports/external"
+  }
+ },
+ {
+  "id": "local-planning-records",
+  "role": "local_records",
+  "name": "Rhode Island town and city planning records (council, planning board and zoning board agendas, packets, minutes, rezonings, special use permits, development agreements, tax stabilization agreements)",
+  "url": "https://www.burrillvilleri.gov/AgendaCenter",
+  "what": "scopes/us-ri/harvest_local.py reads every agenda, packet and minutes file since 2024-01-01 from the CivicPlus Agenda Center bodies of Burrillville and Woonsocket and from the Providence City Council Legistar API, and searches each for every GEM plant and lead name and the power and data center terms. Output is batches/us-ri/harvest/local_records.md. Opened for every lead and every in-development plant. Leads to open by hand: the Smithfield data center proposal and its moratorium, Quonset Business Park (QDC board), Johnston Central Landfill (landfill gas engines), Burrillville and North Smithfield sites near the Sherman Road 345 kV station.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  },
+  "human_wall": "Johnston and Tiverton (Agenda Center empty, Document Center and Archive Center hold only schedules), Smithfield (403 on every route), Cranston, Pawtucket, East Providence, Lincoln and North Smithfield (404 or no connection), the Quonset Development Corporation (loose PDF links) and the Providence plan commission and zoning board (providenceri.gov) are read by a person or the Chrome step: open each, search for data center, generator, Constellation, Ocean State Power and Tiverton Power."
+ },
+ {
+  "id": "providence-legistar",
+  "role": "local_records",
+  "name": "Providence City Council Legistar calendar and web API",
+  "url": "https://providenceri.legistar.com/Calendar.aspx",
+  "what": "harvest_local.py reads the events from https://webapi.legistar.com/v1/providenceri/events (no token) and each event's agenda and minutes file.",
+  "proof": {
+   "kind": "html",
+   "expect": "City Council"
+  }
+ },
+ {
+  "id": "smithfield-planning-board",
+  "role": "local_records",
+  "name": "Smithfield planning board applications and meeting materials (the data center proposal's town)",
+  "url": "https://www.smithfieldri.gov/departments/planning-economic-development/planning-board-meeting-materials/upcoming-meetings-documents",
+  "what": "The planning board page of the town where the 2026 data center proposal is pending. Opened by hand for every lead and every in-development plant (the data center application, any generator fleet or on-site power, the town council moratorium ordinance of May 2026). Not scripted: the page is a CMS page with document links, and /AgendaCenter answers 403 through every route.",
+  "proof": {
+   "kind": "html",
+   "expect": "Planning Applications"
+  },
+  "human_wall": "Town council agendas and minutes for Smithfield did not open (every /AgendaCenter route answered 403 or Access Denied, including the real Chrome load, and the Wayback CDX holds no copy). A person opens the town's Meetings page and the planning board page and searches them for the data center applicant and any generator."
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA-860M monthly generator inventory",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "match_ids.py joins the newest monthly file to the export and lists EIA plants GEM lacks (gate ids_followup).",
+  "proof": {
+   "kind": "html",
+   "expect": "860M"
+  }
+ },
+ {
+  "id": "data-centers",
+  "name": "Data center backup generator fleets and on-site gas",
+  "url": "https://dem.ri.gov/environmental-protection-bureau/air-resources/air-permits/preconstruction-permits",
+  "what": "data_center_fleets.py --state \"Rhode Island\" lists every data center site from the permit harvest, ECHO and the local records, with its summed backup engine nameplate. A site at 50 MW or more, or with generators and an unknown size, is an add and is answered in coverage.json under data_centers. Rhode Island has no data center in the export; the Smithfield proposal (2026) is the lead, with 2026 bills H7331, H7270 and S2776 defining a data center at 20 or 50 MW.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "captive-lng",
+  "name": "Captive LNG workbook and the LNG tracker download",
+  "url": "https://globalenergymonitor.org/projects/global-gas-infrastructure-tracker/",
+  "what": "captive_lng.py --state \"Rhode Island\" joins the LNG team's workbook (work profile, cached a week) to Rhode Island plants. Do not cite the tracker page.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "irp-plans",
+  "name": "Rhode Island resource plans",
+  "url": "https://energy.ri.gov/major-initiatives/state-energy-plan",
+  "what": "Use scopes/us-ri/irp_plans.json, read in full by irp_plans.py with every alternative portfolio. Rhode Island has no electric integrated resource plan; the file says what was searched and lists the nearest plans.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "business-registry",
+  "name": "Rhode Island Secretary of State business records",
+  "url": "https://business.sos.ri.gov/CorpWeb/CorpSearch/CorpSearch.aspx",
+  "what": "Owner names and project company officers for a new project. Not scripted.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "The search is a form behind a verification step. A person looks up each project company a lead names."
+ }
+]

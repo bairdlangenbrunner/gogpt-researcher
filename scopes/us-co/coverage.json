@@ -1,0 +1,185 @@
+[
+  {
+    "id": "cdphe-hyland-air",
+    "role": "permit_record",
+    "name": "CDPHE Air Pollution Control Division permit records (CDPHERM Public Access, Hyland OnBase, query 298 CDPHERM Air Stationary Source Permitting)",
+    "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/CustomQuery/KeywordSearch",
+    "what": "Use scopes/us-co/harvest_permits.py: it lists query 298 by month window from 2024-01-01 (the service answers any window of a few hundred rows without truncating; about 140 documents in ten days), groups the rows by facility AIRS ID (county FIPS code, a dash, then four characters) and matches them by name and company to every GEM plant and lead and to every power, data center, crypto and generator facility that matches no plant. It saves the permit, technical review and application PDFs of each matched facility (GET /api/Document/<row id>/) and writes facilities.json for the data center step. Every document address is citable as it stands. Searched by name for every GEM plant and every lead, never by notice only.",
+    "gap": "Minor source permits older than the digitizing project and anything marked confidential are not in the system. The Facility File Digitized column says which. A person asks the Air Pollution Control Division records unit for those files.",
+    "proof": {
+      "kind": "json",
+      "expect": "DisplayColumns",
+      "method": "POST",
+      "json": {
+        "QueryID": "298",
+        "FromDate": "2026-12-01",
+        "ToDate": "2026-12-10",
+        "QueryLimit": 5
+      }
+    }
+  },
+  {
+    "id": "cdphe-notices",
+    "role": "permit_notices",
+    "name": "CDPHE Air Pollution Control Division air permit public notices (Google Drive folders per notice)",
+    "url": "https://cdphe.colorado.gov/apcd/air-permit-public-notices",
+    "what": "harvest_permits.py reads the notice page (each notice is a Google Drive folder named Company - Facility - County with the notice period and street address) and lists each folder through drive.google.com/embeddedfolderview?id=<folder id>, which names the draft permit, the technical review document, the notice and the application. A notice list shows only permits that went to public notice, so the permit record entry above covers the rest.",
+    "proof": {
+      "kind": "html",
+      "expect": "Public Notice Period"
+    }
+  },
+  {
+    "id": "cdphe-title-v",
+    "role": "permit_record",
+    "name": "CDPHE Title V operating permits (index by company, with each permit and its technical review document)",
+    "url": "https://cdphe.colorado.gov/apcd/title-v-operating-permits",
+    "what": "The Title V power plants (Cherokee, Pawnee, Comanche, Craig, Hayden, Nucla, Rawhide, Rocky Mountain Energy Center, Brush and the rest) are searched by name for every GEM plant through the permit record entry above, and their permit pages are listed here as the second route. harvest_permits.py does not read this page; the sweep opens it for every plant.",
+    "proof": {
+      "kind": "html",
+      "expect": "Title V"
+    }
+  },
+  {
+    "id": "cdphe-inprogress-tableau",
+    "role": "permit_notices",
+    "name": "CDPHE in-progress permits dashboard (Tableau)",
+    "url": "https://cohealthviz.dphe.state.co.us/t/APCDPublic/views/Inprogresspermits/Inprogresspermits",
+    "what": "A dashboard of applications under review, which lists a construction permit before it reaches public notice. The page is a script-drawn Tableau view, so a plain request returns only the shell.",
+    "proof": {
+      "kind": "html",
+      "expect": "Tableau"
+    },
+    "human_wall": "The in-progress permits view only draws in a browser. A person opens the address, filters to Electric Power Generation and to data centers, and exports the table as a CSV through the download button. No script signs in."
+  },
+  {
+    "id": "puc-efilings-docket",
+    "name": "Colorado Public Utilities Commission E-Filings: proceeding page (every filing, decision and document of one docket)",
+    "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0442E",
+    "what": "Use batches/us-co/harvest/psc_dockets.json from scopes/us-co/harvest_psc.py: it lists every electric proceeding opened since --since by month window (EFI_SEARCH_UI.getProceedingResults), reads the proceeding page of each generation docket (Xcel Just Transition Solicitation, Fort St. Vrain 7 and 8, Black Hills, Tri-State, the retirement dockets and every certificate of public convenience and necessity), downloads the application, testimony, bid reports and decisions as PDFs (efi.show_document), and matches the dockets to GEM plants. The date list misses some proceedings (the 2021 resource plan), so --scan asks for application numbers one at a time.",
+    "proof": {
+      "kind": "html",
+      "expect": "JTS"
+    }
+  },
+  {
+    "id": "puc-efilings-list",
+    "name": "Colorado PUC E-Filings: proceeding list by date window",
+    "url": "https://www.dora.state.co.us/pls/efi/EFI_SEARCH_UI.getProceedingResults?p_session_id=&p_proceeding=&p_title=&p_industry=&p_docket_status=&p_after=12/01/2026&p_before=12/10/2026&p_cache=ac1&p_sort=START_DATE&p_direction=DESC",
+    "what": "The list endpoint behind the proceeding search form. It answers only when every parameter is present (a missing one gives an Oracle argument error) and filters by date window or by exact number; a title-only search returns nothing.",
+    "proof": {
+      "kind": "html",
+      "expect": "Show_Docket"
+    }
+  },
+  {
+    "id": "puc-efilings-document",
+    "name": "Colorado PUC E-Filings: a filed document (an application or testimony PDF)",
+    "url": "https://www.dora.state.co.us/pls/efi/efi.show_document?p_dms_document_id=1079242&p_session_id=",
+    "what": "Any filing document is at efi.show_document?p_dms_document_id=<id>; the id comes from the filing page (EFI.Show_Filing?p_fil=<filing id>). Citable as it stands.",
+    "proof": {
+      "kind": "pdf"
+    }
+  },
+  {
+    "id": "epa-echo",
+    "name": "EPA ECHO air facility list for Colorado electric services (SIC 4911)",
+    "url": "https://echodata.epa.gov/echo/echo_rest_services.get_facilities?output=JSON&p_st=CO&p_sic=4911",
+    "what": "harvest_permits.py reads the Colorado electric services facilities (Clean Air Act programs, source ID, registry id, county) as a cross-check on the permit lists. ECHO is never cited for a value the permit gives.",
+    "proof": {
+      "kind": "json",
+      "expect": "QueryID"
+    }
+  },
+  {
+    "id": "local-planning-records",
+    "role": "local_records",
+    "name": "City and county planning records (agendas, packets, minutes, special use permits, use by special review, rezonings, development agreements, tax abatements)",
+    "url": "https://adcogov.legistar.com/Calendar.aspx",
+    "what": "Use batches/us-co/harvest/local_records.md from scopes/us-co/harvest_local.py, which reads every agenda, packet and minutes file since 2024-01-01 from Legistar (Arapahoe, Douglas and Mesa counties, Denver, Colorado Springs), CivicClerk (Pueblo, Fort Collins), PrimeGov (Longmont), the Agenda Centers (Brighton, Routt) and the index pages (Adams, Weld commissioners and planning, Larimer, El Paso, Morgan, Jefferson, Boulder, Aurora, Fort Collins and Commerce City, all reached through fetch.py's browser-fingerprint route), and searches each for every GEM plant and lead name and the power and data center terms. Opened for every lead and every in-development plant.",
+    "proof": {
+      "kind": "html",
+      "expect": "Calendar"
+    },
+    "human_wall": "Fort Lupton, Keenesburg, Platteville, Brush, Limon, Wellington, Estes Park, Loveland and the small town boards post nothing a script could list on 2026-12-10 (no connection on any route, or no archive). They are named under not_scripted in local_records.json. A person asks each clerk for the agendas and packets that name the plant. Weld and Larimer counties answer only the browser-fingerprint route of fetch.py, which the harvester uses. No script signs in."
+  },
+  {
+    "id": "queues-lbnl",
+    "name": "LBNL Queued Up interconnection data for the Colorado entities (PSCo, TSGT, PRPA, BHCT, CSU, WAPA-RM, SPP)",
+    "url": "https://emp.lbl.gov/queues",
+    "what": "Use batches/us-co/harvest/queues.json from pull_queues.py --state CO, which reads the LBNL file (it ends in 2025) for the Colorado utilities (601 Colorado rows) and lists every live gas, oil or fuel-blank request.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "queues-spp",
+    "name": "SPP generator interconnection active queue (Colorado rows)",
+    "url": "https://opsportal.spp.org/Studies/GIActive",
+    "what": "pull_queues.py reads SPP's open active-queue file in full and keeps the Colorado rows (Tri-State, Basin and WAPA Rocky Mountain are joining the SPP RTO West expansion; the Berkeley Lab file already has Kiowa, Lincoln and Prowers county rows).",
+    "proof": {
+      "kind": "html",
+      "expect": "Generator Interconnection"
+    }
+  },
+  {
+    "id": "queues-utility-oasis",
+    "name": "Xcel Energy (PSCo), Tri-State, Platte River, Black Hills Colorado and Colorado Springs Utilities own interconnection queues (OATI OASIS)",
+    "url": "https://oasis.oati.com/PSCO/",
+    "what": "The newest requests of each utility, filed after the Berkeley Lab file ends. Answered in coverage under queues, key market PSCo, TSGT, PRPA, BHCT or CSU.",
+    "proof": {
+      "kind": "html",
+      "expect": "OASIS"
+    },
+    "human_wall": "oasis.oati.com gave no reply on 2026-12-10 on any route from this network (plain request, browser fingerprint, host variants, Wayback has no copy of the queue tables). A person opens oasis.oati.com/PSCO in a browser, chooses the generator interconnection queue under the Interconnection menu (public, no sign-in) and exports the table; the same for TSGT (Tri-State), PRPA and BHCT; Colorado Springs Utilities posts its requests on csu.org. No script signs in."
+  },
+  {
+    "id": "irp-plans",
+    "name": "Colorado utility resource plans (Xcel, Black Hills, Tri-State, Platte River, Colorado Springs Utilities, Holy Cross, United Power and the municipals)",
+    "url": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0141E",
+    "what": "Use scopes/us-co/irp_plans.json: Xcel's 2021 Electric Resource Plan and Clean Energy Plan (docket 21A-0141E) with its Phase II bid reports and the Just Transition Solicitation (24A-0442E), Black Hills Colorado's 2026 plan (26A-0333E) and its 2022 plan (22A-0230E), Tri-State's resource planning page, Platte River Power Authority's 2024 Integrated Resource Plan and Holy Cross's power supply roadmap, read in full by irp_plans.py with every alternative portfolio. Colorado Springs Utilities, United Power and the municipals are listed as gaps. The 2021 plan's proceeding page is 3.4 MB and takes about a minute to load, longer than fetch.py waits, so harvest_psc.py reads it with a five minute timeout.",
+    "proof": {
+      "kind": "html",
+      "expect": "JTS",
+      "sample": "https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0442E"
+    }
+  },
+  {
+    "id": "prpa-2024-irp",
+    "name": "Platte River Power Authority 2024 Integrated Resource Plan (PDF)",
+    "url": "https://prpa.org/wp-content/uploads/2023/04/2024-Integrated-Resource-Plan.pdf",
+    "what": "The plan itself. Read in full for Rawhide, Craig, the new combustion turbines and every alternative portfolio.",
+    "proof": {
+      "kind": "pdf"
+    }
+  },
+  {
+    "id": "holycross-power-supply-roadmap",
+    "name": "Holy Cross Energy power supply roadmap (PDF)",
+    "url": "https://www.holycross.com/wp-content/uploads/2024/05/HCE_PowerSupplyRoadmap2023_upload.pdf",
+    "what": "Holy Cross's plan for its supply (Comanche, Craig and the local projects). Read in full.",
+    "proof": {
+      "kind": "pdf"
+    }
+  },
+  {
+    "id": "tristate-resource-planning",
+    "name": "Tri-State Generation and Transmission resource planning page",
+    "url": "https://tristate.coop/resource-planning/",
+    "what": "Tri-State's plan documents, the 2020 WAPA integrated resource plan zip and the annual resource adequacy reports. Read every one for Burlington, Limon, Knutson, Rifle, Nucla, Craig and the new gas.",
+    "proof": {
+      "kind": "html",
+      "expect": "resource"
+    }
+  },
+  {
+    "id": "csu-front-range",
+    "name": "Colorado Springs Utilities power plant pages (Front Range, Nixon)",
+    "url": "https://www.csu.org/facilities/front-range-power-plant",
+    "what": "The utility's own description of Front Range, Nixon and the Williams Creek project. Opened for every Colorado Springs Utilities plant and lead; its board and city council packets are read through the local records entry.",
+    "proof": {
+      "kind": "html",
+      "expect": "Front Range"
+    }
+  }
+]

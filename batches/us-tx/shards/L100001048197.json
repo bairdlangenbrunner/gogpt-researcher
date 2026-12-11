@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "plant_id": "L100001048197",
+  "plant_name": "Pacifico Spunky power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:19:14-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001055275",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Status (replacement source for the Texas environmental agency link)",
+    "Capacity (MW) (replacement source)",
+    "Start year (replacement source)",
+    "Location accuracy (replacement source)",
+    "Backup Power",
+    "Operator(s)",
+    "Status Detail dated step"
+   ],
+   "notes": "I could not open the Texas environmental agency's permit documents. The Texas environmental agency's own sites were down on December 10, 2026 after a reported cyber incident, and the verifier run on this address did not return. The address is kept in the database and is not dropped. A saved copy was already attached in the earlier staging, and a person can file a records request with the agency for the document. The Fort Spunky page on the owner's site loads only through scripts and showed no text to the verifier for Cleburne, so it was not used."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001055275",
+   "concern_type": "Status",
+   "question": "Is the Fort Spunky data center still alive after Hood County revoked its concept plan?",
+   "finding": "A Texas Tribune article from June 2, 2026 at https://www.texastribune.org/2026/06/02/texas-data-centers-hood-county-local-control-rural-water-power/ says Hood County commissioners voted 3 to 2 to revoke the concept plan for Fort Spunky after the water utility board refused water, and that Pacifico sued about three weeks later. The suit is still pending. The article describes Fort Spunky as an 862-acre campus that asked for 100 MW from the grid, and does not mention a gas plant for it.",
+   "recommendation": "Keep pre-construction for now. Ask the project manager whether to treat the revocation as a stall, and watch the lawsuit and the air permit. Do not infer shelved until two years pass with no activity.",
+   "note": "The latest dated report is June 2026, so Latest Activity is left alone. A second source would be a Hood County commissioners court agenda or a news report on the lawsuit outcome.",
+   "refs": [
+    "https://www.texastribune.org/2026/06/02/texas-data-centers-hood-county-local-control-rural-water-power/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001055275",
+   "concern_type": "validation",
+   "question": "What date did the pre-construction step happen for Fort Spunky?",
+   "finding": "I looked for a dated permit application or registration for RN112238399 and found only the Central Registry listing in the permit harvest. It shows air authorization 180656 tied to the site since June 26, 2025.",
+   "recommendation": "Add a Status Detail line only after a person opens the registration at the agency and reads its application date. Until then leave the step undated.",
+   "note": "The Texas environmental agency's own sites were down on December 10, 2026 after a reported cyber incident, and the verifier run on this address did not return. The address is kept in the database and is not dropped. A saved copy was already attached in the earlier staging, and a person can file a records request with the agency for the document. I checked the Pacifico site, the Texas Tribune article at https://www.texastribune.org/2026/06/02/texas-data-centers-hood-county-local-control-rural-water-power/ and a web search. None gives an application date for the air authorization.",
+   "refs": [
+    "https://www.texastribune.org/2026/06/02/texas-data-centers-hood-county-local-control-rural-water-power/"
+   ],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100001055275",
+   "concern_type": "validation",
+   "question": "Does Fort Spunky have a document that says whether its engines are backup power?",
+   "finding": "The database says no for Backup Power, with no source. I searched the Pacifico site and news and found no document that says either way.",
+   "recommendation": "Leave Backup Power as no. Add a source once the air permit is read.",
+   "note": "Searched the owner's Fort Spunky page, the Texas Tribune article at https://www.texastribune.org/2026/06/02/texas-data-centers-hood-county-local-control-rural-water-power/ and web search results. The agency's permit documents were not reachable.",
+   "refs": [
+    "https://www.texastribune.org/2026/06/02/texas-data-centers-hood-county-local-control-rural-water-power/"
+   ],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100001055275",
+   "concern_type": "location",
+   "question": "Is the Cleburne city name correct for a site in Hood County?",
+   "finding": "The Texas Tribune article at https://www.texastribune.org/2026/06/02/texas-data-centers-hood-county-local-control-rural-water-power/ places Fort Spunky across the Brazos River from the Pecan Plantation neighborhood in Hood County. Cleburne is in Johnson County.",
+   "recommendation": "Check the City field against the permit address and change it only if the permit gives a different city.",
+   "note": "I did not change the coordinates or the accuracy.",
+   "refs": [
+    "https://www.texastribune.org/2026/06/02/texas-data-centers-hood-county-local-control-rural-water-power/"
+   ]
+  }
+ ],
+ "newunits": [],
+ "monitor": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.texastribune.org/2026/06/02/texas-data-centers-hood-county-local-control-rural-water-power/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Passed with Fort Spunky, revoked and Pacifico."
+  },
+  {
+   "url": "https://www.pacificoenergy.com/fort-spunky",
+   "used_for": [],
+   "outcome": "failed",
+   "note": "Loaded but the verifier found no Cleburne text; the page is drawn by scripts and fetch.py and WebFetch returned only the title."
+  },
+  {
+   "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8967697&Rendition=Web",
+   "used_for": [
+    "Capacity (MW)",
+    "Status",
+    "Start year",
+    "Location accuracy"
+   ],
+   "outcome": "blocked",
+   "note": "The Texas environmental agency's own sites were down on December 10, 2026 after a reported cyber incident, and the verifier run on this address did not return. The address is kept in the database and is not dropped. A saved copy was already attached in the earlier staging, and a person can file a records request with the agency for the document."
+  }
+ ]
+}

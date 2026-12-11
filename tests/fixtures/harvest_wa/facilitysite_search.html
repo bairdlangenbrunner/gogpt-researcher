@@ -1,0 +1,879 @@
+ 
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Facility/Site search</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css?family=Muli|Open+Sans" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link href="/facilitysite/Content/css?v=pcgFyFt4_p7DMdLW0LLvksbCft__fYzymqwasEOyBhc1" rel="stylesheet"/>
+    <link href="/facilitysite/Content/themes/base/css?v=ucuQJXJ0xssz5ws30taPEE7e6BUn0jKH9DdfYd3QzxM1" rel="stylesheet"/>
+</head>
+<body>
+    <div class="container-fluid" style="padding:0;">
+        <div class="header" role="none"><a id="skipnav" href="#mainContent">Skip navigation</a></div>
+        <div class="banner_container" role="banner">
+            <div class="banner">
+                <span class="logo">
+                        <a href="https://ecology.wa.gov/">
+                            <img src="/facilitysite/Images/Ecology/logo.png" alt="Ecology Logo" />
+                        </a>
+                </span>
+                <h1 class="title">Facility/Site</h1>
+                <span class="environment"></span>
+            </div>
+        </div>
+        <div class="nav_container" role="navigation">
+            <ul class="nav">
+                <li class="selected">
+                    <a href="/facilitysite/"><i class="material-icons" aria-hidden="true" style="font-weight:bold;">search</i>Home/Tabular search</a>
+                </li>
+                <li class="">
+                    <a href="/facilitysite/Map/MapSearch"><i class="material-icons" aria-hidden="true" style="font-weight:bold;">map</i> Map search</a>
+                </li>
+                                    <li class="">
+                        <a href="/facilitysite/FacilitySite/FacilitySiteReports"><i class="material-icons" aria-hidden="true">download</i> Data Reports</a>
+                    </li>
+                <li class="">
+                    <a href="/facilitysite/Contact/Help"><i class="material-icons" aria-hidden="true">info</i> Help</a>
+                </li>
+                <li class="dropdown ">
+                    <a class="dropdown-toggle" href="#" data-bs-toggle="dropdown"><i class="material-icons" aria-hidden="true" style="font-weight:bold;">settings</i> Lookup values</a>
+                    <ul class="dropdown-menu">
+                        <li class="dropdown-item"><a href="/facilitysite/ProgramInteractionSystem/ProgramInteractionSystemSearch">Interaction options</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+        <div id="mainContent" class="main_container" role="main" tabindex="-1">
+            <div class="main">
+<div id="message-div">
+</div>
+<h2 class="page-header">Facility/Site search</h2>
+<div class="button-panel">
+    <a href="/facilitysite/FacilitySite/FacilitySiteInsert" class="btn btn-link add-button" hidden="hidden"><i class="material-icons add-icon" aria-hidden="true">add_circle</i> Add a facility/site</a>
+</div>
+<form action="/facilitysite/" id="FacilitySiteSearchForm" method="get" onsubmit="DisableNullFields();"><input id="SpatialSK" name="SpatialSK" type="hidden" value="" /><input data-val="true" data-val-required="The NewSearchFlag field is required." id="NewSearchFlag" name="NewSearchFlag" type="hidden" value="False" /><input id="BBox" name="BBox" type="hidden" value="" /><input id="Opacity" name="Opacity" type="hidden" value="" /><input id="Layers" name="Layers" type="hidden" value="" /><input id="Basemap" name="Basemap" type="hidden" value="" />    <div role="search">
+        <div class="section card form-compact">
+            <div class="card-header">
+                <h3>
+                    <a data-bs-toggle="collapse"  href="#pnlProgram" role="button">Interaction<i class="material-icons" aria-hidden="true">expand_less</i></a>
+                </h3>
+            </div>
+            <div id="pnlProgram" class="card-body collapse hide" style="line-height:30px;">
+                <div class="row">
+                    <div class="col-sm-4 form-group">
+                        <label for="ProgramId">Program ID</label> <input class="form-control" id="ProgramId" name="ProgramId" type="text" value="" />
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-4 form-group">
+                        <label for="ProgramName">Program name</label>
+                        <select class="form-select" id="ProgramName" name="ProgramName" onchange="ProgramChanged(this);"><option selected="selected"></option>
+<option value="AIRQUAL">AIRQUAL</option>
+<option value="CPRP">CPRP</option>
+<option value="EAP">EAP</option>
+<option value="HAZWASTE">HAZWASTE</option>
+<option value="INDUSTRIAL">INDUSTRIAL</option>
+<option value="NUCWASTE">NUCWASTE</option>
+<option value="SEA">SEA</option>
+<option value="SOLIDWASTE">SOLIDWASTE</option>
+<option value="SPILLS">SPILLS</option>
+<option value="TOXICS">TOXICS</option>
+<option value="WATQUAL">WATQUAL</option>
+<option value="WATRES">WATRES</option>
+</select>
+                    </div>
+                    <div class="col-sm-4 form-group">
+                        <label for="Interactions">Program interaction</label>
+                        <select class="form-control" id="Interactions" multiple="multiple" name="Interactions"><option value="AQARS">Air Qual Annual Reg Source</option>
+<option value="AQGSR">Air Qual Gas Sta Reg</option>
+<option value="AQLA">Air Qual Local Authority Reg</option>
+<option value="AQOPS">Air Qual Oper Permit Source</option>
+<option value="AQPR">Air Qual Periodic Reg</option>
+<option value="AQPS">Air Qual Permit Source</option>
+<option value="AQPSD">Air Qual PSD Source</option>
+<option value="AQSYNMNR">Air Qual Synth Minor Source</option>
+<option value="AQRS">Air Quality Reg Source</option>
+<option value="APINVAQG">AP Aquatic Invasive Species Ma</option>
+<option value="APMOSQGP">AP Aquatic Mosquito Control GP</option>
+<option value="APNXWEEG">AP Aquatic Noxious Weed Manage</option>
+<option value="APALGAEGP">AP Aquatic Plant and Algae Management GP</option>
+<option value="APEGMGP">AP Eel Grass Management GP</option>
+<option value="APFISHIP">AP Fish Management IP</option>
+<option value="APFISHRMGP">AP Fisheries Resource Management GP</option>
+<option value="APMOTHIP">AP Invasive Moth Control IP</option>
+<option value="APWEEDGP">AP Irrigation System Aquatic Weed Control GP</option>
+<option value="APOYSTERIP">AP Oyster Growers IP</option>
+<option value="APZJAPON">AP Z Japonica General Permit</option>
+<option value="AISCGP">Aquatic &amp; Invasive Species Control GP</option>
+<option value="BIOSOLIDS">BIOSOLIDS</option>
+<option value="BOATGP">Boatyard GP</option>
+<option value="BRIDGEWASHGP">Bridge Washing GP</option>
+<option value="BROWNFIELD">Brownfield Properties</option>
+<option value="CAFOGPCMBND">CAFO GP Combined</option>
+<option value="CAFOGPSO">CAFO GP State Only</option>
+<option value="CAFOIP">CAFO NPDES IP</option>
+<option value="CLASS1">Class 1 Facility</option>
+<option value="CLASS2">Class 2 Facility</option>
+<option value="CLASS3">Class 3 Facility</option>
+<option value="CLASS4">Class 4 Facility</option>
+<option value="COMPOST">Composting</option>
+<option value="CONSTSWGP">Construction SW GP</option>
+<option value="WQDAIRY">Dairy</option>
+<option value="DAIRY">Dairy Unpermitted</option>
+<option value="DAM">Dam Site</option>
+<option value="TIER2">Emergency/Haz Chem Rpt TIER2</option>
+<option value="RECOVERY">Energy Recovery</option>
+<option value="ENFORFNL">Enforcement Final</option>
+<option value="FCS">Federal (Superfund) Cleanup St</option>
+<option value="FISHNETPENS">Fish Net Pens</option>
+<option value="FUDS">Formerly Used Defense Site</option>
+<option value="FRUITGP">Fruit Packer GP</option>
+<option value="HWTSDF">Haz Treatment Storage Facility</option>
+<option value="HWOTHER">Haz Waste Management Activity</option>
+<option value="HWTRNSFR">Haz Waste Transfer Facility</option>
+<option value="HWG">Hazardous Waste Generator</option>
+<option value="HWP">Hazardous Waste Planner</option>
+<option value="INDPNDNT">Independent Cleanup</option>
+<option value="IRAP">Independent Remedial Actn Prg</option>
+<option value="INDNPDESIP">Industrial NPDES IP</option>
+<option value="INDUSTREUSE">Industrial Reuse</option>
+<option value="INDUSTRL">Industrial Sites</option>
+<option value="INDSWGP">Industrial SW GP</option>
+<option value="IND2GROUNDSWDP">Industrial to ground SWDP IP</option>
+<option value="IND2POTWPRIVSWDP">Industrial to POTW/Private SWD</option>
+<option value="LANDAPP">Land Application</option>
+<option value="LANDFILL">Landfill</option>
+<option value="LSC">Local Source Cntrl 7/09-3/12</option>
+<option value="LUST">LUST Facility</option>
+<option value="MARIJUANA">Marijuana Growers</option>
+<option value="MRW">Moderate Risk Waste</option>
+<option value="MUNINPDESIP">Municipal NPDES IP</option>
+<option value="MS4P1GP">Municipal SW Phase I GP</option>
+<option value="MS4P2EASTGP">Municipal SW Phase II Eastern WA GP</option>
+<option value="MS4P2WESTGP">Municipal SW Phase II Western WA GP</option>
+<option value="MUNI2GROUNDSWDP">Municipal to ground SWDP IP</option>
+<option value="NONENFNL">Non Enforcement Final</option>
+<option value="NONPOINT">NONPOINT</option>
+<option value="CPLAN">Oil Facility Contingency Plan</option>
+<option value="PSNGP">Puget Sound Nutrient General Permit</option>
+<option value="RECLAIMSWDP">Reclaimed Water IP</option>
+<option value="RECYCLE">Recycling</option>
+<option value="RMP">Refrigerant Management Program</option>
+<option value="NERTS">Reported in NERTS</option>
+<option value="RSVP">Revised Site Visit Program</option>
+<option value="SANDGP">Sand and Gravel GP</option>
+<option value="SEAMIT">SEA Mitigation Site</option>
+<option value="SEAMITOLD">SEA OLD Mitigation Site</option>
+<option value="SEAPROJOLD">SEA OLD Project Site</option>
+<option value="SEAPROJ">SEA Project Site</option>
+<option value="SEDIMENT">Sediments</option>
+<option value="SCI">Source Control Inspection</option>
+<option value="SCS">State Cleanup Site</option>
+<option value="STRHAND">Storage &amp; Handling</option>
+<option value="TRI">Toxics Release Inventory</option>
+<option value="WATERCOLLECTGP">Tributary Wastewater Collection System GP</option>
+<option value="UIC">Underground Injection Control</option>
+<option value="UST">Underground Storage Tank</option>
+<option value="FISHGP">Upland Fish Hatchery GP</option>
+<option value="UW">Urban Waters</option>
+<option value="VESSELDECONSGP">Vessel Deconstruction GP</option>
+<option value="VOLCLNST">Voluntary Cleanup Sites</option>
+<option value="WATERTREATGP">Water Treatment Plant GP</option>
+<option value="WINEGP">Winery GP</option>
+<option value="WSDOTMSWGP">WSDOT Municipal SW GP</option>
+</select>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-4 form-group">
+                        <label for="InteractionStatus">Interaction status</label>
+                        <select class="form-select" id="InteractionStatus" name="InteractionStatus"><option selected="selected"></option>
+<option value="A">Active</option>
+<option value="I">Inactive</option>
+</select>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section card form-compact">
+            <div class="card-header">
+                <h3>
+                    <a data-bs-toggle="collapse"  href="#pnlFS" role="button">Number or Name<i class="material-icons" aria-hidden="true">expand_less</i></a>
+                </h3>
+            </div>
+            <div id="pnlFS" class="card-body collapse hide" style="line-height:30px;">
+                <div class="row">
+                    <div class="col-sm-4 form-group">
+                        <label for="FacilitySiteId">FS ID</label> <input class="form-control" data-val="true" data-val-number="The field FS ID must be a number." id="FacilitySiteId" name="FacilitySiteId" type="text" value="" />
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-4 form-group">
+                        <label for="FacilitySiteName">Name (both original and program facility)</label> <input class="form-control" id="FacilitySiteName" name="FacilitySiteName" type="text" value="TransAlta" />
+                    </div>
+                    <div class="col-sm-4 form-group"><br /><input class="form-check-input" data-val="true" data-val-required="The Include alternate names field is required." id="SearchAlternateName" name="SearchAlternateName" type="checkbox" value="true" /><input name="SearchAlternateName" type="hidden" value="false" /> <label class="form-check-label" for="SearchAlternateName">Include alternate names</label> </div>
+                </div>
+            </div>
+        </div>
+        <div class="section card form-compact">
+            <div class="card-header">
+                <h3>
+                    <a data-bs-toggle="collapse" href="#pnlLocation" role="button">Location<i class="material-icons" aria-hidden="true">expand_less</i></a>
+                </h3>
+            </div>
+            <div id="pnlLocation" class="card-body collapse hide" style="line-height:30px;">
+                <div class="row">
+                    <div class="col-sm-4 form-group">
+                        <label for="Address">Street address</label> <input class="form-control" id="Address" name="Address" type="text" value="" />
+                        <div id="address-search-info" style="font-size:0.8rem;">Allows % searches. Example: 103 %Eyrie% for 103 SW Eyrie Rd</div>
+                    </div>
+                    <div class="col-sm-2 form-group">
+                        <label for="City">City</label> <input class="form-control" id="City" name="City" type="text" value="" />
+                    </div>
+                    <div class="col-sm-2 form-group">
+                        <label for="ZIPCode">ZIP code</label> <input class="form-control" id="ZIPCode" name="ZIPCode" type="text" value="" />
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-4 form-group">
+                        <label for="County">County</label>
+                        <select class="form-select" id="County" name="County"><option selected="selected"></option>
+<option value="Adams">Adams</option>
+<option value="Asotin">Asotin</option>
+<option value="Benton">Benton</option>
+<option value="Chelan">Chelan</option>
+<option value="Clallam">Clallam</option>
+<option value="Clark">Clark</option>
+<option value="Columbia">Columbia</option>
+<option value="Cowlitz">Cowlitz</option>
+<option value="Douglas">Douglas</option>
+<option value="Ferry">Ferry</option>
+<option value="Franklin">Franklin</option>
+<option value="Garfield">Garfield</option>
+<option value="Grant">Grant</option>
+<option value="Grays Harbor">Grays Harbor</option>
+<option value="Island">Island</option>
+<option value="Jefferson">Jefferson</option>
+<option value="King">King</option>
+<option value="Kitsap">Kitsap</option>
+<option value="Kittitas">Kittitas</option>
+<option value="Klickitat">Klickitat</option>
+<option value="Lewis">Lewis</option>
+<option value="Lincoln">Lincoln</option>
+<option value="Mason">Mason</option>
+<option value="Okanogan">Okanogan</option>
+<option value="Pacific">Pacific</option>
+<option value="Pend Oreille">Pend Oreille</option>
+<option value="Pierce">Pierce</option>
+<option value="San Juan">San Juan</option>
+<option value="Skagit">Skagit</option>
+<option value="Skamania">Skamania</option>
+<option value="Snohomish">Snohomish</option>
+<option value="Spokane">Spokane</option>
+<option value="Stevens">Stevens</option>
+<option value="Thurston">Thurston</option>
+<option value="Wahkiakum">Wahkiakum</option>
+<option value="Walla Walla">Walla Walla</option>
+<option value="Whatcom">Whatcom</option>
+<option value="Whitman">Whitman</option>
+<option value="Yakima">Yakima</option>
+</select>
+                    </div>
+                    <div class="col-sm-4 form-group">
+                        <label for="Region">Region</label>
+                        <select class="form-select" id="Region" name="Region"><option selected="selected"></option>
+<option value="CRO">Central Regional Office</option>
+<option value="ERO">Eastern Regional Office</option>
+<option value="NWRO">Northwest Regional Office</option>
+<option value="SWRO">Southwest Regional Office</option>
+</select>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-4 form-group">
+                        <label for="WRIA">WRIA</label>
+                        <select class="form-select" id="WRIA" name="WRIA"><option selected="selected"></option>
+<option value="01">01 - Nooksack</option>
+<option value="02">02 - San Juan</option>
+<option value="03">03 - Lower Skagit-Samish</option>
+<option value="04">04 - Upper Skagit</option>
+<option value="05">05 - Stillaguamish</option>
+<option value="06">06 - Island</option>
+<option value="07">07 - Snohomish</option>
+<option value="08">08 - Cedar-Sammamish</option>
+<option value="09">09 - Duwamish-Green</option>
+<option value="10">10 - Puyallup-White</option>
+<option value="11">11 - Nisqually</option>
+<option value="12">12 - Chambers-Clover</option>
+<option value="13">13 - Deschutes</option>
+<option value="14">14 - Kennedy-Goldsborough</option>
+<option value="15">15 - Kitsap</option>
+<option value="16">16 - Skokomish-Dosewallips</option>
+<option value="17">17 - Quilcence-Snow</option>
+<option value="18">18 - Elwah-Dungeness</option>
+<option value="19">19 - Lyre-Hoko</option>
+<option value="20">20 - Soleduck-Hoh</option>
+<option value="21">21 - Queets-Quinault</option>
+<option value="22">22 - Lower Chehalis</option>
+<option value="23">23 - Upper Chehalis</option>
+<option value="24">24 - Willapa</option>
+<option value="25">25 - Grays-Elochoman</option>
+<option value="26">26 - Cowlitz</option>
+<option value="27">27 - Lewis</option>
+<option value="28">28 - Salmon-Washougal</option>
+<option value="29">29 - Wind-White Salmon</option>
+<option value="30">30 - Klickitat</option>
+<option value="31">31 - Rock-Glade</option>
+<option value="32">32 - Walla Walla</option>
+<option value="33">33 - Lower Snake</option>
+<option value="34">34 - Palouse</option>
+<option value="35">35 - Middle Snake</option>
+<option value="36">36 - Esquatzel Coulee</option>
+<option value="37">37 - Lower Yakima</option>
+<option value="38">38 - Naches</option>
+<option value="39">39 - Upper Yakima</option>
+<option value="40">40 - Alkali-Squilchuck</option>
+<option value="41">41 - Lower Crab</option>
+<option value="42">42 - Grand Coulee</option>
+<option value="43">43 - Upper Crab-Wilson</option>
+<option value="44">44 - Moses Coulee</option>
+<option value="45">45 - Wenatchee</option>
+<option value="46">46 - Entiat</option>
+<option value="47">47 - Chelan</option>
+<option value="48">48 - Methow</option>
+<option value="49">49 - Okanogan</option>
+<option value="50">50 - Foster</option>
+<option value="51">51 - Nespelem</option>
+<option value="52">52 - Sanpoil</option>
+<option value="53">53 - Lower Lake Roosevelt</option>
+<option value="54">54 - Lower Spokane</option>
+<option value="55">55 - Little Spokane</option>
+<option value="56">56 - Hangman</option>
+<option value="57">57 - Middle Spokane</option>
+<option value="58">58 - Middle Lake Roosevelt</option>
+<option value="59">59 - Colville</option>
+<option value="60">60 - Kettle</option>
+<option value="61">61 - Upper Lake Roosevelt</option>
+<option value="62">62 - Pend Oreille</option>
+</select>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-2 form-group">
+                        <label for="TribalLand">Tribal land</label>
+                        <select class="form-select" id="TribalLand" name="TribalLand"><option selected="selected"></option>
+<option value="Y">Yes</option>
+<option value="N">No</option>
+</select>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-4 form-group">
+                        <label for="LegislativeDistrict">Legislative district</label>
+                        <select class="form-select" data-val="true" data-val-number="The field Legislative district must be a number." id="LegislativeDistrict" name="LegislativeDistrict"><option selected="selected"></option>
+<option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+<option value="5">5</option>
+<option value="6">6</option>
+<option value="7">7</option>
+<option value="8">8</option>
+<option value="9">9</option>
+<option value="10">10</option>
+<option value="11">11</option>
+<option value="12">12</option>
+<option value="13">13</option>
+<option value="14">14</option>
+<option value="15">15</option>
+<option value="16">16</option>
+<option value="17">17</option>
+<option value="18">18</option>
+<option value="19">19</option>
+<option value="20">20</option>
+<option value="21">21</option>
+<option value="22">22</option>
+<option value="23">23</option>
+<option value="24">24</option>
+<option value="25">25</option>
+<option value="26">26</option>
+<option value="27">27</option>
+<option value="28">28</option>
+<option value="29">29</option>
+<option value="30">30</option>
+<option value="31">31</option>
+<option value="32">32</option>
+<option value="33">33</option>
+<option value="34">34</option>
+<option value="35">35</option>
+<option value="36">36</option>
+<option value="37">37</option>
+<option value="38">38</option>
+<option value="39">39</option>
+<option value="40">40</option>
+<option value="41">41</option>
+<option value="42">42</option>
+<option value="43">43</option>
+<option value="44">44</option>
+<option value="45">45</option>
+<option value="46">46</option>
+<option value="47">47</option>
+<option value="48">48</option>
+<option value="49">49</option>
+</select>
+                    </div>
+                    <div class="col-sm-4 form-group">
+                        <label for="CongressionalDistrict">Congressional district</label>
+                        <select class="form-select" data-val="true" data-val-number="The field Congressional district must be a number." id="CongressionalDistrict" name="CongressionalDistrict"><option selected="selected"></option>
+<option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+<option value="5">5</option>
+<option value="6">6</option>
+<option value="7">7</option>
+<option value="8">8</option>
+<option value="9">9</option>
+<option value="10">10</option>
+</select>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section card form-compact">
+            <div class="card-header">
+                <h3>
+                    <a data-bs-toggle="collapse"  href="#pnlIndustryCode" role="button">Industrial Code<i class="material-icons" aria-hidden="true">expand_less</i></a>
+                </h3>
+            </div>
+            <div id="pnlIndustryCode" class="card-body collapse hide" style="line-height:30px;">
+                <div class="row">
+                    <div class="col-sm-4 form-group">
+                        <label for="IndustryCodeType">Industry code type</label> <select class="form-select" id="IndustryCodeType" name="IndustryCodeType"><option></option>
+<option selected="selected" value="NAICS">NAICS</option>
+<option value="SIC">SIC</option>
+</select>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-4 form-group">
+                        <label for="IndustryCodeNumber">Code number</label> <input class="form-control" id="IndustryCodeNumber" name="IndustryCodeNumber" type="text" value="" />
+                    </div>
+                    <div class="col-sm-4 form-group">
+                        <label for="IndustryCodeDescription">Description</label> <input class="form-control" id="IndustryCodeDescription" name="IndustryCodeDescription" type="text" value="" />
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div>
+            <Button type="submit" name="SearchSubAction" value="Search" class="btn btn-success btn-lg"><i class="material-icons" aria-hidden="true">search</i> Search </Button>&nbsp;&nbsp;&nbsp;&nbsp;
+            <Button type="submit" name="SearchSubAction" value="Clear" class="btn btn-outline-secondary"><i class="material-icons" aria-hidden="true">search_off</i> Clear </Button>&nbsp;&nbsp;&nbsp;&nbsp;
+        </div>
+    </div>
+        <div class="float-end" style="display:inline-block; margin-bottom: 20px;">
+            <Button type="submit" formaction="/facilitysite/Map/MapTabularResults" class="btn btn-primary"><i class="material-icons" aria-hidden="true">map</i> Map search results</Button>
+            <Button type="submit" formaction="/facilitysite/FacilitySite/FacilitySiteExport" class="btn btn-primary"><i class="material-icons" aria-hidden="true">download</i> Export search results</Button>
+        </div>
+    <table class="table table-condensed table-striped table-hover">
+        <caption>Facility/Site search results. Showing 11 results.</caption>
+        <thead>
+            <tr>
+                <td></td>
+                <th>
+                    <input id="Sorting_LastSortColumn" name="Sorting.LastSortColumn" type="hidden" value="FacilitySiteId" />
+                    <input id="Sorting_LastSortDirection" name="Sorting.LastSortDirection" type="hidden" value="Descending" />
+                    <button class="sorting-button" name="Sorting.NewSortColumn" value="FacilitySiteId" type="submit" >&nbsp;<span>FS ID&nbsp;<i class="material-icons">keyboard_arrow_up</i></span></button>
+                </th>
+                <th>
+                    <button class="sorting-button" name="Sorting.NewSortColumn" value="OriginalName" type="submit" >&nbsp;<span>Original name&nbsp;<i class="material-icons">unfold_more</i></span></button>
+                </th>
+                <th>
+                    Program&nbsp;facility&nbsp;name
+                </th>
+                <th>
+                    <button class="sorting-button" name="Sorting.NewSortColumn" value="Line1Address" type="submit" >&nbsp;<span>Address&nbsp;<i class="material-icons">unfold_more</i></span></button>
+                </th>
+                <th>
+                    <button class="sorting-button" name="Sorting.NewSortColumn" value="CityName" type="submit" >&nbsp;<span>City&nbsp;<i class="material-icons">unfold_more</i></span></button>
+                </th>
+                <th>
+                    <button class="sorting-button" name="Sorting.NewSortColumn" value="ZIPCode" type="submit" >&nbsp;<span>ZIP&nbsp;<i class="material-icons">unfold_more</i></span></button>
+                </th>
+            </tr>
+        </thead>
+            <tr>
+                <td>
+                    <div class="dropdown">
+                        <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Options
+                            <span class="caret"></span>
+                        </button>
+                        <ul class="dropdown-menu">
+                                <li><a href="/facilitysite/Map/MapSearch/99996976"><i class="material-icons" aria-hidden="true">map</i> Map</a></li>
+                            <li><a href="/facilitysite/FacilitySite/FacilitySiteReport/99996976"><i class="material-icons" aria-hidden="true">print</i> Printable report</a></li>
+                                                    </ul>
+                    </div>
+                </td>
+                <td>
+                    99996976
+                </td>
+                <td>
+                    TransAlta Kopiah mitigation site
+                </td>
+                <td>
+                </td>
+                <td>
+                    913 Big Hanaford road
+                </td>
+                <td>
+                    centralia
+                </td>
+                <td>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="dropdown">
+                        <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Options
+                            <span class="caret"></span>
+                        </button>
+                        <ul class="dropdown-menu">
+                                <li><a href="/facilitysite/Map/MapSearch/94772166"><i class="material-icons" aria-hidden="true">map</i> Map</a></li>
+                            <li><a href="/facilitysite/FacilitySite/FacilitySiteReport/94772166"><i class="material-icons" aria-hidden="true">print</i> Printable report</a></li>
+                                                    </ul>
+                    </div>
+                </td>
+                <td>
+                    94772166
+                </td>
+                <td>
+                    CENTRALIA STEAM PLANT
+                </td>
+                <td>
+                    TransAlta Centralia
+                </td>
+                <td>
+                    913 BIG HANAFORD RD
+                </td>
+                <td>
+                    CENTRALIA
+                </td>
+                <td>
+                    98531-9101
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="dropdown">
+                        <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Options
+                            <span class="caret"></span>
+                        </button>
+                        <ul class="dropdown-menu">
+                                <li><a href="/facilitysite/Map/MapSearch/62844551"><i class="material-icons" aria-hidden="true">map</i> Map</a></li>
+                            <li><a href="/facilitysite/FacilitySite/FacilitySiteReport/62844551"><i class="material-icons" aria-hidden="true">print</i> Printable report</a></li>
+                                                    </ul>
+                    </div>
+                </td>
+                <td>
+                    62844551
+                </td>
+                <td>
+                    TRANSALTA CENTRALIA GENERATION LLC
+                </td>
+                <td>
+                </td>
+                <td>
+                    913 BIG HANAFORD RD
+                </td>
+                <td>
+                    CENTRALIA
+                </td>
+                <td>
+                    98531-9101
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="dropdown">
+                        <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Options
+                            <span class="caret"></span>
+                        </button>
+                        <ul class="dropdown-menu">
+                                <li><a href="/facilitysite/Map/MapSearch/55942474"><i class="material-icons" aria-hidden="true">map</i> Map</a></li>
+                            <li><a href="/facilitysite/FacilitySite/FacilitySiteReport/55942474"><i class="material-icons" aria-hidden="true">print</i> Printable report</a></li>
+                                                    </ul>
+                    </div>
+                </td>
+                <td>
+                    55942474
+                </td>
+                <td>
+                    TRANSALTA CENTRALIA MINING LLC
+                </td>
+                <td>
+                </td>
+                <td>
+                    913 BIG HANAFORD RD
+                </td>
+                <td>
+                    CENTRALIA
+                </td>
+                <td>
+                    98531-9101
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="dropdown">
+                        <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Options
+                            <span class="caret"></span>
+                        </button>
+                        <ul class="dropdown-menu">
+                                <li><a href="/facilitysite/Map/MapSearch/6868547"><i class="material-icons" aria-hidden="true">map</i> Map</a></li>
+                            <li><a href="/facilitysite/FacilitySite/FacilitySiteReport/6868547"><i class="material-icons" aria-hidden="true">print</i> Printable report</a></li>
+                                                    </ul>
+                    </div>
+                </td>
+                <td>
+                    6868547
+                </td>
+                <td>
+                    Trans Alta Rail
+                </td>
+                <td>
+                    TransAlta Rail Upgrade Project
+                </td>
+                <td>
+                    913 BIG HANAFORD ROAD
+                </td>
+                <td>
+                    CENTRALIA
+                </td>
+                <td>
+                    98531
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="dropdown">
+                        <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Options
+                            <span class="caret"></span>
+                        </button>
+                        <ul class="dropdown-menu">
+                                <li><a href="/facilitysite/Map/MapSearch/850351"><i class="material-icons" aria-hidden="true">map</i> Map</a></li>
+                            <li><a href="/facilitysite/FacilitySite/FacilitySiteReport/850351"><i class="material-icons" aria-hidden="true">print</i> Printable report</a></li>
+                                                    </ul>
+                    </div>
+                </td>
+                <td>
+                    850351
+                </td>
+                <td>
+                    TransAlta Centralia LLC Mining Pond 46
+                </td>
+                <td>
+                </td>
+                <td>
+                    1015 BIG HANAFORD RD
+                </td>
+                <td>
+                    CENTRALIA
+                </td>
+                <td>
+                    98531
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="dropdown">
+                        <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Options
+                            <span class="caret"></span>
+                        </button>
+                        <ul class="dropdown-menu">
+                                <li><a href="/facilitysite/Map/MapSearch/14112"><i class="material-icons" aria-hidden="true">map</i> Map</a></li>
+                            <li><a href="/facilitysite/FacilitySite/FacilitySiteReport/14112"><i class="material-icons" aria-hidden="true">print</i> Printable report</a></li>
+                                                    </ul>
+                    </div>
+                </td>
+                <td>
+                    14112
+                </td>
+                <td>
+                    Industrial Park at TransAlta IPAT
+                </td>
+                <td>
+                    Industrial Park at TransAlta (IPAT)
+                </td>
+                <td>
+                    1111 Big Hanaford Rd
+                </td>
+                <td>
+                    Centralia
+                </td>
+                <td>
+                    98531
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="dropdown">
+                        <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Options
+                            <span class="caret"></span>
+                        </button>
+                        <ul class="dropdown-menu">
+                                <li><a href="/facilitysite/Map/MapSearch/12840"><i class="material-icons" aria-hidden="true">map</i> Map</a></li>
+                            <li><a href="/facilitysite/FacilitySite/FacilitySiteReport/12840"><i class="material-icons" aria-hidden="true">print</i> Printable report</a></li>
+                                                    </ul>
+                    </div>
+                </td>
+                <td>
+                    12840
+                </td>
+                <td>
+                    TRANSALTA RAIL UPGRADE PROJECT
+                </td>
+                <td>
+                </td>
+                <td>
+                    913 BIG HANAFORD RD
+                </td>
+                <td>
+                    CENTRALIA
+                </td>
+                <td>
+                    98531
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="dropdown">
+                        <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Options
+                            <span class="caret"></span>
+                        </button>
+                        <ul class="dropdown-menu">
+                                <li><a href="/facilitysite/Map/MapSearch/9030"><i class="material-icons" aria-hidden="true">map</i> Map</a></li>
+                            <li><a href="/facilitysite/FacilitySite/FacilitySiteReport/9030"><i class="material-icons" aria-hidden="true">print</i> Printable report</a></li>
+                                                    </ul>
+                    </div>
+                </td>
+                <td>
+                    9030
+                </td>
+                <td>
+                    TRANSALTA CENTRALIA MINING SKMK PIT
+                </td>
+                <td>
+                    TRANSALTA CENTRALIA MINING SKOOKUMCHUCK PIT; Valley Lake - Lake Treatment
+                </td>
+                <td>
+                    7200 SKOOKUMCHUCK RD SE
+                </td>
+                <td>
+                    TENINO
+                </td>
+                <td>
+                    98589
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="dropdown">
+                        <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Options
+                            <span class="caret"></span>
+                        </button>
+                        <ul class="dropdown-menu">
+                                <li><a href="/facilitysite/Map/MapSearch/4679"><i class="material-icons" aria-hidden="true">map</i> Map</a></li>
+                            <li><a href="/facilitysite/FacilitySite/FacilitySiteReport/4679"><i class="material-icons" aria-hidden="true">print</i> Printable report</a></li>
+                                                    </ul>
+                    </div>
+                </td>
+                <td>
+                    4679
+                </td>
+                <td>
+                    TRANSALTA DITCH 80 MITIGATION PLAN
+                </td>
+                <td>
+                </td>
+                <td>
+                    1015 BIG HANAFORD RD
+                </td>
+                <td>
+                    CENTRALIA
+                </td>
+                <td>
+                    98531
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="dropdown">
+                        <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Options
+                            <span class="caret"></span>
+                        </button>
+                        <ul class="dropdown-menu">
+                                <li><a href="/facilitysite/Map/MapSearch/3850"><i class="material-icons" aria-hidden="true">map</i> Map</a></li>
+                            <li><a href="/facilitysite/FacilitySite/FacilitySiteReport/3850"><i class="material-icons" aria-hidden="true">print</i> Printable report</a></li>
+                                                    </ul>
+                    </div>
+                </td>
+                <td>
+                    3850
+                </td>
+                <td>
+                    TRANSALTA CENTRALIA MINING LANDFILL
+                </td>
+                <td>
+                </td>
+                <td>
+                    1015 BIG HANAFORD RD
+                </td>
+                <td>
+                    CENTRALIA
+                </td>
+                <td>
+                    98531
+                </td>
+            </tr>
+    </table>
+<div class="pagingContainer row">
+</div></form>
+            </div>
+        </div>
+        <div class="footer_container" role="contentinfo">
+            <div class="footer">
+                <ul>
+                    <li>
+                            <a href="https://ecology.wa.gov/">
+                                Ecology home
+                            </a>
+                    </li>
+                    <li>
+                        <a href="https://ecology.wa.gov/Regulations-Permits/Guidance-technical-assistance/Facility-Site-database">Ecology's facility/site website</a>
+                    </li>
+                    <li>Version: <span>1.0.0.0</span></li>
+                    <li><a href="/facilitysite/Contact/Help">Contact admin</a></li>
+                    <li><a href="https://ecology.wa.gov/About-us/Accountability-transparency/Our-website/Privacy-notice">Privacy notice</a></li>
+                    <li><a href="https://ecology.wa.gov/About-us/Accountability-transparency/Our-website/Accessibility">Accessibility</a></li>
+                    <li><a href="https://ecology.wa.gov/About-us/Accountability-transparency/Our-website/Copyright-information">Copyright © Washington State Department of Ecology</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

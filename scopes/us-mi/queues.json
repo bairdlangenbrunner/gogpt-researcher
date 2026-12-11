@@ -1,5 +1,5 @@
 {
-  "_about": "Queue settings for pull_queues.py --state MI. name is the State/Province value in the GEM export; markets are the queues read; owner is the transmission owners or utilities whose state-blank MISO entries are this state's (kept as leads, fuel unknown); shared_owner is owners that also serve other states (their blank entries are counted, not kept); pjm_states is the PJM State values kept; known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer. Every match still says check.",
+  "_about": "Queue settings for pull_queues.py --state MI. name is the State/Province value in the GEM export; markets are the queues read; owner is the transmission owners or utilities whose state-blank MISO entries are this state's (kept as leads, fuel unknown); shared_owner is owners that also serve other states (their blank entries are counted, not kept); pjm_states is the PJM State values kept; known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer. Every match still says check. Checked 2026-12-10 against scripts/pull_queues.py (MISO JSON, PJM serial and cycle XML). The 2026-10-30 run listed ten gas entries matched to no GEM plant, mostly withdrawn; the live one is MISO J3922, 1,445 MW gas, Branch County, point of interconnection HIPLE, METC, pending revision approval, in service 2030, a lead the research must settle.",
   "state": "MI",
   "name": "Michigan",
   "markets": [
@@ -97,9 +97,32 @@
     ],
     "L100001088928": [
       "\\bmilan\\b"
+    ],
+    "L100001083332": [
+      "karn",
+      "essexville",
+      "hampton"
+    ],
+    "L100001082478": [
+      "handy",
+      "fowlerville",
+      "livingston"
+    ],
+    "L100000407415": [
+      "\\bmec\\b",
+      "marshall",
+      "development partners"
+    ],
+    "L100000407414": [
+      "\\bmec\\b",
+      "marshall",
+      "development partners"
+    ],
+    "L100000402454": [
+      "dearborn industrial"
     ]
   },
-  "known_set": "2026-10-23, from the queue lists themselves",
+  "known_set": "2026-10-23 from the queue lists themselves; the Bay County, Genesee County, Handy Township, MEC and Dearborn patterns added 2026-12-10 (Stage A) from the 2026 Consumers and DTE plan filings and checked against scripts/pull_queues.py, which reads this file unchanged",
   "known_names": {
     "L100000401674": "Michigan power station, Ludington"
   }

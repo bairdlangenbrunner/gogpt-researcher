@@ -26,6 +26,15 @@ Scope: 180 unit rows across 63 plants in the pull of 2026-10-09 (9 announced, 1 
 
 - Filled in from the batch evidence file after the run.
 
+## Sources built 2026-12-10 (Stage A, `scopes/us-fl/`)
+
+- The 2026 Ten-Year Site Plans exist now (filed April 2026; revisions for Duke, Gainesville and FMPA; staff `Review.pdf` and `AppendixA.pdf` in the same open folder). The 2025-based figures above (Duke 2033 and 2034 turbines, the Seminole placeholders) must be checked against the 2026 plans. All ten plans are in `irp_plans.json`.
+- The commission's docket system has an open JSON API at pscweb.floridapsc.com (the website is an Angular shell). The JEA need order is PSC-2026-0323-FOF-EM of 2026-09-09 (docket 20260087-EM), not August as the first note had it.
+- The Department of Environmental Protection's Air Permit Documents Search works as a GET to listpermits_get_data.asp (county by county), and the Siting Coordination Office lists the Big Bend unit 4 modification (Mod V, 2026-06-08) and the JEA St. Johns River Power Park unit 3 application as in process.
+- The Oculus document system became read-only 2026-12-02 and its Laserfiche replacement was due 2026-12-08. The new public search address is not found yet.
+- Colleague baseline: Amalia edited 35 units in October 2026 (listed in `plan.md` and `batches/us-fl/baseline_rows.json`).
+- Queues: every Florida utility queue comes from the Berkeley Lab file (entities FPL, Duke, TEC, JEA, OUC, SEC, SOCO); the utilities' own OASIS pages are framed.
+
 ## Gotchas
 
 - Many Florida peakers are small units of 40 to 75 MW grouped by the dozen (Intercession City 14, DeBary 9, Bartow 4). Each GEM row is its own unit, several are oil only, and the same plant can have units retiring in 2026, 2027 and 2034.

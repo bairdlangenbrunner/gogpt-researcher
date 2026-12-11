@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "plant_id": "L100001083720",
+  "plant_name": "Temple Modular power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T13:30:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094863",
+   "unit_name": "1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.05.05_Temple_Modular_Power_Plant_183943_Application_6156626c"
+     ],
+     "verifications": [
+      {
+       "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.05.05_Temple_Modular_Power_Plant_183943_Application_6156626c",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the air permit application at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.05.05_Temple_Modular_Power_Plant_183943_Application_6156626c and go to section 1.4, Process Description. It says 'the engines produce electrical power that will be used for generating power for adjacent sites and / or the electrical grid as needed'. So the engines supply routine power and are not an emergency set. The value in the database, no, is unchanged."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "Status stays pre-construction. The state air permit registration was approved on May 22, 2026 for 128 engines, and the owner said on its November 5, 2026 earnings call that it is spending on phase one modular development at Temple, so the project is moving and Latest Activity is left alone. Open the approval letter at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.05.22_Temple_Modular_Power_Plant_183943_Final_Action_64057ab7 for the 128 engines and the May 5, 2026 application date. The Texas Commission on Environmental Quality regulated entity number RN112442660 already sits in Notes. I found no ERCOT interconnection number tied to this site, so none was added."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094863",
+   "concern_type": "Owner(s)",
+   "question": "Is the owner BKV Power Ventures Bell LLC rather than Bkv North Texas LLC?",
+   "finding": "The air permit approval letter at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.05.22_Temple_Modular_Power_Plant_183943_Final_Action_64057ab7 names 'BKV Power Ventures Bell, LLC' as the applicant, in its first paragraph, and the registry customer for the site is BKV POWER VENTURES BELL LLC. The database shows Bkv North Texas LLC at 100 percent.",
+   "recommendation": "Ask the project manager to confirm which BKV company holds the project. If the permit holder is the owner, change the owner to BKV Power Ventures Bell LLC after checking that the entity exists in the entity list.",
+   "note": "Attribution:\n- The approval letter is the Texas Commission on Environmental Quality standard permit registration letter dated May 22, 2026 for permit 183943.\n- I did not stage an owner change because the permit holder may be a subsidiary and a change needs a closed transaction from two sources.\n\nBecause the owner is only suggested, it is not a finding.",
+   "refs": [
+    "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.05.22_Temple_Modular_Power_Plant_183943_Final_Action_64057ab7"
+   ],
+   "proposed_value": {
+    "Owner(s)": "BKV Power Ventures Bell LLC [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.05.05_Temple_Modular_Power_Plant_183943_Application_6156626c",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "permit application"
+  },
+  {
+   "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.05.22_Temple_Modular_Power_Plant_183943_Final_Action_64057ab7",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "approval letter"
+  },
+  {
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/bkv-bkv-q3-2026-earnings-call-transcript/",
+   "used_for": [
+    "Latest Activity check"
+   ],
+   "outcome": "verified",
+   "note": "Q3 2026 BKV earnings call: Temple modular phase one spending and 400 MW."
+  }
+ ]
+}

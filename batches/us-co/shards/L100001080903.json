@@ -1,0 +1,108 @@
+{
+ "meta": {
+  "plant_id": "L100001080903",
+  "plant_name": "Xcel IRP 2024 power stations",
+  "state": "Colorado",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:53:42-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001090884",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Status Detail": {
+     "value": "Dec 2026: The Colorado commission approved Phase I of the 2024 Just Transition Solicitation in a written decision issued November 6, 2025. Phase II, where Xcel asks for bids and picks named projects, is still under way. No named gas project has been picked for this placeholder.\n\nhttps://puc.colorado.gov/sites/puc/files/documents/2025%20JTS%20Written%20Order%20summary%20_0.pdf",
+     "refs": [
+      "https://puc.colorado.gov/sites/puc/files/documents/2025%20JTS%20Written%20Order%20summary%20_0.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://puc.colorado.gov/sites/puc/files/documents/2025%20JTS%20Written%20Order%20summary%20_0.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status Detail:\n- Open the commission summary at https://puc.colorado.gov/sites/puc/files/documents/2025%20JTS%20Written%20Order%20summary%20_0.pdf. The paragraph that starts 'The Phase 1 Written Decision by the PUC approves, with modifications' gives the decision. The bullet called Phase II Framework says Xcel will 'solicit and evaluate bids for new resources, compile portfolios, and present a preferred portfolio'.\n- The same page says the Commission approved approximately 6,000 MW of new generation overall. It does not give a gas figure.",
+     "irp": true
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://puc.colorado.gov/sites/puc/files/documents/2025%20JTS%20Written%20Order%20summary%20_0.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://puc.colorado.gov/sites/puc/files/documents/2025%20JTS%20Written%20Order%20summary%20_0.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- The commission summary at https://puc.colorado.gov/sites/puc/files/documents/2025%20JTS%20Written%20Order%20summary%20_0.pdf says the resources are for 'Unit 3 replacement, reliable customer service, emission reductions, and a just transition'. These are utility system resources, not backup for one customer site.\n- The summary does not use the words backup power, so the value is implied.",
+     "irp": true
+    }
+   },
+   "not_found": [
+    "City",
+    "Equipment Manufacturer/Model",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Latitude",
+    "Longitude"
+   ],
+   "notes": "This row is a placeholder for gas resources Xcel may pick in Phase II of its 2024 Just Transition Solicitation. No named gas project was found. The commission approved the Phase I framework in November 2025. A February 2026 Colorado Sun story at https://coloradosun.com/2026/02/05/xcel-projects-solar-wind-battery-colorado-public-utilities-commission/ says the commission approved bids for a 200 MW gas plant coming on line by 2028, in a separate earlier process, so it is not this row. Start year, capacity, owner and technology stay as Amalia Llano set them. I could not fill City because the placeholder has no site. The brief's coordinates are near Longmont, with no document naming that site."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001090884",
+   "concern_type": "location",
+   "question": "Should the placeholder's point near Longmont be cleared?",
+   "finding": "The row stands for unnamed gas resources from the Just Transition Solicitation, so no site exists. GEM's point at 40.15942, -105.14300 is approximate and no document I found places a plant there. The 2026 Phase II bids have not been published as named projects.",
+   "recommendation": "Leave the point and City blank until Xcel names a project. Then replace this row with the named plants.",
+   "note": "I read the commission summary at https://puc.colorado.gov/sites/puc/files/documents/2025%20JTS%20Written%20Order%20summary%20_0.pdf and searched for the Phase II preferred portfolio and its 120 day report. A trade report says Xcel pushed the base request for proposals to the third quarter of 2026, so named projects are not yet public. The Colorado air permit index and the queue file had no match for this placeholder.",
+   "refs": [
+    "https://puc.colorado.gov/sites/puc/files/documents/2025%20JTS%20Written%20Order%20summary%20_0.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://puc.colorado.gov/sites/puc/files/documents/2025%20JTS%20Written%20Order%20summary%20_0.pdf",
+   "used_for": [
+    "Status Detail",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Commission summary of the Phase I decision."
+  },
+  {
+   "url": "https://investors.xcelenergy.com/news-events/news-releases/news-details/2025/Xcel-Energy-Third-Quarter-2025-Earnings-Report/default.aspx",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "failed",
+   "note": "The page loads but does not contain 1,375 MW, so it does not support the capacity. It is an existing source and was left in place."
+  },
+  {
+   "url": "https://puc.colorado.gov/puc-home/energy-and-water/electric-resource-plans/clean-energy-plan",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Plan page named in the brief. The commission summary of the Phase I decision was used instead."
+  }
+ ]
+}

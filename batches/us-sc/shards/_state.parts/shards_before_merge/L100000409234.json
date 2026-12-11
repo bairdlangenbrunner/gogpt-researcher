@@ -1,0 +1,110 @@
+{
+ "meta": {
+  "plant_id": "L100000409234",
+  "plant_name": "Hilton Head power station",
+  "state": "South Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T13:45:19-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414078",
+   "unit_name": "3",
+   "findings": {
+    "Planned retire": {
+     "value": "2033",
+     "refs": [
+      "https://www.santeecooper.com/About/Integrated-Resource-Plan/presentations/Santee-Cooper-2025-IRP-Update.pdf",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.santeecooper.com/About/Integrated-Resource-Plan/2026-IRP-Stakeholder-Process/_pdfs/2025-04-10-Coal-Retirement-Technical-Meeting-1-Summary-FINAL.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.santeecooper.com/About/Integrated-Resource-Plan/presentations/Santee-Cooper-2025-IRP-Update.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.santeecooper.com/About/Integrated-Resource-Plan/2026-IRP-Stakeholder-Process/_pdfs/2025-04-10-Coal-Retirement-Technical-Meeting-1-Summary-FINAL.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Planned retirement in 2033.\n\nPlanned retirement:\n- Open the Santee Cooper 2025 Integrated Resource Plan Update at https://www.santeecooper.com/About/Integrated-Resource-Plan/presentations/Santee-Cooper-2025-IRP-Update.pdf and go to PDF page 47, under the heading 'PLANNED RETIREMENTS'. It says 'Santee Cooper has assumed that Hilton Head and Myrtle Beach Combustion Turbines retire at year end 2033.'\n- The October 2026 EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Operating sheet, plant 3318, generator 3) shows planned retirement December 2033.\n- A Santee Cooper coal retirement meeting summary at https://www.santeecooper.com/About/Integrated-Resource-Plan/2026-IRP-Stakeholder-Process/_pdfs/2025-04-10-Coal-Retirement-Technical-Meeting-1-Summary-FINAL.pdf says 'Myrtle Beach and Hilton head units assumed retired year end 2033'.\n- This is a planning assumption, so the human adds a new scheduled retirement event for 2033 with source year 2025."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Unit 3 is still listed as operating in the October 2026 EIA-860M table and in the 2025 resource plan update. No retirement, mothballing or owner change was found beyond the planned 2033 retirement. No document found states the unit's duty, so Backup Power is not filled."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000414078",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is Backup Power 'no' correct for Hilton Head unit 3?",
+   "finding": "The 2025 Santee Cooper resource plan update lists the unit as an existing oil-fired combustion turbine in its supply table. No document found describes its duty as backup or as peaking.",
+   "recommendation": "Leave Backup Power as no. I searched the 2025 resource plan update and the coal retirement meeting summary and found no statement of duty.",
+   "note": "Documents opened: https://www.santeecooper.com/About/Integrated-Resource-Plan/presentations/Santee-Cooper-2025-IRP-Update.pdf (PDF pages 46 and 47, the supply table row 'HH Combustion Turbine No. 3' and the planned retirements text) and https://www.santeecooper.com/About/Integrated-Resource-Plan/2026-IRP-Stakeholder-Process/_pdfs/2025-04-10-Coal-Retirement-Technical-Meeting-1-Summary-FINAL.pdf. The harvested queue rows from the Berkeley Lab workbook only show operating dates.",
+   "refs": [
+    "https://www.santeecooper.com/About/Integrated-Resource-Plan/presentations/Santee-Cooper-2025-IRP-Update.pdf",
+    "https://www.santeecooper.com/About/Integrated-Resource-Plan/2026-IRP-Stakeholder-Process/_pdfs/2025-04-10-Coal-Retirement-Technical-Meeting-1-Summary-FINAL.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Planned retire",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 3318 generator 3, operating, 64.7 MW, planned retirement 12/2033. Generators 1 and 2 (26.6 MW each, 1973 and 1974) are also operating but are not in the brief."
+  },
+  {
+   "url": "https://www.santeecooper.com/About/Integrated-Resource-Plan/presentations/Santee-Cooper-2025-IRP-Update.pdf",
+   "used_for": [
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy read with pdftotext."
+  },
+  {
+   "url": "https://www.santeecooper.com/About/Integrated-Resource-Plan/2026-IRP-Stakeholder-Process/_pdfs/2025-04-10-Coal-Retirement-Technical-Meeting-1-Summary-FINAL.pdf",
+   "used_for": [
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Meeting summary."
+  },
+  {
+   "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Queue rows are 2005 in-service dates for other Santee Cooper units."
+  }
+ ]
+}

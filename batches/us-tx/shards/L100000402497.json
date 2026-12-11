@@ -1,0 +1,230 @@
+{
+ "meta": {
+  "plant_id": "L100000402497",
+  "plant_name": "Motiva Enterprises Port Arthur Refinery power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:18:51-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401725",
+   "unit_name": "BLK1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 50973 generators GN31, GN32, GN33, GN35, GN41, GN42, GN43 and GN44, all in block BLK1, as operating. No retirement or sale was found."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The same EIA-860M table lists these generators in the 'Industrial CHP' sector as ongoing generation, not as backup. The table does not say 'backup' in words, so this is implied."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "Still operating in the EIA table. The eight generators sum to 258.0 MW, which matches the database."
+  },
+  {
+   "gem_unit_id": "G100001054458",
+   "unit_name": "Expansion",
+   "findings": {
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://web.archive.org/web/2025/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-napd-english.pdf",
+      "https://web.archive.org/web/20250715191435/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-pls-english.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/2025/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-napd-english.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://web.archive.org/web/20250715191435/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-pls-english.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the saved notice at https://web.archive.org/web/2025/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-napd-english.pdf. It says Motiva Enterprises LLC applied for permits 175017, PSDTX1632 and GHGPSDTX236 to construct the Cogeneration Unit at 2555 Savannah Avenue, and 'This application was submitted to the TCEQ on January 8, 2024.' A draft permit exists, so the unit is pre-construction. Both agency documents are saved copies from the Internet Archive, because the agency's own sites were down after a cyber incident on December 10, 2026.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2024,
+       "period": "January",
+       "sources": [
+        "https://web.archive.org/web/2025/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-napd-english.pdf"
+       ],
+       "note": "The agency's notice says the air permit application was submitted on January 8, 2024."
+      }
+     ]
+    },
+    "Notes": {
+     "value": "RN100209451\npermit 175017",
+     "refs": [
+      "https://web.archive.org/web/20250715191435/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-pls-english.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20250715191435/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-pls-english.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The saved plain language summary at https://web.archive.org/web/20250715191435/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-pls-english.pdf says 'The new Cogeneration Facility (RN100209451)' and gives permit 175017. Notes is blank, and the number now sits in Status Detail. Add these two lines at the top of Notes. Both agency documents are saved copies from the Internet Archive, because the agency's own sites were down after a cyber incident on December 10, 2026."
+    }
+   },
+   "not_found": [
+    "Capacity (MW) (552 MW not found in any opened document)",
+    "Fuel",
+    "Turbine/Engine Technology",
+    "Start year (2028 not found)",
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Latest Activity"
+   ],
+   "notes": "The agency notice and summary describe a new cogeneration facility for the refinery with low-NOx burners and selective catalytic reduction. Neither gives megawatts, fuel or a start year. A GE gas turbine order for the older refinery expansion and a 112 MW figure from an old project report exist but were not tied to this unit."
+  }
+ ],
+ "plant_findings": {
+  "Captive industry use": {
+   "value": "power",
+   "refs": [
+    "https://web.archive.org/web/20250715191435/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-pls-english.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://web.archive.org/web/20250715191435/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-pls-english.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The saved summary at https://web.archive.org/web/20250715191435/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-pls-english.pdf says the cogeneration facility 'will generate electricity and steam primarily for use at the Motiva Port Arthur Refinery'. That supports the existing captive value of power. Both agency documents are saved copies from the Internet Archive, because the agency's own sites were down after a cyber incident on December 10, 2026."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001054458",
+   "concern_type": "Capacity (MW)",
+   "question": "Where does 552 MW for the Motiva Expansion unit come from?",
+   "finding": "The agency notice for permit 175017 at https://web.archive.org/web/2025/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-napd-english.pdf and its summary give no megawatt figure, fuel or turbine design. The ERCOT queue lead 30INR0020 at 1298 MW and two withdrawn MISO leads J3708 (735 MW) and J3587 (110 MW) could not be tied to this cogeneration unit.",
+   "recommendation": "Leave 552 MW, combined cycle and 2028 as they are, and ask the researcher with permit records access to read application file for permit 175017 for turbines and megawatts.",
+   "note": "Search covered the agency summary and notice, the wastewater application for Port Arthur Cogeneration LLC received October 9, 2024, and web searches. The queue pages are scripted and did not show the entries.",
+   "refs": [
+    "https://web.archive.org/web/20250715191435/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-pls-english.pdf",
+    "https://web.archive.org/web/2025/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-napd-english.pdf"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001054458",
+   "concern_type": "Notes",
+   "question": "Should the RN number be moved out of Status Detail for the Motiva Expansion unit?",
+   "finding": "Status Detail holds only the text RN100209451, which is a regulated entity number and not a status entry.",
+   "recommendation": "Remove the number from Status Detail after the Notes line is added, and put the real status history there.",
+   "note": "The number matches the summary at https://web.archive.org/web/20250715191435/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-pls-english.pdf.",
+   "refs": [
+    "https://web.archive.org/web/20250715191435/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-pls-english.pdf"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Motiva Enterprises LLC",
+   "role": "owner",
+   "lookup_result": "Already the owner in the database; no new entity proposed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Plant 50973, eight operating generators in block BLK1."
+  },
+  {
+   "url": "https://web.archive.org/web/2025/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-napd-english.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the notice of application and preliminary decision."
+  },
+  {
+   "url": "https://web.archive.org/web/20250715191435/https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/175017-pls-english.pdf",
+   "used_for": [
+    "Notes",
+    "Captive industry use"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the plain language summary."
+  },
+  {
+   "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+   "used_for": [],
+   "outcome": "failed",
+   "note": "Page is drawn by script and the verifier did not see the entry. Entries are leads only."
+  },
+  {
+   "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/368526-tc.pdf",
+   "used_for": [
+    "Fuel",
+    "Capacity (MW)",
+    "Status",
+    "Turbine/Engine Technology",
+    "Start year",
+    "Captive industry use"
+   ],
+   "outcome": "blocked",
+   "note": "Agency site down on December 10, 2026. Not dead."
+  }
+ ]
+}

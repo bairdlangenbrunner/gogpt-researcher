@@ -1,0 +1,225 @@
+{
+ "_about": "Queue settings for pull_queues.py --state FL. name is the State/Province value in the GEM export. Florida has no regional transmission organization and no market: each utility runs its own balancing area and its own generator interconnection queue, posted on the utility's OATI OASIS site (oasis.oati.com FPL, DUK, TEC, JEA, SEC) behind a framed application with no public file (probed 2026-12-10; the fetch ladder returns a 455-byte frame, every document folder guessed returned 404). pull_queues.py has no reader for them, so every Florida queue is read from the Berkeley Lab Queued Up file (emp.lbl.gov/queues, the 2026 edition holds requests through the end of 2025) through lbnl_entities. The file's entity codes for Florida are FPL (Florida Power and Light, 357 requests), Duke (Duke Energy Florida rows share the code with the Carolinas; the state filter keeps Florida), TEC (Tampa Electric), JEA, OUC (Orlando Utilities Commission), SEC (Seminole Electric Cooperative) and SOCO (Gulf Power's Florida rows, all withdrawn). Requests filed since the file's cutoff are missing, so a request in 2026 is read by hand from the utility's OASIS posting or a news story and answered in coverage.json under queues, key market <name>. Municipal systems without their own queue (Lakeland, Gainesville, Tallahassee, Kissimmee) and the FMPA members interconnect through their host utility, so their requests are in the FPL or Duke rows. owner and shared_owner are only used for MISO and are empty. pjm_states is empty. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer; every match still says check, and a county-only match is never a known match. Written 2026-12-10 before the first run.",
+ "state": "FL",
+ "name": "Florida",
+ "markets": [
+  "FPL",
+  "Duke",
+  "TEC",
+  "JEA",
+  "OUC",
+  "SEC",
+  "Gulf"
+ ],
+ "lbnl_entities": {
+  "FPL": "FPL",
+  "Duke": "Duke",
+  "TEC": "TEC",
+  "JEA": "JEA",
+  "OUC": "OUC",
+  "SEC": "SEC",
+  "Gulf": "SOCO"
+ },
+ "owner": "$^",
+ "shared_owner": "$^",
+ "pjm_states": [],
+ "known": {
+  "L100000103820": [
+   "big bend",
+   "\\bbig bend\\b"
+  ],
+  "L100000103821": [
+   "c\\.? ?d\\.? mcintosh",
+   "mcintosh (unit|power)"
+  ],
+  "L100000103824": [
+   "gulf clean energy",
+   "crist",
+   "plant crist"
+  ],
+  "L100000103825": [
+   "crystal river",
+   "citrus (combined|county)"
+  ],
+  "L100000103826": [
+   "deerhaven"
+  ],
+  "L100000103829": [
+   "lansing smith",
+   "smith (generating|unit)"
+  ],
+  "L100000103830": [
+   "northside generating",
+   "northside (unit|station)"
+  ],
+  "L100000103831": [
+   "polk power",
+   "polk unit",
+   "\\bpolk (1|2|3|4|5)\\b"
+  ],
+  "L100000103833": [
+   "seminole generating",
+   "seminole (unit|station)"
+  ],
+  "L100000103835": [
+   "stanton (energy|unit|1|2)",
+   "curtis h\\.? stanton"
+  ],
+  "L100001048250": [
+   "power island",
+   "st\\.? johns river power park",
+   "sjrpp"
+  ],
+  "L100001088629": [
+   "desoto.*(data cent|dcip)",
+   "dcip"
+  ],
+  "L100000402248": [
+   "central energy plant"
+  ],
+  "L100000401811": [
+   "arvah b\\.? hopkins",
+   "hopkins (generating|plant|unit)"
+  ],
+  "L100000401812": [
+   "s\\.? ?o\\.? purdom",
+   "purdom"
+  ],
+  "L100000401867": [
+   "debary"
+  ],
+  "L100000401869": [
+   "intercession city"
+  ],
+  "L100000401871": [
+   "p\\.? ?l\\.? bartow",
+   "\\bbartow peaker"
+  ],
+  "L100000401667": [
+   "bartow energy center",
+   "fmpa.*bartow"
+  ],
+  "L100000401872": [
+   "suwannee river"
+  ],
+  "L100000409200": [
+   "bayboro"
+  ],
+  "L100000401865": [
+   "anclote"
+  ],
+  "L100000401868": [
+   "hines energy"
+  ],
+  "L100000401870": [
+   "osprey energy"
+  ],
+  "L100000401873": [
+   "tiger bay"
+  ],
+  "L100000401874": [
+   "university of florida"
+  ],
+  "L100000401948": [
+   "fort myers",
+   "ft\\.? myers"
+  ],
+  "L100000401949": [
+   "lauderdale"
+  ],
+  "L100000401950": [
+   "manatee (power|plant|unit|energy)",
+   "\\bmanatee\\b.*(unit 3|combined)"
+  ],
+  "L100000401951": [
+   "martin (power|plant|unit|clean)",
+   "martin point"
+  ],
+  "L100000401947": [
+   "cape canaveral"
+  ],
+  "L100000401952": [
+   "okeechobee clean"
+  ],
+  "L100000401953": [
+   "port everglades"
+  ],
+  "L100000401954": [
+   "riviera"
+  ],
+  "L100000401955": [
+   "sanford (power|plant|unit|combined)"
+  ],
+  "L100000401956": [
+   "turkey point"
+  ],
+  "L100000401957": [
+   "west county energy"
+  ],
+  "L100000402311": [
+   "bayside",
+   "culbreath"
+  ],
+  "L100001023567": [
+   "south tampa resilience"
+  ],
+  "L100000402271": [
+   "midulla"
+  ],
+  "L100000401632": [
+   "vandolah"
+  ],
+  "L100000402272": [
+   "shady hills"
+  ],
+  "L100000407393": [
+   "shady hills"
+  ],
+  "L100000401558": [
+   "treasure coast"
+  ],
+  "L100000401644": [
+   "sand lake"
+  ],
+  "L100000401668": [
+   "mulberry energy"
+  ],
+  "L100000401968": [
+   "osceola (power|plant|energy|unit|peaker)",
+   "\\bosceola\\b.*(ouc|orlando utilities)"
+  ],
+  "L100000402179": [
+   "indian river (power|plant|unit|station|generating)"
+  ],
+  "L100000401963": [
+   "kelly (generating|unit|station)",
+   "j\\.? ?r\\.? kelly"
+  ],
+  "L100000401796": [
+   "larsen"
+  ],
+  "L100000409252": [
+   "winston"
+  ],
+  "L100000402026": [
+   "brandy branch"
+  ],
+  "L100000402027": [
+   "greenland energy"
+  ],
+  "L100000402028": [
+   "kennedy (generating|unit|station)",
+   "j\\.? ?d\\.? kennedy"
+  ],
+  "L100000402171": [
+   "oleander"
+  ],
+  "L100000402269": [
+   "santa rosa energy"
+  ],
+  "L100000402438": [
+   "ascend performance",
+   "pensacola.*(cogen|power plant)"
+  ]
+ }
+}

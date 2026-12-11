@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "plant_id": "L100001048154",
+  "plant_name": "Parker power plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T15:19:14-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001055188",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Capacity (MW) (replacement source)",
+    "Status (replacement source)",
+    "Start year",
+    "Location accuracy (replacement source)",
+    "Operator(s)",
+    "Status Detail dated step",
+    "Backup Power (replacement source)"
+   ],
+   "notes": "The only page that discusses this plant is an unofficial analysis page at https://parker-data-pro-populo.github.io/data-center-surface-datarun/slides/. It lists regulated entity RN112172408 and air registration 179422 for Fort Worth Power Core LLC at 501 Pearson Ranch Road, with five gas turbines. It says about 75 MW is testimony only and the Siemens SGT-400 model has no source. I did not use it as a source for values. The Texas environmental agency's own sites were down on December 10, 2026 after a reported cyber incident, and the verifier run on this address did not return. The address is kept in the database and is not dropped. A saved copy was already attached in the earlier staging, and a person can file a records request with the agency for the document."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001055188",
+   "concern_type": "Backup Power",
+   "question": "Is the Parker plant backup power or continuous power?",
+   "finding": "The unofficial analysis page at https://parker-data-pro-populo.github.io/data-center-surface-datarun/slides/ says the application calls the plant backup or bridge power, while city testimony on May 26, 2026 said it would run around the clock. The database says Backup Power yes.",
+   "recommendation": "Leave Backup Power as yes until the registration file is read. Ask the agency for registration 179422 if it matters.",
+   "note": "The page says no public document gives the permitted capacity, so the 75 MW and the turbine model are still unconfirmed.",
+   "refs": [
+    "https://parker-data-pro-populo.github.io/data-center-surface-datarun/slides/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001055188",
+   "concern_type": "validation",
+   "question": "What date did the pre-construction step happen for the Parker plant?",
+   "finding": "I searched for a dated application for registration 179422. The analysis page at https://parker-data-pro-populo.github.io/data-center-surface-datarun/slides/ says the registration took about two and a half weeks and that Fort Worth Power Core LLC was recorded as owner on March 13, 2025. It gives no issue date.",
+   "recommendation": "Leave the step undated until someone reads the registration file.",
+   "note": "The Texas environmental agency's own sites were down on December 10, 2026 after a reported cyber incident, and the verifier run on this address did not return. The address is kept in the database and is not dropped. A saved copy was already attached in the earlier staging, and a person can file a records request with the agency for the document. No Parker County planning record or news article with an application date turned up.",
+   "refs": [
+    "https://parker-data-pro-populo.github.io/data-center-surface-datarun/slides/"
+   ],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100001055188",
+   "concern_type": "Capacity (MW)",
+   "question": "Is there an official source for 75 MW at Parker?",
+   "finding": "The analysis page at https://parker-data-pro-populo.github.io/data-center-surface-datarun/slides/ lists 'about 75 MW' as testimony only and says no public document states a capacity. The database already says 75 MW with five 15 MW units.",
+   "recommendation": "Keep 75 MW. Find the registration application or a county record to source it.",
+   "note": "No Weatherford or Parker County record was found stating the capacity.",
+   "refs": [
+    "https://parker-data-pro-populo.github.io/data-center-surface-datarun/slides/"
+   ]
+  }
+ ],
+ "newunits": [],
+ "monitor": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://parker-data-pro-populo.github.io/data-center-surface-datarun/slides/",
+   "used_for": [],
+   "outcome": "verified",
+   "note": "Passed with Parker, 75, RN112172408, 179422 and backup/bridge. Unofficial third-party page, used for context only."
+  },
+  {
+   "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8773415&Rendition=Web",
+   "used_for": [
+    "Status",
+    "Backup Power",
+    "Location accuracy"
+   ],
+   "outcome": "blocked",
+   "note": "The Texas environmental agency's own sites were down on December 10, 2026 after a reported cyber incident, and the verifier run on this address did not return. The address is kept in the database and is not dropped. A saved copy was already attached in the earlier staging, and a person can file a records request with the agency for the document."
+  },
+  {
+   "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8772040&Rendition=Web",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "blocked",
+   "note": "The Texas environmental agency's own sites were down on December 10, 2026 after a reported cyber incident, and the verifier run on this address did not return. The address is kept in the database and is not dropped. A saved copy was already attached in the earlier staging, and a person can file a records request with the agency for the document."
+  }
+ ]
+}

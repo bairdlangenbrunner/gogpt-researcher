@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "plant_id": "L100001061898",
+  "plant_name": "TVA 2026 IRP power station 2",
+  "state": "Tennessee",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:27:38-05:00",
+  "done": true,
+  "urls_attempted": 0,
+  "urls_verified": 0
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001070996",
+   "unit_name": "1 IRP",
+   "findings": {},
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "City",
+    "Start year",
+    "Latitude",
+    "Longitude"
+   ],
+   "notes": "This row stands for gas capacity in TVA's resource plan and is not a real site. No document found ties it to a named TVA project, so city, location, equipment maker and backup power could not be filled."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001070996",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Can this TVA plan placeholder be matched to a real TVA gas project?",
+   "finding": "I looked for the placeholder's capacity and 2032 start in TVA's 2026 resource plan page at https://www.tva.com/environment/2026-integrated-resource-plan and in news about the plan. The plan gives ranges of new gas through 2040 and does not name a site for this row.",
+   "recommendation": "Leave the row as it is. Replace it when TVA board slides or an environmental review name the project, and ask the project manager if the row should stay.",
+   "note": "Not found: a city, equipment maker, backup power statement and a site-level coordinate. The TVA plan page loads only through the browser route and its page text gave no table. The incremental capacity spreadsheet that the Sierra Club comments cite was not opened. Backup Power stays no with no source.",
+   "refs": [
+    "https://www.tva.com/environment/2026-integrated-resource-plan"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.tva.com/environment/2026-integrated-resource-plan",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Page loads. It names no site for this row."
+  }
+ ]
+}

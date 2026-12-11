@@ -465,6 +465,9 @@ ${IS_US
   "Use of ST in CC set" on them with the CC unit's ID. A replacement unit carries the "R" suffix and
   the old unit's ID, and its start year is never before the old unit's retirement. A project that
   changed course is "change of plans" with the old unit's ID.
+- Read the plant's Notes before you search. A permit, docket, case, registration or queue number
+  there (the brief lists them under "Record numbers in Notes") is where the last researcher found
+  the plant's documents: look it up in the issuing system first, then search as usual.
 - Notes is a running log: new text goes above the old and nothing is shortened. A note that is
   outdated is a \`qa\` item with \`concern_type\` notes_cleanup for a human to remove.
 - \`Latest Activity\` is a date field in GEM. Its value is the date of the newest dated report of

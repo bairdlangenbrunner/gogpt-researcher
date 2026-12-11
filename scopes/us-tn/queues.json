@@ -1,0 +1,61 @@
+{
+ "_about": "Queue settings for pull_queues.py --state TN. name is the State/Province value in the GEM export. Tennessee has no regional transmission organization market: the Tennessee Valley Authority is its own balancing authority and runs its own generator interconnection queue, posted behind an OATI OASIS sign-in (oasis.oati.com/TVA). pull_queues.py has no TVA reader, so TVA's requests are read from the Berkeley Lab Queued Up file through lbnl_entities (market TVA to entity TVA; the file ends in 2025). Municipal and cooperative systems inside TVA (Memphis Light, Gas and Water, Nashville Electric Service, Knoxville Utilities Board, EPB) interconnect through TVA, so their requests are in the same queue. The posted TVA queue list (the January 2025 list WPLN published) and the TVA generator interconnection programmatic review are the public newer copies; answer requests filed after the file's cutoff by hand under queues, key market TVA. owner and shared_owner are only used for MISO and are empty. pjm_states is empty. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer; every match still says check, and a county-only match is never a known match. Written 2026-12-10 before the first run.",
+ "state": "TN",
+ "name": "Tennessee",
+ "markets": [
+  "TVA"
+ ],
+ "lbnl_entities": {
+  "TVA": "TVA"
+ },
+ "owner": "$^",
+ "shared_owner": "$^",
+ "pjm_states": [],
+ "known": {
+  "L100000104184": [
+   "allen"
+  ],
+  "L100000402314": [
+   "brownsville"
+  ],
+  "L100001025926": [
+   "cheatham",
+   "ashland city"
+  ],
+  "L100001047326": [
+   "colossus",
+   "xai",
+   "x\\.ai",
+   "tulane",
+   "whitehaven"
+  ],
+  "L100000104186": [
+   "cumberland"
+  ],
+  "L100000104187": [
+   "gallatin"
+  ],
+  "L100000402317": [
+   "gleason"
+  ],
+  "L100000104188": [
+   "john sevier",
+   "rogersville"
+  ],
+  "L100001023646": [
+   "johnsonville"
+  ],
+  "L100000104189": [
+   "johnsonville"
+  ],
+  "L100001047059": [
+   "kingston"
+  ],
+  "L100000402321": [
+   "lagoon creek"
+  ],
+  "L100001089353": [
+   "project river"
+  ]
+ }
+}
