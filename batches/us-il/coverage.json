@@ -1,738 +1,1109 @@
 {
-  "sources": {
-    "pjm-cycle-queue": {
-      "status": "searched",
-      "how": "Downloaded the full PJM cycle request export on 2026-10-21 (1,792 rows, 239 in Illinois, 117 in the first cycle), saved as work/pjm/pjm_cycle_queue_2026-10-21.xlsx, and read every Illinois gas, oil and thermal request. Rechecked on 2026-10-23 for a citable page naming the four new gas requests.",
-      "found": "Four new gas requests filed in April 2026: C01-1569 (346 MW, Will County), C01-1570 (347 MW, Ogle County), C01-1571 (346 MW, LaSalle County) and C01-2036 (1,150 MW, Putnam County). PJM's own pages name each request but not its size or fuel. The interconnection.fyi page for each request gives the size, fuel and county, verified October 29, 2026 (staged as new plants: Will County Facility, Ogle County Hub, Prairie Pulse and Marquis Solar power stations). Nelson uprate requests are noted on the Nelson watch item."
-    },
-    "pjm-serial-queue": {
-      "status": "searched",
-      "how": "Read PlanningQueues.xml fetched 2026-10-21 (9,263 projects, 706 in Illinois) and transitionProjects.xml.",
-      "found": "AB1-089, a 550 MW combined cycle plant in Lee County withdrawn in June 2025, is a watch item for a duplicate check against Nelson (monitor-9). Garden Prairie (U3-021 and AB2-096, 450 MW, withdrawn May 2022) is a watch item, not committed (monitor-10). AH1-563, AH1-564, AH1-567, AH1-700 and AE1-070 were withdrawn; AD2-194 and AD1-039 are plants already operating in GEM. The first-cycle requests are not in either file."
-    },
-    "pjm-deactivations": {
-      "status": "searched",
-      "how": "Read the PJM generator deactivation list and the Illinois owner letters during the plant sweep (shards for Joliet, Will County, Waukegan, Fisk and the Rockford and University Park peakers).",
-      "found": "Joliet 7 and 8 (AC1-142A) are deactivated. No other Illinois gas or oil deactivation since 2020 is missing from the staged records."
-    },
-    "miso-gi-queue": {
-      "status": "searched",
-      "how": "Read the MISO queue through https://www.misoenergy.org/api/giqueue/getprojects on 2026-10-21 and again on 2026-10-23 (494 Illinois entries, 3 with gas).",
-      "found": "J955 is Lincoln Land, already in GEM. J1839 (325 MW, Decatur ADM North 138 kV, queued June 2020, in service moved to December 2029) is Broadwing's grid request, settled 2026-10-30 as a duplicate question on Broadwing. J2656 (180 MW, fuel blank) and about 30 Ameren-area requests with fuel and county hidden are watch items with the case unverified (monitor-12 and monitor-13)."
-    },
-    "miso-eras": {
-      "status": "searched",
-      "how": "Read the MISO expedited study spreadsheet (https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718482.xlsx) on 2026-10-21 and 2026-10-23.",
-      "found": "The Illinois entries are all solar. No Illinois gas or oil project."
-    },
-    "iepa-air-notices": {
-      "status": "searched",
-      "how": "Read 22 current and 2,163 archived Bureau of Air notices through the notice web service on 2026-10-21 and examined 146 construction, PSD, nonattainment and Title V construction records for power, data center and utility facilities (batches/us-il/audit/permit_sweep_20261021.md).",
-      "found": "No construction permit for a new gas or oil generator of 20 MW or more besides Broadwing, Lincoln Land and the Zion revision. Data center permits (Compass, Aligned, CyrusOne) cover diesel emergency generators only."
-    },
-    "rblc": {
-      "status": "searched",
-      "how": "Queried the RBLC API for Illinois turbine, engine and utility boiler determinations since 2020 on 2026-10-21.",
-      "found": "Lincoln Land (29 July 2022) is the only Illinois turbine determination since 2020."
-    },
-    "eia-860m": {
-      "status": "searched",
-      "how": "Read the Operating, Planned, Retired and Canceled or Postponed sheets of the August 2026 file (work/eia/august_generator2026.xlsx) and joined it to the export with match_ids.py.",
-      "found": "Every gas and oil plant of 50 MW or more is in GEM or staged except six plants answered under ids_followup below, all with units under 50 MW."
-    },
-    "eia-860": {
-      "status": "searched",
-      "how": "Read the 2024 annual Proposed generator sheet for Illinois gas and oil units.",
-      "found": "Only Lincoln Land (EIA 62022, 2 x 638.4 MW) reaches 50 MW, and it is in GEM. Waterloo (8 MW) and ITT Cogen (4.1 MW) are below the threshold."
-    },
-    "eip-oil-gas-watch": {
-      "status": "searched",
-      "how": "Used work/ids_us-illinois.md from match_ids.py (the EIP sheet join).",
-      "found": "The six possible new plants are the same six EIA plants answered under ids_followup. Nothing else."
-    },
-    "owner-news": {
-      "status": "searched",
-      "how": "About 55 news and company release searches on 2026-10-21 covering Vistra, Constellation, NRG, Hull Street, Invenergy, LS Power, Springfield City Water Light and Power, the cooperatives and the municipal agency (batches/us-il/audit/news_sweep_20261021.md).",
-      "found": "Lincoln Land: permit extended to January 2027, EmberClear back as developer, Eagle Rock data center offtake abandoned August 2026; these are in the Lincoln Land records. No other new, converted or sold gas plant."
-    },
-    "possible-updates-sheet": {
-      "status": "searched",
-      "how": "Read the gas/oil plants tab through the work profile on 2026-10-23 and checked every Illinois row (rows 139, 209, 1674, 1676, 1677, 1693, 1717, 1821, 1973).",
-      "found": "Row 139, Monarch Rockford data center engines (250 MW, 2027), is watch item monitor-1. Row 209 (Overwatch and Idemitsu data centers) names no Illinois site. The other rows are marked done and the plants are in GEM (Lincoln Land, Crete, Lincoln Generating, the three peakers, Three Rivers)."
-    },
-    "captive-lng-sheet": {
-      "status": "searched",
-      "how": "Ran captive_lng.py --state Illinois (work/captive_us-illinois.md).",
-      "found": "The sheet has no Illinois row."
-    },
-    "us-irps-tab": {
-      "status": "searched",
-      "how": "Ran irp_sheet.py --state Illinois.",
-      "found": "The tab has no Illinois rows (staging/irp_summary.json)."
-    },
-    "data-centers": {
-      "status": "searched",
-      "how": "Searched trade press, the Illinois EPA permit archive and city records for on-site gas generation at Illinois data center campuses.",
-      "found": "Monarch Rock Air (Rockford), Hut 8 Illinois Project 4 and the Joliet Technology Center are watch items with no generating unit named (monitor-1 to monitor-3). The Eagle Rock site in Christian County was abandoned in August 2026. The diesel backup fleets at the data center campuses are added in the companion data center batch (us-il-dc), because a backup engine fleet at or above 50 MW is a plant under the manual: Compass Hoffman Estates (406.25 MW), Aligned Elk Grove Village (336 MW), CyrusOne Aurora (211.25 MW), Aligned Northlake (148 MW), CyrusOne Aurora Bilter Road (127.3 MW) and Edged DeKalb Project Vector (capacity blank). The Illinois EPA permit record system (iepa-document-explorer) was read in full on October 30, 2026 for the rest; see that entry."
-    },
-    "icc-edocket": {
-      "status": "searched",
-      "how": "Ran 19 queries (plant names, owners, certificate, procurement, large load, data center, generation) through the commission's site-wide full-text search at https://www.icc.illinois.gov/search, every result page, filtered to 2022 and later, on 2026-10-23, plus one web search for generating certificate dockets. The docket, case and document search pages sit behind a reCAPTCHA; fetch.py returned the same form page and Wayback has no snapshot.",
-      "found": "No filing since 2022 names a gas or oil generating project, unit addition, conversion or retirement. Plant-name hits were gas pipeline safety inspections at Nelson (2022, 2023) and Lincoln Generating Facility (2022, 2025), both in GEM, plus policy material (the 2025 Resource Adequacy Study), transmission case 25-0061 and the carbon dioxide pipeline cases 22-0497 and 23-0475. The certificate case list itself needs a person to solve the reCAPTCHA once."
-    },
-    "iepa-document-explorer": {
-      "status": "searched",
-      "how": "Ran scopes/us-il/harvest_permits.py on October 30, 2026 against the DocuWare cabinet behind the Illinois EPA Document Explorer: every final air permit, air permit application, air permit correspondence and air permit file entry filed since January 1, 2021 (14,186 documents at 4,551 sites), plus every cabinet entry under each GEM plant's site numbers and name words. 116 sites looked like power producers; 26 matched GEM plants and 96 did not. The permits and applications of 122 sites were read (248 scanned documents, text pulled by OCR) and summarized under scopes/us-il/work/permits/ (one file per GEM plant, _unmatched.md for the power-like sites GEM lacks, _applications.md). The companion data center batch reran the same harvest for its leads.",
-      "found": "Nelson Energy Center: the 2025 construction permit 25030007 is a turbine blade and compressor uprate of the two combined cycle turbines with no capacity figure, and permit 15060042 for the two simple cycle peaking turbines was reissued in 2025 and 2026; no permit for a new combined cycle unit exists in the cabinet, so PJM request AB1-089 has no permit record. Edged Chicago LLC at 2835 Bilter Road in Aurora holds final permit 24010010 (June 18, 2024) for 64 non-emergency and 2 emergency diesel generators, 45.27 MW in all, under the 50 MW threshold; it is a watch item in the data center batch (monitor-7). Compass Datacenters ORD I in Hoffman Estates has a final construction permit 23110012 issued February 18, 2026 and revised in August 2026, for 200 generators of 2,000 kWe, five of 500 kWe and five of 800 kWe. Monarch Rock Air: a construction permit issued May 13, 2026 to Monarch Rock Air Gen LLC for the Milkweed Energy Center, twenty 12.37 MW Wartsila gas engines, 247.4 MW, in Rockford; added in the data center batch and the Illinois watch item closed. Elwood: a June 2026 letter from MPH Elwood LLC says it bought units 1 to 4 from Elwood Energy LLC on June 1, 2025, holds its own operating permit 25070017 since December 15, 2025, and shut the four units permanently on June 1, 2026; the owner of GT1 to GT4 is changed to MPH Elwood with parent Hull Street Energy, and units 5 to 9 stayed with Elwood Energy. MicroLink Stickney: no entry in the index under MicroLink; the Stickney entries are the water reclamation district's own plant and a biosolids facility, so the lead stays unverified on the watch list. Hut 8 and the Joliet Technology Center campus: no entry under either name."
-    }
+ "sources": {
+  "pjm-cycle-queue": {
+   "status": "searched",
+   "how": "Downloaded the full PJM cycle request export on 2026-10-21 (1,792 rows, 239 in Illinois, 117 in the first cycle), saved as work/pjm/pjm_cycle_queue_2026-10-21.xlsx, and read every Illinois gas, oil and thermal request. Rechecked on 2026-10-23 for a citable page naming the four new gas requests.",
+   "found": "Four new gas requests filed in April 2026: C01-1569 (346 MW, Will County), C01-1570 (347 MW, Ogle County), C01-1571 (346 MW, LaSalle County) and C01-2036 (1,150 MW, Putnam County). PJM's own pages name each request but not its size or fuel. The interconnection.fyi page for each request gives the size, fuel and county, verified October 29, 2026 (staged as new plants: Will County Facility, Ogle County Hub, Prairie Pulse and Marquis Solar power stations). Nelson uprate requests are noted on the Nelson watch item.",
+   "read": [
+    "work/pjm/pjm_cycle_queue_2026-10-21.xlsx",
+    "https://www.pjm.com/planning/m/cycle-service-request-status",
+    "batches/us-il/harvest/queues.json"
+   ],
+   "date": "2026-12-10"
   },
-  "ids_followup": {
-    "899": {
-      "name": "Moline",
-      "decision": "below_threshold",
-      "evidence": "EIA-860M August 2026 file (https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx), Operating sheet: four 18 MW gas turbines plus small hydro units. No unit or set reaches 50 MW."
-    },
-    "54780": {
-      "name": "Abbott",
-      "decision": "below_threshold",
-      "evidence": "EIA-860M August 2026 file (https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx), Operating sheet: steam turbines of 3 to 12.5 MW and two 13 MW gas turbines. No unit reaches 50 MW."
-    },
-    "54044": {
-      "name": "UI Cogen",
-      "decision": "below_threshold",
-      "evidence": "EIA-860M August 2026 file (https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx), Operating sheet: three 7.8 MW gas turbines and engine groups of 12.6 MW, 7.4 MW and 16.5 MW. No unit or set reaches 50 MW."
-    },
-    "54556": {
-      "name": "Ingredion",
-      "decision": "below_threshold",
-      "evidence": "EIA-860M August 2026 file (https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx), Operating sheet: two 22.5 MW steam turbines and two 4.8 MW standby gas turbines. No unit reaches 50 MW."
-    },
-    "7760": {
-      "name": "Tilton",
-      "decision": "add",
-      "record_id": "us-il:new:tilton-energy-center",
-      "evidence": "EIA-860M September 2026 file (https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx), Operating sheet: Tilton Energy LLC, four 47 MW gas turbines operating since June 1999. The Illinois EPA permit 00050017 (https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170000153526?dwdocid=1353998) lists the same four 47 MW turbines, and the October 2011 stack test report (https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170000153526?dwdocid=827443) names them as GE LM-6000 aeroderivative machines, which are one GEM unit of 188 MW. Added as a new plant."
-    },
-    "7818": {
-      "name": "Alsey",
-      "decision": "below_threshold",
-      "record_id": "us-il:plant:monitor-15",
-      "evidence": "EIA-860M September 2026 file (https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx), Operating sheet: six gas turbines of 30, 30, 20, 20, 25 and 48 MW. Prairie Power's portfolio page (https://www.ppi.coop/about/assets/) gives 169 MW in all with a 45 MW GE LM6000 PC Sprint as the sixth unit, and its February 15, 2016 award release (https://www.ppi.coop/prairie-power-inc-awards-proenergy-services-llc-electric-generation-epc-project/) names three Westinghouse W251 frame turbines and two GE LM2500 turbines as the older machines. The Illinois EPA permit 01050083 (https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170000148169?dwdocid=1352176) calls the LM6000 nominal 50 MW. No unit reaches 50 MW by nameplate: the frame turbines are under 50 each, the two LM2500s together are 40 MW, and the LM6000 is 48 MW. Recorded as a watch item because the LM6000 sits at the edge."
-    }
+  "pjm-serial-queue": {
+   "status": "searched",
+   "how": "Read PlanningQueues.xml fetched 2026-10-21 (9,263 projects, 706 in Illinois) and transitionProjects.xml.",
+   "found": "AB1-089, a 550 MW combined cycle plant in Lee County withdrawn in June 2025, is a watch item for a duplicate check against Nelson (monitor-9). Garden Prairie (U3-021 and AB2-096, 450 MW, withdrawn May 2022) is a watch item, not committed (monitor-10). AH1-563, AH1-564, AH1-567, AH1-700 and AE1-070 were withdrawn; AD2-194 and AD1-039 are plants already operating in GEM. The first-cycle requests are not in either file.",
+   "read": [
+    "work/pjm/pjm_serial_queue_2026-10-21.xml",
+    "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+    "batches/us-il/audit/queue_followup_20261021.md"
+   ],
+   "date": "2026-12-10"
   },
-  "dedup": {
-    "us-il:new:will-county-facility-power-station": {
-      "decision": "not_a_duplicate",
-      "checked": "2026-10-30",
-      "evidence": "The request connects at the Braidwood nuclear station switchyard. Will County Generating Station is a retired coal plant in Romeoville, about 45 kilometers north of Braidwood, owned by Midwest Generation, so the shared name is the county only. The other eight GEM plants in Will County are existing gas or retired coal plants 23 to 55 kilometers from Braidwood: Elwood Energy, Jackson Generation, Joliet 9, Joliet 29, Lincoln Generating Facility, Crete Energy Venture and University Park North and South. None is at the Braidwood switchyard and none is a new project."
-    },
-    "us-il:new:marquis-solar-power-station": {
-      "decision": "not_a_duplicate",
-      "checked": "2026-10-30",
-      "evidence": "The only GEM plant in Putnam County is the retired Hennepin coal plant, owned by Dynegy. PJM's queue gives the request's connection as the Crescent Ridge to Corbin 138 kV line, not the Hennepin station, and the developer is Marquis Solar LLC, not the coal plant's owner. Nothing found ties the request to the Hennepin site. The request itself may be a queue entry error, which is a separate question on the record."
-    }
+  "pjm-deactivations": {
+   "status": "searched",
+   "how": "Read the PJM generator deactivation list and the Illinois owner letters during the plant sweep (shards for Joliet, Will County, Waukegan, Fisk and the Rockford and University Park peakers).",
+   "found": "Joliet 7 and 8 (AC1-142A) are deactivated. No other Illinois gas or oil deactivation since 2020 is missing from the staged records.",
+   "read": [
+    "https://www.pjm.com/planning/service-requests/gen-deactivations",
+    "batches/us-il/shards/"
+   ],
+   "date": "2026-10-21"
   },
-  "queues": {
-    "PJM C01-1569": {
-      "decision": "add",
-      "record_id": "us-il:new:will-county-facility-power-station",
-      "evidence": "A 346 MW gas request at the Braidwood 345 kV switchyard from Will County Facility LLC. Added as a new plant."
-    },
-    "PJM C01-1570": {
-      "decision": "add",
-      "record_id": "us-il:new:ogle-county-hub-power-station",
-      "evidence": "A 347 MW gas request at the Byron 345 kV switchyard from Ogle County Hub LLC. Added as a new plant."
-    },
-    "PJM C01-1571": {
-      "decision": "add",
-      "record_id": "us-il:new:prairie-pulse-power-station",
-      "evidence": "A 346 MW gas request at LaSalle 345 kV from Prairie Pulse Project LLC. Added as a new plant."
-    },
-    "PJM C01-2036": {
-      "decision": "add",
-      "record_id": "us-il:new:marquis-solar-power-station",
-      "evidence": "A 1,150 MW gas request on the Crescent Ridge to Corbin 138 kV line in Putnam County from Marquis Solar LLC. Added as a new plant."
-    },
-    "PJM AD2-194": {
-      "decision": "already_in_gem",
-      "plant_id": "L100000402412",
-      "evidence": "PJM names this request Jackson Generation, 120 MW of gas at Elwood 345 kV in Will County, partly in service. It is a capacity increase at the Jackson Generation power station that GEM already has."
-    },
-    "MISO J955": {
-      "decision": "already_in_gem",
-      "plant_id": "L100000402416",
-      "evidence": "A 1,040 MW gas combined cycle request at the Austin substation in Sangamon County, queued in March 2018. It is the Lincoln Land energy center that GEM already has as two pre-construction units."
-    },
-    "MISO J734": {
-      "decision": "already_in_gem",
-      "plant_id": "L100000402074",
-      "evidence": "A 57.1 MW gas combustion turbine request at the Gibson City South substation in Ford County, in service since 2017. It is a capacity increase at the Gibson City energy center that GEM already has."
-    },
-    "MISO J1839": {
-      "decision": "update",
-      "plant_id": "L100000407695",
-      "record_id": "L100000407695:G100000410074:qa-duplicate-3",
-      "evidence": "A 325 MW gas request at the ADM North 138 kV substation in Decatur. It is the grid connection of the Broadwing Energy Center, and a question for the reviewer sets out the match."
-    },
-    "MISO S1040": {
-      "decision": "not_gas_or_oil",
-      "evidence": "The interconnection.fyi page for this request names it 'Surplus; J734', a 135 MW solar project at Gibson City South in McLean County. J734 is the old MISO request for the existing Gibson City gas peaker, which the MISO data feed shows as a 57.1 MW gas combustion turbine. A July 2026 Renewable Energy Magazine article says Earthrise Energy's 270 MWac Archtop Solar Project (Gibson City Solar 1 and 2) started commercial operation on June 9, 2026 using MISO surplus interconnection at that peaker. Two requests of 135 MW each fit that 270 MW total. The request is solar and does not add gas capacity.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-s1040",
-        "https://www.interconnection.fyi/project/miso-j734",
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.renewableenergymagazine.com/pv_solar/earthrise-energya-s-gibson-city-solar-project-20260701"
-      ]
-    },
-    "MISO S1041": {
-      "decision": "not_gas_or_oil",
-      "evidence": "The interconnection.fyi page for this request names it 'Surplus; J33/J734', a 135 MW solar project at Gibson City South in Ford County. J734 is the old MISO request for the existing Gibson City gas peaker. A July 2026 Renewable Energy Magazine article says Earthrise Energy's 270 MWac Archtop Solar Project started commercial operation on June 9, 2026 using MISO surplus interconnection at that peaker. Two 135 MW requests fit that total. The request is solar and adds no gas capacity.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-s1041",
-        "https://www.interconnection.fyi/project/miso-j734",
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.renewableenergymagazine.com/pv_solar/earthrise-energya-s-gibson-city-solar-project-20260701"
-      ]
-    },
-    "MISO S1057": {
-      "decision": "not_gas_or_oil",
-      "evidence": "The interconnection.fyi page for this request names it 'Surplus; Glacier Moraine', a 210 MW solar project in Cumberland County at Neoga South. The July 2026 Renewable Energy Magazine article on Earthrise Energy lists Glacier Moraine Solar in Cumberland and Coles counties among its next surplus interconnection solar projects. The request is solar.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-s1057",
-        "https://www.renewableenergymagazine.com/pv_solar/earthrise-energya-s-gibson-city-solar-project-20260701"
-      ]
-    },
-    "MISO S1052": {
-      "decision": "not_gas_or_oil",
-      "evidence": "The interconnection.fyi page for this request names it 'Surplus; Shelby', a 150 MW solar project in Cumberland County at Neoga South 138 kV. It sits at the same substation as the Glacier Moraine solar request. The tracking site is the only source I found for this one, and it names solar.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-s1052"
-      ]
-    },
-    "MISO R1055": {
-      "decision": "not_gas_or_oil",
-      "evidence": "The interconnection.fyi page for this request is titled 'Replacing 106 MW Coal with 106 MW BESS; Edwards Unit 3' and lists the technology as battery. Vistra plans battery storage and solar at the retired Edwards plant, per energy-storage.news and Peoria public radio coverage found by search. The 322 MW summer rating in the MISO feed is the old coal unit rights, with a 110 MW winter figure. The request is battery storage.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-r1055",
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.energy-storage.news/vistra-wins-miso-interconnection-exemption-for-illinois-coal-to-battery-storage-projects/"
-      ]
-    },
-    "MISO R1025": {
-      "decision": "not_gas_or_oil",
-      "evidence": "The interconnection.fyi page for this request is titled 'Replacing 180 MW of existing coal generation with BESS at Marion Unit 4' and lists the technology as battery, 180 MW, Williamson County. The MISO feed shows the request as done. I found no source naming gas for this replacement.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-r1025",
-        "https://www.misoenergy.org/api/giqueue/getprojects"
-      ]
-    },
-    "MISO J4343": {
-      "decision": "other_state",
-      "evidence": "The interconnection.fyi page for this request lists it as a 500 MW project in Redwood County, Minnesota. Redwood County is in Minnesota. A Minnesota Public Utilities Commission filing found by search describes the Cedar Mountain and Lyon County 345 kV substations and a line through Lyon, Redwood, Brown and Renville counties, all in Minnesota. MISO assigns the request to Ameren Illinois, but the point of interconnection is in Minnesota. Fuel is not shown.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-j4343",
-        "https://puc.eip.mn.gov/sites/default/files/2024-01/pdfs/bd76f1b0-02df-4cf5-b406-59fcf48c99f2.pdf",
-        "https://www.misoenergy.org/api/giqueue/getprojects"
-      ]
-    },
-    "MISO J4321": {
-      "decision": "other_state",
-      "evidence": "The interconnection.fyi page for this request lists it as a 250 MW project in Redwood County, Minnesota. Redwood County is in Minnesota. A Minnesota Public Utilities Commission filing found by search describes the Cedar Mountain and Lyon County 345 kV substations and a line through Lyon, Redwood, Brown and Renville counties, all in Minnesota. MISO assigns the request to Ameren Illinois, but the point of interconnection is in Minnesota. Fuel is not shown.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-j4321",
-        "https://puc.eip.mn.gov/sites/default/files/2024-01/pdfs/bd76f1b0-02df-4cf5-b406-59fcf48c99f2.pdf",
-        "https://www.misoenergy.org/api/giqueue/getprojects"
-      ]
-    },
-    "MISO J4402": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. The point of interconnection, 'J2192 POI', reuses the site of J2192, an older MISO request for a 99.9 MW wind project in Vermilion County at the Bunsonville-Sidney 345 kV line, now withdrawn. That says where the site is, not what the new 200 MW request will burn. Searches for Vermilion County gas, battery or solar proposals in 2026 found nothing naming this request. No source I read names its fuel.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-j4402",
-        "https://www.interconnection.fyi/project/miso-j2192",
-        "https://www.misoenergy.org/api/giqueue/getprojects"
-      ]
-    },
-    "MISO J4344": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. The request matches an older MISO request, J3417, in every listed detail: 300 MW, Oreana, Macon County, in service September 6, 2028. The MISO feed lists J3417 as battery storage. J4344 may be a second request for the same site, but no source I read names its fuel, so I treat it as unresolved. It may be battery storage and should not be treated as gas.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-j4344",
-        "https://www.interconnection.fyi/project/miso-j3417",
-        "https://www.misoenergy.org/api/giqueue/getprojects"
-      ]
-    },
-    "MISO J4301": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. The point of interconnection is the Fargo-Sandburg 345 kV line in Peoria County. Other queue requests near that line are wind, solar and battery, but none is this request. Searches for Peoria County gas, battery or solar proposals in 2026 found nothing naming this request. No source I read names its fuel.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-j4301",
-        "https://www.misoenergy.org/api/giqueue/getprojects"
-      ]
-    },
-    "MISO J4267": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. The 200 MW request is in Tazewell County with an in-service date of December 1, 2030. A separate request at the same county, J3946, is a 300 MW battery with a different date, so it does not settle this one. Searches of local news found Tazewell County zoning actions on solar and storage, and no gas plant proposal. No source I read names the fuel for this request.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-j4267",
-        "https://www.wcbu.org/local-news/2026-08-03/tazewell-county-shuts-down-proposed-mackinaw-township-community-solar-farm",
-        "https://www.misoenergy.org/api/giqueue/getprojects"
-      ]
-    },
-    "MISO J4262": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. The 250 MW request is in Tazewell County with an in-service date of December 1, 2030. A separate request at the same county, J3946, is a 300 MW battery with a different date, so it does not settle this one. Searches of local news found Tazewell County zoning actions on solar and storage, and no gas plant proposal. No source I read names the fuel for this request.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-j4262",
-        "https://www.wcbu.org/local-news/2026-08-03/tazewell-county-shuts-down-proposed-mackinaw-township-community-solar-farm",
-        "https://www.misoenergy.org/api/giqueue/getprojects"
-      ]
-    },
-    "MISO J4260": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. The 300 MW request is in Wayne County at the Kays-Reifen 138 kV line, in service June 1, 2031. Searches for Wayne County gas, solar, battery or data center projects found nothing naming this request. No source I read names its fuel.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-j4260",
-        "https://www.misoenergy.org/api/giqueue/getprojects"
-      ]
-    },
-    "MISO S1168": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. This is a 99 MW surplus interconnection request at Finks 138 kV in Marion County, in service December 1, 2028. A surplus request reuses the grid connection of an existing plant. The Crooked Creek solar plant in Marion County is a 99 MW plant that began operating in April 2026, and it may be the host site, but no source I read says so. Searches found nothing naming Finks or this request. The fuel is not stated anywhere I read.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-s1168",
-        "https://www.misoenergy.org/api/giqueue/getprojects"
-      ]
-    },
-    "MISO S1167": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. This is a 99 MW surplus interconnection request at Greenway 138 kV in Coles County, in service December 1, 2028, filed the same day as S1168. The Cooks Mill solar plant in Coles County is a 99 MW plant that began operating in April 2026, and it may be the host site, but no source I read says so. Searches found nothing naming Greenway or this request. The fuel is not stated anywhere I read.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-s1167",
-        "https://www.misoenergy.org/api/giqueue/getprojects"
-      ]
-    },
-    "MISO J2656": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no fuel type for this 180 MW request in Macon County at the Latham-North Decatur East 138 kV line. The interconnection.fyi page lists the type as 'Other'. The InfraSure tracking site calls it a solar project, but gives no developer or document behind that, so I do not treat it as a source. Searches found no news, permit or county item for the request. The in-service date of May 1, 2026 has passed.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-j2656",
-        "https://www.infrasure.ai/project/miso-j2656",
-        "https://www.misoenergy.org/api/giqueue/getprojects"
-      ]
-    },
-    "MISO S1143": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. This is a 135 MW surplus interconnection request in Illinois with no county or substation shown. Surplus requests reuse an existing plant's grid connection, so the host plant is unknown. Searches found no document naming this request. The fuel is not stated anywhere I read.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-s1143",
-        "https://www.misoenergy.org/api/giqueue/getprojects"
-      ]
-    },
-    "MISO S1149": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. This is a 80 MW surplus interconnection request in Illinois with no county or substation shown. Surplus requests reuse an existing plant's grid connection, so the host plant is unknown. Searches found no document naming this request. The fuel is not stated anywhere I read.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-s1149",
-        "https://www.misoenergy.org/api/giqueue/getprojects"
-      ]
-    },
-    "MISO S1150": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. This is a 80 MW surplus interconnection request in Illinois with no county or substation shown. Surplus requests reuse an existing plant's grid connection, so the host plant is unknown. Searches found no document naming this request. The fuel is not stated anywhere I read.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-s1150",
-        "https://www.misoenergy.org/api/giqueue/getprojects"
-      ]
-    },
-    "MISO J4401": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. This is a 123 MW request with no county or point of interconnection shown and an in-service date of October 1, 2005, which looks like an entry error. No source I read names its fuel or location.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-j4401",
-        "https://www.misoenergy.org/api/giqueue/getprojects"
-      ]
-    },
-    "MISO R5101": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. This is a replacement request with no capacity, county or point of interconnection shown and an in-service date of May 10, 2025. Replacement requests reuse a retired plant's rights. No source I read names the retired plant or the new fuel.",
-      "urls": [
-        "https://www.interconnection.fyi/project/miso-r5101",
-        "https://www.misoenergy.org/api/giqueue/getprojects"
-      ]
-    },
-    "MISO J4443": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 300 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
-      "urls": [
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.interconnection.fyi/project/miso-j4443",
-        "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
-      ]
-    },
-    "MISO J4282": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 242.8 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
-      "urls": [
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.interconnection.fyi/project/miso-j4282",
-        "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
-      ]
-    },
-    "MISO J4283": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 243.4 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
-      "urls": [
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.interconnection.fyi/project/miso-j4283",
-        "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
-      ]
-    },
-    "MISO J4419": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 150 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location. This request is in the East (ATC) study group, which may be outside Illinois.",
-      "urls": [
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.interconnection.fyi/project/miso-j4419",
-        "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
-      ]
-    },
-    "MISO J4415": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 150 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
-      "urls": [
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.interconnection.fyi/project/miso-j4415",
-        "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
-      ]
-    },
-    "MISO J4412": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 250 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
-      "urls": [
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.interconnection.fyi/project/miso-j4412",
-        "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
-      ]
-    },
-    "MISO J4429": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 150 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
-      "urls": [
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.interconnection.fyi/project/miso-j4429",
-        "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
-      ]
-    },
-    "MISO J4438": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 200 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
-      "urls": [
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.interconnection.fyi/project/miso-j4438",
-        "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
-      ]
-    },
-    "MISO J4439": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 140 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
-      "urls": [
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.interconnection.fyi/project/miso-j4439",
-        "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
-      ]
-    },
-    "MISO J4334": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 294 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
-      "urls": [
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.interconnection.fyi/project/miso-j4334",
-        "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
-      ]
-    },
-    "MISO J4329": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 250 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
-      "urls": [
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.interconnection.fyi/project/miso-j4329",
-        "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
-      ]
-    },
-    "MISO J4336": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 250 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
-      "urls": [
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.interconnection.fyi/project/miso-j4336",
-        "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
-      ]
-    },
-    "MISO J4363": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 200 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
-      "urls": [
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.interconnection.fyi/project/miso-j4363",
-        "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
-      ]
-    },
-    "MISO J4238": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 125 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
-      "urls": [
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.interconnection.fyi/project/miso-j4238",
-        "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
-      ]
-    },
-    "MISO J4247": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 120 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
-      "urls": [
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.interconnection.fyi/project/miso-j4247",
-        "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
-      ]
-    },
-    "MISO J4254": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 250 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
-      "urls": [
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.interconnection.fyi/project/miso-j4254",
-        "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
-      ]
-    },
-    "MISO J4232": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 200 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
-      "urls": [
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.interconnection.fyi/project/miso-j4232",
-        "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
-      ]
-    },
-    "MISO J4257": {
-      "decision": "fuel_not_published",
-      "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 80 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
-      "urls": [
-        "https://www.misoenergy.org/api/giqueue/getprojects",
-        "https://www.interconnection.fyi/project/miso-j4257",
-        "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
-      ]
-    }
+  "miso-gi-queue": {
+   "status": "searched",
+   "how": "Read the MISO queue through https://www.misoenergy.org/api/giqueue/getprojects on 2026-10-21 and again on 2026-10-23 (494 Illinois entries, 3 with gas).",
+   "found": "J955 is Lincoln Land, already in GEM. J1839 (325 MW, Decatur ADM North 138 kV, queued June 2020, in service moved to December 2029) is Broadwing's grid request, settled 2026-10-30 as a duplicate question on Broadwing. J2656 (180 MW, fuel blank) and about 30 Ameren-area requests with fuel and county hidden are watch items with the case unverified (monitor-12 and monitor-13).",
+   "read": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+    "batches/us-il/harvest/queues.json"
+   ],
+   "date": "2026-12-10"
   },
-  "data_centers": {
-    "compass-compass-datacenters-illinois-cam": {
-      "decision": "add",
-      "record_id": "us-il:new:compass-hoffman-estates-data-center-power-station",
-      "note": "Added. The Illinois EPA revised construction permit of February 18, 2026 covers 200 diesel generator sets of 2,000 kWe, five of 500 kWe and five of 800 kWe, 406.5 MW in all; the record carries three unit rows. The village issued the construction permit for the first building in September 2025, so the status is construction. Found in the database on October 30, 2026 as plant L100001089104, typed in by Baird the day before; the staged record moved to applied_in_db.json. Found in the database on October 30, 2026 as plant L100001089104, typed in by Baird the day before; the staged record moved to applied_in_db.json.",
-      "plant_id": "L100001089104",
-      "checked": "2026-10-30",
-      "batch": "us-il-dc"
-    },
-    "aligned-aligned-data-centers-illinois-ca": {
-      "decision": "add",
-      "record_id": "us-il:new:aligned-elk-grove-village-data-center-power-station",
-      "note": "Aligned has two Illinois campuses with permits. At Elk Grove Village, a final permit of August 14, 2025 covers 112 diesel generators of 3,000 kWe, 336 MW (this record). At Northlake, a final permit of October 4, 2021 covers 49 generators of 3,000 kW and 2 of 500 kW, 148 MW, staged as the separate record us-il:new:aligned-northlake-data-center-power-station. Found in the database on October 30, 2026 as plant L100001089100, typed in by Baird the day before; the staged record moved to applied_in_db.json. Found in the database on October 30, 2026 as plant L100001089100, typed in by Baird the day before; the staged record moved to applied_in_db.json.",
-      "plant_id": "L100001089100",
-      "checked": "2026-10-30",
-      "batch": "us-il-dc"
-    },
-    "edged-dekalb-project-vector": {
-      "decision": "add",
-      "record_id": "us-il:new:edged-dekalb-project-vector-data-center-power-station",
-      "note": "This lead was not on the worklist. I searched the Illinois EPA air notice list (no record for Edged or Endeavor), DeKalb news and trade press. A WTVO article of December 2, 2025 names TurboCell natural gas generators for Project Vector and gives no rating. I found no capacity, so it is staged as an add with capacity blank. Found in the database on October 30, 2026 as plant L100001089110, typed in by Baird the day before; the staged record moved to applied_in_db.json. Found in the database on October 30, 2026 as plant L100001089110, typed in by Baird the day before; the staged record moved to applied_in_db.json.",
-      "plant_id": "L100001089110",
-      "checked": "2026-10-30",
-      "batch": "us-il-dc"
-    },
-    "cyrusone-aurora": {
-      "decision": "add",
-      "record_id": "us-il:new:cyrusone-aurora-data-center-power-station",
-      "note": "I read the final Title V permit of July 21, 2026 for CyrusOne at 2905 E. Diehl Road, Aurora. It lists 91 diesel emergency generators from 1,250 to 2,750 kW that add up to 211.25 MW.",
-      "batch": "us-il-dc"
-    },
-    "meta-dekalb": {
-      "decision": "nothing_found",
-      "note": "I searched the Illinois EPA air notice archive (2,165 records) for Meta, Facebook and DeKalb data center permits and found none. News says the DeKalb campus is open with five buildings. No generator list, count or rating was found in any source."
-    },
-    "t5-data-centers-grayslake": {
-      "decision": "nothing_found",
-      "note": "I searched the Illinois EPA air notice archive for a Grayslake data center permit and found none. The T5 permits in the archive are for Elk Grove Village. News describes a 1.2 GW campus planned for 2027 with grid power and says nothing about generators."
-    },
-    "microsoft-hoffman-estates": {
-      "decision": "add",
-      "record_id": "us-il:new:microsoft-hoffman-estates-data-center-power-station",
-      "note": "The cabinet holds the CHI05 revised construction permit of March 22, 2024 (twenty 3,266 kW and one 569 kW generators, 65.9 MW) and the CHI06 and CHI07 construction permit of December 19, 2024 (thirty-two 3,100 kW and two 500 kW, 100.2 MW), 166.1 MW together.",
-      "checked": "2026-10-30",
-      "batch": "us-il-dc"
-    },
-    "warwick-capital-partners-decatur": {
-      "decision": "already_in_gem",
-      "plant_id": "L100000407695",
-      "note": "I checked the final Illinois EPA construction permit issued October 14, 2026. It covers one turbine at 452 MW gross, the same as GEM. It is a power plant for the Archer Daniels Midland complex, not a backup fleet, so Backup Power no is right."
-    },
-    "hut-8-hut-8-illinois-project-4-data-cent": {
-      "decision": "nothing_found",
-      "note": "The Data Center Dynamics article names a 50 MW Illinois Project 4 and no generator. I searched news and the Illinois EPA notices for gas generation and found none. It stays a watch item for no generating unit named."
-    },
-    "powerhouse-data-centers-joliet": {
-      "decision": "nothing_found",
-      "note": "The Data Center Dynamics article describes grid substations and names no generator. I searched news and the Illinois EPA notices and found no on-site generation. It stays a watch item for no generating unit named."
-    },
-    "monarch-rock-air-rockford": {
-      "decision": "add",
-      "record_id": "us-il:new:milkweed-energy-center",
-      "note": "The Illinois EPA document library holds a construction permit issued May 13, 2026 to Monarch Rock Air Gen LLC for the Milkweed Energy Center: twenty Wärtsilä gas engines of 12.37 MW each, 247.4 MW, non-emergency, at 42.1526, -89.1186 in Rockford. Added as a primary power plant for the data center campus. The earlier nothing_found answer rested on the public notice feed alone.",
-      "batch": "us-il-dc"
-    },
-    "cyrusone-wood-dale": {
-      "decision": "add",
-      "record_id": "us-il:new:cyrusone-wood-dale-data-center-power-station",
-      "note": "Found by reading the Illinois EPA document library rather than the lead list. Construction permit issued May 16, 2025 for the CyrusOne CHI6 Facility at 460 and 480 Bryn Mawr Avenue, Wood Dale: 42 diesel emergency generators of 2,250 kW and two of 1,250 kW, 97.0 MW. Data Center Dynamics reported the topping out on May 21, 2025. No GEM plant exists in Wood Dale.",
-      "batch": "us-il-dc"
-    },
-    "cyrusone-aurora-2": {
-      "decision": "add",
-      "record_id": "us-il:new:cyrusone-aurora-bilter-road-data-center-power-station",
-      "note": "A second CyrusOne campus at 2725 Bilter Road, under construction since October 2024. An Illinois EPA construction permit of December 4, 2024, number 24080019, covers 57 diesel emergency generators for its two buildings, 127.25 MW in all, above the 50 MW threshold.",
-      "checked": "2026-10-30",
-      "batch": "us-il-dc"
-    },
-    "iron-mountain-des-plaines": {
-      "decision": "add",
-      "record_id": "us-il:new:iron-mountain-des-plaines-data-center-power-station",
-      "note": "The construction permit issued June 5, 2025 covers one 1,000 kW and twenty-two 3,000 to 3,213 kW diesel emergency generators, up to 71.7 MW. The company page says the site is open.",
-      "checked": "2026-10-30",
-      "batch": "us-il-dc"
-    },
-    "ensono-data-center-downers-grove": {
-      "decision": "below_threshold",
-      "summed_nameplate_mw": 7.75,
-      "source": "https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002409427?dwdocid=1446701",
-      "fleet": [
-        {
-          "count": 2,
-          "mw_each": 2.123
-        },
-        {
-          "count": 1,
-          "mw_each": 2.145
-        },
-        {
-          "count": 1,
-          "mw_each": 1.358
-        }
-      ],
-      "note": "The operating permit issued July 17, 2024 covers four diesel emergency generators rated in horsepower only: two of 2,847 hp, one of 2,876 hp and one of 1,821 hp. Converted whole to electrical output that is at most 7.75 MW, far under the 50 MW threshold. The harvester's 1.25 MW figure came from a table in the permit, not the fleet.",
-      "checked": "2026-10-30"
-    },
-    "equinix-ch-5-data-center-elk-grove-village": {
-      "decision": "add",
-      "record_id": "us-il:new:equinix-elk-grove-village-data-center-power-station",
-      "note": "The CH-5 operating permit issued May 21, 2026 covers fourteen 3,500 kW and one 800 kW generators, 49.8 MW; the construction permit says CH-5 and CH-3 are one source, so the plant holds both buildings, 97.3 MW.",
-      "checked": "2026-10-30",
-      "batch": "us-il-dc"
-    },
-    "equinix-llc-elk-grove-village": {
-      "decision": "add",
-      "record_id": "us-il:new:equinix-elk-grove-village-data-center-power-station",
-      "note": "The CH-3 revised operating permit of April 1, 2026 covers nineteen 2,500 kW generators, 47.5 MW; it is the second unit of the Equinix Elk Grove Village plant.",
-      "checked": "2026-10-30",
-      "batch": "us-il-dc"
-    },
-    "stream-data-centers-elk-grove-village": {
-      "decision": "below_threshold",
-      "summed_nameplate_mw": 40.5,
-      "source": "https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002399759?dwdocid=1475874",
-      "fleet": [
-        {
-          "count": 1,
-          "mw_each": 1.0
-        },
-        {
-          "count": 12,
-          "mw_each": 2.25
-        },
-        {
-          "count": 5,
-          "mw_each": 2.5
-        }
-      ],
-      "note": "The operating permit issued May 29, 2025 for SDC CHI I, LLC covers one 1,000 kWe, twelve 2,250 kWe and five 2,500 kWe diesel emergency generator sets, 40.5 MW. The harvester's 56 MW double counted the 2,250 kWe sets. Watch item monitor-8.",
-      "checked": "2026-10-30"
-    },
-    "digital-grand-avenue-llc-franklin-park": {
-      "decision": "add",
-      "record_id": "us-il:new:digital-realty-franklin-park-data-center-power-station",
-      "note": "The operating permit issued November 19, 2020 covers sixty-three diesel emergency generators from 500 to 3,000 kW, 148.75 MW, across the ORD12 to ORD14 buildings.",
-      "checked": "2026-10-30",
-      "batch": "us-il-dc"
-    },
-    "digital-realty-inc-franklin-park": {
-      "decision": "add",
-      "record_id": "us-il:new:microsoft-franklin-park-data-center-power-station",
-      "note": "The cabinet for 9401 W Grand Avenue holds Microsoft's CHI22 permits, not Digital Realty's: the revised construction permit of February 16, 2024 covers twenty-two 3,266 kW diesel emergency generators, 71.9 MW.",
-      "checked": "2026-10-30",
-      "batch": "us-il-dc"
-    },
-    "equinix-llc-minooka": {
-      "decision": "add",
-      "record_id": "us-il:new:equinix-minooka-data-center-power-station",
-      "note": "The construction permit issued July 9, 2026 covers ninety-two 3.5 MW and three 1 MW diesel emergency generators, 325 MW, plus 0.65 MW of exempt engines. The harvester's 1,288 MW came from repeated table rows.",
-      "checked": "2026-10-30",
-      "batch": "us-il-dc"
-    },
-    "digital-northlake-llc-northlake": {
-      "decision": "below_threshold",
-      "summed_nameplate_mw": 44.37,
-      "source": "https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002371154?dwdocid=1520024",
-      "fleet": [
-        {
-          "count": 9,
-          "mw_each": 2.0
-        },
-        {
-          "count": 6,
-          "mw_each": 2.25
-        },
-        {
-          "count": 1,
-          "mw_each": 0.42
-        },
-        {
-          "count": 4,
-          "mw_each": 3.0
-        },
-        {
-          "count": 1,
-          "mw_each": 0.45
-        }
-      ],
-      "note": "The revised operating permit of April 30, 2026 covers nine 2,000 kWe, six 2,250 kWe, four 3,000 kWe, one 420 kWe and one 450 kWe diesel emergency generator sets, 44.37 MW. The harvester's 100.62 MW double counted several groups. Watch item monitor-9.",
-      "checked": "2026-10-30"
-    },
-    "edged-100-dekalb": {
-      "decision": "already_in_gem",
-      "plant_id": "L100001089110",
-      "note": "Baird created the Edged DeKalb Project Vector plant on October 29, 2026; the staged record is in applied_in_db.json.",
-      "checked": "2026-10-30"
-    },
-    "elk-grove-data-center-ll-elk-grove-village": {
-      "decision": "already_in_gem",
-      "plant_id": "L100001089100",
-      "note": "Baird created the Aligned Elk Grove Village plant on October 29, 2026 with 105 and 231 MW units; the staged record is in applied_in_db.json. The harvester's 5,526.5 MW is a parsing error. One update fills the blank Captive industry use box on unit 1.",
-      "checked": "2026-10-30"
-    },
-    "compass-hoffman-estates": {
-      "decision": "update",
-      "plant_id": "L100001089104",
-      "note": "Baird created the Compass Hoffman Estates plant on October 29, 2026 with 400 and 6.25 MW units. This batch stages Backup Power yes and the captive fields on unit 1, 2.5 MW on unit 2 from the revised permit, and a new unit 3 of 4.0 MW. The harvester's 818.75 MW is a parsing error.",
-      "checked": "2026-10-30"
-    }
+  "miso-eras": {
+   "status": "searched",
+   "how": "Read the MISO expedited study spreadsheet (https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718482.xlsx) on 2026-10-21 and 2026-10-23.",
+   "found": "The Illinois entries are all solar. No Illinois gas or oil project.",
+   "read": [
+    "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718482.xlsx"
+   ],
+   "date": "2026-10-23"
   },
-  "data_centers_note": "Answers copied on 2026-10-30 from the companion data center batch batches/us-il-dc/coverage.json, which holds the new plant and watch records for these sites; the two batches share the scope's data center harvest."
+  "iepa-air-notices": {
+   "status": "searched",
+   "how": "Read 22 current and 2,163 archived Bureau of Air notices through the notice web service on 2026-10-21 and examined 146 construction, PSD, nonattainment and Title V construction records for power, data center and utility facilities (batches/us-il/audit/permit_sweep_20261021.md).",
+   "found": "No construction permit for a new gas or oil generator of 20 MW or more besides Broadwing, Lincoln Land and the Zion revision. Data center permits (Compass, Aligned, CyrusOne) cover diesel emergency generators only.",
+   "read": [
+    "https://webapps.illinois.gov/EPA/WebSiteApi/api/PublicNotices/",
+    "batches/us-il/audit/permit_sweep_20261021.md"
+   ],
+   "date": "2026-10-21"
+  },
+  "rblc": {
+   "status": "searched",
+   "how": "Queried the RBLC API for Illinois turbine, engine and utility boiler determinations since 2020 on 2026-10-21.",
+   "found": "Lincoln Land (29 July 2022) is the only Illinois turbine determination since 2020.",
+   "read": [
+    "https://cfpub.epa.gov/rblc/",
+    "batches/us-il/audit/permit_sweep_20261021.md"
+   ],
+   "date": "2026-10-21"
+  },
+  "eia-860m": {
+   "status": "searched",
+   "how": "Read the Operating, Planned, Retired and Canceled or Postponed sheets of the August 2026 file (work/eia/august_generator2026.xlsx) and joined it to the export with match_ids.py.",
+   "found": "Every gas and oil plant of 50 MW or more is in GEM or staged except six plants answered under ids_followup below, all with units under 50 MW.",
+   "read": [
+    "work/eia/august_generator2026.xlsx",
+    "work/ids_us-illinois.md"
+   ],
+   "date": "2026-10-23"
+  },
+  "eia-860": {
+   "status": "searched",
+   "how": "Read the 2024 annual Proposed generator sheet for Illinois gas and oil units.",
+   "found": "Only Lincoln Land (EIA 62022, 2 x 638.4 MW) reaches 50 MW, and it is in GEM. Waterloo (8 MW) and ITT Cogen (4.1 MW) are below the threshold.",
+   "read": [
+    "work/eia/eia8602024.zip",
+    "https://www.eia.gov/electricity/data/eia860/"
+   ],
+   "date": "2026-10-23"
+  },
+  "eip-oil-gas-watch": {
+   "status": "searched",
+   "how": "Used work/ids_us-illinois.md from match_ids.py (the EIP sheet join).",
+   "found": "The six possible new plants are the same six EIA plants answered under ids_followup. Nothing else.",
+   "read": [
+    "work/ids_us-illinois.md",
+    "work/ids_us-illinois.json"
+   ],
+   "date": "2026-11-24"
+  },
+  "owner-news": {
+   "status": "searched",
+   "how": "About 55 news and company release searches on 2026-10-21 covering Vistra, Constellation, NRG, Hull Street, Invenergy, LS Power, Springfield City Water Light and Power, the cooperatives and the municipal agency (batches/us-il/audit/news_sweep_20261021.md).",
+   "found": "Lincoln Land: permit extended to January 2027, EmberClear back as developer, Eagle Rock data center offtake abandoned August 2026; these are in the Lincoln Land records. No other new, converted or sold gas plant.",
+   "read": [
+    "batches/us-il/audit/news_sweep_20261021.md",
+    "batches/us-il/audit/discovery_audit_20261021.md"
+   ],
+   "date": "2026-10-21"
+  },
+  "possible-updates-sheet": {
+   "status": "searched",
+   "how": "Read the gas/oil plants tab through the work profile on 2026-10-23 and checked every Illinois row (rows 139, 209, 1674, 1676, 1677, 1693, 1717, 1821, 1973).",
+   "found": "Row 139, Monarch Rockford data center engines (250 MW, 2027), is watch item monitor-1. Row 209 (Overwatch and Idemitsu data centers) names no Illinois site. The other rows are marked done and the plants are in GEM (Lincoln Land, Crete, Lincoln Generating, the three peakers, Three Rivers).",
+   "read": [
+    "https://docs.google.com/spreadsheets/d/1GAXwGdI0UFeW9mFSxJhhR6MRBW7VDtlWBqsooVZyUzs (gas/oil plants tab, rows 139, 209, 1674, 1676, 1677, 1693, 1717, 1821, 1973)"
+   ],
+   "date": "2026-10-23"
+  },
+  "captive-lng-sheet": {
+   "status": "searched",
+   "how": "Ran captive_lng.py --state Illinois (work/captive_us-illinois.md).",
+   "found": "The sheet has no Illinois row.",
+   "read": [
+    "work/captive_us-illinois.md",
+    "work/captive_us-illinois.json"
+   ],
+   "date": "2026-10-08"
+  },
+  "us-irps-tab": {
+   "status": "searched",
+   "how": "Ran irp_sheet.py --state Illinois.",
+   "found": "The tab has no Illinois rows (staging/irp_summary.json).",
+   "read": [
+    "batches/us-il/staging/irp_summary.json",
+    "work/irp_us-illinois.md",
+    "work/irp_tab.json"
+   ],
+   "date": "2026-10-09"
+  },
+  "data-centers": {
+   "status": "searched",
+   "how": "Searched trade press, the Illinois EPA permit archive and city records for on-site gas generation at Illinois data center campuses.",
+   "found": "Monarch Rock Air (Rockford), Hut 8 Illinois Project 4 and the Joliet Technology Center are watch items with no generating unit named (monitor-1 to monitor-3). The Eagle Rock site in Christian County was abandoned in August 2026. The diesel backup fleets at the data center campuses are added in the companion data center batch (us-il-dc), because a backup engine fleet at or above 50 MW is a plant under the manual: Compass Hoffman Estates (406.25 MW), Aligned Elk Grove Village (336 MW), CyrusOne Aurora (211.25 MW), Aligned Northlake (148 MW), CyrusOne Aurora Bilter Road (127.3 MW) and Edged DeKalb Project Vector (capacity blank). The Illinois EPA permit record system (iepa-document-explorer) was read in full on October 30, 2026 for the rest; see that entry.",
+   "read": [
+    "scopes/us-il/work/permits/_data_centers.md",
+    "scopes/us-il/work/permits/_data_centers.json",
+    "batches/us-il-dc/coverage.json"
+   ],
+   "date": "2026-10-30"
+  },
+  "icc-edocket": {
+   "status": "searched",
+   "how": "Ran 19 queries (plant names, owners, certificate, procurement, large load, data center, generation) through the commission's site-wide full-text search at https://www.icc.illinois.gov/search, every result page, filtered to 2022 and later, on 2026-10-23, plus one web search for generating certificate dockets. The docket, case and document search pages sit behind a reCAPTCHA; fetch.py returned the same form page and Wayback has no snapshot.",
+   "found": "No filing since 2022 names a gas or oil generating project, unit addition, conversion or retirement. Plant-name hits were gas pipeline safety inspections at Nelson (2022, 2023) and Lincoln Generating Facility (2022, 2025), both in GEM, plus policy material (the 2025 Resource Adequacy Study), transmission case 25-0061 and the carbon dioxide pipeline cases 22-0497 and 23-0475. The certificate case list itself needs a person to solve the reCAPTCHA once.",
+   "read": [
+    "https://www.icc.illinois.gov/search",
+    "https://www.icc.illinois.gov/docket/"
+   ],
+   "date": "2026-10-23"
+  },
+  "iepa-document-explorer": {
+   "status": "searched",
+   "how": "Ran scopes/us-il/harvest_permits.py on October 30, 2026 against the DocuWare cabinet behind the Illinois EPA Document Explorer: every final air permit, air permit application, air permit correspondence and air permit file entry filed since January 1, 2021 (14,186 documents at 4,551 sites), plus every cabinet entry under each GEM plant's site numbers and name words. 116 sites looked like power producers; 26 matched GEM plants and 96 did not. The permits and applications of 122 sites were read (248 scanned documents, text pulled by OCR) and summarized under scopes/us-il/work/permits/ (one file per GEM plant, _unmatched.md for the power-like sites GEM lacks, _applications.md). The companion data center batch reran the same harvest for its leads.",
+   "found": "Nelson Energy Center: the 2025 construction permit 25030007 is a turbine blade and compressor uprate of the two combined cycle turbines with no capacity figure, and permit 15060042 for the two simple cycle peaking turbines was reissued in 2025 and 2026; no permit for a new combined cycle unit exists in the cabinet, so PJM request AB1-089 has no permit record. Edged Chicago LLC at 2835 Bilter Road in Aurora holds final permit 24010010 (June 18, 2024) for 64 non-emergency and 2 emergency diesel generators, 45.27 MW in all, under the 50 MW threshold; it is a watch item in the data center batch (monitor-7). Compass Datacenters ORD I in Hoffman Estates has a final construction permit 23110012 issued February 18, 2026 and revised in August 2026, for 200 generators of 2,000 kWe, five of 500 kWe and five of 800 kWe. Monarch Rock Air: a construction permit issued May 13, 2026 to Monarch Rock Air Gen LLC for the Milkweed Energy Center, twenty 12.37 MW Wartsila gas engines, 247.4 MW, in Rockford; added in the data center batch and the Illinois watch item closed. Elwood: a June 2026 letter from MPH Elwood LLC says it bought units 1 to 4 from Elwood Energy LLC on June 1, 2025, holds its own operating permit 25070017 since December 15, 2025, and shut the four units permanently on June 1, 2026; the owner of GT1 to GT4 is changed to MPH Elwood with parent Hull Street Energy, and units 5 to 9 stayed with Elwood Energy. MicroLink Stickney: no entry in the index under MicroLink; the Stickney entries are the water reclamation district's own plant and a biosolids facility, so the lead stays unverified on the watch list. Hut 8 and the Joliet Technology Center campus: no entry under either name.",
+   "read": [
+    "scopes/us-il/work/permits/harvest_log.jsonl",
+    "scopes/us-il/work/permits/_unmatched.md",
+    "scopes/us-il/work/permits/_applications.md",
+    "scopes/us-il/work/permits/_dw_air_docs.json",
+    "https://webapps.illinois.gov/EPA/DocumentExplorer/"
+   ],
+   "date": "2026-10-30"
+  },
+  "local-planning-records": {
+   "status": "searched",
+   "how": "On December 10, 2026 I opened city, village and county planning, zoning and council records for the Illinois leads on the watch list and in the data center step: Rockford and Winnebago County, Macon County, Batavia and Kane County, DeKalb, Grayslake and Lake County, Joliet, Stickney and the Metropolitan Water Reclamation District, and Scott County and Alsey. Each is written up in the lead's note in the monitor lane or the data_centers answers.",
+   "found": "No planning, zoning or council record names a gas or oil generator of 50 MW or more for any lead. Joliet and Batavia name diesel backup generators with no size. A neighboring DeKalb project, Edged Project Vector (up to 2,220 TurboCell gas units of 354 kW, about 500 MW in the air permit memo), is already in the data center batch. Scott County, Winnebago County board, Decatur, Latham and Logan County records were not reachable or not opened and are listed as gaps in the notes.",
+   "read": [
+    "https://www.rockfordil.gov/795/Data-Centers",
+    "https://www.bataviail.gov/page/batavia-data-center-project-hut-8/",
+    "https://www.cityofdekalb.com/AgendaCenter",
+    "https://www.villageofgrayslake.com/DocumentCenter/View/16088/T5-FAQ-sheet-09-24-2026",
+    "https://www.lakecountyil.gov/5375/Data-Centers",
+    "https://web.archive.org/web/20260416090340id_/https://www.joliet.gov/home/showpublisheddocument/36860/639089102732270000",
+    "https://webapi.legistar.com/v1/mwrd/matters/29678",
+    "https://www.villageofstickney.com/media/0bbhqrbb/260804a.pdf",
+    "https://maconcounty.illinois.gov/announcements/special-use-permit-application-for-finley-creek-solar-llc/"
+   ],
+   "date": "2026-12-10"
+  }
+ },
+ "ids_followup": {
+  "899": {
+   "name": "Moline",
+   "decision": "below_threshold",
+   "evidence": "EIA-860M August 2026 file (https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx), Operating sheet: four 18 MW gas turbines plus small hydro units. No unit or set reaches 50 MW."
+  },
+  "54780": {
+   "name": "Abbott",
+   "decision": "below_threshold",
+   "evidence": "EIA-860M August 2026 file (https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx), Operating sheet: steam turbines of 3 to 12.5 MW and two 13 MW gas turbines. No unit reaches 50 MW."
+  },
+  "54044": {
+   "name": "UI Cogen",
+   "decision": "below_threshold",
+   "evidence": "EIA-860M August 2026 file (https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx), Operating sheet: three 7.8 MW gas turbines and engine groups of 12.6 MW, 7.4 MW and 16.5 MW. No unit or set reaches 50 MW."
+  },
+  "54556": {
+   "name": "Ingredion",
+   "decision": "below_threshold",
+   "evidence": "EIA-860M August 2026 file (https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx), Operating sheet: two 22.5 MW steam turbines and two 4.8 MW standby gas turbines. No unit reaches 50 MW."
+  },
+  "7760": {
+   "name": "Tilton",
+   "decision": "add",
+   "record_id": "us-il:new:tilton-energy-center",
+   "evidence": "EIA-860M September 2026 file (https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx), Operating sheet: Tilton Energy LLC, four 47 MW gas turbines operating since June 1999. The Illinois EPA permit 00050017 (https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170000153526?dwdocid=1353998) lists the same four 47 MW turbines, and the October 2011 stack test report (https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170000153526?dwdocid=827443) names them as GE LM-6000 aeroderivative machines, which are one GEM unit of 188 MW. Added as a new plant."
+  },
+  "7818": {
+   "name": "Alsey",
+   "decision": "below_threshold",
+   "record_id": "us-il:plant:monitor-15",
+   "evidence": "EIA-860M September 2026 file (https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx), Operating sheet: six gas turbines of 30, 30, 20, 20, 25 and 48 MW. Prairie Power's portfolio page (https://www.ppi.coop/about/assets/) gives 169 MW in all with a 45 MW GE LM6000 PC Sprint as the sixth unit, and its February 15, 2016 award release (https://www.ppi.coop/prairie-power-inc-awards-proenergy-services-llc-electric-generation-epc-project/) names three Westinghouse W251 frame turbines and two GE LM2500 turbines as the older machines. The Illinois EPA permit 01050083 (https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170000148169?dwdocid=1352176) calls the LM6000 nominal 50 MW. No unit reaches 50 MW by nameplate: the frame turbines are under 50 each, the two LM2500s together are 40 MW, and the LM6000 is 48 MW. Recorded as a watch item because the LM6000 sits at the edge."
+  }
+ },
+ "dedup": {
+  "us-il:new:will-county-facility-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-10-30",
+   "evidence": "The request connects at the Braidwood nuclear station switchyard. Will County Generating Station is a retired coal plant in Romeoville, about 45 kilometers north of Braidwood, owned by Midwest Generation, so the shared name is the county only. The other eight GEM plants in Will County are existing gas or retired coal plants 23 to 55 kilometers from Braidwood: Elwood Energy, Jackson Generation, Joliet 9, Joliet 29, Lincoln Generating Facility, Crete Energy Venture and University Park North and South. None is at the Braidwood switchyard and none is a new project."
+  },
+  "us-il:new:marquis-solar-power-station": {
+   "decision": "not_a_duplicate",
+   "checked": "2026-10-30",
+   "evidence": "The only GEM plant in Putnam County is the retired Hennepin coal plant, owned by Dynegy. PJM's queue gives the request's connection as the Crescent Ridge to Corbin 138 kV line, not the Hennepin station, and the developer is Marquis Solar LLC, not the coal plant's owner. Nothing found ties the request to the Hennepin site. The request itself may be a queue entry error, which is a separate question on the record."
+  }
+ },
+ "queues": {
+  "PJM C01-1569": {
+   "decision": "add",
+   "record_id": "us-il:new:will-county-facility-power-station",
+   "evidence": "A 346 MW gas request at the Braidwood 345 kV switchyard from Will County Facility LLC. Added as a new plant."
+  },
+  "PJM C01-1570": {
+   "decision": "add",
+   "record_id": "us-il:new:ogle-county-hub-power-station",
+   "evidence": "A 347 MW gas request at the Byron 345 kV switchyard from Ogle County Hub LLC. Added as a new plant."
+  },
+  "PJM C01-1571": {
+   "decision": "add",
+   "record_id": "us-il:new:prairie-pulse-power-station",
+   "evidence": "A 346 MW gas request at LaSalle 345 kV from Prairie Pulse Project LLC. Added as a new plant."
+  },
+  "PJM C01-2036": {
+   "decision": "add",
+   "record_id": "us-il:new:marquis-solar-power-station",
+   "evidence": "A 1,150 MW gas request on the Crescent Ridge to Corbin 138 kV line in Putnam County from Marquis Solar LLC. Added as a new plant."
+  },
+  "PJM AD2-194": {
+   "decision": "already_in_gem",
+   "plant_id": "L100000402412",
+   "evidence": "PJM names this request Jackson Generation, 120 MW of gas at Elwood 345 kV in Will County, partly in service. It is a capacity increase at the Jackson Generation power station that GEM already has."
+  },
+  "MISO J955": {
+   "decision": "already_in_gem",
+   "plant_id": "L100000402416",
+   "evidence": "A 1,040 MW gas combined cycle request at the Austin substation in Sangamon County, queued in March 2018. It is the Lincoln Land energy center that GEM already has as two pre-construction units."
+  },
+  "MISO J734": {
+   "decision": "already_in_gem",
+   "plant_id": "L100000402074",
+   "evidence": "A 57.1 MW gas combustion turbine request at the Gibson City South substation in Ford County, in service since 2017. It is a capacity increase at the Gibson City energy center that GEM already has."
+  },
+  "MISO J1839": {
+   "decision": "update",
+   "plant_id": "L100000407695",
+   "record_id": "L100000407695:G100000410074:qa-duplicate-3",
+   "evidence": "A 325 MW gas request at the ADM North 138 kV substation in Decatur. It is the grid connection of the Broadwing Energy Center, and a question for the reviewer sets out the match."
+  },
+  "MISO S1040": {
+   "decision": "not_gas_or_oil",
+   "evidence": "The interconnection.fyi page for this request names it 'Surplus; J734', a 135 MW solar project at Gibson City South in McLean County. J734 is the old MISO request for the existing Gibson City gas peaker, which the MISO data feed shows as a 57.1 MW gas combustion turbine. A July 2026 Renewable Energy Magazine article says Earthrise Energy's 270 MWac Archtop Solar Project (Gibson City Solar 1 and 2) started commercial operation on June 9, 2026 using MISO surplus interconnection at that peaker. Two requests of 135 MW each fit that 270 MW total. The request is solar and does not add gas capacity.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-s1040",
+    "https://www.interconnection.fyi/project/miso-j734",
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.renewableenergymagazine.com/pv_solar/earthrise-energya-s-gibson-city-solar-project-20260701"
+   ]
+  },
+  "MISO S1041": {
+   "decision": "not_gas_or_oil",
+   "evidence": "The interconnection.fyi page for this request names it 'Surplus; J33/J734', a 135 MW solar project at Gibson City South in Ford County. J734 is the old MISO request for the existing Gibson City gas peaker. A July 2026 Renewable Energy Magazine article says Earthrise Energy's 270 MWac Archtop Solar Project started commercial operation on June 9, 2026 using MISO surplus interconnection at that peaker. Two 135 MW requests fit that total. The request is solar and adds no gas capacity.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-s1041",
+    "https://www.interconnection.fyi/project/miso-j734",
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.renewableenergymagazine.com/pv_solar/earthrise-energya-s-gibson-city-solar-project-20260701"
+   ]
+  },
+  "MISO S1057": {
+   "decision": "not_gas_or_oil",
+   "evidence": "The interconnection.fyi page for this request names it 'Surplus; Glacier Moraine', a 210 MW solar project in Cumberland County at Neoga South. The July 2026 Renewable Energy Magazine article on Earthrise Energy lists Glacier Moraine Solar in Cumberland and Coles counties among its next surplus interconnection solar projects. The request is solar.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-s1057",
+    "https://www.renewableenergymagazine.com/pv_solar/earthrise-energya-s-gibson-city-solar-project-20260701"
+   ]
+  },
+  "MISO S1052": {
+   "decision": "not_gas_or_oil",
+   "evidence": "The interconnection.fyi page for this request names it 'Surplus; Shelby', a 150 MW solar project in Cumberland County at Neoga South 138 kV. It sits at the same substation as the Glacier Moraine solar request. The tracking site is the only source I found for this one, and it names solar.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-s1052"
+   ]
+  },
+  "MISO R1055": {
+   "decision": "not_gas_or_oil",
+   "evidence": "The interconnection.fyi page for this request is titled 'Replacing 106 MW Coal with 106 MW BESS; Edwards Unit 3' and lists the technology as battery. Vistra plans battery storage and solar at the retired Edwards plant, per energy-storage.news and Peoria public radio coverage found by search. The 322 MW summer rating in the MISO feed is the old coal unit rights, with a 110 MW winter figure. The request is battery storage.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-r1055",
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.energy-storage.news/vistra-wins-miso-interconnection-exemption-for-illinois-coal-to-battery-storage-projects/"
+   ]
+  },
+  "MISO R1025": {
+   "decision": "not_gas_or_oil",
+   "evidence": "The interconnection.fyi page for this request is titled 'Replacing 180 MW of existing coal generation with BESS at Marion Unit 4' and lists the technology as battery, 180 MW, Williamson County. The MISO feed shows the request as done. I found no source naming gas for this replacement.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-r1025",
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO J4343": {
+   "decision": "other_state",
+   "evidence": "The interconnection.fyi page for this request lists it as a 500 MW project in Redwood County, Minnesota. Redwood County is in Minnesota. A Minnesota Public Utilities Commission filing found by search describes the Cedar Mountain and Lyon County 345 kV substations and a line through Lyon, Redwood, Brown and Renville counties, all in Minnesota. MISO assigns the request to Ameren Illinois, but the point of interconnection is in Minnesota. Fuel is not shown.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-j4343",
+    "https://puc.eip.mn.gov/sites/default/files/2024-01/pdfs/bd76f1b0-02df-4cf5-b406-59fcf48c99f2.pdf",
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO J4321": {
+   "decision": "other_state",
+   "evidence": "The interconnection.fyi page for this request lists it as a 250 MW project in Redwood County, Minnesota. Redwood County is in Minnesota. A Minnesota Public Utilities Commission filing found by search describes the Cedar Mountain and Lyon County 345 kV substations and a line through Lyon, Redwood, Brown and Renville counties, all in Minnesota. MISO assigns the request to Ameren Illinois, but the point of interconnection is in Minnesota. Fuel is not shown.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-j4321",
+    "https://puc.eip.mn.gov/sites/default/files/2024-01/pdfs/bd76f1b0-02df-4cf5-b406-59fcf48c99f2.pdf",
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO J4402": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. The point of interconnection, 'J2192 POI', reuses the site of J2192, an older MISO request for a 99.9 MW wind project in Vermilion County at the Bunsonville-Sidney 345 kV line, now withdrawn. That says where the site is, not what the new 200 MW request will burn. Searches for Vermilion County gas, battery or solar proposals in 2026 found nothing naming this request. No source I read names its fuel.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-j4402",
+    "https://www.interconnection.fyi/project/miso-j2192",
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO J4344": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. The request matches an older MISO request, J3417, in every listed detail: 300 MW, Oreana, Macon County, in service September 6, 2028. The MISO feed lists J3417 as battery storage. J4344 may be a second request for the same site, but no source I read names its fuel, so I treat it as unresolved. It may be battery storage and should not be treated as gas.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-j4344",
+    "https://www.interconnection.fyi/project/miso-j3417",
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO J4301": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. The point of interconnection is the Fargo-Sandburg 345 kV line in Peoria County. Other queue requests near that line are wind, solar and battery, but none is this request. Searches for Peoria County gas, battery or solar proposals in 2026 found nothing naming this request. No source I read names its fuel.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-j4301",
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO J4267": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. The 200 MW request is in Tazewell County with an in-service date of December 1, 2030. A separate request at the same county, J3946, is a 300 MW battery with a different date, so it does not settle this one. Searches of local news found Tazewell County zoning actions on solar and storage, and no gas plant proposal. No source I read names the fuel for this request.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-j4267",
+    "https://www.wcbu.org/local-news/2026-08-03/tazewell-county-shuts-down-proposed-mackinaw-township-community-solar-farm",
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO J4262": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. The 250 MW request is in Tazewell County with an in-service date of December 1, 2030. A separate request at the same county, J3946, is a 300 MW battery with a different date, so it does not settle this one. Searches of local news found Tazewell County zoning actions on solar and storage, and no gas plant proposal. No source I read names the fuel for this request.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-j4262",
+    "https://www.wcbu.org/local-news/2026-08-03/tazewell-county-shuts-down-proposed-mackinaw-township-community-solar-farm",
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO J4260": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. The 300 MW request is in Wayne County at the Kays-Reifen 138 kV line, in service June 1, 2031. Searches for Wayne County gas, solar, battery or data center projects found nothing naming this request. No source I read names its fuel.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-j4260",
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO S1168": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. This is a 99 MW surplus interconnection request at Finks 138 kV in Marion County, in service December 1, 2028. A surplus request reuses the grid connection of an existing plant. The Crooked Creek solar plant in Marion County is a 99 MW plant that began operating in April 2026, and it may be the host site, but no source I read says so. Searches found nothing naming Finks or this request. The fuel is not stated anywhere I read.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-s1168",
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO S1167": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. This is a 99 MW surplus interconnection request at Greenway 138 kV in Coles County, in service December 1, 2028, filed the same day as S1168. The Cooks Mill solar plant in Coles County is a 99 MW plant that began operating in April 2026, and it may be the host site, but no source I read says so. Searches found nothing naming Greenway or this request. The fuel is not stated anywhere I read.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-s1167",
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO J2656": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no fuel type for this 180 MW request in Macon County at the Latham-North Decatur East 138 kV line. The interconnection.fyi page lists the type as 'Other'. The InfraSure tracking site calls it a solar project, but gives no developer or document behind that, so I do not treat it as a source. Searches found no news, permit or county item for the request. The in-service date of May 1, 2026 has passed.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-j2656",
+    "https://www.infrasure.ai/project/miso-j2656",
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO S1143": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. This is a 135 MW surplus interconnection request in Illinois with no county or substation shown. Surplus requests reuse an existing plant's grid connection, so the host plant is unknown. Searches found no document naming this request. The fuel is not stated anywhere I read.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-s1143",
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO S1149": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. This is a 80 MW surplus interconnection request in Illinois with no county or substation shown. Surplus requests reuse an existing plant's grid connection, so the host plant is unknown. Searches found no document naming this request. The fuel is not stated anywhere I read.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-s1149",
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO S1150": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. This is a 80 MW surplus interconnection request in Illinois with no county or substation shown. Surplus requests reuse an existing plant's grid connection, so the host plant is unknown. Searches found no document naming this request. The fuel is not stated anywhere I read.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-s1150",
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO J4401": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. This is a 123 MW request with no county or point of interconnection shown and an in-service date of October 1, 2005, which looks like an entry error. No source I read names its fuel or location.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-j4401",
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO R5101": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no fuel type for this request. I also read the page for it on interconnection.fyi, a queue tracking site, and it lists the technology as not available. This is a replacement request with no capacity, county or point of interconnection shown and an in-service date of May 10, 2025. Replacement requests reuse a retired plant's rights. No source I read names the retired plant or the new fuel.",
+   "urls": [
+    "https://www.interconnection.fyi/project/miso-r5101",
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO J4443": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 300 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4443",
+    "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
+   ]
+  },
+  "MISO J4282": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 242.8 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4282",
+    "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
+   ]
+  },
+  "MISO J4283": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 243.4 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4283",
+    "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
+   ]
+  },
+  "MISO J4419": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 150 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location. This request is in the East (ATC) study group, which may be outside Illinois.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4419",
+    "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
+   ]
+  },
+  "MISO J4415": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 150 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4415",
+    "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
+   ]
+  },
+  "MISO J4412": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 250 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4412",
+    "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
+   ]
+  },
+  "MISO J4429": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 150 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4429",
+    "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
+   ]
+  },
+  "MISO J4438": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 200 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4438",
+    "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
+   ]
+  },
+  "MISO J4439": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 140 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4439",
+    "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
+   ]
+  },
+  "MISO J4334": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 294 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4334",
+    "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
+   ]
+  },
+  "MISO J4329": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 250 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4329",
+    "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
+   ]
+  },
+  "MISO J4336": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 250 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4336",
+    "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
+   ]
+  },
+  "MISO J4363": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 200 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4363",
+    "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
+   ]
+  },
+  "MISO J4238": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 125 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4238",
+    "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
+   ]
+  },
+  "MISO J4247": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 120 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4247",
+    "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
+   ]
+  },
+  "MISO J4254": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 250 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4254",
+    "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
+   ]
+  },
+  "MISO J4232": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 200 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4232",
+    "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
+   ]
+  },
+  "MISO J4257": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed. It shows no state, county, point of interconnection or fuel for this 80 MW request in the 2026 definitive planning cycle, and Ameren is the listed transmission owner. I checked the interconnection.fyi and InfraSure tracking sites, which list it only as an unnamed project of unknown location and 'Other' technology. A search for MISO 2026 cycle application lists found only a Modo Energy note that gas is 51% of all requests system-wide, with nothing request by request. No source I read names the fuel or location.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4257",
+    "https://www.interconnection.fyi/clusters/miso/dpp-2026%20central"
+   ]
+  },
+  "MISO J4498": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed on 2026-12-10. It shows 300 MW in the 2026 definitive planning cycle, queued September 9, 2026, in service September 1, 2031, with Ameren Illinois as transmission owner and no state, county, point of interconnection, fuel or facility type. The interconnection.fyi tracking page lists it only as an unnamed project of unknown location with no technology. Web searches for the request number, the size and Ameren Illinois found no news item, filing or county record that names its fuel or site. Nothing says it is a gas or oil plant, so no new plant record is written.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4498"
+   ]
+  },
+  "MISO J4465": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed on 2026-12-10. It shows 150 MW in the 2026 definitive planning cycle, queued September 14, 2026, in service August 31, 2031, with Ameren Illinois as transmission owner and no state, county, point of interconnection, fuel or facility type. The interconnection.fyi tracking page lists it only as an unnamed project of unknown location with no technology. Web searches for the request number, the size and Ameren Illinois found no news item, filing or county record that names its fuel or site. Nothing says it is a gas or oil plant, so no new plant record is written.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4465"
+   ]
+  },
+  "MISO J4504": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed on 2026-12-10. It shows 260 MW in the 2026 definitive planning cycle, queued September 11, 2026, in service June 30, 2031, with Ameren Illinois as transmission owner and no state, county, point of interconnection, fuel or facility type. The interconnection.fyi tracking page lists it only as an unnamed project of unknown location with no technology. Web searches for the request number, the size and Ameren Illinois found no news item, filing or county record that names its fuel or site. Nothing says it is a gas or oil plant, so no new plant record is written.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4504"
+   ]
+  },
+  "MISO J4518": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed on 2026-12-10. It shows 774.9 MW in the 2026 definitive planning cycle, queued September 11, 2026, in service June 1, 2030, with Ameren Transmission Company of Illinois as transmission owner and no state, county, point of interconnection, fuel or facility type. The interconnection.fyi page for this request returns a 404 error. Web searches for the request number, the size and Ameren Illinois found no news item, filing or county record that names its fuel or site. Nothing says it is a gas or oil plant, so no new plant record is written.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ]
+  },
+  "MISO J4510": {
+   "decision": "fuel_not_published",
+   "evidence": "I read the MISO queue data feed on 2026-12-10. It shows no capacity shown in the 2026 definitive planning cycle, queued October 13, 2026, in service December 30, 2029, service type energy-only, with Ameren Transmission Company of Illinois as transmission owner and no state, county, point of interconnection, fuel or facility type. The interconnection.fyi tracking page lists it only as an unnamed project of unknown location with no technology. Web searches for the request number, the size and Ameren Illinois found no news item, filing or county record that names its fuel or site. Nothing says it is a gas or oil plant, so no new plant record is written.",
+   "urls": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j4510"
+   ]
+  }
+ },
+ "data_centers": {
+  "compass-compass-datacenters-illinois-cam": {
+   "decision": "add",
+   "record_id": "us-il:new:compass-hoffman-estates-data-center-power-station",
+   "note": "Added. The Illinois EPA revised construction permit of February 18, 2026 covers 200 diesel generator sets of 2,000 kWe, five of 500 kWe and five of 800 kWe, 406.5 MW in all; the record carries three unit rows. The village issued the construction permit for the first building in September 2025, so the status is construction. Found in the database on October 30, 2026 as plant L100001089104, typed in by Baird the day before; the staged record moved to applied_in_db.json. Found in the database on October 30, 2026 as plant L100001089104, typed in by Baird the day before; the staged record moved to applied_in_db.json.",
+   "plant_id": "L100001089104",
+   "checked": "2026-10-30",
+   "batch": "us-il-dc"
+  },
+  "aligned-aligned-data-centers-illinois-ca": {
+   "decision": "add",
+   "record_id": "us-il:new:aligned-elk-grove-village-data-center-power-station",
+   "note": "Aligned has two Illinois campuses with permits. At Elk Grove Village, a final permit of August 14, 2025 covers 112 diesel generators of 3,000 kWe, 336 MW (this record). At Northlake, a final permit of October 4, 2021 covers 49 generators of 3,000 kW and 2 of 500 kW, 148 MW, staged as the separate record us-il:new:aligned-northlake-data-center-power-station. Found in the database on October 30, 2026 as plant L100001089100, typed in by Baird the day before; the staged record moved to applied_in_db.json. Found in the database on October 30, 2026 as plant L100001089100, typed in by Baird the day before; the staged record moved to applied_in_db.json.",
+   "plant_id": "L100001089100",
+   "checked": "2026-10-30",
+   "batch": "us-il-dc"
+  },
+  "edged-dekalb-project-vector": {
+   "decision": "add",
+   "record_id": "us-il:new:edged-dekalb-project-vector-data-center-power-station",
+   "note": "This lead was not on the worklist. I searched the Illinois EPA air notice list (no record for Edged or Endeavor), DeKalb news and trade press. A WTVO article of December 2, 2025 names TurboCell natural gas generators for Project Vector and gives no rating. I found no capacity, so it is staged as an add with capacity blank. Found in the database on October 30, 2026 as plant L100001089110, typed in by Baird the day before; the staged record moved to applied_in_db.json. Found in the database on October 30, 2026 as plant L100001089110, typed in by Baird the day before; the staged record moved to applied_in_db.json.",
+   "plant_id": "L100001089110",
+   "checked": "2026-10-30",
+   "batch": "us-il-dc"
+  },
+  "cyrusone-aurora": {
+   "decision": "add",
+   "record_id": "us-il:new:cyrusone-aurora-data-center-power-station",
+   "note": "I read the final Title V permit of July 21, 2026 for CyrusOne at 2905 E. Diehl Road, Aurora. It lists 91 diesel emergency generators from 1,250 to 2,750 kW that add up to 211.25 MW.",
+   "batch": "us-il-dc"
+  },
+  "meta-dekalb": {
+   "decision": "nothing_found",
+   "note": "I searched the Illinois EPA air notice archive (2,165 records) for Meta, Facebook and DeKalb data center permits and found none. News says the DeKalb campus is open with five buildings. No generator list, count or rating was found in any source. On December 10, 2026 I read 57 City of DeKalb council, finance committee and planning and zoning commission packets from 2026, and the 2020, 2022, 2024 and 2025 packets on the Meta planned development (https://www.cityofdekalb.com/AgendaCenter). None names a generator at Meta. The Planning and Zoning Commission packet of August 17, 2026 lists the Meta site beside a ComEd substation. The city packets of December 1 and 8, 2025 describe the neighboring Edged Project Vector, which is not Meta. DeKalb County board and zoning records for Meta were not found."
+  },
+  "t5-data-centers-grayslake": {
+   "decision": "nothing_found",
+   "note": "I searched the Illinois EPA air notice archive for a Grayslake data center permit and found none. The T5 permits in the archive are for Elk Grove Village. News describes a 1.2 GW campus planned for 2027 with grid power and says nothing about generators. On December 10, 2026 I read five Village of Grayslake ordinances of November 2024 to May 2025 (the special use permit amendments for the T5 campus) and the village T5 question sheet of September 24, 2026 (https://www.villageofgrayslake.com/DocumentCenter/View/16088/T5-FAQ-sheet-09-24-2026). They show substations and building loads and say only that standby generators must meet state and federal limits, with no count, size or fuel. Lake County says it has no approval role because the campus is inside the village (https://www.lakecountyil.gov/5375/Data-Centers). The village plan commission packets were not opened."
+  },
+  "microsoft-hoffman-estates": {
+   "decision": "add",
+   "record_id": "us-il:new:microsoft-hoffman-estates-data-center-power-station",
+   "note": "The cabinet holds the CHI05 revised construction permit of March 22, 2024 (twenty 3,266 kW and one 569 kW generators, 65.9 MW) and the CHI06 and CHI07 construction permit of December 19, 2024 (thirty-two 3,100 kW and two 500 kW, 100.2 MW), 166.1 MW together.",
+   "checked": "2026-10-30",
+   "batch": "us-il-dc"
+  },
+  "warwick-capital-partners-decatur": {
+   "decision": "already_in_gem",
+   "plant_id": "L100000407695",
+   "note": "I checked the final Illinois EPA construction permit issued October 14, 2026. It covers one turbine at 452 MW gross, the same as GEM. It is a power plant for the Archer Daniels Midland complex, not a backup fleet, so Backup Power no is right."
+  },
+  "hut-8-hut-8-illinois-project-4-data-cent": {
+   "decision": "nothing_found",
+   "note": "The Data Center Dynamics article names a 50 MW Illinois Project 4 and no generator. I searched news and the Illinois EPA notices for gas generation and found none. It stays a watch item for no generating unit named. On December 10, 2026 I found the site in Batavia, Kane County, and opened the Batavia city council records of July 21 and September 2, 2025 and the city project page of October 8, 2026 (https://www.bataviail.gov/page/batavia-data-center-project-hut-8/). They show a 50 MW grid electric limit and backup generators in the noise rules only, with no size or fuel."
+  },
+  "powerhouse-data-centers-joliet": {
+   "decision": "nothing_found",
+   "note": "The Data Center Dynamics article describes grid substations and names no generator. I searched news and the Illinois EPA notices and found no on-site generation. It stays a watch item for no generating unit named. On December 10, 2026 I opened the City of Joliet plan commission staff memo of March 5, 2026, the annexation and development agreement, the rezoning ordinance and the city FAQ, through saved copies at web.archive.org (for example https://web.archive.org/web/20260416090340id_/https://www.joliet.gov/home/showpublisheddocument/36860/639089102732270000). They describe a 1,800 MW grid load with diesel backup generators run for testing, and give no generator size. No Will County record was found."
+  },
+  "monarch-rock-air-rockford": {
+   "decision": "add",
+   "record_id": "us-il:new:milkweed-energy-center",
+   "note": "The Illinois EPA document library holds a construction permit issued May 13, 2026 to Monarch Rock Air Gen LLC for the Milkweed Energy Center: twenty Wärtsilä gas engines of 12.37 MW each, 247.4 MW, non-emergency, at 42.1526, -89.1186 in Rockford. Added as a primary power plant for the data center campus. The earlier nothing_found answer rested on the public notice feed alone.",
+   "batch": "us-il-dc"
+  },
+  "cyrusone-wood-dale": {
+   "decision": "add",
+   "record_id": "us-il:new:cyrusone-wood-dale-data-center-power-station",
+   "note": "Found by reading the Illinois EPA document library rather than the lead list. Construction permit issued May 16, 2025 for the CyrusOne CHI6 Facility at 460 and 480 Bryn Mawr Avenue, Wood Dale: 42 diesel emergency generators of 2,250 kW and two of 1,250 kW, 97.0 MW. Data Center Dynamics reported the topping out on May 21, 2025. No GEM plant exists in Wood Dale.",
+   "batch": "us-il-dc"
+  },
+  "cyrusone-aurora-2": {
+   "decision": "add",
+   "record_id": "us-il:new:cyrusone-aurora-bilter-road-data-center-power-station",
+   "note": "A second CyrusOne campus at 2725 Bilter Road, under construction since October 2024. An Illinois EPA construction permit of December 4, 2024, number 24080019, covers 57 diesel emergency generators for its two buildings, 127.25 MW in all, above the 50 MW threshold.",
+   "checked": "2026-10-30",
+   "batch": "us-il-dc"
+  },
+  "iron-mountain-des-plaines": {
+   "decision": "add",
+   "record_id": "us-il:new:iron-mountain-des-plaines-data-center-power-station",
+   "note": "The construction permit issued June 5, 2025 covers one 1,000 kW and twenty-two 3,000 to 3,213 kW diesel emergency generators, up to 71.7 MW. The company page says the site is open.",
+   "checked": "2026-10-30",
+   "batch": "us-il-dc"
+  },
+  "ensono-data-center-downers-grove": {
+   "decision": "below_threshold",
+   "summed_nameplate_mw": 7.75,
+   "source": "https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002409427?dwdocid=1446701",
+   "fleet": [
+    {
+     "count": 2,
+     "mw_each": 2.123
+    },
+    {
+     "count": 1,
+     "mw_each": 2.145
+    },
+    {
+     "count": 1,
+     "mw_each": 1.358
+    }
+   ],
+   "note": "The operating permit issued July 17, 2024 covers four diesel emergency generators rated in horsepower only: two of 2,847 hp, one of 2,876 hp and one of 1,821 hp. Converted whole to electrical output that is at most 7.75 MW, far under the 50 MW threshold. The harvester's 1.25 MW figure came from a table in the permit, not the fleet.",
+   "checked": "2026-10-30"
+  },
+  "equinix-ch-5-data-center-elk-grove-village": {
+   "decision": "add",
+   "record_id": "us-il:new:equinix-elk-grove-village-data-center-power-station",
+   "note": "The CH-5 operating permit issued May 21, 2026 covers fourteen 3,500 kW and one 800 kW generators, 49.8 MW; the construction permit says CH-5 and CH-3 are one source, so the plant holds both buildings, 97.3 MW.",
+   "checked": "2026-10-30",
+   "batch": "us-il-dc"
+  },
+  "equinix-llc-elk-grove-village": {
+   "decision": "add",
+   "record_id": "us-il:new:equinix-elk-grove-village-data-center-power-station",
+   "note": "The CH-3 revised operating permit of April 1, 2026 covers nineteen 2,500 kW generators, 47.5 MW; it is the second unit of the Equinix Elk Grove Village plant.",
+   "checked": "2026-10-30",
+   "batch": "us-il-dc"
+  },
+  "stream-data-centers-elk-grove-village": {
+   "decision": "below_threshold",
+   "summed_nameplate_mw": 40.5,
+   "source": "https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002399759?dwdocid=1475874",
+   "fleet": [
+    {
+     "count": 1,
+     "mw_each": 1.0
+    },
+    {
+     "count": 12,
+     "mw_each": 2.25
+    },
+    {
+     "count": 5,
+     "mw_each": 2.5
+    }
+   ],
+   "note": "The operating permit issued May 29, 2025 for SDC CHI I, LLC covers one 1,000 kWe, twelve 2,250 kWe and five 2,500 kWe diesel emergency generator sets, 40.5 MW. The harvester's 56 MW double counted the 2,250 kWe sets. Watch item monitor-8.",
+   "checked": "2026-10-30"
+  },
+  "digital-grand-avenue-llc-franklin-park": {
+   "decision": "add",
+   "record_id": "us-il:new:digital-realty-franklin-park-data-center-power-station",
+   "note": "The operating permit issued November 19, 2020 covers sixty-three diesel emergency generators from 500 to 3,000 kW, 148.75 MW, across the ORD12 to ORD14 buildings.",
+   "checked": "2026-10-30",
+   "batch": "us-il-dc"
+  },
+  "digital-realty-inc-franklin-park": {
+   "decision": "add",
+   "record_id": "us-il:new:microsoft-franklin-park-data-center-power-station",
+   "note": "The cabinet for 9401 W Grand Avenue holds Microsoft's CHI22 permits, not Digital Realty's: the revised construction permit of February 16, 2024 covers twenty-two 3,266 kW diesel emergency generators, 71.9 MW.",
+   "checked": "2026-10-30",
+   "batch": "us-il-dc"
+  },
+  "equinix-llc-minooka": {
+   "decision": "add",
+   "record_id": "us-il:new:equinix-minooka-data-center-power-station",
+   "note": "The construction permit issued July 9, 2026 covers ninety-two 3.5 MW and three 1 MW diesel emergency generators, 325 MW, plus 0.65 MW of exempt engines. The harvester's 1,288 MW came from repeated table rows.",
+   "checked": "2026-10-30",
+   "batch": "us-il-dc"
+  },
+  "digital-northlake-llc-northlake": {
+   "decision": "below_threshold",
+   "summed_nameplate_mw": 44.37,
+   "source": "https://webapps.illinois.gov/EPA/DocumentExplorer/Documents/Index/170002371154?dwdocid=1520024",
+   "fleet": [
+    {
+     "count": 9,
+     "mw_each": 2.0
+    },
+    {
+     "count": 6,
+     "mw_each": 2.25
+    },
+    {
+     "count": 1,
+     "mw_each": 0.42
+    },
+    {
+     "count": 4,
+     "mw_each": 3.0
+    },
+    {
+     "count": 1,
+     "mw_each": 0.45
+    }
+   ],
+   "note": "The revised operating permit of April 30, 2026 covers nine 2,000 kWe, six 2,250 kWe, four 3,000 kWe, one 420 kWe and one 450 kWe diesel emergency generator sets, 44.37 MW. The harvester's 100.62 MW double counted several groups. Watch item monitor-9.",
+   "checked": "2026-10-30"
+  },
+  "edged-100-dekalb": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001089110",
+   "note": "Baird created the Edged DeKalb Project Vector plant on October 29, 2026; the staged record is in applied_in_db.json.",
+   "checked": "2026-10-30"
+  },
+  "elk-grove-data-center-ll-elk-grove-village": {
+   "decision": "already_in_gem",
+   "plant_id": "L100001089100",
+   "note": "Baird created the Aligned Elk Grove Village plant on October 29, 2026 with 105 and 231 MW units; the staged record is in applied_in_db.json. The harvester's 5,526.5 MW is a parsing error. One update fills the blank Captive industry use box on unit 1.",
+   "checked": "2026-10-30"
+  },
+  "compass-hoffman-estates": {
+   "decision": "update",
+   "plant_id": "L100001089104",
+   "note": "Baird created the Compass Hoffman Estates plant on October 29, 2026 with 400 and 6.25 MW units. This batch stages Backup Power yes and the captive fields on unit 1, 2.5 MW on unit 2 from the revised permit, and a new unit 3 of 4.0 MW. The harvester's 818.75 MW is a parsing error.",
+   "checked": "2026-10-30"
+  }
+ },
+ "data_centers_note": "Answers copied on 2026-10-30 from the companion data center batch batches/us-il-dc/coverage.json, which holds the new plant and watch records for these sites; the two batches share the scope's data center harvest.",
+ "irp_plans": {
+  "plan City of Springfield, Illinois, City Water, Light and Power": {
+   "pages": "The 2019 Energy Authority report read in full (225,000 characters). Its resource options table is on PDF page 11; the discussion of whether to add gas is on PDF page 23; the existing fleet table is on PDF page 27. The two Illinois Power Agency files are CWLP letters on resource adequacy and were read in full.",
+   "additions": [],
+   "options": [
+    {
+     "what": "Conventional combustion turbine, 198 MW, in the options table (PDF page 11)",
+     "why_not": "A generic cost option with no site or year. The report page 23 says CWLP would rather buy from the market than add gas, so it is not a project."
+    },
+    {
+     "what": "Interstate power station, 110 MW gas and oil turbine built 1997 (existing fleet table, PDF page 27)",
+     "plant_id": "L100000401810"
+    }
+   ],
+   "newer_checked": "CWLP's own IRP page (cwlp.com/IRP) ends in January 2020. The Public Power magazine item says a new plan has not started. The Illinois Power Agency repository lists no CWLP plan on December 10, 2026. No newer plan was found.",
+   "evidence": "CWLP has one formal plan, written by The Energy Authority in May 2019. Its page 23 says CWLP would rather buy from the market than add gas, and the fleet table keeps the Interstate, Reynolds and Factory turbines. Reynolds (14 MW) and Factory (17 MW) are oil-only peakers below the add threshold. No new gas project is named."
+  },
+  "plan Illinois Municipal Electric Agency": {
+   "pages": "The July 1, 2026 request for proposals for the plan, read in full. The member list is on PDF page 3 and the agency's resource list on PDF page 4.",
+   "additions": [],
+   "options": [
+    {
+     "what": "Participating members' behind-the-meter fossil peaking units, about 295 MW in total, and five mobile engine sets of 1.8 MW each at Flora (PDF page 4)",
+     "why_not": "The request names no member plant. The five Flora sets total about 9 MW, under the add threshold. A question in this file asks that the member peaking units be matched to EIA records."
+    }
+   ],
+   "evidence": "IMEA has not finished its plan. It hired a consultant in July 2026 and says public sessions are coming. The request for proposals lists its resources: shares of Trimble County 1 and 2 and Prairie State (coal), wind and solar contracts, and about 295 MW of member-owned peaking units. It names no new gas project. A 2024 resource planning file on the Naperville city site returned a not-found error on December 10, 2026."
+  },
+  "plan City of Batavia, Illinois municipal electric utility": {
+   "pages": "The July 14, 2026 revised plan and the October 30, 2025 preliminary plan, both read in full. The resource options table with the natural gas reciprocating engine option is on PDF page 69; the preferred portfolio is on PDF pages 76 and 77 of the first file and 71 and 72 of the second.",
+   "additions": [],
+   "options": [
+    {
+     "what": "Natural gas reciprocating engine option, $30 to $70 per MWh (PDF page 69)",
+     "why_not": "A generic cost option with no site or capacity. The preferred portfolio (PDF pages 71 to 77) does not select it."
+    }
+   ],
+   "evidence": "Batavia is a small municipal utility that buys through the Northern Illinois Municipal Power Agency contract. Its plan models market and renewable options and names no gas plant. No gas project missing from GEM was found."
+  },
+  "plan Union Electric Company d/b/a Ameren Missouri": {
+   "pages": "Chapters 1 to 11 read in full; the summary sheet is two pages of graphics that did not load as text, so it was read by hand from the chapters it summarizes. Chapter 4 page 1 holds the Illinois retirement dates; chapter 5 page 10 holds the Illinois CEJA text; chapter 9 section 9.2 (Figure 9.1) lists the alternative plan attributes; chapter 10 holds the preferred plan; chapter 7 lists the new gas sites.",
+   "read_by_hand": "The summary sheet (summary-sheet.ashx) loaded only 2,277 characters of captions. Its contents repeat chapters 9 and 10, which were read in full from the saved chapter files.",
+   "additions": [],
+   "options": [
+    {
+     "what": "Venice energy center, retire by the end of 2029 (chapter 4 page 1; chapter 5 page 10)",
+     "plant_id": "L100000402342"
+    },
+    {
+     "what": "Illinois combustion turbines at Goose Creek, Kinmundy, Pinckneyville and Raccoon Creek, retire by the end of 2039 (chapter 4 page 1)",
+     "plant_id": "L100000402336"
+    },
+    {
+     "what": "New gas at Castle Bluff (800 MW simple cycle, 4 units) and West Alton (2,100 MW combined cycle, 3 units) (chapter 7)",
+     "why_not": "Both sites are in Missouri, not Illinois. The Missouri scope covers them."
+    },
+    {
+     "what": "Combined cycle with and without carbon capture and simple cycle in the alternative plans (Figure 9.1)",
+     "why_not": "Generic options with no Illinois site."
+    }
+   ],
+   "evidence": "Ameren Missouri's 2026 plan, filed September 28, 2026, builds all its new gas in Missouri. In Illinois it only retires: Venice by the end of 2029 and its other Illinois turbines by the end of 2039, because of the 2021 Illinois climate law. GEM shows these five Illinois plants as operating with no planned retirement year. Two questions in this file cover that. No gas project missing from GEM was found."
+  },
+  "plan Dairyland Power Cooperative": {
+   "pages": "2025 annual report read in full (the gas purchases are on PDF pages 13 and 29), the two company purchase releases read in full. The plan itself, Minnesota docket 25-271, could not be opened: the Minnesota eFiling site returns a security check page to automated readers and there is no Wayback copy.",
+   "read_by_hand": "The Minnesota docket 25-271 file listed in the older scope list is the commission's order of June 30, 2026, and it returns only a security check page. Tried the fetch ladder (curl, browser fingerprint, clearance cookie) and a Wayback lookup for the exact address. The annual report, the November 3, 2025 release (https://www.wisbusiness.com/wp-content/uploads/2025/11/Dairyland-Power-Plant-Acquisition-Announcement.pdf) and the March 2026 release were read in its place. A person with the docket open should read the plan and the order.",
+   "additions": [],
+   "options": [
+    {
+     "what": "Elgin energy center, 483 MW, bought from Avenue Capital in 2025 (annual report PDF page 29; release of November 3, 2025)",
+     "plant_id": "L100000401904"
+    },
+    {
+     "what": "Rocky Road power station, 334 MW, bought in 2025 (same sources)",
+     "plant_id": "L100000402254"
+    },
+    {
+     "what": "Elwood Energy units 5 to 7, 450 MW, bought March 6, 2026 (release of March 2026)",
+     "plant_id": "L100000401554"
+    }
+   ],
+   "newer_checked": "The Minnesota commission's plan list page (mn.gov/puc/activities/economic-analysis/planning/irp) shows docket 25-271 as completed with an order on June 30, 2026 and no later Dairyland plan. A web search for a 2026 plan found none.",
+   "evidence": "The 2025 annual report says Dairyland bought three gas facilities in Illinois, nearly 1,270 MW (483 plus 334 plus 450). All three are in GEM, but GEM names Middle River Power as owner of Elgin and Lincoln Power LLC as owner of Rocky Road. Two questions in this file ask for the owner change. No new gas project is named in the sources that could be read."
+  },
+  "plan Indiana Municipal Power Agency": {
+   "pages": "2026 plan and appendix, read for Illinois. The Prairie State coal station in Washington County, Illinois and its CEJA deadline are on PDF page 30.",
+   "additions": [],
+   "options": [
+    {
+     "what": "Prairie State Energy Campus share (coal) and its Illinois emissions deadline",
+     "why_not": "A coal station, which is outside GOGPT. The plan names no gas plant in Illinois."
+    }
+   ],
+   "evidence": "The plan's only Illinois asset is the Prairie State coal station. Its gas additions are in Indiana and are covered in the Indiana scope. No Illinois gas project was found."
+  },
+  "plan Wabash Valley Power Association, Inc.": {
+   "pages": "2023 plan, appendix and summary read for Illinois. Section c, Holland Energy, is on PDF page 37 (50 percent ownership of the Holland combined-cycle plant in Effingham County).",
+   "additions": [],
+   "options": [
+    {
+     "what": "50 percent of Holland Energy combined-cycle plant, Illinois",
+     "plant_id": "L100000401561"
+    }
+   ],
+   "newer_checked": "The Indiana commission's plan page lists no 2026 Wabash Valley plan on December 10, 2026, and a search for one found none. The Indiana scope notes the plan is due in late 2026 and a certificate petition was filed November 25, 2026.",
+   "evidence": "The plan's only Illinois gas asset is the half share in Holland Energy, which is in GEM with Hoosier Energy and Wabash Valley Power Association shown as parents. Its new gas projects are in Indiana. No Illinois gas project missing from GEM was found."
+  },
+  "plan American Municipal Power": {
+   "pages": "2025 annual report and the June 2026 PJM executive summary, read for Illinois.",
+   "additions": [],
+   "options": [],
+   "newer_checked": "AMP's publications page shows no integrated resource plan on December 10, 2026; the January 2026 consultant announcement says one is being modeled.",
+   "evidence": "AMP's documents name no Illinois plant other than a share in Prairie State (coal). The one gas line is an Ohio combustion turbine outage. No Illinois gas project was found."
+  },
+  "plan PJM Interconnection": {
+   "pages": "2026 load report, supplement and the 2025 Illinois state infrastructure report read in full. The load report has zone tables for the ComEd zone; the gas lines are zone fuel tables on PDF pages 9 to 12 of the state report.",
+   "additions": [],
+   "options": [
+    {
+     "what": "Generator interconnection and load additions by fuel in the 2025 Illinois state report",
+     "why_not": "The report counts transmission projects and load, with no plant names. Natural gas counts are in a table by fuel, not by site."
+    }
+   ],
+   "evidence": "A demand forecast and a transmission report. No generating plant is named. No Illinois gas project was found."
+  },
+  "plan Midcontinent Independent System Operator (MISO)": {
+   "pages": "The OMS-MISO survey results PDF could not be found. MISO's event page for the June 4, 2026 workshop lists no files. The commission's plan (chapter 7, section 7.3.3, PDF page 20) quotes the survey and MISO's Expedited Resource Addition Study list.",
+   "read_by_hand": "Searched the MISO site and the trade press on December 10, 2026; the survey file address was not found on any public page, and the MTEP26 report is a ZIP file that the reader cannot open. The survey text was read through the Illinois plan's chapter 7.",
+   "additions": [],
+   "options": [
+    {
+     "what": "Expedited Resource Addition Study projects (MISO interconnection request list 718481)",
+     "why_not": "The Illinois plan groups these projects by phase and gives no plant names. The batch's queue answers cover MISO's own request list."
+    }
+   ],
+   "evidence": "MISO is the system planner for central and southern Illinois. Its survey says utilities expect to add record new capacity over five years. The Illinois plan treats the Expedited Resource Addition Study projects as planned resources by phase. No named Illinois gas project was found beyond those already handled in the queue answers."
+  },
+  "plan Hoosier Energy Rural Electric Cooperative, Inc.": {
+   "pages": "2026 plan volumes 1 and 2 read for Illinois. The Holland Energy share is on PDF page 37 of volume 1 and the Gibson City contract on PDF page 36.",
+   "additions": [],
+   "options": [
+    {
+     "what": "50 percent of Holland combined-cycle plant, Effingham County",
+     "plant_id": "L100000401561"
+    },
+    {
+     "what": "Purchase of 220 MW from the Gibson City, Illinois combustion turbines through a power purchase agreement",
+     "plant_id": "L100000402074"
+    }
+   ],
+   "evidence": "Hoosier's Illinois gas assets are the Holland share and a 220 MW contract with Gibson City energy center. Both plants are in GEM. Its new gas projects are in Indiana. No Illinois gas project missing from GEM was found."
+  },
+  "plan Illinois Power Agency (Resource Adequacy Study and Draft Resource Adequacy Mitigation Plan)": {
+   "pages": "Draft Resource Adequacy Mitigation Plan (20261113_draft-ra-mitigation-plan.pdf) read in full, 2025 Illinois Resource Adequacy Study read in full. Table 9-1 of the mitigation plan, the list of plants whose emissions deadlines would be delayed to May 31, 2033, is on PDF page 222 and again in the summary on PDF page 23.",
+   "additions": [],
+   "options": [
+    {
+     "what": "Aurora, 2031 to 2033 (Table 9-1)",
+     "plant_id": "L100000401731"
+    },
+    {
+     "what": "Calumet Energy Team, 2031 to 2033",
+     "plant_id": "L100000401565"
+    },
+    {
+     "what": "Crete Energy Park, 2031 to 2033",
+     "plant_id": "L100000401840"
+    },
+    {
+     "what": "Rockford Energy Center, 2031 to 2033",
+     "plant_id": "L100000402251"
+    },
+    {
+     "what": "LSP University Park and University Park Energy, 2031 to 2033",
+     "plant_id": "L100000402343"
+    },
+    {
+     "what": "Venice, 2030 to 2033 (Ameren zone)",
+     "plant_id": "L100000402342"
+    },
+    {
+     "what": "Zion Energy Center, 2031 to 2033",
+     "plant_id": "L100000402389"
+    },
+    {
+     "what": "Tilton Power Station, Ameren zone gas turbines, 2030 to 2033",
+     "record_id": "us-il:new:tilton-energy-center"
+    },
+    {
+     "what": "Fisk and Waukegan oil units, 2031 to 2033",
+     "plant_id": "L100000103859"
+    },
+    {
+     "what": "New gas capacity in the shortfall scenarios of the 2025 resource adequacy study",
+     "why_not": "The study sizes the shortfall in megawatts by zone and names no plant, site or developer."
+    }
+   ],
+   "names_checked": "Tilton Power Station is a four-turbine gas plant that is already a new plant record in this batch (us-il:new:tilton-energy-center), added from the federal EIA monthly generator table. Zion Energy Center is Zion energy center, plant L100000402389 in GEM; the plan's spelling differs from GEM's.",
+   "evidence": "Table 9-1 on PDF page 222 lists eleven gas turbine and oil sites whose CEJA deadlines the agencies propose to delay until May 31, 2033. The list is a proposal that is open for comment until January 15, 2027, not a decision. It adds no new plant. All plants in the table are in GEM or in this batch. The 2025 study gives shortfalls by year and zone and no plants. No gas project missing from GEM was found."
+  },
+  "plan Illinois Commerce Commission, with the Illinois Power Agency, Illinois Environmental Protection Agency and Illinois Finance Authority (statewide Integrated Resource Plan)": {
+   "pages": "Whole report read: the executive summary, chapters 1 to 9 and the PDF appendices A, C, D, E, F, G, J and L. The Excel workbooks (appendices D, E, F, G, H, I, J, K, L and M) were not opened. The plan has no single preferred portfolio; it has a reference case and alternatives. Chapter 8 holds them: CEJA Extension (section 8.4.1, report page 8-82), Gas Only (8.4.2, page 8-94), No Emissions Caps (8.4.3, page 8-102), and the New In-State Gas case (8.4.4, report pages 8-108 to 8-111, PDF pages 120 to 123 of the chapter file). Chapter 9 section 9.3.3.3 holds the gas with carbon capture finding. Chapter 7 section 7.3.3 (PDF page 20) describes the MISO Expedited Resource Addition Study projects.",
+   "additions": [],
+   "options": [
+    {
+     "what": "New In-State Gas case (section 8.4.4, report pages 8-108 to 8-111): the model may build new gas generation inside Illinois when emissions caps are removed. It names no site, owner or county.",
+     "why_not": "The plan models generic gas resources by technology and zone. No plant, site or developer is named, so there is nothing to add or watch."
+    },
+    {
+     "what": "Gas with carbon capture, about 8.6 GW by 2047 in the Clean Energy Standard case (chapter 9, section 9.3.3.3)",
+     "why_not": "A model result for an unnamed technology in one scenario. It names no site or company."
+    },
+    {
+     "what": "Out-of-state capacity purchases from new gas in PJM and MISO, selected in most scenarios (executive summary, Key Takeaways)",
+     "why_not": "Unnamed gas outside Illinois. It cannot be tied to a plant in this state."
+    },
+    {
+     "what": "Keeping existing Illinois gas units past their emissions deadlines in the CEJA Extension and Gas Only cases (sections 8.4.1 and 8.4.2)",
+     "why_not": "The plan treats the existing gas fleet as a group of about 200 representative resources. The units it keeps are those already in GEM, and the extension is a modeling case, not a decision by the commission."
+    }
+   ],
+   "evidence": "The first statewide Illinois resource plan, released November 16, 2026 under Public Act 104-0458 (approval docket 26-0824). It is a model study with a reference case and many alternative portfolios. Every gas addition in the 2030 to 2047 portfolios is a generic candidate resource: new in-state gas is allowed in one case only (section 8.4.4, report pages 8-108 to 8-111), and that case switches off out-of-state purchases. Appendix E says more than 7,500 existing resources were grouped into about 200 representative resources, so no plant is named. Chapter 7 uses MISO's Expedited Resource Addition Study list by request group, not by plant. Searches of the whole text for Lincoln Land, Broadwing, Milkweed and Will County Facility found none. No gas project missing from GEM was found in this plan."
+  }
+ }
 }
