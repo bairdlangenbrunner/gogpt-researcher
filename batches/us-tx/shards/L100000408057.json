@@ -1,0 +1,136 @@
+{
+ "meta": {
+  "plant_id": "L100000408057",
+  "plant_name": "TECO CHP-1 power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:06:45-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000411210",
+   "unit_name": "GTG2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating, lists plant 57504, generator GTG2, nameplate 50.0 MW, operating year 2024, May as (OP) Operating with no planned retirement year. The Planned, Retired and Canceled or Postponed sheets hold no row for this plant. I found no retirement, mothballing or ownership change announced since the last update."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.utilitydive.com/press-release/20240916-thermal-energy-corporation-unveils-new-gas-turbine-generator-1/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.utilitydive.com/press-release/20240916-thermal-energy-corporation-unveils-new-gas-turbine-generator-1/",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "A Thermal Energy Corporation press release from September 2024 at https://www.utilitydive.com/press-release/20240916-thermal-energy-corporation-unveils-new-gas-turbine-generator-1/ says the new GE LM6000 aeroderivative gas turbine generator adds on-site power generation so the plant can supply all the power its thermal utilities need at peak loading. That describes routine power, not backup. The release does not use the words backup power, so this value is implied only."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating per EIA-860M October 2026."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000411210",
+   "concern_type": "other",
+   "question": "Should the TECO regulated entity number be searched and added to Notes?",
+   "finding": "The harvest of the Texas Central Registry matched no regulated entity number to TECO CHP-1 in Harris County. I could not search it myself because the Texas Commission on Environmental Quality sites were down after the cyber incident of December 10, 2026.",
+   "recommendation": "Search the Central Registry open data on data.texas.gov for Thermal Energy Corporation or Texas Medical Center Central Heating and Cooling in Houston, then add the RN line above the existing Notes text.",
+   "note": "The ERCOT queue entries 22INR0546, 26INR0345 and 17INR0022 in the brief are at other substations (Deusen and Mirage), and none names this plant, so I did not link them.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [
+  {
+   "unit_name": "CHP1",
+   "status": "operating",
+   "Capacity (MW)": "48.0",
+   "Fuel": "fossil gas: natural gas",
+   "Turbine/Engine Technology": "gas turbine",
+   "Equipment Manufacturer/Model": "GE LM6000",
+   "CHP": "yes",
+   "Start year": 2010,
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.ge.com/news/press-releases/texas-medical-center-takes-flight-ge-technology",
+    "https://www.energy.gov/sites/default/files/nepapub/nepa_documents/RedDont/EA-1740-FEA-2010.pdf"
+   ],
+   "milestones": [
+    {
+     "status": "operating",
+     "year": 2010,
+     "period": "September",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "note": "The EIA-860M October 2026 Operating sheet lists plant 57504, generator CHP1, nameplate 48.0 MW, operating month 9, operating year 2010."
+    }
+   ],
+   "note": "GEM lists only GTG2 at this plant. The EIA-860M table for October 2026, sheet Operating, also lists generator CHP1 at plant 57504 as a 48.0 MW natural gas combustion turbine operating since September 2010, owned by Texas Medical Center Central. A GE press release at https://www.ge.com/news/press-releases/texas-medical-center-takes-flight-ge-technology names the LM6000 turbine at this plant. The EIA row is the source for capacity, status and start. Owner is the same as GTG2. Missing unit, so it should be added. City and county records: the plant is in the City of Houston, Harris County. I opened the Department of Energy final environmental assessment for the Thermal Energy Corporation combined heat and power project, dated July 2010, at https://www.energy.gov/sites/default/files/nepapub/nepa_documents/RedDont/EA-1740-FEA-2010.pdf. It records the local approvals. It says the company obtained all permits and certifications it needed from the Harris County Flood Control District, that sound levels were checked against the City of Houston noise ordinance, and that the design work went to the City of Houston Public Works Department as City of Houston project number 07110228. It describes a new gas turbine system of about 45 MW of electricity and 270,000 pounds of steam per hour at the Texas Medical Center central plant, which fits the 48.0 MW unit CHP1 in the EIA table starting in 2010. I searched the web for Houston City Council, planning commission and Harris County Commissioners Court items on the plant and found none. The City of Houston has no zoning ordinance, so no rezoning or use permit exists to find. I did not find the city or county permit files themselves, because I could not find them online.",
+   "recheck_by": "2027-06"
+  }
+ ],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "newunits"
+   ],
+   "outcome": "verified",
+   "note": "Operating sheet, plant 57504, rows CHP1 and GTG2."
+  },
+  {
+   "url": "https://www.utilitydive.com/press-release/20240916-thermal-energy-corporation-unveils-new-gas-turbine-generator-1/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Names GE LM6000 addition."
+  },
+  {
+   "url": "https://www.ge.com/news/press-releases/texas-medical-center-takes-flight-ge-technology",
+   "used_for": [
+    "newunits"
+   ],
+   "outcome": "verified",
+   "note": "LM6000 at TMC."
+  },
+  {
+   "url": "https://www.achrnews.com/articles/130414-award-winning-chp-system-serves-texas-medical-center",
+   "used_for": [
+    "newunits"
+   ],
+   "outcome": "verified",
+   "note": "Background on 48 MW CHP."
+  }
+ ]
+}

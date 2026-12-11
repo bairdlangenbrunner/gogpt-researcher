@@ -1,0 +1,137 @@
+{
+ "meta": {
+  "plant_id": "L100000401983",
+  "plant_name": "Mustang Station (TX)",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:59:48-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401789",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Plant 55065 Mustang Station, generators GEN1 174.2 MW, GEN2 174.2 MW, GEN3 172.6 MW, unit code CC1, status (OP) Operating, operating 1999 and 2000, no planned retirement, owner Golden Spread Electric Cooperative, Inc"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Is the unit still operating?\n\nStatus:\n- Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 55065 Mustang Station, unit code CC1 has three rows, GEN1, GEN2 and GEN3. All read status (OP) Operating, and the Planned Retirement Year column is blank.\n- This confirms the current status. It is not a change."
+    },
+    "Capacity (MW)": {
+     "value": "521.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Plant 55065 Mustang Station, generators GEN1 174.2 MW, GEN2 174.2 MW, GEN3 172.6 MW, unit code CC1, status (OP) Operating, operating 1999 and 2000, no planned retirement, owner Golden Spread Electric Cooperative, Inc"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity:\n- On the same sheet the three rows give nameplate 174.2 MW, 174.2 MW and 172.6 MW. They add up to 521.0 MW, the value GEM has."
+    },
+    "Owner(s)": {
+     "value": "Golden Spread Electric Cooperative Inc [100%]",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://gsec.coop/plants"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Entity Name Golden Spread Electric Cooperative, Inc"
+      },
+      {
+       "url": "https://gsec.coop/plants",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true,
+       "note": "Golden Spread's own plants page lists Mustang Station among its owned plants and says it has about 1,700 MW of owned generation."
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Owner:\n- The EIA-860M Operating sheet gives the entity name Golden Spread Electric Cooperative, Inc for plant 55065. The cooperative's page at https://gsec.coop/plants lists Mustang Station as one of its plants under 'With approximately 1,700 MW of owned generation'. No sale or change of owner was found."
+    },
+    "Notes": {
+     "value": "RN101286433",
+     "refs": [
+      "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN101286433&$limit=50"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN101286433&$limit=50",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Texas Central Registry open data at https://data.texas.gov/resource/5eqq-7nad.json?ref_num_txt=RN101286433&$limit=50 and read the rows. They give regulated entity number RN101286433, named MUSTANG STATION, in Yoakum County, 5 miles east of Denver City and 1.5 miles south of County Road 1939. Golden Spread Electric Cooperative Inc is one of the listed companies. Add the line RN101286433 on top of the existing Notes text, which reads 'NF: A FEED study is in progress for a CCS system.' The existing text stays word for word. The TCEQ site was down on December 10, 2026, so the open data was used."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still operating with no planned retirement. The carbon capture study noted in Notes is not an operating change. I found no document that states whether the unit is used for backup power. The first registry search by name matched many unrelated entries. Searching the Central Registry open data for the name Mustang Station and the county Yoakum gives one match, RN101286433, which is now staged for Notes. The same number covers Mustang Station Unit 4 next door."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Loaded; rows for plant 55065 read in python."
+  },
+  {
+   "url": "https://gsec.coop/plants",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Owner page lists Mustang Station."
+  },
+  {
+   "url": "https://carbonstorage.io/facilities/mustang-station",
+   "used_for": [
+    "background"
+   ],
+   "outcome": "not relevant",
+   "note": "Lead site that lists the carbon capture study as cancelled; not cited."
+  }
+ ]
+}

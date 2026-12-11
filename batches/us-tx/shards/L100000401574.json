@@ -1,0 +1,132 @@
+{
+ "meta": {
+  "plant_id": "L100000401574",
+  "plant_name": "Thomas C Ferguson power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:08:15-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401695",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.lcra.org/energy/electric-power/facilities/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.lcra.org/energy/electric-power/facilities/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Last check on this unit. Plant 4937 in the Operating sheet of the October 2026 EIA-860M file lists generators CT-1 and CT-2 at 185.3 MW each and STG at 204.0 MW, all status OP, operating month and year August 2014. The old steam unit 1 is in the Retired sheet, retired September 2013. Open the file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, and filter column Plant ID. No retirement, planned retirement, mothballing or sale is shown. The Lower Colorado River Authority facilities page at https://www.lcra.org/energy/electric-power/facilities/ lists the Thomas C. Ferguson Power Plant, year built 2014, net maximum capacity 556 megawatts, owners the authority and the City of San Marcos. This is a second source that the plant is running. The status is unchanged, so this is a re-check of the current value with a newer source.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2014,
+       "period": "August",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA-860M file for October 2026 gives operating month August 2014 for all three generators."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.lcra.org/download/ferguson-fact-sheet-pdf/?wpdmdl=19882"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.lcra.org/download/ferguson-fact-sheet-pdf/?wpdmdl=19882",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Lower Colorado River Authority fact sheet at https://www.lcra.org/download/ferguson-fact-sheet-pdf/?wpdmdl=19882 says the plant is a natural gas-fired combined-cycle plant that began producing power for the Texas electric grid in 2014 and helps the authority and its wholesale electric customers provide electricity. It describes no standby or emergency role. So Backup Power stays no. The sheet does not use the words backup power, so this is an inference."
+    }
+   },
+   "not_found": [],
+   "notes": "The unit is still operating in the October 2026 EIA file. Backup Power stays no. "
+  }
+ ],
+ "plant_findings": {
+  "Notes": {
+   "value": "RN100219468",
+   "refs": [
+    "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN100219468"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN100219468",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "This adds the Texas Commission on Environmental Quality regulated entity number to Notes as a new line on top of the existing text, which is blank. Open https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN100219468 and read the record named LCRA THOMAS C FERGUSON POWER PLANT at 2001 FERGUSON RD, HORSESHOE BAY, LLANO county, with reference number RN100219468. The Commission's own site was down after a cyber incident on December 10, 2026, so this comes from the Central Registry open data on data.texas.gov. The match is by plant name and county, and the street address agrees with the plant."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 4937 in the Operating sheet of the October 2026 EIA-860M file lists generators CT-1 and CT-2 at 185.3 MW each and STG at 204.0 MW, all status OP, operating month and year August 2014. The old steam unit 1 is in the Retired sheet, retired September 2013."
+  },
+  {
+   "url": "https://www.lcra.org/download/ferguson-fact-sheet-pdf/?wpdmdl=19882",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Plant fact sheet or page, checked for the words backup and standby."
+  },
+  {
+   "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN100219468",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry open data row for the RN."
+  },
+  {
+   "url": "https://www.lcra.org/energy/electric-power/facilities/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Second source that the plant is running."
+  }
+ ]
+}

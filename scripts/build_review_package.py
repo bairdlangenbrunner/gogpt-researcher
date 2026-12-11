@@ -80,7 +80,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from schema_constants import (ADDITIVE_TEXT_COLUMNS, EVIDENCE_KEY, IDENTITY_COLUMNS,
-                              INLINE_SOURCE_COLUMNS, READ_ONLY_COLUMNS,
+                              INLINE_SOURCE_COLUMNS, READ_ONLY_COLUMNS, SOURCELESS_TEXT_COLUMNS,
                               RESEARCH_FIELDS, is_data_source_column, milestone_label)
 from colmap import load_colmap
 import geo
@@ -641,7 +641,7 @@ def ref_col_for(value_col):
     invent "Fuel Data Source Data Source" (2026-11-03)."""
     if value_col in INLINE_SOURCE_COLUMNS:
         return value_col
-    if value_col in IDENTITY_COLUMNS:
+    if value_col in IDENTITY_COLUMNS or value_col in SOURCELESS_TEXT_COLUMNS:
         return EVIDENCE_KEY
     if is_data_source_column(value_col):
         return value_col

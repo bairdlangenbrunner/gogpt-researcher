@@ -1,0 +1,123 @@
+{
+ "meta": {
+  "plant_id": "L100000402070",
+  "plant_name": "Stryker Creek power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:06:29-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403141",
+   "unit_name": "ST1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 3504, generator ST1, on the Operating sheet with status (OP) Operating, nameplate 176.8 MW and operating year 1958. No planned retirement month or year is filled in. This agrees with GEM, so the unit is still operating with no retirement announced."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Planned retire"
+   ],
+   "notes": "The October 2026 EIA table shows this unit operating with no planned retirement. I found no document that states whether the unit serves as backup power, so Backup Power stays as it is. A web search found no retirement, mothballing or sale announcement for this unit."
+  },
+  {
+   "gem_unit_id": "G100000403142",
+   "unit_name": "ST2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 3504, generator ST2, on the Operating sheet with status (OP) Operating, nameplate 526.6 MW and operating year 1965. No planned retirement month or year is filled in. This agrees with GEM, so the unit is still operating with no retirement announced."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Planned retire"
+   ],
+   "notes": "The October 2026 EIA table shows this unit operating with no planned retirement. I found no document that states whether the unit serves as backup power, so Backup Power stays as it is. A web search found no retirement, mothballing or sale announcement for this unit."
+  }
+ ],
+ "plant_findings": {
+  "Notes": {
+   "value": "RN101621449",
+   "refs": [
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN101621449"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN101621449",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "milestones": [],
+   "note": "Texas rule: the TCEQ regulated entity number goes in Notes as a new line above the existing text. Notes is blank now. Open the Texas Central Registry open data at https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN101621449. The row with ref_num_txt RN101621449 is named 'STRYKER CREEK STEAM ELECTRIC STATION'. The TCEQ website itself was down on December 10, 2026 after a cyber incident, so the registry page at TCEQ could not be opened and the open data copy was used."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, Operating sheet, read with python."
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN101621449",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Texas Central Registry open data, RN row."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&ref_no=RN101621449",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ site down after the December 10, 2026 cyber incident. No Wayback snapshot found. The registry open data was used instead. A person can retry the TCEQ page after the site returns."
+  }
+ ]
+}

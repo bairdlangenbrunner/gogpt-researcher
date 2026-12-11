@@ -1,0 +1,194 @@
+{
+ "meta": {
+  "plant_id": "L100000402496",
+  "plant_name": "Optim Energy Altura cogeneration power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:05:14-05:00",
+  "done": true,
+  "urls_attempted": 7,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401722",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status.\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 50815, generators GEN1 to GEN7, status OP, listed as Odyssey Energy Altura Cogen LLC, nameplate 84.9, 84.9, 84.9, 84.9, 84.9, 129.2 and 89.9 MW, sector IPP CHP.\n- No retirement, planned retirement or mothballing is listed for this plant. This confirms the current status of operating.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1995,
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The last of the seven generators, GEN7, began operating in June 1995 in the EIA table. The first began in November 1985."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this plant in the sector column as an independent power producer, not as an emergency or backup plant. Plant 50815, generators GEN1 to GEN7, status OP, listed as Odyssey Energy Altura Cogen LLC, nameplate 84.9, 84.9, 84.9, 84.9, 84.9, 129.2 and 89.9 MW, sector IPP CHP.\n- No document states backup power in so many words. The value 'no' is read from the plant type, so this is not fully proven."
+    },
+    "Notes": {
+     "value": "RN100210863",
+     "refs": [
+      "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100210863&program_code=AIROP"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100210863&program_code=AIROP",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "TCEQ regulated entity number.\n- TCEQ was down on December 10, 2026, so the number was read from the Central Registry open data on data.texas.gov at https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100210863&program_code=AIROP. The first row has ref_num_txt RN100210863 and reg_ent_name ODYSSEY ENERGY ALTURA COGEN, in Channelview, Harris County, with the active air operating permit HG1174V and several active air permits.\n- Add the number as a new line above the existing Notes text, which is blank."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model: not asked in this task"
+   ],
+   "notes": "The unit is still listed as operating. No retirement notice was found. The new Vistra deal for Cogentrix is raised as a question."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "Carlyle Group Inc [100%]",
+   "refs": [
+    "https://web.archive.org/web/20260514194036/https://www.cogentrix.com/news/cogentrix-portfolio-expands-cogentrix-odyssey-holdings-acquisition"
+   ],
+   "verifications": [
+    {
+     "url": "https://web.archive.org/web/20260514194036/https://www.cogentrix.com/news/cogentrix-portfolio-expands-cogentrix-odyssey-holdings-acquisition",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Replacement link for the dead Cogentrix page.\n- The old link no longer opens on the live site. The saved copy at https://web.archive.org/web/20260514194036/https://www.cogentrix.com/news/cogentrix-portfolio-expands-cogentrix-odyssey-holdings-acquisition is the Cogentrix news item titled 'Cogentrix Portfolio Expands With Cogentrix Odyssey Holdings Acquisition'. It names Altura and Carlyle and says Cogentrix, backed by Carlyle, bought the plant.\n- This is a saved copy of the page. It shows the value as it stood in 2021, and the holder has since changed, see the question on the new owner."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000401722",
+   "concern_type": "Owner(s)",
+   "question": "Is Vistra now the owner of Altura, replacing Carlyle?",
+   "finding": "A Vistra investor release of January 5, 2026 at https://investor.vistracorp.com/2026-01-05-Vistra-Adds-to-its-Industry-Leading-Generation-Portfolio-with-Acquisition-of-Cogentrix lists Altura Cogeneration among the Cogentrix plants Vistra agreed to buy. A Vistra release dated October 30, 2026, carried at https://finviz.com/news/412710/vistra-completes-acquisition-of-cogentrix-energy-expanding-diverse-generation-fleet, says the purchase closed and Vistra now holds 100% of the plants. The power-technology.com article at https://www.power-technology.com/news/vistra-acquires-cogentrix-5-5gw-natural-gas/ also says the deal closed.",
+   "recommendation": "Find the name of the company that holds Altura after the closing, for example in the Texas Public Utility Commission generator registration or the next EIA-860 owner table, and change the owner to that company at 100%. Until then leave Carlyle Group Inc [100%].",
+   "note": "The sources name the buyer Vistra Corp, the parent. GEM records the company that holds the plant, which none of the pages name. The owner finding on the unit is the old value with a saved copy of the dead link. The EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx shows the operator as Odyssey Operating Services.",
+   "refs": [
+    "https://investor.vistracorp.com/2026-01-05-Vistra-Adds-to-its-Industry-Leading-Generation-Portfolio-with-Acquisition-of-Cogentrix",
+    "https://finviz.com/news/412710/vistra-completes-acquisition-of-cogentrix-energy-expanding-diverse-generation-fleet"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Vistra Corp [100%]"
+   }
+  },
+  {
+   "gem_unit_id": "G100000401722",
+   "concern_type": "duplicate",
+   "question": "Are the queue entries for Enchanted Rock and NET Power separate projects?",
+   "finding": "The ERCOT queue pages list 22INR0546, a 30 MW gas project of Enchanted Rock in Harris County, and 26INR0345, a 25.5 MW demonstration plant of NET Power. They were matched to Altura only by county and not by name or point of interconnection.",
+   "recommendation": "Treat them as unrelated to Altura and leave them for the scope-wide search. No change to Altura.",
+   "note": "The queue list is at https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933. The third entry, 17INR0022, was withdrawn.",
+   "refs": [
+    "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Vistra Corp",
+   "role": "owner",
+   "lookup_result": "Not looked up. Raised as a question because the holding company is not named."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Opened the file with python and read plant 50815."
+  },
+  {
+   "url": "https://web.archive.org/web/20260514194036/https://www.cogentrix.com/news/cogentrix-portfolio-expands-cogentrix-odyssey-holdings-acquisition",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the Cogentrix page; the live address now redirects to the Vistra home page."
+  },
+  {
+   "url": "https://www.cogentrix.com/news/cogentrix-portfolio-expands-cogentrix-odyssey-holdings-acquisition",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "dead",
+   "note": "Live address redirects to vistracorp.com. fetch.py and the verifier both reached only the Vistra home page. Wayback lookup found a snapshot from May 2026."
+  },
+  {
+   "url": "https://investor.vistracorp.com/2026-01-05-Vistra-Adds-to-its-Industry-Leading-Generation-Portfolio-with-Acquisition-of-Cogentrix",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://finviz.com/news/412710/vistra-completes-acquisition-of-cogentrix-energy-expanding-diverse-generation-fleet",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100210863&program_code=AIROP",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": ""
+  }
+ ]
+}

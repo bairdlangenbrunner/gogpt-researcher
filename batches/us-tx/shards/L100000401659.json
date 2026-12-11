@@ -1,0 +1,97 @@
+{
+ "meta": {
+  "plant_id": "L100000401659",
+  "plant_name": "Galveston power station 4",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:57:41-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402378",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This re-checks the operating status.\n\nStatus:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant code 52132, Power Station 4.\n- Generators GEN1 and GEN2, each 78.2 MW, are marked '(OP) Operating', unit code CC1, operating year 1986.\n- No planned retirement year is shown for either one.\n- No retirement, mothballing or change announced since the last update was found."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power is no.\n\nWhere to look:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, rows for plant code 52132.\n- Generators GEN1 and GEN2 are marked '(OP) Operating' and the sector is 'Industrial CHP'.\n- The sector column reads Industrial CHP, which is a combined heat and power plant that supplies a site. It is not listed as an emergency or backup unit.\n\nWhat was not found:\n- No document uses the words backup power for this unit. The no value rests on the EIA classification and on the unit running as regular supply."
+    }
+   },
+   "not_found": [
+    "Latest Activity (not needed for an operating unit)"
+   ],
+   "notes": "Both gas turbines are still operating in the October 2026 EIA table. No sign of retirement or owner change was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402378",
+   "concern_type": "Owner(s)",
+   "question": "Should the owner stay Marathon Petroleum Company LP and not South Houston Green Power LLC?",
+   "finding": "The EIA table for October 2026 lists South Houston Green Power LLC (entity 17566) as the owner of plant 52132. GEM shows Marathon Petroleum Company LP at 100%. The plant sits inside the Galveston Bay refinery that Marathon bought in 2013.",
+   "recommendation": "Leave the owner as it is unless a document shows South Houston Green Power LLC holds the plant itself. If it does, record that company at 100%.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, rows for Plant ID 52132. Column Entity Name reads 'South Houston Green Power LLC'. I did not find a document that states who holds title, so no owner change is proposed.\n\nCapacity:\n- The same table also lists a steam turbine, GEN3 at 34.7 MW, in unit code CC1. Its status reads 'Out of service and NOT expected to return to service in next calendar year'.\n- GEM's 156.4 MW equals GEN1 plus GEN2 only, so GEN3 is not counted.\n\nQueue lead:\n- ERCOT queue entry 21INR0012 is a 14 MW gas entry at Texas City. It may belong to this site or to the neighbouring Green Power 2 site. I could not tie it to either, and no ERCOT or TCEQ number was added to Notes.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Loaded; rows read from the downloaded file."
+  },
+  {
+   "url": "https://www.marathonpetroleum.com/Operations/Refining/Galveston-Bay-Refinery/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "failed",
+   "note": "Page loaded but the word cogeneration was not found, so it is not cited."
+  }
+ ]
+}

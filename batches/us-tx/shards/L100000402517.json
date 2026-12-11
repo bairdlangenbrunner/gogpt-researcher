@@ -1,0 +1,177 @@
+{
+ "meta": {
+  "plant_id": "L100000402517",
+  "plant_name": "Eastman cogeneration facility",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:59:22-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401827",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating) shows generators GEN1, GEN2 and GEN3 at plant code 55176 with status (OP) Operating and no planned retirement.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2001,
+       "period": "April",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "GEN1 shows operating month 4, year 2001. GEN2 and GEN3 show July 2001."
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "468.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating) shows GEN1 170.0 MW, GEN2 170.0 MW and GEN3 127.7 MW nameplate, a total of 467.7 MW. That rounds to the 468.0 MW GEM already holds."
+    },
+    "CHP": {
+     "value": "yes",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating) shows sector IPP CHP on all three rows."
+    },
+    "Turbine/Engine Technology": {
+     "value": "combined cycle",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating) shows technology Natural Gas Fired Combined Cycle."
+    },
+    "Start year": {
+     "value": "2001",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating) shows operating year 2001."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Latest Activity"
+   ],
+   "notes": "The unit is still operating, with no retirement, mothball or owner change in the October 2026 EIA table. Backup Power: I searched the EIA-860M table for October 2026 and the Central Registry open data. Neither has a field or sentence that says whether the units are backup or routine power, so no document states the value."
+  }
+ ],
+ "plant_findings": {
+  "Notes": {
+   "value": "RN100542695",
+   "refs": [
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100542695"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100542695",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "This adds the Texas Commission on Environmental Quality regulated entity number on a new line at the top of Notes, above the existing text, which stays as it is.\n\nWhere to read it:\n- Open https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100542695. This is the state's Central Registry open data, returned as JSON. The record names EASTMAN COGENERATION FACILITY in Longview, Harrison County, company EASTMAN COGENERATION LP, regulated entity number RN100542695. New Source Review permit 39842 is among the permits listed.\n- The agency's own websites were down after a cyber incident on December 10, 2026, so the open data was used instead."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000401827",
+   "concern_type": "existence",
+   "question": "Do the two SPP gas queue entries near Longview belong to the Eastman plant?",
+   "finding": "SPP entries GEN-2024-377 (1694.135 MW, Pirkey 345 kV substation) and GEN-2024-343 (510 MW, LeBrock 345 kV substation) are listed for Harrison County under AEP. Their connection points are other substations, not the Eastman site.",
+   "recommendation": "Treat them as separate projects and leave this plant alone. Settle them in the Texas scope-wide pass, not under Eastman.",
+   "note": "I did not open the SPP queue page at https://opsportal.spp.org/Studies/GIActive. I judged from the harvest rows, which name AEP as the developer and the Pirkey and LeBrock substations as the connection points. Eastman Cogeneration LP has no relation shown.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "CHP",
+    "Turbine/Engine Technology",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, plant 55176."
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100542695",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry open data."
+  }
+ ]
+}

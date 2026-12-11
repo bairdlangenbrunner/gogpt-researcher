@@ -1,0 +1,102 @@
+{
+ "meta": {
+  "plant_id": "L100000402526",
+  "plant_name": "Deer Park energy center",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:52:29-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401935",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. On the Operating sheet, plant 55464, generator CC1, five gas turbines CTG1 to CTG4 and CTG6 of 180 MW each and steam turbine STG1 of 276 MW, all with unit code CC1, operating since 2003 to 2014. The unit is still listed as operating. No retirement, mothballing or planned retirement date is shown."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still operating in the newest EIA table. I found no document that states whether the unit is backup power. The EIA table has no backup field, and this plant sells to the grid, so the current value no was left as it is."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "Deer Park Energy Center LP [100%]",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 55464, column Entity Name, reads Deer Park Energy Center for all six generators. The tracker owner Deer Park Energy Center LP is the same entity with its legal suffix."
+  },
+  "Notes": {
+   "value": "RN100222033",
+   "refs": [
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100222033&program_code=AIRNSR"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100222033&program_code=AIRNSR",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The Texas Central Registry open data at https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100222033&program_code=AIRNSR lists the regulated entity DEER PARK ENERGY CENTER in Deer Park, Harris County, with number RN100222033 and the company CALPINE CENTRAL LP. Add this number as a new line at the top of Notes. The name search found 48 other numbers in Harris County for unrelated sites, and this is the only one that carries the plant name. The TCEQ site was down on December 10, 2026, so this open data copy was used."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026 workbook, read with python."
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100222033&program_code=AIRNSR",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Texas Central Registry open data row for the regulated entity number."
+  }
+ ]
+}

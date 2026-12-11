@@ -1,0 +1,122 @@
+{
+ "meta": {
+  "plant_id": "L100000402196",
+  "plant_name": "Chamon power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:50:43-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403369",
+   "unit_name": "CH1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (file linked above), Operating sheet, plant 60460 Chamon, generator CH1, lists status operating, nameplate 60.5 MW, natural gas combustion turbine, operating 10/2017. No retirement or mothballing is listed on the Retired or Planned sheets."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. Backup Power could not be sourced: no document found that states it; value no left unchanged."
+  },
+  {
+   "gem_unit_id": "G100000403370",
+   "unit_name": "CH2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (file linked above), Operating sheet, plant 60460 Chamon, generator CH2, lists status operating, nameplate 60.5 MW, natural gas combustion turbine, operating 10/2017. No retirement or mothballing is listed on the Retired or Planned sheets."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. Backup Power could not be sourced: no document found that states it; value no left unchanged."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403369",
+   "concern_type": "existence",
+   "question": "Is the Sierra Club row for Chamon Phase 2 a real second project GEM should hold?",
+   "finding": "The Sierra Club list shows a terminated 100 MW Chamon Phase 2 project. I found no other source naming a Chamon Phase 2 in the EIA-860M October 2026 Planned and Canceled sheets or in the Texas Public Utility Commission dockets 53147, 53895 and 58086 (Chamon Power LLC registration amendments).",
+   "recommendation": "Leave GEM as is unless someone finds a primary document for a Phase 2; a terminated project from before 2020 is not tracked.",
+   "note": "The Sierra Club data is a lead only and is not cited. The EIA sheets were read at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100000403369",
+   "concern_type": "Notes",
+   "question": "Should Notes get the TCEQ number RN109001842 for Chamon?",
+   "finding": "The harvest of Texas Central Registry open data matched RN109001842, named Channelview Peaking Facility, company Chamon Power LLC, Houston, Harris County, with air permits 138452 and 4820102038 and operating permit 3911. The TCEQ page itself was down after the December 10, 2026 cyber incident, so I could not open it and no saved copy exists.",
+   "recommendation": "Add a new top line RN109001842 to Notes once the TCEQ Central Registry page for that number opens and shows Chamon Power LLC (https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN109001842).",
+   "note": "The existing Notes text, about Rockland Capital and Port Comfort, stays word for word below the new line. It is outdated because NRG now owns the plant, so a person may clean it up.",
+   "refs": [],
+   "proposed_value": {
+    "Notes": "RN109001842"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026 file, Operating sheet, loaded and read."
+  },
+  {
+   "url": "https://www.nrg.com/about/newsroom/2025/44236.html",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Existing owner source loaded; announces NRG's purchase of six Rockland Capital plants in March 2025. Search results say the deal closed April 10, 2025 (NRG 10-Q for September 2025), not opened by me."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN109001842",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ down after the cyber incident; fetch.py and the verifier both failed and no Wayback copy exists."
+  }
+ ]
+}

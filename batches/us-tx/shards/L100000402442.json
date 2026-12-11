@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "plant_id": "L100000402442",
+  "plant_name": "Victoria Texas Plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:08:29-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403871",
+   "unit_name": "GEN1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026), at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, has this row: Plant 10790 Victoria Texas Plant, generator GEN1, status OP, nameplate 102.4 MW, operating year 1987, sector Industrial CHP. No planned retirement year is listed. So the unit is still operating and no retirement, mothballing or planned retirement is shown."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Notes"
+   ],
+   "notes": "I looked for a document that states whether the unit is a backup unit. The EIA-860M table gives no backup flag, and web searches found only descriptions of a peaking or merchant plant. I did not find a document that states Backup Power, so the value no stays without a source. EIA lists the sector as Industrial CHP."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 10790 row GEN1."
+  }
+ ]
+}

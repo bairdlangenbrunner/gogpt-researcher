@@ -1,0 +1,167 @@
+{
+ "meta": {
+  "plant_id": "L100000401749",
+  "plant_name": "Johnson County power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:59:01-05:00",
+  "done": true,
+  "urls_attempted": 7,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401770",
+   "unit_name": "CC01",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 54817, generators GT-1 and ST-1 are listed as (OP) Operating, owned by the entity Johnson County Power LLC. The unit is listed as operating, with no planned retirement date. This is the same status GEM already shows, so it is a re-check and not a change. I searched the web for a retirement or mothballing notice and found none.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1996,
+       "period": "November",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table lists GT-1 as operating in September 1996 and ST-1 in November 1996. The block is dated by the second unit."
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "283.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 54817 lists GT-1 at 178.2 MW and ST-1 at 104.4 MW, together 282.6 MW. This matches the value GEM already shows after rounding."
+    },
+    "Notes": {
+     "value": "RN100223312",
+     "refs": [
+      "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100223312&$limit=1"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100223312&$limit=1",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100223312&$limit=1. The row reads reg_ent_name JOHNSON COUNTY GENERATION FACILITY, ref_num_txt RN100223312, address 831 SPARKS DR, CLEBURNE, JOHNSON county, and the principal is Johnson County Power LLC. The harvest also shows an older company name, Brazos Electric Power Cooperative, on some permit rows. That is the previous owner."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Operator(s)",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "Still operating in the EIA-860M table for October 2026. I looked for a document that states the Backup Power value. The EIA-860M table and the Texas registry list the unit as grid power generation and do not have a backup power field, so no document states the value. GEM's current value of no stays as it is."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401770",
+   "concern_type": "Owner(s)",
+   "question": "Is LS Power Development LLC the right named owner for this plant?",
+   "finding": "The EIA table for October 2026 names the owner entity as Johnson County Power LLC. A Power Engineering article at https://www.power-eng.com/gas/investment-group-acquires-2-1-gw-of-natural-gas-fired-generation-in-texas/ says LS Power agreed in May 2023 to buy this plant from Brazos Electric Power Cooperative. The Public Utility Commission approved a registration for Johnson County Power LLC on May 24, 2023 (docket https://interchange.puc.texas.gov/search/filings/?ControlNumber=54963&UtilityType=A&ItemMatch=Equal&DocumentType=ALL) and approved an amendment on March 23, 2026 (docket https://interchange.puc.texas.gov/search/filings/?ControlNumber=59440&UtilityType=A&ItemMatch=Equal&DocumentType=ALL).",
+   "recommendation": "Leave the owner as it is, since LS Power Development LLC is the parent that bought the plant. Ask the project manager whether GEM would rather name Johnson County Power LLC as the holding company.",
+   "note": "I did not open the registration documents themselves, so I cannot say what the 2026 amendment changed. I did not find a closing announcement for the 2023 sale, but the 2023 registration and the Texas registry principal point to a completed sale. The 2025 water dispute at the Texas Environmental agency calls Johnson County Power LLC the plant owner.",
+   "refs": [
+    "https://www.power-eng.com/gas/investment-group-acquires-2-1-gw-of-natural-gas-fired-generation-in-texas/",
+    "https://interchange.puc.texas.gov/search/filings/?ControlNumber=54963&UtilityType=A&ItemMatch=Equal&DocumentType=ALL",
+    "https://interchange.puc.texas.gov/search/filings/?ControlNumber=59440&UtilityType=A&ItemMatch=Equal&DocumentType=ALL"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Plant 54817."
+  },
+  {
+   "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100223312&$limit=1",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "RN and principal confirmed."
+  },
+  {
+   "url": "https://www.power-eng.com/gas/investment-group-acquires-2-1-gw-of-natural-gas-fired-generation-in-texas/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "2023 sale agreement."
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/search/filings/?ControlNumber=54963&UtilityType=A&ItemMatch=Equal&DocumentType=ALL",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Filing list read."
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/search/filings/?ControlNumber=59440&UtilityType=A&ItemMatch=Equal&DocumentType=ALL",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Filing list read, documents not opened."
+  },
+  {
+   "url": "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/soah/2025-0521-wr-taba.pdf",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "blocked",
+   "note": "Live address returned 404 during the TCEQ outage. A Wayback copy exists but was not cited."
+  },
+  {
+   "url": "https://echo.epa.gov/detailed-facility-report?fid=110000459012",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "failed",
+   "note": "Page is script-drawn and did not show the RN."
+  }
+ ]
+}

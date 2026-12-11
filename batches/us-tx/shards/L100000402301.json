@@ -1,0 +1,188 @@
+{
+ "meta": {
+  "plant_id": "L100000402301",
+  "plant_name": "Plant X power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:45:58-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403564",
+   "unit_name": "2",
+   "findings": {
+    "Status": {
+     "value": "retired",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Retired sheet, plant 3485, generator 2, status retired, nameplate 98.0 MW, operating year 1953, retirement month 12 and year 2023.\n\nStatus:\n- The workbook lists this unit on the Retired sheet, so it is no longer operating. Only one publisher was found, so confidence is medium.",
+     "milestones": [
+      {
+       "status": "retired",
+       "year": 2023,
+       "period": "December",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA lists retirement month 12, year 2023"
+      }
+     ]
+    },
+    "Retired year": {
+     "value": "2023",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Retired sheet, plant 3485, generator 2, retirement year 2023."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Backup Power Data Source"
+   ],
+   "notes": "The EIA workbook for October 2026 lists generator 2 as retired in December 2023. No second publisher was found. No document states a backup power value."
+  },
+  {
+   "gem_unit_id": "G100000403565",
+   "unit_name": "3",
+   "findings": {
+    "Retired year": {
+     "value": "2022",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Retired sheet, plant 3485, generator 3, nameplate 98.0 MW, retirement month 12 and year 2022.\n\nRetired year:\n- GEM shows 2023. The EIA workbook for October 2026 shows December 2022, which also matches the Status Detail already in GEM that reads 'EIA has retirement 2022'."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "EIA shows retirement in December 2022. No document states a backup power value."
+  },
+  {
+   "gem_unit_id": "G100000403566",
+   "unit_name": "4",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Operating sheet, plant 3485, generator 4, status (OP) Operating."
+    },
+    "Planned retire": {
+     "value": "2027",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Operating sheet, plant 3485, generator 4, status (OP) Operating, nameplate 190.4 MW, operating year 1964, planned retirement month 12 and year 2027.\n\nPlanned retirement:\n- The plan still holds in this file. A new scheduled retirement event is not needed because the year is unchanged."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still listed as operating with planned retirement December 2027. No news of mothballing or an owner change was found in a web search."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403564",
+   "concern_type": "Notes",
+   "question": "Should the Texas regulated entity number RN100224419 be added to the Notes for Plant X?",
+   "finding": "The harvest of Texas Central Registry open data matched RN100224419 to PLANT X POWER PLANT in Earth, Lamb County, customer Xcel Energy Services Inc. TCEQ's own sites were down on 2026-12-10, so I could not open the registry page itself.",
+   "recommendation": "Add the line RN100224419 above the existing Notes after confirming the registry entry at https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN100224419 when TCEQ is back.",
+   "note": "The EPA ECHO facility page https://echo.epa.gov/detailed-facility-report?fid=110002471450 is also listed by the harvest and was not opened.",
+   "refs": [],
+   "proposed_value": {
+    "Notes": "RN100224419"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Retired year",
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Read Operating and Retired sheets for plant 3485."
+  },
+  {
+   "url": "https://www.interconnection.fyi/eia/plant/3485",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Aggregator of EIA data, not independent."
+  },
+  {
+   "url": "https://www.gridinfo.com/plant/plant-x/3485",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Aggregator of EIA data, not independent."
+  }
+ ]
+}

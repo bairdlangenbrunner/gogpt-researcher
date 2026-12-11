@@ -1,0 +1,145 @@
+{
+ "meta": {
+  "plant_id": "L100000402467",
+  "plant_name": "Sam Rayburn power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:11:33-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401678",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.eia.gov/electricity/data/eia923/xls/f923_2025.zip"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia923/xls/f923_2025.zip",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists generators 7, 8, 9 and 10 at plant 3631 as Operating. The 2025 EIA-923 table at https://www.eia.gov/electricity/data/eia923/xls/f923_2025.zip shows net generation in every month of 2025 for plant 3631.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2003,
+       "period": "October",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA-860M table lists generators 7, 8, 9 and 10 with operating month 10 and operating year 2003."
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "190.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 3631 Sam Rayburn. Generators 7, 8 and 9 at 49.2 MW each and generator 10 at 42.0 MW add up to 189.6 MW. GEM shows 190.0 MW, which is the same within rounding."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia923/xls/f923_2025.zip"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia923/xls/f923_2025.zip",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the 2025 EIA-923 generation workbook at https://www.eia.gov/electricity/data/eia923/xls/f923_2025.zip, file EIA923_Schedules_2_3_4_5_M_12_2025_Final.xlsx, first sheet, and find the rows for plant 3631. Net generation is reported in every month of 2025 for the main units. A plant that runs all year is routine generation and not a backup set, so Backup Power stays no. The file does not use the word backup, so this is an inference."
+    },
+    "Notes": {
+     "value": "RN100222652",
+     "refs": [
+      "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100222652"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100222652",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100222652. The Texas Commission on Environmental Quality Central Registry open data row for RN100222652 is named SOUTH TEXAS ELECTRIC COOPERATIVE in Victoria County, city Nursery, and carries an air operating permit program entry. The names found earlier by the harvest, RN100837350 and RN102394855, are a school and a veterans center and are not this plant. The Commission's own sites were down on December 10, 2026, so this open data copy was used."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The October 2026 EIA-860M table lists the unit as operating with no planned retirement year. No retirement, mothballing or ownership change was found. The table also lists two 1.6 MW oil generators, numbers 4 and 5, as operating. They are outside the combined cycle block and are not in GEM."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet of the October 2026 EIA-860M file for this plant code."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia923/xls/f923_2025.zip",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read the 2025 EIA-923 generation table for this plant code. Every month shows routine net generation."
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100222652",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Read the Central Registry row for RN100222652."
+  }
+ ]
+}

@@ -329,7 +329,7 @@ from build_review_package import (  # noqa: E402
 from schema_constants import (  # noqa: E402
     ADDITIVE_TEXT_COLUMNS, CAPACITY_THRESHOLD_EU_UK_MW, CAPACITY_THRESHOLD_MW,
     EU_UK_COUNTRIES, EVIDENCE_KEY, IDENTITY_COLUMNS, INLINE_SOURCE_COLUMNS,
-    READ_ONLY_COLUMNS, WATCH_CASES, is_data_source_column)
+    READ_ONLY_COLUMNS, SOURCELESS_TEXT_COLUMNS, WATCH_CASES, is_data_source_column)
 from paths import EXPORT_MAX_AGE_HOURS, gem_export_csv, scope_coverage, scope_permits, work_dir  # noqa: E402
 from geo import decimals, in_state_box, valid_point  # noqa: E402
 from dedup_check import DEDUP_FILE, fingerprint  # noqa: E402
@@ -557,8 +557,8 @@ def gate_orphans(lanes):
             if not ws(val) or ws(val).lower() in ADD_PAIRED.get(col, ("", ()))[1]:
                 continue
             rc = ref_col_for(col)
-            if col in IDENTITY_COLUMNS:
-                # a name has no Data Source column; the record's other links
+            if col in IDENTITY_COLUMNS or col in SOURCELESS_TEXT_COLUMNS:
+                # a name (or a Notes line) has no Data Source column; the record's other links
                 # (or its "links" evidence) carry it. Only a record with no
                 # link at all is an unsupported name.
                 if not any_links:

@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "plant_id": "L100000402348",
+  "plant_name": "Victoria power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:08:29-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401669",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026), at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, has this row: Plant 3443 Victoria, generators 5 and 7 with unit code CC1, status OP, nameplate 180.0 MW and 196.9 MW, operating year 2009 for the combustion turbine. No planned retirement year is listed. So the unit is still operating and no retirement, mothballing or planned retirement is shown."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Notes"
+   ],
+   "notes": "I looked for a document that states whether the unit is a backup unit. The EIA-860M table gives no backup flag, and web searches found only descriptions of a peaking or merchant plant. I did not find a document that states Backup Power, so the value no stays without a source."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401669",
+   "concern_type": "Owner(s)",
+   "question": "Should the owner stay NRG Energy Inc for the Victoria plant?",
+   "finding": "The EIA-860M table for October 2026 still lists Victoria WLE, LP as the owning entity. An NRG article dated May 14, 2025 at https://www.nrg.com/insights/innovation/welcoming-new-facilities-to-the-nrg-family.html says NRG acquired six natural gas facilities from Rockland Capital, so the EIA name is probably an old entity name.",
+   "recommendation": "Leave the owner as NRG Energy Inc [100%]. The NRG article is the only closed-sale source found, so a second publisher would be needed to change anything.",
+   "note": "The Rockland Capital press release of June 1, 2016 at https://rocklandcapital.com/rockland-capital-announces-acquisition-of-victoria-power-station/ shows the earlier owner. The NRG page loaded but the verifier did not find the word Victoria in its text, so I did not cite it as a finding. I did not read the page's list of facilities and so cannot say it names Victoria.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100000401669",
+   "concern_type": "existence",
+   "question": "Does the Sierra Club row Victoria CC unit 8 (197 MW, terminated) describe a project GEM should hold?",
+   "finding": "EIA lists plant 3443 with two operating units, 180.0 MW and 196.9 MW, which together are GEM's CC1 at 377 MW. The 196.9 MW generator is probably the same equipment as the 197 MW row. I found no separate terminated project.",
+   "recommendation": "Leave as is and do not add a unit. Ask the project manager only if a separate terminated expansion is believed to exist.",
+   "note": "The Sierra Club list is reference only and is not cited. The EIA Retired sheet for plant 3443 shows only two old steam units, retired in 2008 and 2009.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 3443 rows, unit code CC1."
+  },
+  {
+   "url": "https://www.nrg.com/insights/innovation/welcoming-new-facilities-to-the-nrg-family.html",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "failed",
+   "note": "Loaded through the fetcher but verifier found no Victoria text."
+  },
+  {
+   "url": "https://rocklandcapital.com/rockland-capital-announces-acquisition-of-victoria-power-station/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "2016 acquisition by Rockland."
+  }
+ ]
+}

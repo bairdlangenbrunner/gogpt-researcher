@@ -1,0 +1,179 @@
+{
+ "meta": {
+  "plant_id": "L100000402193",
+  "plant_name": "Rayburn Energy power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:02:49-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402057",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status check:\n\n- The EIA-860M table for October 2026, sheet Operating, plant 58005, generators CTG-1, CTG-2 and STG-1 (unit code CC1), status '(OP) Operating', operating August 2014.\n- Nameplate is 232.0 + 232.0 + 339.2 = 803.2 MW, which matches 803 MW.\n- No retirement, mothballing or planned retirement was found."
+    },
+    "Employment Notes": {
+     "value": "Unit CC1: Construction workforce size: 800; Operational workforce size: 27",
+     "refs": [
+      "https://web.archive.org/web/20230604231003/https://www.bechtel.com/newsroom/releases/2012/11/breaks-ground-758mw-combined-cycle-power-plant/",
+      "https://www.enr.com/articles/12802-groundbreaking-held-on-panda-power-s-sherman-power-plant"
+     ],
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20230604231003/https://www.bechtel.com/newsroom/releases/2012/11/breaks-ground-758mw-combined-cycle-power-plant/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.enr.com/articles/12802-groundbreaking-held-on-panda-power-s-sherman-power-plant",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Employment Notes:\n\n- Construction: a Bechtel press release from November 2012, saved copy at https://web.archive.org/web/20230604231003/https://www.bechtel.com/newsroom/releases/2012/11/breaks-ground-758mw-combined-cycle-power-plant/, says the project 'will support up to 800 jobs' during peak construction. The live page is gone, so this is a saved copy.\n- Operations: an Engineering News-Record article at https://www.enr.com/articles/12802-groundbreaking-held-on-panda-power-s-sherman-power-plant says about 27 skilled jobs to operate the facility.\n- These are projections made at groundbreaking in 2012. I found no later headcount. The existing value matches both documents, so it is kept."
+    },
+    "Notes": {
+     "value": "RN106831423",
+     "refs": [
+      "https://data.texas.gov/resource/t34q-qzi3.json?$q=RN106831423&$limit=2"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/t34q-qzi3.json?$q=RN106831423&$limit=2",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Notes line:\n\nThe Texas Central Registry open data at https://data.texas.gov/resource/t34q-qzi3.json?$q=RN106831423&$limit=2 has the record with the key ref_num_txt RN106831423, named 'RAYBURN ENERGY STATION' at 510 Progress Drive in Sherman, Grayson County, with the principal 'Panda Sherman Power, LLC'. That address and company match this plant.\n\nPut this line above the existing Notes text, which stays word for word. The agency's own website was down on December 10, 2026. Note that the same RN is also carried by the separate Rayburn Energy Station II plant in the database."
+    }
+   },
+   "not_found": [
+    "Backup Power source"
+   ],
+   "notes": "The unit is still operating. Employment figures are 2012 projections, and no later headcount was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402057",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Does any document state the Backup Power value for Rayburn Energy unit CC1?",
+   "finding": "I looked in the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (plant 58005, sector IPP Non-CHP) and the Texas Central Registry record at https://data.texas.gov/resource/t34q-qzi3.json?$q=RN106831423&$limit=2. Neither says whether the unit is a backup unit.",
+   "recommendation": "Leave Backup Power as no. I searched these two sources and found no document that states it.",
+   "note": "The plant sells to the grid under ERCOT, so no is the likely value, but no document says so in words.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000402057",
+   "concern_type": "attribution",
+   "question": "Should the owner of Rayburn Energy CC1 be Rayburn Energy Station LLC?",
+   "finding": "GEM shows 'PPG - O&M Panda Sherman Power LLC [100%]'. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (plant 58005) names the owning entity as 'Rayburn Energy Station LLC'. A POWER magazine article at https://www.powermag.com/texas-combined-cycle-plant-changing-hands/ reports the plant changing hands to Rayburn Electric Cooperative in 2023.",
+   "recommendation": "Check the closed sale with a second publisher, then change the owner to Rayburn Energy Station LLC [100%], the entity that holds the plant. I did not change it because I found one clear publisher for the entity name.",
+   "note": "The Public Utility Commission registration case 54998 at https://interchange.puc.texas.gov/search/filings/?ControlNumber=54998&UtilityType=A&ItemMatch=Equal&DocumentType=ALL shows Rayburn Energy Station LLC registered as a power generation company in May 2023. I did not open its documents.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.powermag.com/texas-combined-cycle-plant-changing-hands/"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Rayburn Energy Station LLC [100%]"
+   }
+  },
+  {
+   "gem_unit_id": "G100000402057",
+   "concern_type": "duplicate",
+   "question": "Is the Sierra Club row for Rayburn unit 4 (terminated, 450 MW) already held by GEM?",
+   "finding": "Dallas Innovates at https://dallasinnovates.com/570-mw-natural-gas-power-plant-to-be-built-in-sherman-with-411m-loan-from-texas-energy-fund/ reports a 570 MW gas plant, Rayburn Energy Station II, being built next to this plant with a Texas Energy Fund loan. GEM already holds it as plant L100001043011 (construction, 570 MW). Public Utility Commission case 59920 registers Rayburn Energy Station II LLC in June 2026.",
+   "recommendation": "Add nothing, since the terminated 450 MW row looks like an earlier Panda expansion idea, not a live project. Leave it out unless a Panda source shows it is separate.",
+   "note": "I did not find a document for the terminated 450 MW unit. The Sierra Club data was not cited. ERCOT queue entry 28INR0108, 570 MW, Haggerty 138 kV, is the Rayburn II request and belongs on the Notes of plant L100001043011, not this plant.",
+   "refs": [
+    "https://dallasinnovates.com/570-mw-natural-gas-power-plant-to-be-built-in-sherman-with-411m-loan-from-texas-energy-fund/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Operating sheet rows for plant 58005."
+  },
+  {
+   "url": "https://data.texas.gov/resource/t34q-qzi3.json?$q=RN106831423&$limit=2",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry open data."
+  },
+  {
+   "url": "https://web.archive.org/web/20230604231003/https://www.bechtel.com/newsroom/releases/2012/11/breaks-ground-758mw-combined-cycle-power-plant/",
+   "used_for": [
+    "Employment Notes"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy; live page returns 404."
+  },
+  {
+   "url": "https://www.enr.com/articles/12802-groundbreaking-held-on-panda-power-s-sherman-power-plant",
+   "used_for": [
+    "Employment Notes"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.powermag.com/texas-combined-cycle-plant-changing-hands/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://dallasinnovates.com/570-mw-natural-gas-power-plant-to-be-built-in-sherman-with-411m-loan-from-texas-energy-fund/",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": ""
+  }
+ ]
+}

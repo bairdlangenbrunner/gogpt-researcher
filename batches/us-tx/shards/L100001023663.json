@@ -1,0 +1,321 @@
+{
+ "meta": {
+  "plant_id": "L100001023663",
+  "plant_name": "Air Products Gulf Coast Ammonia power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:43:08-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001028318",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.yara.com/corporate-releases/yara-acquires-gulf-coast-ammonia-plant/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.yara.com/corporate-releases/yara-acquires-gulf-coast-ammonia-plant/",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2025,
+       "period": "March",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table lists the generator as operating since March 2025."
+      },
+      {
+       "status": "construction",
+       "year": 2020,
+       "period": "",
+       "period_note": "The earliest report found is a January 2020 Houston Chronicle story that says construction of the Gulf Coast Ammonia project was about to begin after financing. No month for the start of work was found.",
+       "sources": [
+        "https://www.chron.com/business/energy/article/Nearly-1B-Gulf-Coast-Ammonia-plant-in-Texas-City-14958561.php"
+       ],
+       "note": "A January 2020 news story says construction was about to begin."
+      }
+     ],
+     "note": "Status:\n- Open the EIA-860M monthly file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. The row for plant 69173, Air Products Texas City, generator TXCTY, reads: status Operating, nameplate 65.2 MW, prime mover ST, Operating Month 3, Operating Year 2025.\n- This is the only source that says the unit is operating, so the change from construction is a single-source change.\n- A Yara press release from July 2026 at https://www.yara.com/corporate-releases/yara-acquires-gulf-coast-ammonia-plant/ says the Gulf Coast Ammonia plant itself is 'currently in commissioning' and that utilities come from Air Products under a long-term contract. So the ammonia plant is still ramping up while the power unit is listed as operating."
+    },
+    "Capacity (MW)": {
+     "value": "65.2",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 69173 Air Products Texas City, generator TXCTY, status OP, nameplate 65.2 MW, steam turbine prime mover ST, operating March 2025, Galveston County.\n- GEM shows 60.0 MW. The EIA nameplate of 65.2 MW is the electrical nameplate, so it replaces the older figure."
+    },
+    "Status Detail": {
+     "value": "March 2025: the EIA monthly generator inventory lists the Air Products steam turbine generator at the Texas City ammonia plant as operating. In July 2026 Yara said the ammonia plant was still in commissioning.",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.yara.com/corporate-releases/yara-acquires-gulf-coast-ammonia-plant/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.yara.com/corporate-releases/yara-acquires-gulf-coast-ammonia-plant/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Status Detail:\n- New line for the top of the box. The first sentence comes from the Operating sheet of https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 69173, generator TXCTY, Operating Year 2025, Operating Month 3.\n- The second sentence comes from https://www.yara.com/corporate-releases/yara-acquires-gulf-coast-ammonia-plant/, the bullet that starts 'The plant is currently in commissioning'."
+    },
+    "Turbine/Engine Technology": {
+     "value": "steam turbine",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.airproducts.com/company/news-center/2020/01/0108-air-products-to-build-its-largest-smr-to-supply-gulf-coast-ammonia"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.airproducts.com/company/news-center/2020/01/0108-air-products-to-build-its-largest-smr-to-supply-gulf-coast-ammonia",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Technology:\n- The Air Products press release from January 2020 at https://www.airproducts.com/company/news-center/2020/01/0108-air-products-to-build-its-largest-smr-to-supply-gulf-coast-ammonia says Air Products will 'own and operate a steam turbine generator to supply power and other utilities' to the ammonia plant.\n- The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists prime mover ST for generator TXCTY. This also replaces the dead podcast link already in the box."
+    },
+    "Owner(s)": {
+     "value": "Air Products and Chemicals Inc [100%]",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Owner:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 69173 lists the entity 'Air Products & Chemicals Inc'. This matches what GEM already shows, so only the source is added."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.airproducts.com/company/news-center/2020/01/0108-air-products-to-build-its-largest-smr-to-supply-gulf-coast-ammonia"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.airproducts.com/company/news-center/2020/01/0108-air-products-to-build-its-largest-smr-to-supply-gulf-coast-ammonia",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- The Air Products press release from January 2020 at https://www.airproducts.com/company/news-center/2020/01/0108-air-products-to-build-its-largest-smr-to-supply-gulf-coast-ammonia says the steam turbine generator will 'supply power and other utilities' to the ammonia plant. That is routine supply, not backup, so no stays.\n- The release does not use the word backup, so this is implied rather than stated."
+    }
+   },
+   "not_found": [
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "CHP",
+    "Operator(s)",
+    "Captive industry use",
+    "Captive industry type"
+   ],
+   "notes": "EIA now lists this unit as operating since March 2025 at 65.2 MW. The unit burns waste heat from the hydrogen plant according to EIA (energy source WH), while GEM shows natural gas. I left the fuel alone and raised a question. I found no turbine maker, no operator and no document that states CHP. Start year is not set until the status change is accepted. If operating is accepted, the start year is 2025."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "29.38220",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.google.com/maps/search/?api=1&query=29.38220,-94.90000"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Location:\n- The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx gives latitude 29.3822 and longitude -94.9 for plant 69173 on the Operating sheet.\n- A satellite picture centered on that point shows an industrial plant with stacks and a steam plume at the crosshair, beside a switchyard. Imagery date is unknown."
+  },
+  "Longitude": {
+   "value": "-94.90000",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.google.com/maps/search/?api=1&query=29.38220,-94.90000"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "See Latitude."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.google.com/maps/search/?api=1&query=29.38220,-94.90000"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Route: coordinates published by a government body (EIA), and the plant footprint is visible in satellite imagery at that point. The point is about 140 meters from GEM's old point."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001028318",
+   "concern_type": "identity",
+   "question": "Is EIA plant 54253 S&L Cogeneration this plant?",
+   "finding": "EIA plant 54253 in Galveston County has generator GEN1, 55 MW, retired in 2008, and sits about 0.4 km from GEM's old point. It is an older cogeneration unit, retired long before this project. The matching EIA record is plant 69173, Air Products Texas City, generator TXCTY.",
+   "recommendation": "Do not link plant 54253. Put EIA plant code 69173 and generator ID TXCTY in Other IDs for this plant and its unit.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Retired sheet for plant 54253 and the Operating sheet for plant 69173.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001028318",
+   "concern_type": "Fuel",
+   "question": "Should this unit's fuel be waste heat rather than natural gas?",
+   "finding": "The EIA table lists energy source WH, waste heat, for generator TXCTY, with steam turbine prime mover. GEM shows natural gas.",
+   "recommendation": "Ask the project manager whether waste-heat steam units belong in this tracker. Leave the fuel unchanged until then.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 69173, column Energy Source Code.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Air Products and Chemicals Inc",
+   "role": "owner",
+   "lookup_result": "Already the owner in GEM; no new entity needed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 69173 row."
+  },
+  {
+   "url": "https://www.yara.com/corporate-releases/yara-acquires-gulf-coast-ammonia-plant/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Commissioning statement."
+  },
+  {
+   "url": "https://www.airproducts.com/company/news-center/2020/01/0108-air-products-to-build-its-largest-smr-to-supply-gulf-coast-ammonia",
+   "used_for": [
+    "Turbine/Engine Technology",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Steam turbine generator sentence."
+  },
+  {
+   "url": "https://www.chron.com/business/energy/article/Nearly-1B-Gulf-Coast-Ammonia-plant-in-Texas-City-14958561.php",
+   "used_for": [
+    "construction milestone"
+   ],
+   "outcome": "verified",
+   "note": "Jan 2020 story."
+  },
+  {
+   "url": "https://thehydrogenpodcast.com/thp-e173-could-air-products-become-the-largest-hydrogen-player-in-the-world/",
+   "used_for": [
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing dead link, not retried; a saved copy is already staged and the value is now supported by the press release."
+  }
+ ],
+ "location": {
+  "method": "published",
+  "location_route": "The EIA generator inventory publishes coordinates for this plant and a satellite view shows the plant footprint there.",
+  "moved_m": 140,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_TX/maps/L100001023663_1.png",
+  "needs_review": false,
+  "review_note": ""
+ }
+}

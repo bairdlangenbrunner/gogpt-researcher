@@ -1,0 +1,126 @@
+{
+ "meta": {
+  "plant_id": "L100000402062",
+  "plant_name": "Forney energy center",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:53:49-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401940",
+   "unit_name": "BLK1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026) at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the generators of this unit as operating. Plant 55480, generators U1, U2, U3 and ST1, 188.2 MW each and 382.5 MW, operating since 2003. No retirement or planned retirement date is shown."
+    },
+    "Notes": {
+     "value": "RN100213420",
+     "refs": [
+      "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100213420&$limit=3"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100213420&$limit=3",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100213420&$limit=3 . The row for RN100213420 is named FORNEY POWER PLANT at 13770 W US HIGHWAY 80, Forney, Kaufman County. La Frontera Holdings LLC is listed as customer with air permit 41953. That matches the plant owner. Add this number on its own line above the existing Notes text, which is blank."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Backup Power: I found no document that states whether this unit is a backup unit. The EIA table and the state air permit registry do not carry that field. The value stays as it is."
+  },
+  {
+   "gem_unit_id": "G100000401941",
+   "unit_name": "BLK2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026) at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the generators of this unit as operating. Plant 55480, generators U4, U5, U6 and ST2, operating since 2003. No retirement or planned retirement date is shown."
+    },
+    "Notes": {
+     "value": "RN100213420",
+     "refs": [
+      "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100213420&$limit=3"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100213420&$limit=3",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100213420&$limit=3 . The row for RN100213420 is named FORNEY POWER PLANT at 13770 W US HIGHWAY 80, Forney, Kaufman County. La Frontera Holdings LLC is listed as customer with air permit 41953. That matches the plant owner. Add this number on its own line above the existing Notes text, which is blank."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Backup Power: I found no document that states whether this unit is a backup unit. The EIA table and the state air permit registry do not carry that field. The value stays as it is."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Opened the Operating sheet and filtered on the EIA plant code."
+  },
+  {
+   "url": "https://data.texas.gov/resource/t34q-qzi3.json?ref_num_txt=RN100213420&$limit=3",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Texas Central Registry open data, a saved-safe route while the TCEQ sites were down."
+  }
+ ]
+}

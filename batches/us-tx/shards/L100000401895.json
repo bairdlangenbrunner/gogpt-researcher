@@ -1,0 +1,121 @@
+{
+ "meta": {
+  "plant_id": "L100000401895",
+  "plant_name": "San Jacinto County peaking facility",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:03:46-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402807",
+   "unit_name": "SJC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026), Operating sheet, lists this unit as operating.\n\nStatus:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the Operating sheet. Row: Plant 56603, generator SJC1, status (OP) Operating, nameplate 85.0 MW, operating year 2001, planned retirement blank, owner East Texas Electric Coop, Inc.\n- No retirement, planned retirement date, mothballing or owner change appears for this unit."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still operating in the newest EIA monthly table. I found no document that states whether it is a backup unit. The plant sells to the grid and EIA lists it as an electric utility generator."
+  },
+  {
+   "gem_unit_id": "G100000402808",
+   "unit_name": "SJC2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026), Operating sheet, lists this unit as operating.\n\nStatus:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the Operating sheet. Row: Plant 56603, generator SJC2, status (OP) Operating, nameplate 85.0 MW, operating year 2001, planned retirement blank, owner East Texas Electric Coop, Inc.\n- No retirement, planned retirement date, mothballing or owner change appears for this unit."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still operating in the newest EIA monthly table. I found no document that states whether it is a backup unit. The plant sells to the grid and EIA lists it as an electric utility generator."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402807",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Can Backup Power no for unit SJC1 be sourced?",
+   "finding": "I looked for a document that says whether this unit is a backup unit and found none. The EIA-860M table for October 2026 lists it as an operating electric utility gas turbine with no backup flag.",
+   "recommendation": "Leave Backup Power as no. I searched the EIA monthly table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Operating sheet, plant 56603, generator SJC1) and an East Texas Electric Cooperative web page and found no document that states the value, so ask the cooperative or check the Texas air permit once the state environmental agency's site is back.",
+   "note": "The Texas Commission on Environmental Quality had a cyber incident on December 10, 2026 and its permit pages did not load, so its air permits for regulated entity RN105295927 could not be opened. Web searches by the fetch tool were blocked, and the cooperative's home page held nothing on this plant.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000402808",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Can Backup Power no for unit SJC2 be sourced?",
+   "finding": "I looked for a document that says whether this unit is a backup unit and found none. The EIA-860M table for October 2026 lists it as an operating electric utility gas turbine with no backup flag.",
+   "recommendation": "Leave Backup Power as no. I searched the EIA monthly table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Operating sheet, plant 56603, generator SJC2) and an East Texas Electric Cooperative web page and found no document that states the value, so ask the cooperative or check the Texas air permit once the state environmental agency's site is back.",
+   "note": "The Texas Commission on Environmental Quality had a cyber incident on December 10, 2026 and its permit pages did not load, so its air permits for regulated entity RN105295927 could not be opened. Web searches by the fetch tool were blocked, and the cooperative's home page held nothing on this plant.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026 file loaded and read; plant 56603 rows for SJC1 and SJC2 shown operating."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN105295927",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ was down after its December 10, 2026 cyber incident. The fetch ladder returned HTTP 000 and no Wayback copy exists. The harvest names RN105295927 by name and county match for East Texas Electric Cooperative; not confirmed, so not staged in Notes."
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "plant_id": "L100000402482",
+  "plant_name": "Houston Chemical Complex Battleground power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:57:29-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401699",
+   "unit_name": "CC1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power. Open the EIA-860M file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 50043, generators GT1, GT2, GT3 and ST, unit code CC1, all listed as operating, natural gas fired combined cycle, total 381 MW. The sector column reads \"Industrial CHP\", which means the unit sells or supplies power routinely and is not listed as an emergency or standby set. No document states the word backup either way, so this only implies the value no."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire",
+    "Latest Activity"
+   ],
+   "notes": "The EIA-860M file for October 2026 still lists all four generators of this block as operating at plant 50043, owner Oxy Vinyls LP, summing to 380.7 MW. No retirement, mothballing or planned retirement was found. OxyChem was sold to Berkshire Hathaway on January 2, 2026 (Business Wire release at https://www.businesswire.com/news/home/20260102535163/en/Berkshire-Hathaway-Inc.-Completes-Acquisition-of-OxyChem). The release does not name this plant, so the owner is left as it is."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026 loads; rows read with python."
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20260102535163/en/Berkshire-Hathaway-Inc.-Completes-Acquisition-of-OxyChem",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Names OxyChem sale, not this plant; background only."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ was down after its December 10, 2026 cyber incident. The page fetch gave HTTP 000 and no Wayback copy exists for the exact address. A person can file a TCEQ records request or retry when the site returns."
+  }
+ ]
+}

@@ -5,9 +5,12 @@ Read every plan below in full. For each one, find the preferred or recommended p
 ## El Paso Electric Company: 2025 IRP (New Mexico), case 24-00260-UT
 Answer key: `plan El Paso Electric Company`.
 - Document 1: https://www.epelectric.com/el-paso-electric/uploads/2025/24-00260-UT-2025-09-02-EPE-Integrated-Resource-Plan-Report.pdf (read, 1234 pages; text saved at scopes/us-tx/work/irp/epe/1.txt)
+- Document 2: https://www.epelectric.com/el-paso-electric/uploads/59690-epes-copperhead-and-black-mountain-ccn-petition-attachment-a-1.pdf (read, 22 pages; text saved at scopes/us-tx/work/irp/epe/2.txt)
+- Document 3: https://www.wecc.org/sites/default/files/documents/progress_report/2026/EPE%202026%20APR.pdf (read, 7 pages; text saved at scopes/us-tx/work/irp/epe/3.txt)
+- Document 4: https://www.epelectric.com/el-paso-electric/uploads/el-paso-electric-2025-rfp.pdf (read, 45 pages; text saved at scopes/us-tx/work/irp/epe/4.txt)
 - A newer plan may exist. Check: https://gridworks.org/initiatives/epe-irp/ mentions a 2026 plan
 - Pages that name the preferred or recommended plan (document:page): 1:121
-- 57 lines name gas or oil with a megawatt figure. The first ones:
+- 62 lines name gas or oil with a megawatt figure. The first ones:
   - 1:9: Table 48: New Mexico Nameplate Resource Additions - Least-Cost + REA vs CC with Carbon
   - 1:9: Table 50: New Mexico Accredited Resource Additions - Least-Cost + REA vs CC with Carbon
   - 1:9: Table 51: New Mexico Nameplate Resource Additions – Least-Cost + REA vs Low Natural Gas
@@ -37,9 +40,10 @@ Answer key: `plan El Paso Electric Company`.
 ## Southwestern Public Service Company: 2026 IRP (filed in New Mexico for its New Mexico and Texas customers), case 25-00076-UT
 Answer key: `plan Southwestern Public Service Company`.
 - Document 1: scopes/us-nm/work/psc/25-00076-UT/DOC-000532299-26_2026_INTEGRATED_RESOURCE_PLAN.txt (read, 2426 pages; text saved at scopes/us-tx/work/irp/sps/1.txt)
+- Document 2: https://opsportal.spp.org/documents/studies/files/2025_Generation_Studies/ERAS-2025-016%20FS%20-%20Draft%20-%20combined.pdf (read, 12 pages; text saved at scopes/us-tx/work/irp/sps/2.txt)
 - Pages that name the preferred or recommended plan (document:page): 1:48, 1:136, 1:211, 1:215, 1:218, 1:226, 1:302, 1:303, 1:308, 1:347, 1:501, 1:641, 1:665, 1:695, 1:696, 1:697, 1:699, 1:709, 1:717, 1:726, 1:1548, 1:2080, 1:2081, 1:2090, 1:2091, 1:2151, 1:2153
 - Named sites in gas lines that match no GEM plant (document:page): Blackhawk Station 2 (1:50)
-- 428 lines name gas or oil with a megawatt figure. The first ones:
+- 429 lines name gas or oil with a megawatt figure. The first ones:
   - 1:8: 9.7 (b) Quay Replacement with Combustion Turbine .................................................... 208
   - 1:25: HC Gas-to-Hydrogen Conversion
   - 1:32: natural gas and market-energy prices, the model selects more thermal generation and fewer renewable
@@ -74,8 +78,10 @@ Answer key: `plan Entergy Texas, Inc.`.
 - Document 4: https://interchange.puc.texas.gov/Documents/56693_473_1538229.PDF (read, 27 pages; text saved at scopes/us-tx/work/irp/eti/4.txt)
 - Document 5: https://interchange.puc.texas.gov/Documents/56693_484_1564460.PDF (read, 28 pages; text saved at scopes/us-tx/work/irp/eti/5.txt)
 - Document 6: https://rfp.entergy.com/ENTRFP/SEND/2026eticcctrfp/Documents/Notice%20of%20Intent%20to%20Issue%20a%20Request%20for%20Proposals.pdf (read, 4 pages; text saved at scopes/us-tx/work/irp/eti/6.txt)
+- Document 7: https://rfp.entergy.com/ENTRFP/SEND/2026eticcctrfp/Documents/Main%20Body.pdf (read, 47 pages; text saved at scopes/us-tx/work/irp/eti/7.txt)
+- Document 8: https://rfp.entergy.com/ENTRFP/SEND/2026eticcctrfp/Documents/2026%20ETI%20CCCT%20RFP%20Bidder%20Conference%20Presentation.pdf (read, 33 pages; text saved at scopes/us-tx/work/irp/eti/8.txt)
 - Pages that name the preferred or recommended plan (document:page): 2:16
-- 51 lines name gas or oil with a megawatt figure. The first ones:
+- 56 lines name gas or oil with a megawatt figure. The first ones:
   - 1:2: Power Station ("Legend"), a 754 megawatt ("MW") combined-cycle combustion turbine [GEM: Legend power station L100001023653]
   - 1:2: ("CCCT") resource, which will be enabled with carbon capture and storage ("CCS") and hydrogen
   - 1:2: ("Lone Star"V a 453 MW simple-cycle combustion turbine ("CT"), which will be enabled with
@@ -141,7 +147,8 @@ Answer key: `plan Southwestern Electric Power Company`.
 Answer key: `plan Austin Energy`.
 - Document 1: https://austinenergy.com/-/media/Project/Websites/AustinEnergy/About/PDFs/Austin-Energy-Resource-Generation-and-Climate-Protection-Plan-2035.pdf?rev=e5b94823f2b44098af37946e8bd1dd21&sc_lang=en&hash=BE389C117D22951C25B67AA618ED3661 (read, 69 pages; text saved at scopes/us-tx/work/irp/austin-energy/1.txt)
 - Document 2: https://austinenergy.com/-/media/Project/Websites/AustinEnergy/About/PDFs/Austin-Energy-Resource-Generation-and-Climate-Protection-Plan-2025--Appendix.pdf?rev=f383478051da463f955d4d56a93054e3&sc_lang=en&hash=7B8131F1D8C6BA08082F603EE1B6D99F (read, 213 pages; text saved at scopes/us-tx/work/irp/austin-energy/2.txt)
-- 116 lines name gas or oil with a megawatt figure. The first ones:
+- Document 3: https://austinenergy.com/about/news/news-releases/2026/Austin-Energy-reliable-clean-energy-future (read, 1 pages; text saved at scopes/us-tx/work/irp/austin-energy/3.txt)
+- 119 lines name gas or oil with a megawatt figure. The first ones:
   - 1:5: tracking avoided greenhouse gas for our energy efficiency programs. We will continue to
   - 1:6: 2035 Plan allows Austin Energy to consider adding natural gas generation, only as that relates to more
   - 1:24: Wind Solar Natural Gas Coal Nuclear Biomass Storage
@@ -243,6 +250,22 @@ Answer key: `plan Southwest Power Pool (system planner)`.
   - 1:75: Combined Cycle $29.96 $38.82
   - 1:75: CT (Combined Turbine) Gas $42.60 $53.59
   - 1:75: ST Gas $36.06 $53.84
+
+## Golden Spread Electric Cooperative, Inc.: 2026 request for proposals for capacity from June 2031 (no stand-alone plan), case GSEC 2026 RFP
+Answer key: `plan Golden Spread Electric Cooperative, Inc.`.
+- Document 1: https://www.acespower.com/wp-content/uploads/2026/01/GSEC-2026-RFP.pdf (read, 9 pages; text saved at scopes/us-tx/work/irp/gsec/1.txt)
+- 1 lines name gas or oil with a megawatt figure. The first ones:
+  - 1:3: including natural‑gas-fueled combined‑cycle plants, quick‑start gas engines, and wind
+
+## New Braunfels Utilities: 2026 power supply request for proposals, up to 250 MW dispatchable (no stand-alone plan), case NBU 2026 power supply RFP
+Answer key: `plan New Braunfels Utilities`.
+- Document 1: https://www.acespower.com/wp-content/uploads/2026/04/NBU-2026-Power-Supply-RFP-Final.pdf (read, 19 pages; text saved at scopes/us-tx/work/irp/nbu/1.txt)
+- 0 lines name gas or oil with a megawatt figure. The first ones:
+
+## Lower Colorado River Authority: Fiscal year 2027 business and capital plan (Timmerman Power Plant second unit online), case LCRA board approval of the fiscal year 2027 budget
+Answer key: `plan Lower Colorado River Authority`.
+- Document 1: https://www.lcra.org/?p=42062 (read, 1 pages; text saved at scopes/us-tx/work/irp/lcra/1.txt)
+- 0 lines name gas or oil with a megawatt figure. The first ones:
 
 ## Corrections for the US IRPs tab
 

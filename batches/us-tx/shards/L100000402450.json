@@ -1,0 +1,179 @@
+{
+ "meta": {
+  "plant_id": "L100000402450",
+  "plant_name": "Sweeny cogeneration facility",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:06:45-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403885",
+   "unit_name": "GEN1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating, lists plant 55015, generator GEN1, nameplate 143.0 MW, operating year 1997 as (OP) Operating with no planned retirement year. The Planned, Retired and Canceled or Postponed sheets hold no row for this plant. I found no retirement, mothballing or ownership change announced since the last update."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still operating. No document I found states whether it serves as backup power, so Backup Power is not reported."
+  },
+  {
+   "gem_unit_id": "G100000403886",
+   "unit_name": "GEN2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating, lists plant 55015, generator GEN2, nameplate 143.0 MW, operating year 1997 as (OP) Operating with no planned retirement year. The Planned, Retired and Canceled or Postponed sheets hold no row for this plant. I found no retirement, mothballing or ownership change announced since the last update."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still operating. No document I found states whether it serves as backup power, so Backup Power is not reported."
+  },
+  {
+   "gem_unit_id": "G100000403887",
+   "unit_name": "GEN3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating, lists plant 55015, generator GEN3, nameplate 143.0 MW, operating year 1997 as (OP) Operating with no planned retirement year. The Planned, Retired and Canceled or Postponed sheets hold no row for this plant. I found no retirement, mothballing or ownership change announced since the last update."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still operating. No document I found states whether it serves as backup power, so Backup Power is not reported."
+  },
+  {
+   "gem_unit_id": "G100000403888",
+   "unit_name": "GEN4",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating, lists plant 55015, generator GEN4, nameplate 143.0 MW, operating year 2000 as (OP) Operating with no planned retirement year. The Planned, Retired and Canceled or Postponed sheets hold no row for this plant. I found no retirement, mothballing or ownership change announced since the last update."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still operating. No document I found states whether it serves as backup power, so Backup Power is not reported."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403885",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there any document that states Backup Power for the Sweeny units?",
+   "finding": "I searched the EIA-860M table for October 2026, a GridInfo plant page at https://www.gridinfo.com/plant/sweeny-cogen-facility/55015 and a Power Engineering article at https://www.power-eng.com/coal/plant-decommissioning/1st-us-merchant-plant-dedicated/. None of them says anything about backup power use.",
+   "recommendation": "Leave Backup Power as no. The plant is a cogeneration plant serving the Sweeny refinery and the grid, so it is not a backup fleet.",
+   "note": "The Texas Commission on Environmental Quality site was down after the cyber incident of December 10, 2026, so its air permit files were not opened. A person could check those permits later.",
+   "refs": [
+    "https://www.gridinfo.com/plant/sweeny-cogen-facility/55015",
+    "https://www.power-eng.com/coal/plant-decommissioning/1st-us-merchant-plant-dedicated/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000403885",
+   "concern_type": "other",
+   "question": "Should the regulated entity number RN100217033 go in the Notes for Sweeny?",
+   "finding": "The harvest of the Texas Central Registry matched the name Sweeny Cogeneration Facility in Old Ocean, Brazoria County, to RN100217033. The registered company is Central and South West Services Inc, an older owner name.",
+   "recommendation": "Add a Notes line RN100217033 above the existing Notes text, after confirming the site at Old Ocean in the Central Registry open data on data.texas.gov.",
+   "note": "The harvest file scopes/us-tx/work/permits/L100000402450.md lists the match. I did not open the Central Registry page myself because of the Texas Commission on Environmental Quality outage. The ERCOT queue entries 26INR0408, 27INR0095 and 30INR0073 in the brief are at other locations (Nash to W A Parish line and a TNMP substation), so I did not link them to this plant.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet for plant 55015."
+  },
+  {
+   "url": "https://www.gridinfo.com/plant/sweeny-cogen-facility/55015",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Lead page only. Says nothing on backup power."
+  },
+  {
+   "url": "https://www.power-eng.com/coal/plant-decommissioning/1st-us-merchant-plant-dedicated/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Background on plant. No backup power statement."
+  }
+ ]
+}

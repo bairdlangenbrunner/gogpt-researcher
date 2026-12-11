@@ -1,13 +1,13 @@
 # Links already in the database: Texas
 
-Read 2026-12-10. 605 unit rows, 511 distinct web addresses in the Data Source boxes (hydrogen boxes skipped).
+Read 2026-12-11. 605 unit rows, 511 distinct web addresses in the Data Source boxes (hydrogen boxes skipped).
 
 - Live: 339
-- Gone from the old address: 164
+- Gone from the old address: 166
   - With a saved copy that shows the value: 36
-  - Without one: 128 (82 of the gone addresses have no saved copy at all, 9 could not be looked up because the archive refused)
+  - Without one: 130 (84 of the gone addresses have no saved copy at all)
 - Refuse robots or need a sign-in, so not judged: 1
-- Could not tell (server errors and similar, try again later): 7
+- Could not tell (server errors and similar, try again later): 5
 
 ## Gone links by site
 
@@ -19,6 +19,7 @@ Read 2026-12-10. 605 unit rows, 511 distinct web addresses in the Data Source bo
 | netpower.com | 5 | 3 | 2 |
 | gisweb.tceq.texas.gov | 2 | 2 | 0 |
 | www.calpine.com | 4 | 2 | 1 |
+| www15.tceq.texas.gov | 2 | 2 | 0 |
 | cloudburstdc.com | 1 | 1 | 1 |
 | esgreview.net | 1 | 1 | 0 |
 | finance.yahoo.com | 2 | 1 | 1 |
@@ -346,7 +347,7 @@ These were added to the staging file.
 - Port Of Brownsville Energy Complex, unit 1, Status Data Source: https://www.greencarcongress.com/2024/06/20240609-element.html  
   saved copy: https://web.archive.org/web/20250914154051/https://www.greencarcongress.com/2024/06/20240609-element.html
 
-## Gone links the sweep must replace (925 unit boxes)
+## Gone links the sweep must replace (938 unit boxes)
 
 Each of these needs a new source for the same value. The old link stays in the box.
 
@@ -2185,20 +2186,46 @@ Each of these needs a new source for the same value. The old link stays in the b
 - ABI-1 Electric Generating Unit power plant, unit 2, Turbine/Engine Equipment Data Source (Equipment Manufacturer/Model: INNIO Jenbacher): https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/402091-ac.pdf  
   missing expected content: ['ABI-1', 'INNIO Jenbacher']
 - Big Hill Energy Power Plant, unit 1, Capacity Data Source (Capacity (MW): 1001.0): https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/403938-ac.pdf  
-  PDF has no extractable text (scanned/image PDF, or the poppler pdftotext CLI is unavailable)
+  missing expected content: ['Big', '1001']
 - Big Hill Energy Power Plant, unit 1, Status Data Source (Status: pre-construction): https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/403938-ac.pdf  
-  PDF has no extractable text (scanned/image PDF, or the poppler pdftotext CLI is unavailable)
+  missing expected content: ['Big', 'pre-construction']
 - Big Hill Energy Power Plant, unit 1, Turbine/Engine Technology Data Source (Turbine/Engine Technology: combined cycle): https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/403938-ac.pdf  
-  PDF has no extractable text (scanned/image PDF, or the poppler pdftotext CLI is unavailable)
+  missing expected content: ['Big', 'combined cycle']
 - Big Hill Energy Power Plant, unit 1, Turbine/Engine Equipment Data Source (Equipment Manufacturer/Model: Doosan Enerbility Co.: DGT6-300H S2): https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/403938-ac.pdf  
-  PDF has no extractable text (scanned/image PDF, or the poppler pdftotext CLI is unavailable)
+  missing expected content: ['Big', 'DGT6-300H S2']
 - Big Hill Energy Power Plant, unit 1, Start Year Data Source (Start year: 2029): https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/403938-ac.pdf  
-  PDF has no extractable text (scanned/image PDF, or the poppler pdftotext CLI is unavailable)
+  missing expected content: ['Big', '2029']
 - Prairie Energy Center, unit 1, Capacity Data Source (Capacity (MW): 1264.0): https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/407249-ac.pdf  
   no saved copy
 - Prairie Energy Center, unit 1, Status Data Source (Status: pre-construction): https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/407249-ac.pdf  
   no saved copy
 - Prairie Energy Center, unit 1, Turbine/Engine Technology Data Source (Turbine/Engine Technology: combined cycle): https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/407249-ac.pdf  
+  no saved copy
+- Aegle Power Generation Station, unit CC1, Operators Data Source (Operator(s): RGV Power): https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=cust.showSingleCust&princ_id=782496052023037  
+  no saved copy
+- Aegle Power Generation Station, unit CC1, Owners Data Source (Owner(s): RGV Power LLC [100%]): https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=cust.showSingleCust&princ_id=782496052023037  
+  no saved copy
+- Aegle Power Generation Station, unit CC_set, Operators Data Source (Operator(s): RGV Power): https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=cust.showSingleCust&princ_id=782496052023037  
+  no saved copy
+- Aegle Power Generation Station, unit CC_set, Owners Data Source (Owner(s): RGV Power LLC [100%]): https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=cust.showSingleCust&princ_id=782496052023037  
+  no saved copy
+- Imperial power station, unit 1, Location Data Source (Location accuracy: exact): https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284  
+  no saved copy
+- NRG Jewett Energy Center, unit 1, Owners Data Source (Owner(s): NRG Jewett Energy Center LLC [100%]): https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284  
+  no saved copy
+- NRG Jewett Energy Center, unit 1, Location Data Source (Location accuracy: exact): https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284  
+  no saved copy
+- NRG Jewett Energy Center, unit 2, Owners Data Source (Owner(s): NRG Jewett Energy Center LLC [100%]): https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284  
+  no saved copy
+- NRG Jewett Energy Center, unit 2, Location Data Source (Location accuracy: exact): https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284  
+  no saved copy
+- NRG Jewett Energy Center, unit 3, Owners Data Source (Owner(s): NRG Jewett Energy Center LLC [100%]): https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284  
+  no saved copy
+- NRG Jewett Energy Center, unit 3, Location Data Source (Location accuracy: exact): https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284  
+  no saved copy
+- NRG Jewett Energy Center, unit 4, Owners Data Source (Owner(s): NRG Jewett Energy Center LLC [100%]): https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284  
+  no saved copy
+- NRG Jewett Energy Center, unit 4, Location Data Source (Location accuracy: exact): https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284  
   no saved copy
 
 ## Not judged
@@ -2215,7 +2242,3 @@ Each of these needs a new source for the same value. The old link stays in the b
   HTTP 400
 - blocked: https://www.caseyind.com/news/casey-industrial-awarded-newman-unit-6-construction-project/  
   HTTP 403
-- unclear: https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=cust.showSingleCust&princ_id=782496052023037  
-  HTTP 522
-- unclear: https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284  
-  HTTP 522

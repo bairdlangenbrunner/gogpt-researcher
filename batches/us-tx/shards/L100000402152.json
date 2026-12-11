@@ -1,0 +1,156 @@
+{
+ "meta": {
+  "plant_id": "L100000402152",
+  "plant_name": "Barney M Davis power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:47:53-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403286",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 4939, generator 1, status OP, nameplate 352.0 MW, steam turbine, operating May 1974. The status column reads '(OP) Operating' and no planned retirement year is given. This confirms the unit is still operating and that no retirement, mothballing or planned retirement is listed."
+    },
+    "Capacity (MW)": {
+     "value": "352.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "On the same sheet, plant 4939 generator 1 shows a nameplate of 352.0 MW. This matches the tracker value."
+    },
+    "Notes": {
+     "value": "RN100642040",
+     "refs": [
+      "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100642040&$limit=5"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100642040&$limit=5",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the Texas Central Registry open data at https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100642040&$limit=5 and read the row with reg_ent_name BARNEY DAVIS ENERGY CENTER at 4301 Waldron Rd, Corpus Christi, Nueces County, industry 221112 Fossil Fuel Electric Power Generation, regulated entity number RN100642040, with the customer Barney M Davis LP. The harvest's name match missed it because the registry spells the site Barney Davis. Add the line RN100642040 above the existing Notes text, which stays word for word. The TCEQ site was down on December 10, 2026, so the open data was used."
+    }
+   },
+   "not_found": [
+    "Backup Power: no document found that states a value; the EIA table has no backup field and no owner page or air permit was opened for this check"
+   ],
+   "notes": "The EIA table for October 2026 lists this unit as operating with no planned retirement. I did not search for a Backup Power document because the task for this plant was the operating check, and I found no document that states it."
+  },
+  {
+   "gem_unit_id": "G100000401696",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 4939, generators 2, 3 and 4 share unit code CC1. Statuses are all OP. The status column reads '(OP) Operating' and no planned retirement year is given. This confirms the unit is still operating and that no retirement, mothballing or planned retirement is listed."
+    },
+    "Capacity (MW)": {
+     "value": "730.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Generators 2, 3 and 4 show nameplates of 351.0 MW, 189.6 MW and 189.6 MW. They sum to 730.2 MW, which matches the tracker value of 730.0 MW within rounding."
+    }
+   },
+   "not_found": [
+    "Backup Power: no document found that states a value; the EIA table has no backup field and no owner page or air permit was opened for this check"
+   ],
+   "notes": "The EIA table for October 2026 lists all three generators of the combined cycle block as operating, with no planned retirement."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403286",
+   "concern_type": "Notes",
+   "question": "Should RN100642040 be added to Notes for Barney M Davis?",
+   "finding": "The Texas Central Registry open data lists BARNEY DAVIS ENERGY CENTER at 4301 Waldron Rd, Corpus Christi, as RN100642040 with the customer Barney M Davis LP. The harvest's registry table missed it because of the spelling.",
+   "recommendation": "Add RN100642040 as a new top line in Notes. It is already staged as an edit.",
+   "note": "Searched the Central Registry open data for Davis sites in Nueces County and found this one. ERCOT queue entries 27INR0337 and 28INR0121 are for the Jalisco Cogen and Jalisco Peaker projects of HEP Power Generation LLC at the Javelina 138 kV point, at 167.8 MW and 183.6 MW with an in-service date of May 2029. The December 1, 2026 ERCOT report names a different applicant and project name than this plant, which CPS Energy owns, so I did not add them to Notes. They are staged as a separate new plant.",
+   "refs": [
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100642040&$limit=5"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and read with python; Operating sheet rows for plant 4939."
+  },
+  {
+   "url": "https://www.publicpower.org/periodical/article/cps-energy-completes-acquisition-natural-gas-plants",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Existing owner source; page names Barney Davis and Talen. Passes the check."
+  }
+ ]
+}

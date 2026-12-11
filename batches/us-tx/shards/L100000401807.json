@@ -1,0 +1,155 @@
+{
+ "meta": {
+  "plant_id": "L100000401807",
+  "plant_name": "Rio Nogales power project",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:11:33-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401813",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.eia.gov/electricity/data/eia923/xls/f923_2025.zip"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia923/xls/f923_2025.zip",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists CTG1, CTG2, CTG3 and STG1 at plant 55137 as Operating. The 2025 EIA-923 table at https://www.eia.gov/electricity/data/eia923/xls/f923_2025.zip shows net generation in nearly every month of 2025 for plant 55137, with low months in March and October to November that look like outages.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2002,
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA-860M table lists all four generators with operating month 5 and operating year 2002."
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "1108.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the October 2026 EIA-860M file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 55137 Rio Nogales Power Project. Generators CTG1 at 223.5 MW, CTG2 at 222.0 MW, CTG3 at 223.5 MW and STG1 at 439.0 MW add up to 1108.0 MW. All four are Natural Gas Fired Combined Cycle in unit code CC1. GEM shows 940.0 MW from an old 2019 table. The EIA nameplate is the equipment rating, which is what we record."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia923/xls/f923_2025.zip"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia923/xls/f923_2025.zip",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the 2025 EIA-923 generation workbook at https://www.eia.gov/electricity/data/eia923/xls/f923_2025.zip, file EIA923_Schedules_2_3_4_5_M_12_2025_Final.xlsx, first sheet, and find the rows for plant 55137. Net generation is reported in every month of 2025 for the main units. A plant that runs all year is routine generation and not a backup set, so Backup Power stays no. The file does not use the word backup, so this is an inference."
+    },
+    "Notes": {
+     "value": "RN100218742",
+     "refs": [
+      "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN100218742"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN100218742",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN100218742. The Texas Commission on Environmental Quality Central Registry open data row for RN100218742 is named RIO NOGALES POWER STATION in Guadalupe County, city Seguin. The entry is held by SA POWER ACQUISITION I LLC. The Commission's own sites were down on December 10, 2026, so this open data copy was used."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The October 2026 EIA-860M table lists the unit as operating with no planned retirement year. No retirement, mothballing or ownership change was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401813",
+   "concern_type": "existence",
+   "question": "Do the ERCOT queue entries near Rio Nogales describe new units at this plant?",
+   "finding": "The Electric Reliability Council of Texas queue lists three gas requests of 3.1 MW at Rio Nogales Substation and five gas requests of 400.1 MW at Zorn Substation, each queued July 10, 2026. The queue page is https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933. A queue entry names a substation and not a plant.",
+   "recommendation": "Leave GEM as is for now. Ask the project manager whether CPS Energy has announced an expansion at Seguin, since I found none.",
+   "note": "A search for a Rio Nogales expansion found only a CPS Energy job posting from July 2026 and old purchase news. I did not find any filing that ties these queue requests to this plant. The 3.1 MW entries are under the 50 MW threshold. The Zorn Substation entries are 400.1 MW each but name no owner.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet of the October 2026 EIA-860M file for this plant code."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia923/xls/f923_2025.zip",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read the 2025 EIA-923 generation table for this plant code. Every month shows routine net generation."
+  },
+  {
+   "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN100218742",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Read the Central Registry row for RN100218742."
+  }
+ ]
+}

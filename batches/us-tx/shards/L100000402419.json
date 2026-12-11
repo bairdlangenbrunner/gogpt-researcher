@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "plant_id": "L100000402419",
+  "plant_name": "Montgomery County power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:59:01-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402104",
+   "unit_name": "PB01",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status check.\n\nStatus:\n- Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 60925, generators 1A, 1B and 1C, status OP, nameplate 250, 250 and 500 MW, operating year 2021. It shows no planned retirement. I found no retirement, mothballing or owner change notice elsewhere."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.entergy.com/news/montgomery-county-power-station-achieves-commercial-operation"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.entergy.com/news/montgomery-county-power-station-achieves-commercial-operation",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power:\n- Open the Entergy news release at https://www.entergy.com/news/montgomery-county-power-station-achieves-commercial-operation. It describes a grid power plant that serves Entergy Texas customers. It does not describe it as backup for a single site. So the value stays no."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Notes (TCEQ number)"
+   ],
+   "notes": "The unit is still listed as operating in the newest EIA table, and no retirement notice was found. The TCEQ regulated entity number could not be pinned to this plant, because the name search matched dozens of numbers and TCEQ was down."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 60925 rows 1A-1C OP."
+  },
+  {
+   "url": "https://www.entergy.com/news/montgomery-county-power-station-achieves-commercial-operation",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Entergy release: plant serves customers."
+  }
+ ]
+}

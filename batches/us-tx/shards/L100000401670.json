@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "plant_id": "L100000401670",
+  "plant_name": "Oyster Creek Unit VIII power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:05:14-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401762",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status.\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 54676, generators G81, G82, G83 and G84, status OP, nameplate 99.0, 99.0, 99.0 and 200.9 MW, operating year 1994, sector IPP CHP, owner entity Dow Chemical Company-Oyster Creek VIII.\n- No retirement, planned retirement or mothballing is listed for this plant. This confirms the current status of operating.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1994,
+       "period": "October",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "All four generators show October 1994 in the EIA table."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this plant in the sector column as an independent power producer, not as an emergency or backup plant. Plant 54676, generators G81, G82, G83 and G84, status OP, nameplate 99.0, 99.0, 99.0 and 200.9 MW, operating year 1994, sector IPP CHP, owner entity Dow Chemical Company-Oyster Creek VIII.\n- No document states backup power in so many words. The value 'no' is read from the plant type, so this is not fully proven."
+    },
+    "Notes": {
+     "value": "RN100223122",
+     "refs": [
+      "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100223122&program_code=AIROP"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100223122&program_code=AIROP",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "TCEQ regulated entity number.\n- TCEQ was down on December 10, 2026, so the number was read from the Central Registry open data on data.texas.gov at https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100223122&program_code=AIROP. The row has ref_num_txt RN100223122, reg_ent_name OYSTER CREEK COGENERATION PLANT, customer FREEPORT POWER LIMITED, Brazoria County, with an active air operating permit.\n- The name matches the plant and the county matches. The street address was not compared with the plant point, so confirm that before adding the line above the existing Notes text, which is blank."
+    }
+   },
+   "not_found": [],
+   "notes": "The unit is still listed as operating with no retirement or mothballing. The owner shares in the database look out of date, see the question."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401762",
+   "concern_type": "Owner(s)",
+   "question": "Is Freeport Power Limited, now Fengate, the owner of Oyster Creek?",
+   "finding": "The TCEQ registry at https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100223122&program_code=AIROP lists the Oyster Creek Cogeneration Plant under Freeport Power Limited. A Baker Botts release of December 15, 2025 at https://www.bakerbotts.com/news/2025/12/baker-botts-represents-fengate-asset-management-in-acquisition-of-440mw-texas-cogeneration-facility says Fengate Asset Management bought the remaining equity of Freeport Power Limited, which owns a 440 MW cogeneration plant serving Dow's Freeport site. GEM shows Engie 50%, Toyota Tsusho 37% and GE Energy Financial Services 12%.",
+   "recommendation": "Ask the project manager to confirm that Freeport Power Limited owns Oyster Creek Unit VIII, and leave the owners as they are until then. If it does, change the owners to the entity that holds the plant, after finding that name and the closing dates in two sources.",
+   "note": "The plant is 498 MW in the EIA table and the release says 440 MW, so the match is not certain. A report from November 2026 says Energy Capital Partners bought an 892 MW cogeneration portfolio from Fengate. It is at https://irei.com/news/energy-capital-partners-acquires-892mw-natural-gas-fired-cogeneration-portfolio-from-fengate/ and the part I could read did not list the plants. The owner shares were not changed.",
+   "refs": [
+    "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100223122&program_code=AIROP",
+    "https://www.bakerbotts.com/news/2025/12/baker-botts-represents-fengate-asset-management-in-acquisition-of-440mw-texas-cogeneration-facility"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Fengate Asset Management [100%]"
+   }
+  },
+  {
+   "gem_unit_id": "G100000401762",
+   "concern_type": "existence",
+   "question": "Are the Bulldog and Liatris queue entries new units at Oyster Creek?",
+   "finding": "ERCOT queue entries 26INR0408 (Liatris Flexible Gas, 204.71 MW, Stone Creek Peaker LLC), 27INR0095 (Bulldog Power, 311 MW) and 30INR0073 (Bulldog Power II, 311 MW) are in Brazoria County. They have different owners and different points of interconnection and were matched to this plant only by county.",
+   "recommendation": "Do not add them to Oyster Creek. Leave them for the scope-wide queue review.",
+   "note": "The queue list is at https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933.",
+   "refs": [
+    "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 54676 with python."
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100223122&program_code=AIROP",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.bakerbotts.com/news/2025/12/baker-botts-represents-fengate-asset-management-in-acquisition-of-440mw-texas-cogeneration-facility",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": ""
+  }
+ ]
+}

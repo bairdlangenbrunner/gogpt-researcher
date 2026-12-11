@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "plant_name": "Sabine cogeneration power station",
+  "urls_attempted": 4,
+  "urls_verified": 4,
+  "plant_id": "L100000401680",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:15:13-05:00",
+  "done": true
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401801",
+   "unit_name": "CC1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the EIA-860M file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the sheet 'Retired'. Plant ID 55104, Sabine Cogen, owner Sabine Cogen LP, is in the sector 'IPP CHP', a combined heat and power plant selling to the grid. Generators CTG1 37.4 MW, CTG2 37.4 MW and STG 31.7 MW are combined cycle, in service January 2000 and retired March 2020. That matches the database figures of 107 MW, 2000 and 2020. The file does not use the words backup power, so this is implied."
+    }
+   },
+   "not_found": [],
+   "notes": "Only the Backup Power task was asked. The other values in the database match the October 2026 EIA file."
+  }
+ ],
+ "plant_findings": {
+  "Notes": {
+   "value": "RN100209766",
+   "refs": [
+    "https://data.texas.gov/resource/tzyg-j7q4.json?$q=RN100209766"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?$q=RN100209766",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Add this line above the existing Notes text, which is empty. The Texas Commission on Environmental Quality Central Registry open data at https://data.texas.gov/resource/tzyg-j7q4.json?$q=RN100209766 lists regulated entity RN100209766, 'SABINE COGENERATION FACILITY', in Orange County, 1,500 feet south of the intersection of FM 1006 and FM 105, with Sabine Cogen LP as principal, which is the owner in the database. The air operating permit OC0363H is listed as active."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read the Retired sheet in python."
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?$q=RN100209766",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry open data."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/july_generator2021.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, still loads."
+  }
+ ]
+}

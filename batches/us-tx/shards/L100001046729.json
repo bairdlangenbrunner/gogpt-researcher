@@ -1,0 +1,544 @@
+{
+ "meta": {
+  "plant_name": "Perseus Peaking Power Generation Facility",
+  "urls_attempted": 8,
+  "urls_verified": 8,
+  "plant_id": "L100001046729",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:14:57-05:00",
+  "done": true
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001052920",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "cancelled",
+     "refs": [
+      "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+      "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The ENGIE letter of February 17, 2025 at https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF (page 1, second paragraph) says ENGIE 'officially withdraws the Perseus project'. The Latitude Media article at https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/ reports the same. Two separate publishers say the project was pulled from the Texas Energy Fund. This keeps the current status."
+    },
+    "Cancellation year": {
+     "value": "2025",
+     "refs": [
+      "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+      "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": true,
+     "note": "The Texas Public Utility Commission filing at https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF is a letter from ENGIE dated February 17, 2025. On page 1, the second paragraph ends with the sentence that starts 'ENGIE officially withdraws the Perseus project (APP-00000223) from program consideration.' The loan program is the Texas Energy Fund. So the project was dropped from the loan program in 2025.\n\nA Latitude Media article from February 25, 2025 at https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/ says the same in its first paragraph: ENGIE 'is withdrawing a major gas project from consideration' and calls Perseus a 930 MW peaker plant.\n\nLimit of this evidence:\n- The letter withdraws the project from the loan program only. It also says ENGIE 'will continue to evaluate and pursue projects within ERCOT'.\n- The TCEQ air permit 176995 still shows as active in the Central Registry data at https://data.texas.gov/resource/tzyg-j7q4.json?$q=RN112014592.\n- The EIP Oil & Gas Watch page https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53c2g draws its facts with scripts and I could not read what it says."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+      "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400"
+     ],
+     "verifications": [
+      {
+       "url": "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The ENGIE letter at https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF calls the project a 'peaking power generation facility' that was meant to sell power under the Texas Energy Fund loan program. The ERCOT interconnection report at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400 lists it as row 27INR0320, 'Perseus Gas', a gas turbine generation request of 1056.8 MW, not a backup unit at a customer site. So Backup Power stays no."
+    },
+    "Capacity (MW)": {
+     "value": "310.0",
+     "refs": [
+      "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Latitude Media article at https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/ says Perseus is a '930-MW peaker plant'. Three units of 310 MW each make 930 MW. The article does not give a per unit figure, so the split is implied. The ERCOT queue row 27INR0320 at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400 shows 1056.8 MW, which is the larger size requested from the grid. The old TCEQ link is down."
+    },
+    "Fuel": {
+     "value": "fossil gas: natural gas",
+     "refs": [
+      "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The ERCOT interconnection report at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400 row 27INR0320 shows fuel code GAS for 'Perseus Gas'. This is a replacement for the old TCEQ link that no longer opens. It does not say natural gas in words."
+    },
+    "Turbine/Engine Technology": {
+     "value": "gas turbine",
+     "refs": [
+      "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The ERCOT interconnection report at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400 row 27INR0320 shows technology code GT, a gas turbine, for 'Perseus Gas'. This replaces the old TCEQ link that no longer opens."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "The Siemens Energy SGT6-8000H model in the database came from a TCEQ document that no longer opens. TCEQ was down after its December 10, 2026 cyber incident and no Wayback copy exists for that exact address. No other source I could open names the turbine model. Latest Activity is left alone because the status is cancelled."
+  },
+  {
+   "gem_unit_id": "G100001052923",
+   "unit_name": "2",
+   "findings": {
+    "Status": {
+     "value": "cancelled",
+     "refs": [
+      "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+      "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The ENGIE letter of February 17, 2025 at https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF (page 1, second paragraph) says ENGIE 'officially withdraws the Perseus project'. The Latitude Media article at https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/ reports the same. Two separate publishers say the project was pulled from the Texas Energy Fund. This keeps the current status."
+    },
+    "Cancellation year": {
+     "value": "2025",
+     "refs": [
+      "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+      "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": true,
+     "note": "The Texas Public Utility Commission filing at https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF is a letter from ENGIE dated February 17, 2025. On page 1, the second paragraph ends with the sentence that starts 'ENGIE officially withdraws the Perseus project (APP-00000223) from program consideration.' The loan program is the Texas Energy Fund. So the project was dropped from the loan program in 2025.\n\nA Latitude Media article from February 25, 2025 at https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/ says the same in its first paragraph: ENGIE 'is withdrawing a major gas project from consideration' and calls Perseus a 930 MW peaker plant.\n\nLimit of this evidence:\n- The letter withdraws the project from the loan program only. It also says ENGIE 'will continue to evaluate and pursue projects within ERCOT'.\n- The TCEQ air permit 176995 still shows as active in the Central Registry data at https://data.texas.gov/resource/tzyg-j7q4.json?$q=RN112014592.\n- The EIP Oil & Gas Watch page https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53c2g draws its facts with scripts and I could not read what it says."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+      "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400"
+     ],
+     "verifications": [
+      {
+       "url": "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The ENGIE letter at https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF calls the project a 'peaking power generation facility' that was meant to sell power under the Texas Energy Fund loan program. The ERCOT interconnection report at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400 lists it as row 27INR0320, 'Perseus Gas', a gas turbine generation request of 1056.8 MW, not a backup unit at a customer site. So Backup Power stays no."
+    },
+    "Capacity (MW)": {
+     "value": "310.0",
+     "refs": [
+      "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Latitude Media article at https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/ says Perseus is a '930-MW peaker plant'. Three units of 310 MW each make 930 MW. The article does not give a per unit figure, so the split is implied. The ERCOT queue row 27INR0320 at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400 shows 1056.8 MW, which is the larger size requested from the grid. The old TCEQ link is down."
+    },
+    "Fuel": {
+     "value": "fossil gas: natural gas",
+     "refs": [
+      "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The ERCOT interconnection report at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400 row 27INR0320 shows fuel code GAS for 'Perseus Gas'. This is a replacement for the old TCEQ link that no longer opens. It does not say natural gas in words."
+    },
+    "Turbine/Engine Technology": {
+     "value": "gas turbine",
+     "refs": [
+      "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The ERCOT interconnection report at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400 row 27INR0320 shows technology code GT, a gas turbine, for 'Perseus Gas'. This replaces the old TCEQ link that no longer opens."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "The Siemens Energy SGT6-8000H model in the database came from a TCEQ document that no longer opens. TCEQ was down after its December 10, 2026 cyber incident and no Wayback copy exists for that exact address. No other source I could open names the turbine model. Latest Activity is left alone because the status is cancelled."
+  },
+  {
+   "gem_unit_id": "G100001052924",
+   "unit_name": "3",
+   "findings": {
+    "Status": {
+     "value": "cancelled",
+     "refs": [
+      "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+      "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The ENGIE letter of February 17, 2025 at https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF (page 1, second paragraph) says ENGIE 'officially withdraws the Perseus project'. The Latitude Media article at https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/ reports the same. Two separate publishers say the project was pulled from the Texas Energy Fund. This keeps the current status."
+    },
+    "Cancellation year": {
+     "value": "2025",
+     "refs": [
+      "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+      "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": true,
+     "note": "The Texas Public Utility Commission filing at https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF is a letter from ENGIE dated February 17, 2025. On page 1, the second paragraph ends with the sentence that starts 'ENGIE officially withdraws the Perseus project (APP-00000223) from program consideration.' The loan program is the Texas Energy Fund. So the project was dropped from the loan program in 2025.\n\nA Latitude Media article from February 25, 2025 at https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/ says the same in its first paragraph: ENGIE 'is withdrawing a major gas project from consideration' and calls Perseus a 930 MW peaker plant.\n\nLimit of this evidence:\n- The letter withdraws the project from the loan program only. It also says ENGIE 'will continue to evaluate and pursue projects within ERCOT'.\n- The TCEQ air permit 176995 still shows as active in the Central Registry data at https://data.texas.gov/resource/tzyg-j7q4.json?$q=RN112014592.\n- The EIP Oil & Gas Watch page https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53c2g draws its facts with scripts and I could not read what it says."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+      "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400"
+     ],
+     "verifications": [
+      {
+       "url": "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The ENGIE letter at https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF calls the project a 'peaking power generation facility' that was meant to sell power under the Texas Energy Fund loan program. The ERCOT interconnection report at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400 lists it as row 27INR0320, 'Perseus Gas', a gas turbine generation request of 1056.8 MW, not a backup unit at a customer site. So Backup Power stays no."
+    },
+    "Capacity (MW)": {
+     "value": "310.0",
+     "refs": [
+      "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Latitude Media article at https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/ says Perseus is a '930-MW peaker plant'. Three units of 310 MW each make 930 MW. The article does not give a per unit figure, so the split is implied. The ERCOT queue row 27INR0320 at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400 shows 1056.8 MW, which is the larger size requested from the grid. The old TCEQ link is down."
+    },
+    "Fuel": {
+     "value": "fossil gas: natural gas",
+     "refs": [
+      "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The ERCOT interconnection report at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400 row 27INR0320 shows fuel code GAS for 'Perseus Gas'. This is a replacement for the old TCEQ link that no longer opens. It does not say natural gas in words."
+    },
+    "Turbine/Engine Technology": {
+     "value": "gas turbine",
+     "refs": [
+      "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The ERCOT interconnection report at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400 row 27INR0320 shows technology code GT, a gas turbine, for 'Perseus Gas'. This replaces the old TCEQ link that no longer opens."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "The Siemens Energy SGT6-8000H model in the database came from a TCEQ document that no longer opens. TCEQ was down after its December 10, 2026 cyber incident and no Wayback copy exists for that exact address. No other source I could open names the turbine model. Latest Activity is left alone because the status is cancelled."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "ENGIE Flexible Generation NA LLC [100%]",
+   "refs": [
+    "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+    "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400"
+   ],
+   "verifications": [
+    {
+     "url": "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": true,
+   "note": "The ENGIE letter at https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF is signed for 'ENGIE Flexible Generation NA LLC (ENGIE)' and names it as the applicant. The ERCOT report at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400 row 27INR0320 lists the interconnection entity as 'Engie Flexible Generation NA LLC'. This replaces the old TCEQ link that no longer opens."
+  },
+  "Notes": {
+   "value": "air permit 176995",
+   "refs": [
+    "https://data.texas.gov/resource/tzyg-j7q4.json?$q=RN112014592"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/tzyg-j7q4.json?$q=RN112014592",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Add this line above the existing Notes text, which stays as it is. The Texas Commission on Environmental Quality Central Registry open data at https://data.texas.gov/resource/tzyg-j7q4.json?$q=RN112014592 lists regulated entity RN112014592, 'PERSEUS GENERATION', north of Robstown on CO RD 48, principal ENGIE North America Inc., with air permit 176995 shown as ACTIVE. RN112014592 and the ERCOT number 27INR0320 are already in Notes and match."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001052920",
+   "concern_type": "Status",
+   "question": "Is Perseus truly cancelled, or only out of the loan program?",
+   "finding": "ENGIE withdrew Perseus from the Texas Energy Fund on February 17, 2025 and said it will keep pursuing projects in ERCOT. The TCEQ air permit 176995 still shows as active, and EIP Oil & Gas Watch lists the plant as proposed.",
+   "recommendation": "Keep the status cancelled with year 2025 for now. Recheck the ERCOT queue row 27INR0320 and the air permit in mid 2027 and reopen the status if either is still alive.",
+   "note": "I could not read the EIP page because it is built by scripts. The ERCOT queue number 27INR0320 appears in the ERCOT report at https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400, but that file is older than the withdrawal, so it does not show whether ERCOT later dropped the request. The air permit status is from https://data.texas.gov/resource/tzyg-j7q4.json?$q=RN112014592.",
+   "refs": [
+    "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+    "https://data.texas.gov/resource/tzyg-j7q4.json?$q=RN112014592"
+   ],
+   "proposed_value": {
+    "Status": "cancelled"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "ENGIE Flexible Generation NA LLC",
+   "role": "owner",
+   "lookup_result": "Already the owner on the existing database record, so no new entity is needed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/56896_66_1469520.PDF",
+   "used_for": [
+    "Status",
+    "Cancellation year",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Read in full."
+  },
+  {
+   "url": "https://www.latitudemedia.com/news/engies-pulled-project-highlights-the-worsening-economics-of-gas/",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Loaded through browser impersonation."
+  },
+  {
+   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1090603400",
+   "used_for": [
+    "Fuel",
+    "Turbine/Engine Technology",
+    "Owner(s)",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Interconnection report row 27INR0320."
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?$q=RN112014592",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry open data."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d3dtq3o7l7g4fps53c2g",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Page loads but the facts are drawn by scripts. I did not render it."
+  },
+  {
+   "url": "https://records.tceq.texas.gov/cs/idcplg?IdcService=TCEQ_EXTERNAL_SEARCH_GET_FILE&dID=8073085&Rendition=Web",
+   "used_for": [
+    "Fuel",
+    "Capacity (MW)",
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ was down after its December 10, 2026 cyber incident. No Wayback copy of this exact address was checked beyond the verifier's fallback. A person can request the document from TCEQ with a records request."
+  }
+ ]
+}

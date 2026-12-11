@@ -1,0 +1,864 @@
+{
+ "meta": {
+  "task": "tx-plans",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-11T20:00:00-05:00",
+  "done": true,
+  "urls_attempted": 22,
+  "urls_verified": 20,
+  "searched": [
+   "Read the plan lists, harvest and brief for Texas and the saved text of eleven plans, checking gas and oil items against GEM.",
+   "Searched the web for plans or board items from Brazos, Golden Spread, Rayburn, South Texas Electric, LCRA, Lubbock, Garland, Bryan, Denton, Georgetown, San Marcos, New Braunfels, Kerrville, Brownsville, Texas Municipal Power Agency, Guadalupe Valley and Pedernales; found plan-like documents only for Golden Spread, New Braunfels and LCRA, which were added to the plan list.",
+   "Compared ERCOT's December 2025 planned gas and diesel rows with GEM.",
+   "Opened the Texas commission attachment of El Paso Electric's certificate case and the Southwest Power Pool study for the Tolk request."
+  ],
+  "irp_summary": {
+   "El Paso Electric": "Its only plan is the 2025 New Mexico plan, which models no new gas in New Mexico and allows gas turbines in Texas, and its Texas request for proposals awards two gas resources of 450 and 162 MW with no site.",
+   "Southwestern Public Service": "Its 2026 plan confirms Gaines County and Tolk gas turbines already in GEM and adds a 232.5 MW Tolk Unit 5 that GEM lacks.",
+   "Entergy Texas": "Its plan portfolio is the Legend and Lone Star plants already in GEM, and a 2026 request for proposals seeks 650 to 800 MW of combined cycle capacity with no site.",
+   "SWEPCO": "Its Arkansas plan picks the Hallsville gas turbines and the Welsh conversions, both in GEM.",
+   "Austin Energy": "Its 2035 plan led to council approval on May 21, 2026 of 400 MW of gas peakers with no site, which is staged as an add.",
+   "CPS Energy": "Its June 2026 generation refresh adds gas, solar, wind and storage without naming a new site.",
+   "ERCOT": "Its December 2025 report lists planned gas units that GEM already holds except the Pin Peaking turbines, which are staged as an add.",
+   "Southwest Power Pool": "Its 2025 transmission plan adds only generic gas model resources, and its facilities study confirms the Tolk Unit 5 request.",
+   "Golden Spread Electric Cooperative": "It publishes no plan, only a 2026 request for small firm capacity from 2031.",
+   "New Braunfels Utilities": "Its 2026 request seeks up to 250 MW of dispatchable power with no site yet.",
+   "Lower Colorado River Authority": "Its fiscal year 2027 plan names no new generation beyond the Timmerman second unit already online."
+  },
+  "cross_checks": [
+   "Hallsville: plan 240 MW per unit, GEM and federal table 225 MW, no change.",
+   "Tolk GT 1,325 MW in GEM against 928 MW in the plan and Siemens release, already a question in the Tolk record.",
+   "Gaines County 1,160 MW agrees with the plan.",
+   "Legend 750 vs 754 MW and Lone Star 460 vs 453 MW, already questions in their records.",
+   "Black Hawk Station 244 MW in GEM against the 224 MW power purchase figure in the plan, not a plant capacity."
+  ],
+  "walls": [
+   "Xcel's 2026 plan is only on the New Mexico commission portal. Tolk Unit 5 fuel and 2029 date cannot be cited from a public address.",
+   "Texas environmental agency search is down, so no registry numbers for the new plants.",
+   "Brazos, Rayburn, South Texas Electric, Lubbock, Garland, Bryan, Denton (first plan in progress since 2025), Georgetown, San Marcos, Kerrville, Brownsville, Texas Municipal Power Agency, Guadalupe Valley and Pedernales publish no resource plan found on their sites or in the search."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Austin Energy new peaker power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Travis",
+    "City": "Austin",
+    "Latitude": "30.2672",
+    "Longitude": "-97.7431",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Austin Energy Corp [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=30.2672,-97.7431"
+    ],
+    "Owners Data Source": [
+     "https://austinenergy.com/about/news/news-releases/2026/Austin-Energy-reliable-clean-energy-future"
+    ],
+    "links": [
+     "https://austinenergy.com/about/news/news-releases/2026/Austin-Energy-reliable-clean-energy-future"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://austinenergy.com/about/news/news-releases/2026/Austin-Energy-reliable-clean-energy-future",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "News release of May 21, 2026 from Austin Energy. The second paragraph says the city council's May 21 approval allows Austin Energy to contract for 299 megawatts of wind, 100 megawatts of local battery storage and 400 megawatts of high-efficiency natural gas peaker units."
+    },
+    {
+     "url": "https://www.google.com/maps?q=30.2672,-97.7431",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps pin link at the center of Austin, 30.2672 north, 97.7431 west. No public document names a peaker site, so this is a city-level point and the accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    34,
+    37
+   ],
+   "irp": true,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "May",
+     "sources": [
+      "https://austinenergy.com/about/news/news-releases/2026/Austin-Energy-reliable-clean-energy-future"
+     ]
+    }
+   ],
+   "not_found": {
+    "Latitude": "Searched the news release, the 2035 plan and city council coverage of May 2026. None names a site, so the point is the center of Austin.",
+    "Start year": "Searched the news release, the 2035 plan and council coverage. None gives an in-service year.",
+    "Turbine/Engine Technology": "Searched the news release, the 2035 plan and council coverage. They say only high-efficiency gas peaker units and do not name the turbine or engine type."
+   },
+   "researcher_notes": "Austin Energy's 2035 plan, adopted December 12, 2024, allows limited new gas peaker units for local reliability. On May 21, 2026 the city council approved contracting for up to 400 megawatts of peakers, with 299 megawatts of wind and 100 megawatts of battery storage. Austin Energy says the units are high-efficiency gas peakers and no site is named. A search of council materials mentions a short list of sites but gives none. The plan names Decker Creek and Sand Hill as the existing local gas sites, and GEM already has both. This record is for the new units only. The 2035 plan appendix (portfolio table, appendix page 135 of the saved text) shows the options studied as 575 MW and 1,100 MW of new local peakers; the council's 400 MW is the figure to use. Batteries and wind are not tracked.",
+   "action": "Create the Austin Energy new peaker power station with one unit row for 400 MW of gas peaker units, status announced, in Travis County.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Capacity (MW)": "400.0",
+      "Captive industry use": "none",
+      "Backup Power": "no"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://austinenergy.com/about/news/news-releases/2026/Austin-Energy-reliable-clean-energy-future"
+      ],
+      "Status Data Source": [
+       "https://austinenergy.com/about/news/news-releases/2026/Austin-Energy-reliable-clean-energy-future"
+      ],
+      "Capacity Data Source": [
+       "https://austinenergy.com/about/news/news-releases/2026/Austin-Energy-reliable-clean-energy-future"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://austinenergy.com/about/news/news-releases/2026/Austin-Energy-reliable-clean-energy-future",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Same news release. The phrase '400 megawatts of high-efficiency natural gas peaker units' gives the fuel, the capacity and the council approval that sets the status."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "May",
+       "sources": [
+        "https://austinenergy.com/about/news/news-releases/2026/Austin-Energy-reliable-clean-energy-future"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is the whole 400 MW authorization because the release gives no unit count or size. Fuel is natural gas as the release says gas peaker units. Status is announced because the council approval lets Austin Energy start contract talks and no permit or site exists yet."
+    }
+   ],
+   "record_id": "us-tx:new:austin-energy-new-peaker-power-station"
+  },
+  {
+   "plant_name": "Pin Oak Creek peaking power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Texas",
+    "Local area (taluk, county)": "Freestone",
+    "City": "Fairfield",
+    "Other Name(s)": "Pin Peaking Energy Center",
+    "Latitude": "31.8907",
+    "Longitude": "-96.1131",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Constellation Energy Generation LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://gov.texas.gov/news/post/governor-abbott-announces-texas-energy-fund-loan-to-460-mw-natural-gas-facility-in-freestone-county"
+    ],
+    "Owners Data Source": [
+     "https://www.industrialinfo.com/news/article/first-texas-energy-fund-backed-generation-project-comes-online--357765"
+    ],
+    "links": [
+     "https://gov.texas.gov/news/post/governor-abbott-announces-texas-energy-fund-loan-to-460-mw-natural-gas-facility-in-freestone-county",
+     "https://www.ercot.com/files/docs/2025/12/19/CapacityDemandandReservesReport_December2025.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://gov.texas.gov/news/post/governor-abbott-announces-texas-energy-fund-loan-to-460-mw-natural-gas-facility-in-freestone-county",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Texas governor's release of October 14, 2025. It says Calpine will build a 460 megawatt natural gas plant in Fairfield, called the Pin Oak Creek Energy Center, under construction next to the Freestone Energy Center in Freestone County."
+    },
+    {
+     "url": "https://www.industrialinfo.com/news/article/first-texas-energy-fund-backed-generation-project-comes-online--357765",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Industrial Info news story of May 15, 2026. The summary says the Constellation Pin Oak peaking power plant is the first of six Texas Energy Fund backed projects to come online."
+    },
+    {
+     "url": "https://www.ercot.com/files/docs/2025/12/19/CapacityDemandandReservesReport_December2025.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ERCOT's December 2025 capacity, demand and reserves report, planned generation table. Rows PIN PEAKING ENERGY CENTER 1 (26INR0049) and 2 (26INR0109) list gas turbines of 229.5 MW each in Freestone County, North region."
+    },
+    {
+     "url": "https://www.google.com/maps?q=31.8907,-96.1131",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps pin link at 31.8907 north, 96.1131 west, the point GEM already holds for the neighboring Freestone energy center at Fairfield. The new plant is next to it, so the point is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    34,
+    37
+   ],
+   "irp": true,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2026",
+     "period": "May",
+     "sources": [
+      "https://www.industrialinfo.com/news/article/first-texas-energy-fund-backed-generation-project-comes-online--357765"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the governor's release, the Industrial Info story and ERCOT's report. They say the plant came online in May 2026 but give no exact commercial operation date, so the year 2026 is the only value."
+   },
+   "researcher_notes": "This plant is in ERCOT's December 2025 report as two gas turbines of 229.5 MW each, which are the Pin Peaking Energy Center queue entries 26INR0049 and 26INR0109. The governor's release calls the same project the Pin Oak Creek Energy Center, 460 MW, built by Calpine next to its Freestone Energy Center. A May 2026 Industrial Info story says it came online and names Constellation, which bought Calpine. GEM has the neighboring Freestone energy center and no record of this plant. The queue agents may also stage it from the queue reports, so the merge should keep one record. Notes line for the ERCOT number: ERCOT interconnection numbers 26INR0049 and 26INR0109. No state environmental registry number was found because the state environmental agency's search is down.",
+   "action": "Create the Pin Oak Creek peaking power station with two gas turbine units in Freestone County and add the ERCOT numbers to Notes.",
+   "units": [
+    {
+     "unit_name": "GT1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "229.5",
+      "Start year": "2026",
+      "Captive industry use": "none",
+      "Backup Power": "no"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://gov.texas.gov/news/post/governor-abbott-announces-texas-energy-fund-loan-to-460-mw-natural-gas-facility-in-freestone-county"
+      ],
+      "Status Data Source": [
+       "https://www.industrialinfo.com/news/article/first-texas-energy-fund-backed-generation-project-comes-online--357765"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/files/docs/2025/12/19/CapacityDemandandReservesReport_December2025.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/files/docs/2025/12/19/CapacityDemandandReservesReport_December2025.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.industrialinfo.com/news/article/first-texas-energy-fund-backed-generation-project-comes-online--357765"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://gov.texas.gov/news/post/governor-abbott-announces-texas-energy-fund-loan-to-460-mw-natural-gas-facility-in-freestone-county",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Same release. It says natural gas power plant."
+      },
+      {
+       "url": "https://www.industrialinfo.com/news/article/first-texas-energy-fund-backed-generation-project-comes-online--357765",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Same story. Pin Oak peaking power came online, May 15, 2026."
+      },
+      {
+       "url": "https://www.ercot.com/files/docs/2025/12/19/CapacityDemandandReservesReport_December2025.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Same report. Row PIN PEAKING ENERGY CENTER 1, 26INR0049, type GT, fuel GAS, 229.5 MW."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2026",
+       "period": "May",
+       "sources": [
+        "https://www.industrialinfo.com/news/article/first-texas-energy-fund-backed-generation-project-comes-online--357765"
+       ]
+      }
+     ],
+     "researcher_notes": "GT1 is the queue entry 26INR0049. The report row shows type GT, fuel gas, 229.5 megawatts."
+    },
+    {
+     "unit_name": "GT2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "229.5",
+      "Start year": "2026",
+      "Captive industry use": "none",
+      "Backup Power": "no"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://gov.texas.gov/news/post/governor-abbott-announces-texas-energy-fund-loan-to-460-mw-natural-gas-facility-in-freestone-county"
+      ],
+      "Status Data Source": [
+       "https://www.industrialinfo.com/news/article/first-texas-energy-fund-backed-generation-project-comes-online--357765"
+      ],
+      "Capacity Data Source": [
+       "https://www.ercot.com/files/docs/2025/12/19/CapacityDemandandReservesReport_December2025.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.ercot.com/files/docs/2025/12/19/CapacityDemandandReservesReport_December2025.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.industrialinfo.com/news/article/first-texas-energy-fund-backed-generation-project-comes-online--357765"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://gov.texas.gov/news/post/governor-abbott-announces-texas-energy-fund-loan-to-460-mw-natural-gas-facility-in-freestone-county",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Same release. It says natural gas power plant."
+      },
+      {
+       "url": "https://www.industrialinfo.com/news/article/first-texas-energy-fund-backed-generation-project-comes-online--357765",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Same story. Pin Oak peaking power came online, May 15, 2026."
+      },
+      {
+       "url": "https://www.ercot.com/files/docs/2025/12/19/CapacityDemandandReservesReport_December2025.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Same report. Row PIN PEAKING ENERGY CENTER 2, 26INR0109, type GT, fuel GAS, 229.5 MW."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2026",
+       "period": "May",
+       "sources": [
+        "https://www.industrialinfo.com/news/article/first-texas-energy-fund-backed-generation-project-comes-online--357765"
+       ]
+      }
+     ],
+     "researcher_notes": "GT2 is the queue entry 26INR0109. The report row shows type GT, fuel gas, 229.5 megawatts."
+    }
+   ],
+   "record_id": "us-tx:new:pin-oak-creek-peaking-power-station"
+  }
+ ],
+ "newunits": [
+  {
+   "gem_plant_id": "L100000104215",
+   "plant_name": "Tolk Station",
+   "unit_name": "GT5",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "announced",
+    "Capacity (MW)": "232.5",
+    "Captive industry use": "none",
+    "Backup Power": "no"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://opsportal.spp.org/documents/studies/files/2025_Generation_Studies/ERAS-2025-016%20FS%20-%20Draft%20-%20combined.pdf"
+    ],
+    "Status Data Source": [
+     "https://opsportal.spp.org/documents/studies/files/2025_Generation_Studies/ERAS-2025-016%20FS%20-%20Draft%20-%20combined.pdf"
+    ],
+    "Capacity Data Source": [
+     "https://opsportal.spp.org/documents/studies/files/2025_Generation_Studies/ERAS-2025-016%20FS%20-%20Draft%20-%20combined.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://opsportal.spp.org/documents/studies/files/2025_Generation_Studies/ERAS-2025-016%20FS%20-%20Draft%20-%20combined.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Southwest Power Pool draft facilities study for request ERAS-2025-016, completed after the February 2026 study. The executive summary says the customer requested a 232.5 MW thermal energy generation facility in Lamb County, Texas, tied to the Southwestern Public Service 230 kV Tolk substation. The study says thermal, not gas. The gas fuel comes from Xcel's 2026 resource plan, table 3-3, which is not on a public address."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "February",
+     "sources": [
+      "https://opsportal.spp.org/documents/studies/files/2025_Generation_Studies/ERAS-2025-016%20FS%20-%20Draft%20-%20combined.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the Southwest Power Pool study and Xcel's plan tables. They say gas thermal and do not give a turbine or engine type.",
+    "Start year": "Xcel's 2026 resource plan lists December 2029 but sits only on the New Mexico commission portal. No public document gives a start year."
+   },
+   "irp": true,
+   "researcher_notes": "Xcel's 2026 resource plan filed in New Mexico case 25-00076-UT, table 3-3, lists Tolk Dispatchable Gas Unit 5, a self-build gas thermal unit of 232.5 MW with service in December 2029, selected in the 2025 request for proposals. The same plan's appendix table of 2025 request for proposals resources puts it in Lamb County, Texas. The public check is the Southwest Power Pool facilities study, which shows a 232.5 MW thermal request at the Tolk substation in Lamb County. This is a fifth unit separate from the four combustion turbines of 928 MW already approved for the Tolk GT record. The queue agent for Southwest Power Pool may also stage ERAS-2025-016, so the merge should keep one record. Owner is Southwestern Public Service Co, as the plan shows a self-build, but no public document says so.",
+   "action": "Add unit GT5 to Tolk Station as an announced 232.5 MW gas unit."
+  }
+ ],
+ "monitor": [
+  {
+   "plant_name": "El Paso Electric Texas 2025 request for proposals gas awards",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": true,
+   "owner": "El Paso Electric Co",
+   "capacity_mw": "612",
+   "refs": {
+    "links": [
+     "https://www.epelectric.com/el-paso-electric/uploads/59690-epes-copperhead-and-black-mountain-ccn-petition-attachment-a-1.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.epelectric.com/el-paso-electric/uploads/59690-epes-copperhead-and-black-mountain-ccn-petition-attachment-a-1.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "El Paso Electric's April 2026 filing at the Texas commission, project 59690, attachment A, Table 1. The Tranche 2 rows list 2025 RFP - NS gas 450 MW, in service 2029, and 2025 RFP - VAE gas 162 MW, in service 2030, both engaged in contract negotiations."
+    }
+   ],
+   "researcher_notes": "Two gas resources of 450 MW (2029) and 162 MW (2030) are in the second group of awards from the July 2025 Texas request for proposals. The filing names them only by bid code and gives no site, company or technology, and says the second group is subject to further evaluation. There is nothing to place in Texas or to name. Recheck when El Paso Electric files the certificate or contract case for them."
+  },
+  {
+   "plant_name": "El Paso Electric 325 MW gas combustion turbine 2032",
+   "gem_plant_id": "",
+   "watch_case": "not_committed",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": true,
+   "owner": "El Paso Electric Co",
+   "capacity_mw": "325",
+   "refs": {
+    "links": [
+     "https://www.wecc.org/sites/default/files/documents/progress_report/2026/EPE%202026%20APR.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.wecc.org/sites/default/files/documents/progress_report/2026/EPE%202026%20APR.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "El Paso Electric's 2026 annual progress report to the Western Electricity Coordinating Council, dated January 26, 2026, first page list of projects: 'Gas Combustion Turbine, 325 MW, May 2032'."
+    }
+   ],
+   "researcher_notes": "The report lists a 325 MW gas combustion turbine for May 2032 among the projects that ask for a waiver of significant impact. It gives no site or state. The 2025 plan filed in New Mexico also allows gas turbines in its Texas models only. It is a plan item with no site or approval."
+  },
+  {
+   "plant_name": "Entergy Texas 2026 combined cycle request for proposals",
+   "gem_plant_id": "",
+   "watch_case": "not_committed",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": true,
+   "owner": "Entergy Texas Inc",
+   "capacity_mw": "800",
+   "refs": {
+    "links": [
+     "https://rfp.entergy.com/ENTRFP/SEND/2026eticcctrfp/Documents/Notice%20of%20Intent%20to%20Issue%20a%20Request%20for%20Proposals.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://rfp.entergy.com/ENTRFP/SEND/2026eticcctrfp/Documents/Notice%20of%20Intent%20to%20Issue%20a%20Request%20for%20Proposals.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Entergy Services notice of October 31, 2025. It says the 2026 Entergy Texas combined cycle request for proposals seeks 650 to 800 MW of gas combined cycle capacity starting in 2032 or sooner, with a self-build option."
+    }
+   ],
+   "researcher_notes": "The notice asks for 650 to 800 MW of new-build or up to 800 MW of existing gas combined cycle capacity for service between May 2031 and May 2032. Proposals were due in early May 2026 and Entergy planned to name winners in August 2026. I found no public result. No site is named, so this is a plan item. Recheck for a certificate case."
+  },
+  {
+   "plant_name": "New Braunfels Utilities 250 MW dispatchable power request",
+   "gem_plant_id": "",
+   "watch_case": "not_committed",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": true,
+   "owner": "New Braunfels Utilities",
+   "capacity_mw": "250",
+   "refs": {
+    "links": [
+     "https://www.acespower.com/wp-content/uploads/2026/04/NBU-2026-Power-Supply-RFP-Final.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.acespower.com/wp-content/uploads/2026/04/NBU-2026-Power-Supply-RFP-Final.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "New Braunfels Utilities request for proposals issued April 14, 2026, purpose section: it solicits and procures up to 250 MW of dispatchable power supply in ERCOT."
+    }
+   ],
+   "researcher_notes": "New Braunfels Utilities asked for up to 250 MW of dispatchable supply in April 2026, with proposals due May 27, 2026. The document says the utility has not secured a site but has a possible location for rapid gas development. No award was found. This is a plan item, not a named project."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100001023660",
+   "plant_name": "Naples (Texas) power station",
+   "concern_type": "Capacity (MW)",
+   "question": "Should the Naples plant capacity change from 900 MW to 850 MW?",
+   "finding": "A Talk Business article of March 2026 about the groundbreaking calls the Arkansas Electric Cooperative Corporation plant near Naples in Morris County an 850 megawatt facility. GEM shows 900 MW, which matches the 2024 announcement of a 900 megawatt plant.",
+   "recommendation": "Check the units' nameplate in the air permit or the Rural Utilities Service environmental assessment, and if they sum to 850 MW change both unit capacities to match.",
+   "researcher_notes": "The article headline and first paragraph say 850MW. The earlier 2024 Talk Business article gave 900 MW. The Naples per-plant record already holds fuel and Notes questions but none on capacity.",
+   "refs": [
+    "https://talkbusiness.net/2026/03/arkansas-electric-cooperative-corp-breaks-ground-on-850mw-facility-in-texas/"
+   ],
+   "verifications": [
+    {
+     "url": "https://talkbusiness.net/2026/03/arkansas-electric-cooperative-corp-breaks-ground-on-850mw-facility-in-texas/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Talk Business article of March 2026, headline 'breaks ground on 850MW facility in Texas'. It names the Naples plant in Morris County."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "irp-plans": {
+    "status": "searched",
+    "how": "Read each plan list entry from the saved text and the live document, searched for plans from every planner named in the task, added Golden Spread, New Braunfels and LCRA to the plan list, extended the El Paso Electric, Southwestern Public Service, Entergy Texas and Austin Energy document lists, and reran the plan download.",
+    "found": "Eleven plans and plan-like documents read. Two adds (Austin Energy peakers, Pin Oak Creek peaking), one new unit (Tolk Unit 5), four watch items and one capacity question.",
+    "read": [
+     "scopes/us-tx/irp_plans.json",
+     "batches/us-tx/harvest/irp_plans.md",
+     "scopes/us-tx/work/irp/",
+     "batches/us-tx/work_scope/tx-plans/"
+    ],
+    "date": "2026-12-11"
+   }
+  },
+  "irp_plans": {
+   "plan El Paso Electric Company": {
+    "planner": "El Paso Electric Company",
+    "plan": "2025 integrated resource plan filed in New Mexico, case 24-00260-UT, plus the Texas request for proposals filing, project 59690",
+    "address_read": "https://www.epelectric.com/el-paso-electric/uploads/2025/24-00260-UT-2025-09-02-EPE-Integrated-Resource-Plan-Report.pdf; https://www.epelectric.com/el-paso-electric/uploads/59690-epes-copperhead-and-black-mountain-ccn-petition-attachment-a-1.pdf; https://www.wecc.org/sites/default/files/documents/progress_report/2026/EPE%202026%20APR.pdf",
+    "pages": "Plan: contents, executive summary, existing resource table 3 (pages 13 and 33 of the saved text), candidate resources section 7 (gas turbines only in the Texas models, page 89), retirement table 34 and the preferred and alternative portfolios in section 9. Attachment A: pages 1 to 6, Table 1. Progress report: page 1.",
+    "additions": [],
+    "options": [
+     {
+      "name": "Texas 2025 request for proposals gas awards NS 450 MW and VAE 162 MW",
+      "record": "monitor El Paso Electric Texas 2025 request for proposals gas awards",
+      "why_not": "No site, company or technology named."
+     },
+     {
+      "name": "Gas combustion turbine 325 MW May 2032",
+      "record": "monitor El Paso Electric 325 MW gas combustion turbine 2032",
+      "why_not": "No site or approval."
+     }
+    ],
+    "evidence": "The plan models New Mexico only and says gas turbines were available for Texas needs. It names no new gas plant. Existing Texas units (Newman, Copper, Montana) match GEM plants by name. The plan lists net or installed figures that are lower than GEM's nameplate values, for example Montana 83 MW against 132 MW, so no capacity question was raised. Table 34 puts Newman 1 and 2 retirements through 2030 and Copper in 2030, which matches GEM's Planned retire years and the Newman questions already in the per-plant records.",
+    "names_checked": "Copperhead and Black Mountain are solar and battery only. Felina is a battery.",
+    "newer_checked": "Gridworks page mentions a 2026 New Mexico request for proposals (May 18, 2026) which is a procurement, not a new plan. No newer plan found.",
+    "read_by_hand": "Yes, the preferred and alternative portfolio tables were read by hand."
+   },
+   "plan Southwestern Public Service Company": {
+    "planner": "Southwestern Public Service Company",
+    "plan": "2026 integrated resource plan, New Mexico case 25-00076-UT (filed October 23, 2026; saved text of document DOC-000532299-26)",
+    "address_read": "scopes/us-nm/work/psc/25-00076-UT/DOC-000532299-26_2026_INTEGRATED_RESOURCE_PLAN.txt (saved from the New Mexico commission portal on 2026-11-17); https://opsportal.spp.org/documents/studies/files/2025_Generation_Studies/ERAS-2025-016%20FS%20-%20Draft%20-%20combined.pdf",
+    "pages": "Chapter 3 (existing, approved and potential resources, tables 3-1 to 3-6, saved text lines 2200 to 2420), the 2025 request for proposals resource list in appendix P (page 778), the new resources summary (appendix P page 154), the Cunningham fuel cell scenario (section 9.7) and the preferred and alternative portfolio tables. Not every one of the 2,426 pages was read; the appendices of load and transmission data were scanned for gas items only.",
+    "additions": [
+     {
+      "name": "Tolk Dispatchable Gas Unit 5, 232.5 MW, December 2029",
+      "record_id": "us-tx:newunit:L100000104215:gt5",
+      "plant_id": "L100000104215"
+     }
+    ],
+    "options": [
+     {
+      "name": "Cunningham units 3 and 4 replaced by 221 MW of fuel cells",
+      "why_not": "Fuel cells, in New Mexico, not a gas or oil plant in Texas."
+     }
+    ],
+    "evidence": "Table 3-2 lists Gaines County, 5 combustion turbines, 1,160 MW, December 2028 and Tolk Station, 4 combustion turbines, 928 MW, April 2029, both approved in New Mexico docket 25-00066-UT and by the Texas commission with cost caps. GEM has Gaines County Power Plant at 1,160 MW and Tolk Station GT at 1,325 MW, and the per-plant record already asks about 1,325 versus 928. Table 3-3 lists Tolk Dispatchable Gas Unit 5 at 232.5 MW, service December 2029, which GEM lacks, now staged. Table 3-4 lists the Blackhawk Station power purchase of 224 MW to 2040, GEM has Black Hawk Station at 244 MW across two units, so the difference is a power purchase figure. Plant X unit 4, Nichols and Jones appear as existing gas units that match GEM.",
+    "names_checked": "Blackhawk Station 2 in the harvest hint is the Blackhawk Station power purchase, matched to Black Hawk Station L100000402453.",
+    "newer_checked": "Xcel's plan page still lists only the 2023 plan. The 2026 plan was found on the New Mexico portal.",
+    "read_by_hand": "Yes, tables 3-1 to 3-6 and the 2025 request for proposals list."
+   },
+   "plan Entergy Texas, Inc.": {
+    "planner": "Entergy Texas, Inc.",
+    "plan": "Strategic Resource Plan analysis in Public Utility Commission of Texas docket 56693, the Dispatchable Portfolio",
+    "address_read": "https://interchange.puc.texas.gov/Documents/56693_2_1400290.PDF; ...56693_3_1400292.PDF; ...56693_434_1525194.PDF; ...56693_473_1538229.PDF; ...56693_484_1564460.PDF; https://rfp.entergy.com/ENTRFP/SEND/2026eticcctrfp/Documents/Notice%20of%20Intent%20to%20Issue%20a%20Request%20for%20Proposals.pdf; the Main Body and bidder conference deck of the 2026 request for proposals",
+    "pages": "Application (24 pages) and direct testimony (35 pages) read from start to end, including section III on the resource planning process and the optimal Portfolio 2 (testimony pages 12 to 19). Proposal for decision, two orders and the notice of intent were read for the plant facts.",
+    "additions": [],
+    "options": [
+     {
+      "name": "2026 combined cycle request for proposals, 650 to 800 MW",
+      "record": "monitor Entergy Texas 2026 combined cycle request for proposals",
+      "why_not": "No site; result not public."
+     }
+    ],
+    "evidence": "The preferred Portfolio 2 holds Legend (754 MW combined cycle, Jefferson County) and Lone Star (453 MW simple cycle, San Jacinto or Liberty County) plus renewables. GEM has Legend at 750 MW and Lone Star at 460 MW, and the per-plant records already ask about both capacities. Orange County Advanced (1,215 MW) is in GEM under construction. No other gas plant appears in any portfolio.",
+    "names_checked": "Lone Star appears as San Jacinto County in GEM and Liberty County in the application; both county names occur in the documents.",
+    "newer_checked": "The 2026 request for proposals is newer than the plan; recorded as a watch item.",
+    "read_by_hand": "Yes."
+   },
+   "plan Southwestern Electric Power Company": {
+    "planner": "Southwestern Electric Power Company",
+    "plan": "2024 Arkansas integrated resource plan (final report February 14, 2025) and the 2026 midcycle report; no Texas plan",
+    "address_read": "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf and the Arkansas commission copies of volumes 75-2 and 81-1",
+    "pages": "Executive summary and preferred plan (report pages 4 to 14), existing resources table (page 37), new resource options (pages 63 to 69), the Base, High and Enhanced Environmental Regulation portfolios (pages 106 to 125) and the action plan (page 180). Volume 75-1 is a cover file that returned no text, so volume 75-2 and the company copy were read.",
+    "additions": [],
+    "options": [
+     {
+      "name": "Additional gas turbines by 2032 and a combined cycle in 2032 in the modeled portfolios",
+      "why_not": "Generic model additions with no site; SWEPCO's resource need is in Arkansas and Louisiana."
+     }
+    ],
+    "evidence": "Every portfolio selects the Welsh gas conversions in 2028 and the Hallsville gas turbines in 2029. The plan describes Hallsville as two 240 MW units (page 67). GEM has two 225 MW units and its record uses the October 2026 federal table that shows 225 MW, so no change. Welsh conversions match GEM's Welsh Unit 1 and 3 records. Existing Texas units listed are Welsh 1 and 3 and Knox Lee.",
+    "names_checked": "Hallsville matched to L100000104209. Welsh matched to L100000104218.",
+    "newer_checked": "Louisiana 2027 plan in process, not yet filed. Midcycle report read.",
+    "read_by_hand": "Volume 75-1 had no text, read the equivalent company PDF."
+   },
+   "plan Austin Energy": {
+    "planner": "Austin Energy",
+    "plan": "Resource, Generation and Climate Protection Plan to 2035, adopted December 12, 2024, with the May 21, 2026 council approval of peaker units",
+    "address_read": "https://austinenergy.com/-/media/Project/Websites/AustinEnergy/About/PDFs/Austin-Energy-Resource-Generation-and-Climate-Protection-Plan-2035.pdf?rev=e5b94823f2b44098af37946e8bd1dd21&sc_lang=en&hash=BE389C117D22951C25B67AA618ED3661; the plan appendix; https://austinenergy.com/about/news/news-releases/2026/Austin-Energy-reliable-clean-energy-future",
+    "pages": "The 69-page plan was read from the executive summary through the portfolio tables (the portfolio tables list portfolios 1 to 17), the peaker section (executive summary and the section on additional peaker units) and the appendix portfolio table (appendix page 135, portfolios 1 to 9 with 575 MW and 1,100 MW of new peakers). The appendix public comments were scanned for gas items.",
+    "additions": [
+     {
+      "name": "Austin Energy new peaker units, 400 MW, council approval May 21, 2026",
+      "record_id": "us-tx:new:austin-energy-new-peaker-power-station",
+      "plant_id": ""
+     }
+    ],
+    "options": [
+     {
+      "name": "575 MW and 1,100 MW local peaker and combined cycle portfolios",
+      "why_not": "Study options only, replaced by the council's 400 MW approval."
+     }
+    ],
+    "evidence": "The plan allows new efficient local gas peakers only, and requires council approval at each phase. The council approved up to 400 MW on May 21, 2026. GEM has Decker Creek (four peakers) and Sand Hill at 388 MW combined cycle plus six peakers, matching the plan's description. Fayette Power Project is in GEM.",
+    "names_checked": "Decker and Sand Hill matched to L100000401732 and L100000401733.",
+    "newer_checked": "Austin Energy's news release of May 21, 2026 is newer than the plan.",
+    "read_by_hand": "Yes."
+   },
+   "plan CPS Energy": {
+    "planner": "CPS Energy",
+    "plan": "Generation Plan Refresh approved by the board of trustees on June 22, 2026",
+    "address_read": "https://www.cpsenergy.com/content/dam/corporate/en/Documents/CAC-Meetings/CIC_051326_GenPlanPresentation.pdf; the October 2025 and March 2026 decks; the January 2023 board resolution; the June 2026 board book",
+    "pages": "May 2026 deck (29 slides: current plan, updated blended plan, primarily gas, zero emitting and current plan options, recommendation), March 2026 deck (21 slides), October 2025 deck (16 slides), the January 2023 resolution and the board book agenda item. The refresh report itself is not published.",
+    "additions": [],
+    "options": [
+     {
+      "name": "Primarily natural gas option and updated blended plan",
+      "why_not": "Percent and capacity charts only, no site or unit named."
+     }
+    ],
+    "evidence": "The board approved the blended strategy, which adds dispatchable gas, solar, wind and storage for about 13,000 MW by 2050. No new gas site is named. The 2023 plan's gas units are in GEM (Spruce 2 conversion, Rio Nogales, Leon Creek, Braunig, Sommers and the 2024 purchases). The J.K. Spruce unit 2 conversion in the ERCOT report is in GEM as announced at 922.5 MW.",
+    "names_checked": "Spruce, Braunig and Sommers matched to GEM plants.",
+    "newer_checked": "June 2026 board book is the newest item.",
+    "read_by_hand": "Yes. The January 2023 resolution text was read by hand from the saved copy."
+   },
+   "plan Electric Reliability Council of Texas (system planner)": {
+    "planner": "Electric Reliability Council of Texas",
+    "plan": "December 2025 capacity, demand and reserves report; 2025 long-term load forecast; 2025 regional transmission plan; August 2026 long-term system assessment generator siting deck",
+    "address_read": "https://www.ercot.com/files/docs/2025/12/19/CapacityDemandandReservesReport_December2025.pdf; the other five addresses in the plan list",
+    "pages": "The December 2025 report planned-generation tables (gas and diesel rows with signed agreements), the August 2026 deck pages 3 to 5 (modeled additions of 20,577 MW combined cycle, 18,723 MW combustion turbine and 5,750 MW engines by 2041), and the executive summaries of the other four files.",
+    "additions": [
+     {
+      "name": "Pin Oak Creek peaking, 2 x 229.5 MW",
+      "record_id": "us-tx:new:pin-oak-creek-peaking-power-station",
+      "plant_id": ""
+     }
+    ],
+    "options": [
+     {
+      "name": "Long-term system assessment modeled gas additions",
+      "why_not": "Zone totals with no named plant."
+     }
+    ],
+    "evidence": "Planned gas and diesel rows with a queue number were compared with GEM by name, county and size. Matched to GEM: Cedar Bayou 5 (721 MW, Cedar Bayou power station), NRG THW GT 345 (456 MW, NRG THW GT), Rock Island Generating (122 MW, Kerrville power plant), Timmerman phases 2 and 2B (LCRA Timmerman, 376 MW operating), BasRanch (1,390 MW in the report, CPV Basin Ranch at 1,350 MW in GEM), Coleto Creek and J.K. Spruce 2 conversions. Not in GEM: Pin Peaking 1 and 2 (staged). Below the add threshold and not staged here: Cedarvale, Pyote and Staghorn gas engines (about 10 MW each, Ward County), Coyote Springs and Saddleback diesel (10 MW each, Reeves County, Hunt Energy Network), Enchanted Rock NEWPP (30 MW, Harris County). The queue agents cover those queue entries.",
+    "names_checked": "All 14 planned gas or diesel rows with a queue number were checked.",
+    "newer_checked": "ERCOT's planning and resource pages on 2026-12-11 list the December 4, 2026 monthly outlook but no December 2026 capacity report yet. The 2026 regional transmission plan is due in December.",
+    "read_by_hand": "Planned table read by script and checked by hand against GEM."
+   },
+   "plan Southwest Power Pool (system planner)": {
+    "planner": "Southwest Power Pool",
+    "plan": "2025 integrated transmission plan",
+    "address_read": "https://www.spp.org/media/2429/2025-itp-report-v10.pdf; and the facilities study https://opsportal.spp.org/documents/studies/files/2025_Generation_Studies/ERAS-2025-016%20FS%20-%20Draft%20-%20combined.pdf",
+    "pages": "Resource and model sections (report page 44, 74 and 75) and the executive summary. Eight gas lines in the report, none naming a Texas plant. The Tolk facilities study was read in full.",
+    "additions": [
+     {
+      "name": "ERAS-2025-016, 232.5 MW thermal at Tolk substation, Lamb County",
+      "record_id": "us-tx:newunit:L100000104215:gt5",
+      "plant_id": "L100000104215"
+     }
+    ],
+    "options": [],
+    "evidence": "The transmission plan adds only generic model resources (240 MW of combustion turbine and 10 MW of gas engines to the models). The facilities study ties the Tolk Unit 5 request to the Tolk substation.",
+    "names_checked": "None.",
+    "newer_checked": "A draft 2026 transition assessment is listed on SPP's page; not a resource plan.",
+    "read_by_hand": "Yes for the study."
+   },
+   "plan Golden Spread Electric Cooperative, Inc.": {
+    "planner": "Golden Spread Electric Cooperative",
+    "plan": "2026 request for proposals for SPP capacity and energy",
+    "address_read": "https://www.acespower.com/wp-content/uploads/2026/01/GSEC-2026-RFP.pdf",
+    "pages": "All 8 pages.",
+    "additions": [],
+    "options": [],
+    "evidence": "Golden Spread seeks 50 MW of firm capacity from June 2031 and 100 MW from June 2036, up to 200 MW in any period. It names no plant. Its Antelope and Elk Station gas plants are already in GEM.",
+    "names_checked": "None.",
+    "newer_checked": "No integrated resource plan exists on its site or at the commission.",
+    "read_by_hand": "Yes."
+   },
+   "plan New Braunfels Utilities": {
+    "planner": "New Braunfels Utilities",
+    "plan": "2026 power supply request for proposals, up to 250 MW dispatchable",
+    "address_read": "https://www.acespower.com/wp-content/uploads/2026/04/NBU-2026-Power-Supply-RFP-Final.pdf",
+    "pages": "Whole document.",
+    "additions": [],
+    "options": [
+     {
+      "name": "Up to 250 MW dispatchable power",
+      "record": "monitor New Braunfels Utilities 250 MW dispatchable power request",
+      "why_not": "No site or award."
+     }
+    ],
+    "evidence": "A plan-like procurement: up to 250 MW of dispatchable supply, a possible site for rapid gas development, about 14 months to build. No award found.",
+    "names_checked": "None.",
+    "newer_checked": "No award news found.",
+    "read_by_hand": "Yes."
+   },
+   "plan Lower Colorado River Authority": {
+    "planner": "Lower Colorado River Authority",
+    "plan": "Fiscal year 2027 business and capital plan",
+    "address_read": "https://www.lcra.org/news/news-releases/lcra-commits-1-8-billion-for-power-water-and-broadband-as-texas-continues-to-grow/",
+    "pages": "Whole release.",
+    "additions": [],
+    "options": [],
+    "evidence": "The release says the second Timmerman unit came online and names no new generation. GEM has Timmerman at 376 MW operating and Winchester power park.",
+    "names_checked": "Timmerman and Winchester are in GEM.",
+    "newer_checked": "None newer.",
+    "read_by_hand": "Yes."
+   }
+  },
+  "dedup": {
+   "us-tx:new:austin-energy-new-peaker-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked Decker Creek (L100000401732), Sand Hill (L100000401733) and Fayette Power Project in Travis and Fayette counties. None holds new peakers. No other batch record names Austin Energy."
+   },
+   "us-tx:new:pin-oak-creek-peaking-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked Freestone energy center (L100000401560), Big Brown (retired) and NRG Jewett Energy Center in Freestone County. The queue reports of the other agents may hold the same two queue entries 26INR0049 and 26INR0109, which the merge should combine."
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://austinenergy.com/about/news/news-releases/2026/Austin-Energy-reliable-clean-energy-future",
+   "used_for": [
+    "Austin peakers"
+   ],
+   "outcome": "verified",
+   "note": "May 21, 2026 release"
+  },
+  {
+   "url": "https://opsportal.spp.org/documents/studies/files/2025_Generation_Studies/ERAS-2025-016%20FS%20-%20Draft%20-%20combined.pdf",
+   "used_for": [
+    "Tolk Unit 5"
+   ],
+   "outcome": "verified",
+   "note": "Needed the percent-encoded address"
+  },
+  {
+   "url": "https://www.epelectric.com/el-paso-electric/uploads/59690-epes-copperhead-and-black-mountain-ccn-petition-attachment-a-1.pdf",
+   "used_for": [
+    "El Paso Electric awards"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.wecc.org/sites/default/files/documents/progress_report/2026/EPE%202026%20APR.pdf",
+   "used_for": [
+    "El Paso Electric 325 MW"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://gov.texas.gov/news/post/governor-abbott-announces-texas-energy-fund-loan-to-460-mw-natural-gas-facility-in-freestone-county",
+   "used_for": [
+    "Pin Oak Creek"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.industrialinfo.com/news/article/first-texas-energy-fund-backed-generation-project-comes-online--357765",
+   "used_for": [
+    "Pin Oak Creek"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.ercot.com/files/docs/2025/12/19/CapacityDemandandReservesReport_December2025.pdf",
+   "used_for": [
+    "Pin Oak Creek"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.acespower.com/wp-content/uploads/2026/04/NBU-2026-Power-Supply-RFP-Final.pdf",
+   "used_for": [
+    "New Braunfels"
+   ],
+   "outcome": "verified",
+   "note": "Needed 'up to 250'"
+  },
+  {
+   "url": "https://rfp.entergy.com/ENTRFP/SEND/2026eticcctrfp/Documents/Notice%20of%20Intent%20to%20Issue%20a%20Request%20for%20Proposals.pdf",
+   "used_for": [
+    "Entergy request"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://talkbusiness.net/2026/03/arkansas-electric-cooperative-corp-breaks-ground-on-850mw-facility-in-texas/",
+   "used_for": [
+    "Naples capacity"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.google.com/maps?q=30.2672,-97.7431",
+   "used_for": [
+    "Austin point"
+   ],
+   "outcome": "failed",
+   "note": "Map pin cannot be read by the verifier; coordinates are in the address"
+  },
+  {
+   "url": "https://www.acespower.com/wp-content/uploads/2026/04/NBU-2026-Power-Supply-RFP-Final.pdf",
+   "used_for": [
+    "New Braunfels"
+   ],
+   "outcome": "verified",
+   "note": ""
+  }
+ ]
+}

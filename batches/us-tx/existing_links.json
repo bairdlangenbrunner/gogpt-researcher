@@ -6,19 +6,19 @@
     "country": "United States",
     "postal": "tx"
   },
-  "read": "2026-12-10",
+  "read": "2026-12-11",
   "dry_run": false,
   "unit_rows": 605,
   "counts": {
     "distinct_urls": 511,
     "live": 339,
     "blocked": 1,
-    "unclear": 7,
-    "dead": 164,
+    "unclear": 5,
+    "dead": 166,
     "dead_with_verified_snapshot": 36,
-    "dead_without": 128,
-    "dead_no_snapshot": 82,
-    "dead_snapshot_lookup_refused": 9
+    "dead_without": 130,
+    "dead_no_snapshot": 84,
+    "dead_snapshot_lookup_refused": 0
   },
   "urls": [
     {
@@ -6231,7 +6231,7 @@
       "reason": "HTTP 000",
       "route": "",
       "snapshots": [],
-      "lookup": "refused",
+      "lookup": "none",
       "usages": [
         {
           "plant_id": "L100001080704",
@@ -6453,7 +6453,7 @@
       "reason": "HTTP 000",
       "route": "",
       "snapshots": [],
-      "lookup": "refused",
+      "lookup": "none",
       "usages": [
         {
           "plant_id": "L100001043022",
@@ -7673,7 +7673,7 @@
       "reason": "HTTP 000",
       "route": "",
       "snapshots": [],
-      "lookup": "refused",
+      "lookup": "none",
       "usages": [
         {
           "plant_id": "L100001046729",
@@ -9817,7 +9817,7 @@
       "reason": "HTTP 000",
       "route": "",
       "snapshots": [],
-      "lookup": "refused",
+      "lookup": "none",
       "usages": [
         {
           "plant_id": "L100001046495",
@@ -11386,7 +11386,7 @@
       "reason": "HTTP 000",
       "route": "",
       "snapshots": [],
-      "lookup": "refused",
+      "lookup": "none",
       "usages": [
         {
           "plant_id": "L100001047757",
@@ -14421,7 +14421,7 @@
       "reason": "HTTP 000",
       "route": "",
       "snapshots": [],
-      "lookup": "refused",
+      "lookup": "none",
       "usages": [
         {
           "plant_id": "L100001045987",
@@ -15515,7 +15515,7 @@
       "reason": "HTTP 000",
       "route": "",
       "snapshots": [],
-      "lookup": "refused",
+      "lookup": "none",
       "usages": [
         {
           "plant_id": "L100001083409",
@@ -17640,7 +17640,7 @@
       "reason": "HTTP 000",
       "route": "",
       "snapshots": [],
-      "lookup": "refused",
+      "lookup": "none",
       "usages": [
         {
           "plant_id": "L100001083414",
@@ -18486,7 +18486,7 @@
       "reason": "HTTP 000",
       "route": "",
       "snapshots": [],
-      "lookup": "refused",
+      "lookup": "none",
       "usages": [
         {
           "plant_id": "L100001023569",
@@ -70533,7 +70533,7 @@
           "saved_copy": {
             "snapshot": "https://web.archive.org/web/20261130081502/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/403938-ac.pdf",
             "ok": false,
-            "reason": "PDF has no extractable text (scanned/image PDF, or the poppler pdftotext CLI is unavailable)",
+            "reason": "missing expected content: ['Big', '1001']",
             "checked": true,
             "words": [
               "Big",
@@ -70552,7 +70552,7 @@
           "saved_copy": {
             "snapshot": "https://web.archive.org/web/20261130081502/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/403938-ac.pdf",
             "ok": false,
-            "reason": "PDF has no extractable text (scanned/image PDF, or the poppler pdftotext CLI is unavailable)",
+            "reason": "missing expected content: ['Big', 'pre-construction']",
             "checked": true,
             "words": [
               "Big",
@@ -70571,7 +70571,7 @@
           "saved_copy": {
             "snapshot": "https://web.archive.org/web/20261130081502/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/403938-ac.pdf",
             "ok": false,
-            "reason": "PDF has no extractable text (scanned/image PDF, or the poppler pdftotext CLI is unavailable)",
+            "reason": "missing expected content: ['Big', 'combined cycle']",
             "checked": true,
             "words": [
               "Big",
@@ -70590,7 +70590,7 @@
           "saved_copy": {
             "snapshot": "https://web.archive.org/web/20261130081502/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/403938-ac.pdf",
             "ok": false,
-            "reason": "PDF has no extractable text (scanned/image PDF, or the poppler pdftotext CLI is unavailable)",
+            "reason": "missing expected content: ['Big', 'DGT6-300H S2']",
             "checked": true,
             "words": [
               "Big",
@@ -70609,7 +70609,7 @@
           "saved_copy": {
             "snapshot": "https://web.archive.org/web/20261130081502/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/403938-ac.pdf",
             "ok": false,
-            "reason": "PDF has no extractable text (scanned/image PDF, or the poppler pdftotext CLI is unavailable)",
+            "reason": "missing expected content: ['Big', '2029']",
             "checked": true,
             "words": [
               "Big",
@@ -71592,12 +71592,12 @@
     {
       "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=cust.showSingleCust&princ_id=782496052023037",
       "host": "www15.tceq.texas.gov",
-      "status": "unclear",
-      "class": "server_error",
-      "reason": "HTTP 522",
+      "status": "dead",
+      "class": "dead_host",
+      "reason": "HTTP 000",
       "route": "",
       "snapshots": [],
-      "lookup": "",
+      "lookup": "none",
       "usages": [
         {
           "plant_id": "L100000402414",
@@ -71606,7 +71606,13 @@
           "unit_name": "CC1",
           "ds_column": "Operators Data Source",
           "value_column": "Operator(s)",
-          "value": "RGV Power"
+          "value": "RGV Power",
+          "saved_copy": {
+            "snapshot": "",
+            "ok": false,
+            "reason": "no saved copy",
+            "checked": false
+          }
         },
         {
           "plant_id": "L100000402414",
@@ -71615,7 +71621,13 @@
           "unit_name": "CC1",
           "ds_column": "Owners Data Source",
           "value_column": "Owner(s)",
-          "value": "RGV Power LLC [100%]"
+          "value": "RGV Power LLC [100%]",
+          "saved_copy": {
+            "snapshot": "",
+            "ok": false,
+            "reason": "no saved copy",
+            "checked": false
+          }
         },
         {
           "plant_id": "L100000402414",
@@ -71624,7 +71636,13 @@
           "unit_name": "CC_set",
           "ds_column": "Operators Data Source",
           "value_column": "Operator(s)",
-          "value": "RGV Power"
+          "value": "RGV Power",
+          "saved_copy": {
+            "snapshot": "",
+            "ok": false,
+            "reason": "no saved copy",
+            "checked": false
+          }
         },
         {
           "plant_id": "L100000402414",
@@ -71633,19 +71651,27 @@
           "unit_name": "CC_set",
           "ds_column": "Owners Data Source",
           "value_column": "Owner(s)",
-          "value": "RGV Power LLC [100%]"
+          "value": "RGV Power LLC [100%]",
+          "saved_copy": {
+            "snapshot": "",
+            "ok": false,
+            "reason": "no saved copy",
+            "checked": false
+          }
         }
-      ]
+      ],
+      "verified": false,
+      "snapshot": ""
     },
     {
       "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284",
       "host": "www15.tceq.texas.gov",
-      "status": "unclear",
-      "class": "server_error",
-      "reason": "HTTP 522",
+      "status": "dead",
+      "class": "dead_host",
+      "reason": "HTTP 000",
       "route": "",
       "snapshots": [],
-      "lookup": "",
+      "lookup": "none",
       "usages": [
         {
           "plant_id": "L100001046728",
@@ -71654,7 +71680,13 @@
           "unit_name": "1",
           "ds_column": "Location Data Source",
           "value_column": "Location accuracy",
-          "value": "exact"
+          "value": "exact",
+          "saved_copy": {
+            "snapshot": "",
+            "ok": false,
+            "reason": "no saved copy",
+            "checked": false
+          }
         },
         {
           "plant_id": "L100001047728",
@@ -71663,7 +71695,13 @@
           "unit_name": "1",
           "ds_column": "Owners Data Source",
           "value_column": "Owner(s)",
-          "value": "NRG Jewett Energy Center LLC [100%]"
+          "value": "NRG Jewett Energy Center LLC [100%]",
+          "saved_copy": {
+            "snapshot": "",
+            "ok": false,
+            "reason": "no saved copy",
+            "checked": false
+          }
         },
         {
           "plant_id": "L100001047728",
@@ -71672,7 +71710,13 @@
           "unit_name": "1",
           "ds_column": "Location Data Source",
           "value_column": "Location accuracy",
-          "value": "exact"
+          "value": "exact",
+          "saved_copy": {
+            "snapshot": "",
+            "ok": false,
+            "reason": "no saved copy",
+            "checked": false
+          }
         },
         {
           "plant_id": "L100001047728",
@@ -71681,7 +71725,13 @@
           "unit_name": "2",
           "ds_column": "Owners Data Source",
           "value_column": "Owner(s)",
-          "value": "NRG Jewett Energy Center LLC [100%]"
+          "value": "NRG Jewett Energy Center LLC [100%]",
+          "saved_copy": {
+            "snapshot": "",
+            "ok": false,
+            "reason": "no saved copy",
+            "checked": false
+          }
         },
         {
           "plant_id": "L100001047728",
@@ -71690,7 +71740,13 @@
           "unit_name": "2",
           "ds_column": "Location Data Source",
           "value_column": "Location accuracy",
-          "value": "exact"
+          "value": "exact",
+          "saved_copy": {
+            "snapshot": "",
+            "ok": false,
+            "reason": "no saved copy",
+            "checked": false
+          }
         },
         {
           "plant_id": "L100001047728",
@@ -71699,7 +71755,13 @@
           "unit_name": "3",
           "ds_column": "Owners Data Source",
           "value_column": "Owner(s)",
-          "value": "NRG Jewett Energy Center LLC [100%]"
+          "value": "NRG Jewett Energy Center LLC [100%]",
+          "saved_copy": {
+            "snapshot": "",
+            "ok": false,
+            "reason": "no saved copy",
+            "checked": false
+          }
         },
         {
           "plant_id": "L100001047728",
@@ -71708,7 +71770,13 @@
           "unit_name": "3",
           "ds_column": "Location Data Source",
           "value_column": "Location accuracy",
-          "value": "exact"
+          "value": "exact",
+          "saved_copy": {
+            "snapshot": "",
+            "ok": false,
+            "reason": "no saved copy",
+            "checked": false
+          }
         },
         {
           "plant_id": "L100001047728",
@@ -71717,7 +71785,13 @@
           "unit_name": "4",
           "ds_column": "Owners Data Source",
           "value_column": "Owner(s)",
-          "value": "NRG Jewett Energy Center LLC [100%]"
+          "value": "NRG Jewett Energy Center LLC [100%]",
+          "saved_copy": {
+            "snapshot": "",
+            "ok": false,
+            "reason": "no saved copy",
+            "checked": false
+          }
         },
         {
           "plant_id": "L100001047728",
@@ -71726,9 +71800,17 @@
           "unit_name": "4",
           "ds_column": "Location Data Source",
           "value_column": "Location accuracy",
-          "value": "exact"
+          "value": "exact",
+          "saved_copy": {
+            "snapshot": "",
+            "ok": false,
+            "reason": "no saved copy",
+            "checked": false
+          }
         }
-      ]
+      ],
+      "verified": false,
+      "snapshot": ""
     }
   ],
   "needs_replacement": [
@@ -82745,7 +82827,7 @@
       "ds_column": "Capacity Data Source",
       "value_column": "Capacity (MW)",
       "value": "1001.0",
-      "why": "PDF has no extractable text (scanned/image PDF, or the poppler pdftotext CLI is unavailable)",
+      "why": "missing expected content: ['Big', '1001']",
       "snapshot": "https://web.archive.org/web/20261130081502/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/403938-ac.pdf"
     },
     {
@@ -82757,7 +82839,7 @@
       "ds_column": "Status Data Source",
       "value_column": "Status",
       "value": "pre-construction",
-      "why": "PDF has no extractable text (scanned/image PDF, or the poppler pdftotext CLI is unavailable)",
+      "why": "missing expected content: ['Big', 'pre-construction']",
       "snapshot": "https://web.archive.org/web/20261130081502/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/403938-ac.pdf"
     },
     {
@@ -82769,7 +82851,7 @@
       "ds_column": "Turbine/Engine Technology Data Source",
       "value_column": "Turbine/Engine Technology",
       "value": "combined cycle",
-      "why": "PDF has no extractable text (scanned/image PDF, or the poppler pdftotext CLI is unavailable)",
+      "why": "missing expected content: ['Big', 'combined cycle']",
       "snapshot": "https://web.archive.org/web/20261130081502/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/403938-ac.pdf"
     },
     {
@@ -82781,7 +82863,7 @@
       "ds_column": "Turbine/Engine Equipment Data Source",
       "value_column": "Equipment Manufacturer/Model",
       "value": "Doosan Enerbility Co.: DGT6-300H S2",
-      "why": "PDF has no extractable text (scanned/image PDF, or the poppler pdftotext CLI is unavailable)",
+      "why": "missing expected content: ['Big', 'DGT6-300H S2']",
       "snapshot": "https://web.archive.org/web/20261130081502/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/403938-ac.pdf"
     },
     {
@@ -82793,7 +82875,7 @@
       "ds_column": "Start Year Data Source",
       "value_column": "Start year",
       "value": "2029",
-      "why": "PDF has no extractable text (scanned/image PDF, or the poppler pdftotext CLI is unavailable)",
+      "why": "missing expected content: ['Big', '2029']",
       "snapshot": "https://web.archive.org/web/20261130081502/https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/403938-ac.pdf"
     },
     {
@@ -82829,6 +82911,162 @@
       "ds_column": "Turbine/Engine Technology Data Source",
       "value_column": "Turbine/Engine Technology",
       "value": "combined cycle",
+      "why": "no saved copy",
+      "snapshot": ""
+    },
+    {
+      "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=cust.showSingleCust&princ_id=782496052023037",
+      "plant_id": "L100000402414",
+      "plant_name": "Aegle Power Generation Station",
+      "unit_id": "G100001048478",
+      "unit_name": "CC1",
+      "ds_column": "Operators Data Source",
+      "value_column": "Operator(s)",
+      "value": "RGV Power",
+      "why": "no saved copy",
+      "snapshot": ""
+    },
+    {
+      "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=cust.showSingleCust&princ_id=782496052023037",
+      "plant_id": "L100000402414",
+      "plant_name": "Aegle Power Generation Station",
+      "unit_id": "G100001048478",
+      "unit_name": "CC1",
+      "ds_column": "Owners Data Source",
+      "value_column": "Owner(s)",
+      "value": "RGV Power LLC [100%]",
+      "why": "no saved copy",
+      "snapshot": ""
+    },
+    {
+      "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=cust.showSingleCust&princ_id=782496052023037",
+      "plant_id": "L100000402414",
+      "plant_name": "Aegle Power Generation Station",
+      "unit_id": "G100000402084",
+      "unit_name": "CC_set",
+      "ds_column": "Operators Data Source",
+      "value_column": "Operator(s)",
+      "value": "RGV Power",
+      "why": "no saved copy",
+      "snapshot": ""
+    },
+    {
+      "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=cust.showSingleCust&princ_id=782496052023037",
+      "plant_id": "L100000402414",
+      "plant_name": "Aegle Power Generation Station",
+      "unit_id": "G100000402084",
+      "unit_name": "CC_set",
+      "ds_column": "Owners Data Source",
+      "value_column": "Owner(s)",
+      "value": "RGV Power LLC [100%]",
+      "why": "no saved copy",
+      "snapshot": ""
+    },
+    {
+      "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284",
+      "plant_id": "L100001046728",
+      "plant_name": "Imperial power station",
+      "unit_id": "G100001052919",
+      "unit_name": "1",
+      "ds_column": "Location Data Source",
+      "value_column": "Location accuracy",
+      "value": "exact",
+      "why": "no saved copy",
+      "snapshot": ""
+    },
+    {
+      "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284",
+      "plant_id": "L100001047728",
+      "plant_name": "NRG Jewett Energy Center",
+      "unit_id": "G100001054409",
+      "unit_name": "1",
+      "ds_column": "Owners Data Source",
+      "value_column": "Owner(s)",
+      "value": "NRG Jewett Energy Center LLC [100%]",
+      "why": "no saved copy",
+      "snapshot": ""
+    },
+    {
+      "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284",
+      "plant_id": "L100001047728",
+      "plant_name": "NRG Jewett Energy Center",
+      "unit_id": "G100001054409",
+      "unit_name": "1",
+      "ds_column": "Location Data Source",
+      "value_column": "Location accuracy",
+      "value": "exact",
+      "why": "no saved copy",
+      "snapshot": ""
+    },
+    {
+      "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284",
+      "plant_id": "L100001047728",
+      "plant_name": "NRG Jewett Energy Center",
+      "unit_id": "G100001054410",
+      "unit_name": "2",
+      "ds_column": "Owners Data Source",
+      "value_column": "Owner(s)",
+      "value": "NRG Jewett Energy Center LLC [100%]",
+      "why": "no saved copy",
+      "snapshot": ""
+    },
+    {
+      "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284",
+      "plant_id": "L100001047728",
+      "plant_name": "NRG Jewett Energy Center",
+      "unit_id": "G100001054410",
+      "unit_name": "2",
+      "ds_column": "Location Data Source",
+      "value_column": "Location accuracy",
+      "value": "exact",
+      "why": "no saved copy",
+      "snapshot": ""
+    },
+    {
+      "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284",
+      "plant_id": "L100001047728",
+      "plant_name": "NRG Jewett Energy Center",
+      "unit_id": "G100001054411",
+      "unit_name": "3",
+      "ds_column": "Owners Data Source",
+      "value_column": "Owner(s)",
+      "value": "NRG Jewett Energy Center LLC [100%]",
+      "why": "no saved copy",
+      "snapshot": ""
+    },
+    {
+      "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284",
+      "plant_id": "L100001047728",
+      "plant_name": "NRG Jewett Energy Center",
+      "unit_id": "G100001054411",
+      "unit_name": "3",
+      "ds_column": "Location Data Source",
+      "value_column": "Location accuracy",
+      "value": "exact",
+      "why": "no saved copy",
+      "snapshot": ""
+    },
+    {
+      "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284",
+      "plant_id": "L100001047728",
+      "plant_name": "NRG Jewett Energy Center",
+      "unit_id": "G100001054412",
+      "unit_name": "4",
+      "ds_column": "Owners Data Source",
+      "value_column": "Owner(s)",
+      "value": "NRG Jewett Energy Center LLC [100%]",
+      "why": "no saved copy",
+      "snapshot": ""
+    },
+    {
+      "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.showSingleRN&re_id=418562302024284",
+      "plant_id": "L100001047728",
+      "plant_name": "NRG Jewett Energy Center",
+      "unit_id": "G100001054412",
+      "unit_name": "4",
+      "ds_column": "Location Data Source",
+      "value_column": "Location accuracy",
+      "value": "exact",
       "why": "no saved copy",
       "snapshot": ""
     }

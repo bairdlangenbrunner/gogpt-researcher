@@ -1,0 +1,118 @@
+{
+ "meta": {
+  "plant_id": "L100000401763",
+  "plant_name": "Magic Valley generating station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:57:52-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401805",
+   "unit_name": "STG",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 55123, Magic Valley Generating Station in Hidalgo County, lists generators CTG1, CTG2 and STG, each with status 'Operating', nameplate 267.0 MW and operating year 2002. The Planned Retirement Year and Month columns are blank, so no retirement, mothballing or planned retirement is reported. The owner is unchanged from what GEM holds. The EIA table names the owner as Calpine Corp-Magic Valley, which is the pre-merger name. GEM's Constellation Energy Corp entry rests on the existing SEC filing."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://web.archive.org/web/20240724050300/https://www.calpine.com/magic-valley-generating-station"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://web.archive.org/web/20240724050300/https://www.calpine.com/magic-valley-generating-station",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": true,
+     "note": "No document states Backup Power in those words, so this rests on what the plant is. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (Operating sheet, plant 55123) classes the plant as sector 'IPP Non-CHP', an independent power producer selling to the grid, with a 2002 combined cycle block. A saved copy of the Calpine plant page from July 2024 at https://web.archive.org/web/20240724050300/https://www.calpine.com/magic-valley-generating-station describes a natural gas-fired combined cycle station selling power into the Texas market. Neither shows a backup-only role, so the current value of no stands. Sources only imply the value."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "The unit is still operating in the October 2026 EIA table with no retirement, mothballing or owner change reported. The Texas air registry name match for this site is RN100209576, which needs confirming against a TCEQ document before it goes in Notes. TCEQ sites were down after the December 10 incident, so no document could be read."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401805",
+   "concern_type": "Notes",
+   "question": "Should RN100209576 be added to the Notes box for Magic Valley?",
+   "finding": "The Central Registry open data on data.texas.gov lists RN100209576 for Magic Valley Generating Station in Edinburg, Hidalgo County, with permits 107598, 38284, PSDTX909 and Title V HN0405G. The listed company is Baytown Energy Center LLC, which I could not tie to this plant from a document.",
+   "recommendation": "Add RN100209576 on its own line above the Notes text once a TCEQ document or an EPA ECHO page confirms the site and owner. Until then leave Notes as is.",
+   "note": "The match came from the harvested index at scopes/us-tx/work/permits/L100000401763.md, a name and county match. TCEQ was offline on December 10, so I did not read a permit document.",
+   "refs": [],
+   "proposed_value": {
+    "Notes": "RN100209576"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, plant 55123 rows read directly."
+  },
+  {
+   "url": "https://web.archive.org/web/20240724050300/https://www.calpine.com/magic-valley-generating-station",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy; live Calpine page returns 404."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001868275/000110465926001780/tm2532248d1_8k.htm",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Existing owner source loads."
+  },
+  {
+   "url": "https://www.constellationenergy.com/content/dam/constellationenergy/landing-pages/public-policy/fact-sheets/Constellation_TX_Asset%20Factsheet.pdf",
+   "used_for": [],
+   "outcome": "failed",
+   "note": "404 live, no archived copy with the plant name."
+  }
+ ]
+}

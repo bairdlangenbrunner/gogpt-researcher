@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "plant_id": "L100000401689",
+  "plant_name": "Freeport energy center",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:53:49-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402003",
+   "unit_name": "PLTB",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026) at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the generators of this unit as operating. Plant 56152, generators CTG1 (180.0 MW) and STG1 (80.0 MW), operating since May 2007. No retirement or planned retirement date is shown."
+    },
+    "Notes": {
+     "value": "RN100225945",
+     "refs": [
+      "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100225945&$limit=3"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100225945&$limit=3",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100225945&$limit=3 . The row for RN100225945 is named DOW TEXAS OPERATIONS FREEPORT at 2301 N BRAZOSPORT BLVD, Freeport, Brazoria County. EIA says the plant sits at Dow's Freeport site, but no registry row names Freeport Energy Center itself. This is a site match by place and host, so check it before entering it."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Backup Power: I found no document that states whether this unit is a backup unit. The EIA table and the state air permit registry do not carry that field. The value stays as it is."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402003",
+   "concern_type": "Owner(s)",
+   "question": "Is Fengate, not Constellation, the owner of Freeport Energy Center?",
+   "finding": "A press release from Fengate, found at https://www.streetinsider.com/Press+Releases/Fengate+Acquires+Freeport+Energy+Center+from+Calpine/17495687.html , says Fengate bought the 260 MW Freeport Energy Center from Calpine in 2020. GEM shows Constellation Energy Generation LLC at 100 percent. The EIA table for October 2026 shows Dow Hydrocarbons and Resources LLC as the entity name.",
+   "recommendation": "Check the sale in a second source. If it is confirmed, change the owner to the Fengate entity that holds the plant, and treat Dow as host and power customer.",
+   "note": "Open the press release and read the headline and first paragraph. I did not find a second independent publisher or the exact legal name of the holding entity, so no change is staged.",
+   "refs": [
+    "https://www.streetinsider.com/Press+Releases/Fengate+Acquires+Freeport+Energy+Center+from+Calpine/17495687.html"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Fengate [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Opened the Operating sheet and filtered on the EIA plant code."
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100225945&$limit=3",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Texas Central Registry open data, a saved-safe route while the TCEQ sites were down."
+  },
+  {
+   "url": "https://www.streetinsider.com/Press+Releases/Fengate+Acquires+Freeport+Energy+Center+from+Calpine/17495687.html",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Passes for Freeport Energy Center and Fengate."
+  }
+ ]
+}

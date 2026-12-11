@@ -203,9 +203,9 @@
    "gem_unit_id": "G100001073477",
    "concern_type": "scope",
    "question": "Should the older units at the Powerlane Plant in the federal EIA table be checked for the tracker?",
-   "finding": "The EIA-860M table for October 2026 lists the existing Powerlane Plant, plant code 4195 in Hunt County, with three 8.4 MW gas engines from 2010, an 18.8 MW gas steam unit from 1966, and a 25 MW and a 43.2 MW oil steam unit. GEM has only the new engine project at this site.",
-   "recommendation": "Leave as is if the tracker's size threshold of 50 MW per unit rules these units out. Otherwise ask the project manager whether to add them.",
-   "note": "Open the EIA-860M October 2026 file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and read the Operating sheet rows for plant 4195. I did not verify this file with the text checker because it is an Excel file.",
+   "finding": "The October 2026 EIA-860M table lists the existing Powerlane Plant, plant code 4195 in Hunt County, with three 8.4 MW gas engines, an 18.8 MW gas steam unit, a 25 MW oil steam unit and a 43.2 MW oil steam unit. Every one of these units is below the tracker's 50 MW threshold, and the three engines total only 25.2 MW. GEM has only the new engine project at this site.",
+   "recommendation": "Leave the older units out of the tracker, because none reaches 50 MW and the engines together are below 50 MW.",
+   "note": "I read the Operating sheet rows for plant 4195 in the October 2026 file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx: generator IDs EP, EP2 and EP3 at 8.4 MW each, ST1 at 18.8 MW, ST2 at 25.0 MW and ST3 at 43.2 MW. The text checker cannot read an Excel file, so I read the sheet myself with a script. I added the figures and compared each to the 50 MW threshold for a unit or an engine set.",
    "refs": []
   }
  ],

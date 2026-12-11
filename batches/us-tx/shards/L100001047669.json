@@ -1,0 +1,97 @@
+{
+ "meta": {
+  "plant_id": "L100001047669",
+  "plant_name": "Orange Mill power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T13:08:29-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054305",
+   "unit_name": "TG",
+   "findings": {
+    "Status Detail": {
+     "value": "December 2023: International Paper closed its Orange mill. The company said on October 18, 2023 that the mill would stop production by the end of the year, and a news report of January 2025 says it closed at the end of 2023. The EIA-860M table for October 2026 lists the mill's 48 MW generator TG as out of service and not expected to return to service in the next calendar year.",
+     "refs": [
+      "https://www.sec.gov/Archives/edgar/data/51434/000119312523258136/d489478dex991.htm",
+      "https://www.therecordlive.com/story/2025/01/29/news/orange-invests-in-re-opening-paper-mill/35956.html",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/51434/000119312523258136/d489478dex991.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.therecordlive.com/story/2025/01/29/news/orange-invests-in-re-opening-paper-mill/35956.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": true,
+     "note": "Status Detail, the date the unit reached mothballed.\n- Open the International Paper press release of October 18, 2023 at https://www.sec.gov/Archives/edgar/data/51434/000119312523258136/d489478dex991.htm. It says the company will permanently close its containerboard mill in Orange, Texas, and that it expects the Orange mill to cease production by the end of the year.\n- Open the Record Newspapers article of January 28, 2025 at https://www.therecordlive.com/story/2025/01/29/news/orange-invests-in-re-opening-paper-mill/35956.html. It says International Paper closed the plant at the end of 2023 and that USG Paper is now the owner.\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. On the sheet Operating, plant 10425, USG Paper, LLC - Orange Mill, generator TG, 48 MW, has the status Out of service and not expected to return to service in the next calendar year.\n- No document names the month the power unit itself stopped, so the step is dated to the last quarter of 2023, when the mill closed. Add the text above the existing Status Detail, which is blank.",
+     "milestones": [
+      {
+       "status": "mothballed",
+       "year": 2023,
+       "period": "Q4",
+       "sources": [
+        "https://www.sec.gov/Archives/edgar/data/51434/000119312523258136/d489478dex991.htm",
+        "https://www.therecordlive.com/story/2025/01/29/news/orange-invests-in-re-opening-paper-mill/35956.html"
+       ],
+       "note": "International Paper said on October 18, 2023 the Orange mill would stop production by the end of 2023, and a January 2025 news report says it closed at the end of 2023. No document gives the month the power unit itself stopped."
+      }
+     ]
+    }
+   },
+   "not_found": [],
+   "notes": "The unit is the steam turbine of the Orange paper mill. EIA lists it as out of service. The mill closed at the end of 2023 and USG Paper bought the site, so the mothballed status fits. I searched for a document on the power unit alone and found none."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/51434/000119312523258136/d489478dex991.htm",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "International Paper press release, closure by end of 2023"
+  },
+  {
+   "url": "https://www.therecordlive.com/story/2025/01/29/news/orange-invests-in-re-opening-paper-mill/35956.html",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "says the plant closed at the end of 2023"
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "generator TG out of service"
+  }
+ ]
+}

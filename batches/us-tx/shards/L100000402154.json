@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "plant_id": "L100000402154",
+  "plant_name": "Nueces Bay power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:06:35-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401668",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.power-eng.com/gas/turbines/cps-energy-closes-785-million-deal-for-1-7-gw-natural-gas-fleet/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.power-eng.com/gas/turbines/cps-energy-closes-785-million-deal-for-1-7-gw-natural-gas-fleet/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The unit is still operating. No retirement, mothballing or sale since the last update.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 3441. Generators 7, 8 and 9 all show status OP and no planned retirement date. Their nameplates add to 730.2 MW.\n- A Power Engineering article from May 2024 at https://www.power-eng.com/gas/turbines/cps-energy-closes-785-million-deal-for-1-7-gw-natural-gas-fleet/ says CPS Energy bought the plant from Talen Energy and 'The plants in Corpus Christi and Laredo are expected to be operational for the next 25 years.'\n- Owner stays CPS Energy. The EIA lists the owner as the City of San Antonio, which is the city that owns CPS Energy."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.power-eng.com/gas/turbines/cps-energy-closes-785-million-deal-for-1-7-gw-natural-gas-fleet/",
+      "https://www.publicpower.org/periodical/article/cps-energy-completes-acquisition-natural-gas-plants"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-eng.com/gas/turbines/cps-energy-closes-785-million-deal-for-1-7-gw-natural-gas-fleet/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.publicpower.org/periodical/article/cps-energy-completes-acquisition-natural-gas-plants",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The plant sells power to the grid. It is not a backup plant.\n\nBackup power:\n- Open https://www.power-eng.com/gas/turbines/cps-energy-closes-785-million-deal-for-1-7-gw-natural-gas-fleet/. It says CPS Energy acquired 'all assets associated with the 897 MW Barney Davis and 635 MW Nueces Bay natural gas-fired generation facilities' as part of its generation plan.\n- The American Public Power Association article at https://www.publicpower.org/periodical/article/cps-energy-completes-acquisition-natural-gas-plants says the same.\n- Neither source calls the plant a backup unit. A no is implied by its role as general grid supply.\n- The articles give 635 MW for Nueces Bay. The EIA table gives 730.2 MW. This check covered Backup Power only. I looked for no further source on the 635 MW against 730.2 MW difference, so the capacity in the database is left as it is and the two figures are listed here for a person to compare."
+    },
+    "Notes": {
+     "value": "RN100552181",
+     "refs": [
+      "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100552181"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100552181",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Texas environmental agency's site number for this plant is RN100552181.\n\nTexas site number:\n- Open https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100552181. The row reads reg_ent_name 'NUECES BAY POWER STATION', address '2002 E NAVIGATION BLVD', city CORPUS CHRISTI, county NUECES, and ref_num_txt RN100552181.\n- This is the Central Registry open data on data.texas.gov. The agency's own pages were down on December 10, 2026, after a cyber incident.\n- Two other registry entries named Nueces Bay State Tract are oil and gas wells in San Patricio County. They are not this plant.\n- Add RN100552181 on a new line above the existing note.\n- No grid operator interconnection number for the existing units applies. The two queue entries 27INR0337 and 28INR0121 belong to HEP Power Generation, LLC at the Javelina substation. I did not find that they are at this plant."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "The unit is operating. Notes needs one new line with the Texas site number."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401668",
+   "concern_type": "Capacity (MW)",
+   "question": "Should Nueces Bay stay at 730 MW when the sale announcements say 635 MW?",
+   "finding": "The EIA table for October 2026 lists three combined cycle generators that add to 730.2 MW. The 2024 sale announcements describe a 635 MW plant.",
+   "recommendation": "Leave 730 MW, which matches the EIA nameplate figures. Ask the project manager only if the company announces a different rating.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 3441. Generator 7 shows 351.0 MW, and generators 8 and 9 show 189.6 MW each. Open https://www.power-eng.com/gas/turbines/cps-energy-closes-785-million-deal-for-1-7-gw-natural-gas-fleet/ for the 635 MW figure.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.power-eng.com/gas/turbines/cps-energy-closes-785-million-deal-for-1-7-gw-natural-gas-fleet/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 3441 rows read from the downloaded file."
+  },
+  {
+   "url": "https://www.power-eng.com/gas/turbines/cps-energy-closes-785-million-deal-for-1-7-gw-natural-gas-fleet/",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Page read."
+  },
+  {
+   "url": "https://www.publicpower.org/periodical/article/cps-energy-completes-acquisition-natural-gas-plants",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Page read."
+  },
+  {
+   "url": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN100552181",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry open data, JSON."
+  },
+  {
+   "url": "https://www.tpr.org/environment/2024-05-01/cps-energy-closes-on-785-million-deal-to-acquire-natural-gas-plants-in-corpus-christi-laredo",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Background on the sale."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN100552181",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "failed",
+   "note": "TCEQ was down after the December 10, 2026 cyber incident and no Wayback copy exists. I used the open data copy of the same registry."
+  }
+ ]
+}

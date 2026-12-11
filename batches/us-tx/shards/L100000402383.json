@@ -1,0 +1,115 @@
+{
+ "meta": {
+  "plant_id": "L100000402383",
+  "plant_name": "Wise County power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:10:07-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401881",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 lists plant 55320, generators GT1, GT2 and ST1 (unit code CC1), all status OP, nameplate 261.0, 261.0 and 299.7 MW, operating July 2004, with no planned retirement. The owner is shown as Wise County Power Company LLC. This confirms the unit is still operating. The sum, 821.7 MW, matches the 822 MW GEM holds."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating. No retirement, mothballing or owner change found. No document stating Backup Power was found."
+  }
+ ],
+ "plant_findings": {
+  "Notes": {
+   "value": "RN102584844",
+   "refs": [
+    "https://data.texas.gov/resource/t34q-qzi3.json?$where=ref_num_txt%3D%27RN102584844%27"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/t34q-qzi3.json?$where=ref_num_txt%3D%27RN102584844%27",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The Texas Commission on Environmental Quality Central Registry open data on data.texas.gov at https://data.texas.gov/resource/t34q-qzi3.json?$where=ref_num_txt%3D%27RN102584844%27 has one row for regulated entity RN102584844. Its name is WISE COUNTY POWER PLANT, at 800 Boones Creek Lane, Poolville, Wise County, industry 221119 Other Electric Power Generation, principal Wise County Power Company, LP, air permits 102746 and PSDTX958. The address and city match the plant, whose EIA plant 55320 is at Poolville. The agency's own website was down on December 10, 2026, so the open data was used. Add RN102584844 on its own line above the existing Notes text, which is blank."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000401881",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that says whether CC1 is backup power?",
+   "finding": "The task asked for a source for Backup Power, currently no. I found none that states it either way.",
+   "recommendation": "Leave Backup Power as no, since the EIA-860M table for October 2026, the GridInfo plant page and the Central Registry row none mention backup power. Ask the project manager whether the combined cycle's grid service is enough to close this item.",
+   "note": "Opened https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (sector IPP Non-CHP, combined cycle) and https://www.gridinfo.com/plant/wise-county-power-llc/55320 (generation figures only). A web search for owner statements found nothing on backup use. The Texas air permit files were not readable because the agency's site was down.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.gridinfo.com/plant/wise-county-power-llc/55320"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 55320 rows read."
+  },
+  {
+   "url": "https://data.texas.gov/resource/t34q-qzi3.json?$where=ref_num_txt%3D%27RN102584844%27",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry row."
+  },
+  {
+   "url": "https://www.gridinfo.com/plant/wise-county-power-llc/55320",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "not relevant",
+   "note": "Loads but says nothing on backup use."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN102584844",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ site down December 10, 2026; no Wayback snapshot. Open data used."
+  }
+ ]
+}

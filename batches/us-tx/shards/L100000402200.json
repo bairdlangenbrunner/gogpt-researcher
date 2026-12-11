@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "plant_id": "L100000402200",
+  "plant_name": "W.A. Parish Carbon Capture Plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:48:38-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403374",
+   "unit_name": "GT2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026), sheet Operating, lists plant 58378, generator GT2, Petra Nova Power I LLC, status OP Operating, nameplate 82.2 MW, operating year 2013. The status is unchanged."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Backup Power",
+    "Retired year"
+   ],
+   "notes": "The unit is still listed as operating in the October 2026 EIA table. The same table has no planned retirement year, so I could not confirm the 2044 retirement already in the database. A Texas air permit renewal notice for the carbon capture plant dated October 2025 shows the plant still holds an operating permit. EIA lists 82.2 MW against 82.0 MW in the database; this is within rounding and left alone. The owner in EIA is Petra Nova Power I LLC, the same as the database. Backup Power: Searched the EIA-860M and EIA-860 tables, which carry no backup power field, and found no document that states it for this unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded with the repo fetcher and read with pandas."
+  },
+  {
+   "url": "https://www.tceq.texas.gov/downloads/agency/decisions/hearings/notices/2025/2025-10-23-petra-nova-parish-o3611-nch.pdf/view",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Live page returns 404 during the Texas agency outage; the saved copy at web.archive.org/web/20261129010903/ shows the value. Not cited as a finding."
+  },
+  {
+   "url": "https://www.power-eng.com/emissions/groundbreaking-petra-nova-ccs-project-back-up-and-running-owner-says/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Background on the 2023 restart; not cited."
+  }
+ ]
+}

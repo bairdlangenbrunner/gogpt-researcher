@@ -464,6 +464,11 @@ def build_action(kind, field, value, current, target, ref_col, n_urls,
         # Status Detail carries its own link (Baird 2026-10-08)
         s += (" The source link is part of this text. Do not add it to the "
               "Status Data Source box.")
+    elif n_urls and ref_col == EVIDENCE_KEY and field == "Notes":
+        # Notes has no Data Source box (schema_constants.SOURCELESS_TEXT_COLUMNS)
+        s += (f" {link_phrase(n_urls).capitalize()} {'are' if n_urls > 1 else 'is'} where "
+              "the number comes from. Notes has no Data Source box, so there is "
+              "no link to add.")
     elif n_urls and ref_col == EVIDENCE_KEY:
         # a name has no Data Source box (schema_constants.IDENTITY_COLUMNS)
         s += (f" {link_phrase(n_urls).capitalize()} {'are' if n_urls > 1 else 'is'} the "

@@ -1,0 +1,158 @@
+{
+ "meta": {
+  "plant_id": "L100000409260",
+  "plant_name": "Red Gate Power Plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T11:05:00-05:00",
+  "done": true,
+  "urls_attempted": 8,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414200",
+   "unit_name": "ENG01",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Still operating.\n\nStatus:\n- The EIA-860M table for October 2026, released November 24, 2026, at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 59391, generators ENG01 to ENG12, status OP Operating, nameplate 18.7 MW each, operating year 2016, month 12.\n- The planned retirement columns are empty for all twelve engines.\n- I found no retirement, mothballing or sale notice. The owner's plant page at https://www.stec.org/red-gate-power-plant still lists the plant."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://archive.epa.gov/region6/6pd/air/pd-r/ghg/web/pdf/stec-redgate-draftpermit.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://archive.epa.gov/region6/6pd/air/pd-r/ghg/web/pdf/stec-redgate-draftpermit.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power stays no.\n\nBackup Power:\n- Open the EPA Region 6 draft greenhouse gas permit at https://archive.epa.gov/region6/6pd/air/pd-r/ghg/web/pdf/stec-redgate-draftpermit.pdf and read the Project Description near the start. It says the plant is 'an electric generating station that will be used during periods of increased demand for electricity' and that the twelve 18.76 MW engines 'provide a fast ramp up'.\n- That is peaking service to the grid, not backup power. The only emergency equipment is a separate 500 kW diesel black start generator and a fire pump, which are not units in GEM.\n- This is the same value GEM shows, so only the source is new."
+    }
+   },
+   "not_found": [
+    "Major area (prefecture, district)"
+   ],
+   "notes": "The unit is still operating per the EIA table for October 2026. No retirement, mothballing or owner change was found. The EPA permit shows twelve 18.76 MW Wartsila 18V50SG engines, which matches GEM's twelve engines."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Edinburg",
+   "refs": [
+    "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN106534407&$limit=5",
+    "https://archive.epa.gov/region6/6pd/air/pd-r/ghg/web/pdf/stec-redgate-draftpermit.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN106534407&$limit=5",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://archive.epa.gov/region6/6pd/air/pd-r/ghg/web/pdf/stec-redgate-draftpermit.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": true,
+   "note": "City is Edinburg.\n\nCity:\n- The Texas Commission on Environmental Quality Central Registry open data at https://data.texas.gov/resource/9iad-hrn8.json?$q=RN106534407&$limit=5 lists regulated entity RN106534407, RED GATE POWER PLANT, site address 3428 WEST FM 490, city EDINBURG, county HIDALGO, owner South Texas Electric Cooperative.\n- The EPA draft permit at https://archive.epa.gov/region6/6pd/air/pd-r/ghg/web/pdf/stec-redgate-draftpermit.pdf names the plant near Edinburg, Texas, at the same company."
+  },
+  "Notes": {
+   "value": "RN106534407",
+   "refs": [
+    "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN106534407&$limit=5"
+   ],
+   "verifications": [
+    {
+     "url": "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN106534407&$limit=5",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The Notes box is blank, so add the state environmental agency number on its own line.\n\nNotes:\n- Open https://data.texas.gov/resource/9iad-hrn8.json?$q=RN106534407&$limit=5. The record with ref_num_txt RN106534407 has reg_ent_name RED GATE POWER PLANT, city EDINBURG, county HIDALGO, principal South Texas Electric Cooperative, and air permit 176607.\n- The agency's own Central Registry page could not be opened because its sites were down after the December 10, 2026 cyber incident. A Wayback lookup found no saved copy. The open data above is the record read instead.\n- I did not search for an ERCOT interconnection number for this operating plant."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet for plant 59391."
+  },
+  {
+   "url": "https://archive.epa.gov/region6/6pd/air/pd-r/ghg/web/pdf/stec-redgate-draftpermit.pdf",
+   "used_for": [
+    "Backup Power",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "EPA draft permit text."
+  },
+  {
+   "url": "https://data.texas.gov/resource/9iad-hrn8.json?$q=RN106534407&$limit=5",
+   "used_for": [
+    "City",
+    "Notes"
+   ],
+   "outcome": "verified",
+   "note": "Central Registry open data."
+  },
+  {
+   "url": "https://www.stec.org/red-gate-power-plant",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Owner plant page."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN106534407",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "blocked",
+   "note": "Agency sites down after the December 10, 2026 incident. Fetch ladder failed with HTTP 000 and the Wayback lookup found no copy. Not dead; the open data was used instead."
+  },
+  {
+   "url": "https://web.archive.org/web/2024/https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN106534407",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "failed",
+   "note": "HTTP 404."
+  }
+ ]
+}

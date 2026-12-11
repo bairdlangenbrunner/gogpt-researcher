@@ -1,0 +1,78 @@
+{
+ "meta": {
+  "plant_id": "L100000401682",
+  "plant_name": "Channelview cogeneration plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:50:43-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401834",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, Operating sheet, plant 55187 Channelview Cogeneration Plant, generators GT1 to GT4 and ST1 (unit code CC1), lists all five as operating, nameplate 192.1 MW each for GT1 to GT4 and 149.9 MW for ST1, natural gas combined cycle. No retirement is listed."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. The table names the owner EIF Channelview Cogeneration LLC, consistent with GEM. No document found that states Backup Power; value no left unchanged."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401834",
+   "concern_type": "Notes",
+   "question": "Should Notes get the TCEQ number RN100220276 for Channelview cogeneration?",
+   "finding": "The harvest matched RN100220276, Channelview Cogeneration Facility, Houston, Harris County, with air permits PSDTX946, N017 and 4820101512 and operating permit 2136. The registered company reads Siemens Energy Inc, which differs from GEM's owner, and the TCEQ page was down so I could not check it.",
+   "recommendation": "Add RN100220276 as a new top Notes line only after the Central Registry page (https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN100220276) confirms the site is this plant.",
+   "note": "The Siemens name may be a service contractor affiliation. Notes is currently blank.",
+   "refs": [],
+   "proposed_value": {
+    "Notes": "RN100220276"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026 file, Operating sheet, loaded and read."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN100220276",
+   "used_for": [
+    "Notes"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ down; fetch and verifier failed, no Wayback copy."
+  }
+ ]
+}

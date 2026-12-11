@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "plant_id": "L100000401804",
+  "plant_name": "Arthur Von Rosenberg power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:48:38-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402157",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, sheet Operating, lists plant 7512, generators 1, 2 and 3, City of San Antonio, status OP Operating, 187.5, 187.5 and 200.0 MW (575.0 MW total), operating year 2000. The status is unchanged."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "The unit is still listed as operating in the October 2026 EIA table, with no planned retirement. The three generators add to 575.0 MW, the same as the database. Searched the EIA-860M and EIA-860 tables, which carry no backup power field, and found no document that states it for this unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded with the repo fetcher and read with pandas."
+  }
+ ]
+}

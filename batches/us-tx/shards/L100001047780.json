@@ -14,7 +14,37 @@
   {
    "gem_unit_id": "G100001054497",
    "unit_name": "1",
-   "findings": {},
+   "findings": {
+    "Status Detail": {
+     "value": "January 2025: air permit 178989 for the Williamson County Power Plant was first linked to the site in the Texas Central Registry for Fort Worth Power Core LLC. This is the closest dated record found for the permit application.\n\nhttps://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127402",
+     "refs": [
+      "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127402"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127402",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "New line for the top of Status Detail.\n\nWhere to find it:\n- Open the Texas Central Registry open data row at https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127402.\n- The row for regulated entity RN112127402 reads 'WILLIAMSON COUNTY POWER PLANT', principal 'Fort Worth Power Core LLC', program 'AIRNSR', permit number '178989', and an affiliation start date of 2025-01-28.\n- The agency's own permit file, which holds the application date itself, was offline on December 10, 2026.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "January",
+       "sources": [
+        "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127402"
+       ],
+       "note": "air permit 178989 first appears for the site in January 2025",
+       "period_note": "Closest dated record found. The application date itself is in the agency permit file, which was offline."
+      }
+     ]
+    }
+   },
    "not_found": [
     "Backup Power",
     "Status Detail",
@@ -29,7 +59,37 @@
   {
    "gem_unit_id": "G100001054498",
    "unit_name": "2",
-   "findings": {},
+   "findings": {
+    "Status Detail": {
+     "value": "January 2025: air permit 178989 for the Williamson County Power Plant was first linked to the site in the Texas Central Registry for Fort Worth Power Core LLC. This is the closest dated record found for the permit application.\n\nhttps://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127402",
+     "refs": [
+      "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127402"
+     ],
+     "verifications": [
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127402",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "New line for the top of Status Detail.\n\nWhere to find it:\n- Open the Texas Central Registry open data row at https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127402.\n- The row for regulated entity RN112127402 reads 'WILLIAMSON COUNTY POWER PLANT', principal 'Fort Worth Power Core LLC', program 'AIRNSR', permit number '178989', and an affiliation start date of 2025-01-28.\n- The agency's own permit file, which holds the application date itself, was offline on December 10, 2026.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "January",
+       "sources": [
+        "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127402"
+       ],
+       "note": "air permit 178989 first appears for the site in January 2025",
+       "period_note": "Closest dated record found. The application date itself is in the agency permit file, which was offline."
+      }
+     ]
+    }
+   },
    "not_found": [
     "Backup Power",
     "Status Detail",
@@ -63,11 +123,11 @@
     7
    ],
    "question": "Could the undated pre-construction step and the empty Backup Power source be cleared?",
-   "finding": "I looked at Cleanview, the ERCOT queue lead and the harvest's permit index. None gives the date the permit was applied for or any statement about backup power.",
-   "recommendation": "Search the TCEQ permit 178989 file once TCEQ sites are back, and use the application date as the pre-construction date.",
-   "note": "The harvest's permit index lists Central Registry data only. The Records Online link in the brief for this plant was not reachable.",
+   "finding": "The Texas Central Registry row for regulated entity RN112127402 links air permit 178989 to Williamson County Power Plant, principal Fort Worth Power Core LLC, from January 28, 2025. I staged that as the dated step on both units. Cleanview, the ERCOT queue lead and the harvest's permit index say nothing about backup power, and I found nothing on it.",
+   "recommendation": "Apply the Status Detail edit on both units. Leave Backup Power as it is until an air permit or an ERCOT study says the units are for backup.",
+   "note": "Searched Cleanview, the ERCOT queue lead and the harvest's permit index, and read the Central Registry open data row at https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127402. The Records Online link in the brief for this plant did not open.",
    "refs": [
-    "https://cleanview.co/power-projects/planned/natural-gas-power-plants/texas/27INR0606/big-watt-mustang-power"
+    "https://data.texas.gov/resource/msah-s2rv.json?ref_num_txt=RN112127402"
    ]
   }
  ],

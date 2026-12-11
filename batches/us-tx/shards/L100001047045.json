@@ -1,0 +1,431 @@
+{
+ "meta": {
+  "plant_id": "L100001047045",
+  "plant_name": "CloudBurst Data Center power plant",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:43:08-05:00",
+  "done": true,
+  "urls_attempted": 7,
+  "urls_verified": 7
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001053403",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://www.texasconstructionhub.com/stories/cloudburst-1605mw-spacex-gas-plant-air-permits",
+      "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/",
+      "https://www.datacenterdynamics.com/en/news/cloudburst-breaks-ground-on-gigawatt-scale-data-center-campus-in-texas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.texasconstructionhub.com/stories/cloudburst-1605mw-spacex-gas-plant-air-permits",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.datacenterdynamics.com/en/news/cloudburst-breaks-ground-on-gigawatt-scale-data-center-campus-in-texas/",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://data.texas.gov/resource/msah-s2rv.json?$q=RN112306667&$limit=50",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Central Registry open data row for RN112306667 with air permit 181930; checked with url_verifier.py on December 11, 2026 by the merge."
+      }
+     ],
+     "tier": "medium",
+     "independent": true,
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "October",
+       "sources": [
+        "https://data.texas.gov/resource/msah-s2rv.json?$q=RN112306667&$limit=50"
+       ],
+       "note": "The Texas environmental agency's Central Registry open data shows the site registered on 22 October 2025 with air permit 181930 attached the same day. The permit application date itself was not found because the agency's document sites were down.",
+       "period_note": "Month is the registry date for the site's first air permit record, not a confirmed application date."
+      }
+     ],
+     "note": "Status:\n- A Texas Construction Hub story at https://www.texasconstructionhub.com/stories/cloudburst-1605mw-spacex-gas-plant-air-permits says the Texas environmental agency 'approved air permit registrations' on 16 November 2026 for a 1,605 MW gas plant 'planned for CloudBurst's campus'. A permit approval allows construction. It does not show construction has started.\n- A Community Impact story from December 2026 at https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/ says residents asked the agency to overturn the approval of the plant 'if constructed'. It also describes the plant in the future tense.\n- The only construction report is a DCD story at https://www.datacenterdynamics.com/en/news/cloudburst-breaks-ground-on-gigawatt-scale-data-center-campus-in-texas/ about a groundbreaking ceremony for the data center campus, not the power plant. A ceremony does not count as construction.\n- The Environmental Integrity Project also lists the plant as proposed.\n- So I suggest pre-construction. This is a change from construction, backed by news reports and not the agency's own documents, so it is medium."
+    },
+    "Turbine/Engine Technology": {
+     "value": "gas turbine",
+     "refs": [
+      "https://www.texasconstructionhub.com/stories/cloudburst-1605mw-spacex-gas-plant-air-permits",
+      "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.texasconstructionhub.com/stories/cloudburst-1605mw-spacex-gas-plant-air-permits",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": true,
+     "note": "Technology:\n- The Texas Construction Hub story at https://www.texasconstructionhub.com/stories/cloudburst-1605mw-spacex-gas-plant-air-permits says the agency's review covers '42 simple-cycle natural gas turbines and a Bloom Energy solid oxide fuel cell system'.\n- The Community Impact story at https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/ says 'The plant would run 42 gas turbines and fuel cells'.\n- Simple cycle gas turbines are the dropdown value gas turbine. The fuel cells have no dropdown value. The turbine maker was not found."
+    },
+    "Fuel": {
+     "value": "fossil gas: natural gas",
+     "refs": [
+      "https://www.datacenterdynamics.com/en/news/cloudburst-signs-natural-gas-deal-with-energy-transfer-to-power-texas-data-center/",
+      "https://www.texasconstructionhub.com/stories/cloudburst-1605mw-spacex-gas-plant-air-permits"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.datacenterdynamics.com/en/news/cloudburst-signs-natural-gas-deal-with-energy-transfer-to-power-texas-data-center/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.texasconstructionhub.com/stories/cloudburst-1605mw-spacex-gas-plant-air-permits",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Fuel:\n- A DCD story at https://www.datacenterdynamics.com/en/news/cloudburst-signs-natural-gas-deal-with-energy-transfer-to-power-texas-data-center/ says Energy Transfer will supply 'up to 450,000 metric million British thermal units of firm natural gas per day'.\n- The Texas Construction Hub story at https://www.texasconstructionhub.com/stories/cloudburst-1605mw-spacex-gas-plant-air-permits says '42 simple-cycle natural gas turbines'. This replaces the dead company page."
+    },
+    "Owner(s)": {
+     "value": "CloudBurst Data Centers Inc [100%]",
+     "refs": [
+      "https://www.datacenterdynamics.com/en/news/cloudburst-signs-natural-gas-deal-with-energy-transfer-to-power-texas-data-center/",
+      "https://www.datacenterdynamics.com/en/news/cloudburst-breaks-ground-on-gigawatt-scale-data-center-campus-in-texas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.datacenterdynamics.com/en/news/cloudburst-signs-natural-gas-deal-with-energy-transfer-to-power-texas-data-center/",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://www.datacenterdynamics.com/en/news/cloudburst-breaks-ground-on-gigawatt-scale-data-center-campus-in-texas/",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Owner:\n- The DCD story at https://www.datacenterdynamics.com/en/news/cloudburst-signs-natural-gas-deal-with-energy-transfer-to-power-texas-data-center/ names CloudBurst Data Centers as the developer. The value stays as GEM shows it. The air permit is held by a different company, Evolve Energy LLC, so a question is raised."
+    },
+    "Captive industry use": {
+     "value": "power",
+     "refs": [
+      "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/",
+      "https://www.datacenterdynamics.com/en/news/cloudburst-signs-natural-gas-deal-with-energy-transfer-to-power-texas-data-center/"
+     ],
+     "verifications": [
+      {
+       "url": "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://www.datacenterdynamics.com/en/news/cloudburst-signs-natural-gas-deal-with-energy-transfer-to-power-texas-data-center/",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Captive use:\n- The Community Impact story at https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/ says 'The Evolve Energy plant will power the adjacent CloudBurst data center campus'.\n- The DCD story at https://www.datacenterdynamics.com/en/news/cloudburst-signs-natural-gas-deal-with-energy-transfer-to-power-texas-data-center/ says the gas gives 'behind-the-meter power'. This replaces the dead company page."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.datacenterdynamics.com/en/news/cloudburst-signs-natural-gas-deal-with-energy-transfer-to-power-texas-data-center/",
+      "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.datacenterdynamics.com/en/news/cloudburst-signs-natural-gas-deal-with-energy-transfer-to-power-texas-data-center/",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": true,
+     "note": "Backup Power:\n- The DCD story at https://www.datacenterdynamics.com/en/news/cloudburst-signs-natural-gas-deal-with-energy-transfer-to-power-texas-data-center/ calls the gas 'behind-the-meter power' for the data center, which means routine power. The Community Impact story at https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/ says the plant will power the campus. Neither uses the word backup, so no is implied."
+    },
+    "Status Detail": {
+     "value": "November 2026: the Texas environmental agency approved air permit registrations for a 1,605 MW gas plant with 42 simple-cycle turbines and fuel cells for the CloudBurst campus. Residents asked the agency to overturn the approval in December 2026. No report of construction at the power plant was found.",
+     "refs": [
+      "https://www.texasconstructionhub.com/stories/cloudburst-1605mw-spacex-gas-plant-air-permits",
+      "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.texasconstructionhub.com/stories/cloudburst-1605mw-spacex-gas-plant-air-permits",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Status Detail:\n- New line for the top of the box, which keeps the old text. Sources are https://www.texasconstructionhub.com/stories/cloudburst-1605mw-spacex-gas-plant-air-permits and https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/."
+    }
+   },
+   "not_found": [
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Latest Activity",
+    "CHP",
+    "Operator(s)"
+   ],
+   "notes": "I could not confirm the capacity. News says 1,605 MW sitewide, a coalition release says 975 MW. GEM's 1,200 MW comes from the gas supply deal. I left it and raised a question. The three ERCOT queue entries of 18 MW at a Hays Energy connection point look like a different project, and I did not use them."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "29.75361",
+   "refs": [
+    "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/",
+    "https://data.texas.gov/resource/msah-s2rv.json?$q=RN112306667&$limit=50",
+    "https://www.google.com/maps/search/?api=1&query=29.75361,-98.00201"
+   ],
+   "verifications": [
+    {
+     "url": "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    },
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?$q=RN112306667&$limit=50",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Central Registry open data row for RN112306667 with air permit 181930; checked with url_verifier.py on December 11, 2026 by the merge."
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Location:\n- The Texas Central Registry open data at https://data.texas.gov/resource/msah-s2rv.json?$q=RN112306667&$limit=50 lists RN112306667, CLOUDBURST DATA CENTERS, at '2955 FRANCIS HARRIS LN', New Braunfels, Comal county.\n- The Community Impact story at https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/ says the plant will power the campus 'located at 2955 Francis Harris Lane in New Braunfels' and its page map gives 29.7536, -98.0020. GEM's point is in San Marcos, about 15 km away.\n- The address search tool found no match, so the point comes from the news page's map. A satellite picture there shows open farmland and a few buildings with no plant, which fits a proposal. Imagery date is unknown."
+  },
+  "Longitude": {
+   "value": "-98.00201",
+   "refs": [
+    "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/",
+    "https://data.texas.gov/resource/msah-s2rv.json?$q=RN112306667&$limit=50",
+    "https://www.google.com/maps/search/?api=1&query=29.75361,-98.00201"
+   ],
+   "verifications": [
+    {
+     "url": "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    },
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?$q=RN112306667&$limit=50",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Central Registry open data row for RN112306667 with air permit 181930; checked with url_verifier.py on December 11, 2026 by the merge."
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "See Latitude."
+  },
+  "Location accuracy": {
+   "value": "approximate",
+   "refs": [
+    "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/",
+    "https://data.texas.gov/resource/msah-s2rv.json?$q=RN112306667&$limit=50",
+    "https://www.google.com/maps/search/?api=1&query=29.75361,-98.00201"
+   ],
+   "verifications": [
+    {
+     "url": "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    },
+    {
+     "url": "https://data.texas.gov/resource/msah-s2rv.json?$q=RN112306667&$limit=50",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Central Registry open data row for RN112306667 with air permit 181930; checked with url_verifier.py on December 11, 2026 by the merge."
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Approximate because the point is from a news page's address map and not a published coordinate or visible plant."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001053403",
+   "concern_type": "Capacity (MW)",
+   "question": "Is the plant 1,200 MW, 1,605 MW or 975 MW?",
+   "finding": "GEM shows 1,200 MW from the gas supply deal. The Texas Construction Hub story says the agency's review gives a sitewide rating of 1,605 MW. A coalition release quoted by Community Impact says 975 MW for 42 turbines and fuel cells.",
+   "recommendation": "Leave 1,200 MW until the agency permit document can be read. When the agency sites return, check registration 185103 for the generator ratings and set capacity to the electrical total.",
+   "note": "Open https://www.texasconstructionhub.com/stories/cloudburst-1605mw-spacex-gas-plant-air-permits and find the sentence 'with a sitewide rating of 1,605 MW'. Open https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/ and find 'generating 975 megawatts'. The agency's own documents were not reachable after the 10 December 2026 cyber incident.",
+   "refs": [
+    "https://www.texasconstructionhub.com/stories/cloudburst-1605mw-spacex-gas-plant-air-permits",
+    "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001053403",
+   "concern_type": "Owner(s)",
+   "question": "Should the owner be Evolve Energy LLC rather than CloudBurst Data Centers Inc?",
+   "finding": "The air permit registration 185103 is held by Evolve Energy LLC. The Central Registry names Evolve Holdings Inc as the principal for the site's air registration.",
+   "recommendation": "Ask the project manager. If Evolve Energy LLC owns the plant, change the owner to that name and keep CloudBurst in Notes.",
+   "note": "The Texas Construction Hub story at https://www.texasconstructionhub.com/stories/cloudburst-1605mw-spacex-gas-plant-air-permits says 'Evolve Energy LLC holds registration 185103'. The registry rows are at https://data.texas.gov/resource/msah-s2rv.json?$q=RN112306667&$limit=50.",
+   "refs": [
+    "https://www.texasconstructionhub.com/stories/cloudburst-1605mw-spacex-gas-plant-air-permits",
+    "https://data.texas.gov/resource/msah-s2rv.json?$q=RN112306667&$limit=50"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Evolve Energy LLC [100%]"
+   }
+  },
+  {
+   "gem_unit_id": "G100001053403",
+   "concern_type": "location",
+   "question": "Is the plant in San Marcos or near New Braunfels?",
+   "finding": "GEM places it in San Marcos, Hays County. The registry and news stories give 2955 Francis Harris Lane, New Braunfels, with the registry county Comal and news saying Guadalupe County.",
+   "recommendation": "Update City and county after the point above is accepted. Check the county on a county parcel map.",
+   "note": "Registry row at https://data.texas.gov/resource/msah-s2rv.json?$q=RN112306667&$limit=50.",
+   "refs": [
+    "https://data.texas.gov/resource/msah-s2rv.json?$q=RN112306667&$limit=50",
+    "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Evolve Energy LLC",
+   "role": "owner",
+   "lookup_result": "Not looked up; only raised as a question."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.texasconstructionhub.com/stories/cloudburst-1605mw-spacex-gas-plant-air-permits",
+   "used_for": [
+    "Status",
+    "Technology",
+    "Capacity"
+   ],
+   "outcome": "verified",
+   "note": "Permit story."
+  },
+  {
+   "url": "https://communityimpact.com/san-marcos-buda-kyle/government/residents-request-approval-of-gas-plant-to-power-cloudburst-data-center-in-new-braunfels-be-overturned/",
+   "used_for": [
+    "Location",
+    "Technology"
+   ],
+   "outcome": "verified",
+   "note": "December 2026 story."
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/cloudburst-signs-natural-gas-deal-with-energy-transfer-to-power-texas-data-center/",
+   "used_for": [
+    "Fuel",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Gas deal."
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/cloudburst-breaks-ground-on-gigawatt-scale-data-center-campus-in-texas/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Campus groundbreaking only."
+  },
+  {
+   "url": "https://data.texas.gov/resource/msah-s2rv.json?$q=RN112306667&$limit=50",
+   "used_for": [
+    "Location",
+    "pre-construction milestone"
+   ],
+   "outcome": "verified",
+   "note": "Open data registry rows for RN112306667."
+  },
+  {
+   "url": "https://cloudburstdc.com/our-flagship/",
+   "used_for": [
+    "Fuel",
+    "Status",
+    "Owner"
+   ],
+   "outcome": "dead",
+   "note": "Existing link no longer opens; replacements cited above."
+  },
+  {
+   "url": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.RNDetails&pgm_area=&ref_no=RN112306667",
+   "used_for": [
+    "permits"
+   ],
+   "outcome": "blocked",
+   "note": "TCEQ sites down after the 10 December 2026 cyber incident; open data used instead."
+  }
+ ],
+ "location": {
+  "method": "address",
+  "location_route": "The state registry and a news story give the street address 2955 Francis Harris Lane, and the point is the news page's map for that address.",
+  "moved_m": 15000,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_TX/maps/L100001047045_1.png",
+  "needs_review": true,
+  "review_note": "The move is over 2 km. The geocoder found no match and the point is from a news site map. Satellite view shows farmland only."
+ }
+}

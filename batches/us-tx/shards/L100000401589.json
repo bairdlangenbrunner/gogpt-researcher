@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "plant_id": "L100000401589",
+  "plant_name": "Cedar Bayou 4 power station",
+  "state": "Texas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T10:50:24-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402031",
+   "unit_name": "CBY4",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The EIA-860M workbook for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) lists plant 56806, generator 4 (steam, 178.5 MW) and generators 41 and 42 (gas turbines, 178.5 MW each), unit code CBY4, status operating. Open the Operating sheet and find that row. Its Sector column reads as a grid-supplying sector, and nothing marks the unit as an emergency or backup set. The workbook has no backup power column, so this is implied by the sector and not stated. The value stays no."
+    }
+   },
+   "not_found": [],
+   "notes": "The unit is still operating. The EIA-860M workbook for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, shows: Plant 56806, generators 4, 41 and 42, unit code CBY4, 178.5 MW each, 535.5 MW in total, status (OP) Operating, operating year 2009. No retirement, mothballing or owner change was found there. I searched no other source for this check, since the Texas Commission on Environmental Quality sites were down."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read the file on disk; matched the plant by EIA plant code."
+  }
+ ]
+}
