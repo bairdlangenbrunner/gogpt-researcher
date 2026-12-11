@@ -1,0 +1,1464 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "North Carolina",
+      "postal": "nc",
+      "kind": "state",
+      "slug": "north-carolina",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-10T13:55:53-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 55
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100001090616",
+      "concern_type": "Owner(s)",
+      "question": "Is Duke Energy Progress the right owner of the Belews Creek turbines?",
+      "finding": "GEM lists Duke Energy Progress LLC, but Belews Creek Station is a Duke Energy Carolinas plant in the EIA table and in the state's Duke Energy Carolinas dockets.",
+      "recommendation": "Ask the project manager whether the new turbines are to be held by Duke Energy Carolinas. Change the owner only when a filing names the holder.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.wunc.org/environment/2026-01-29/duke-energy-considers-rockingham-county-site-for-potential-peaker-gas-plants"
+        ]
+      },
+      "gem_plant_id": "L100001080696",
+      "plant_name": "Belews Creek Combustion Turbine power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 8042 Belews Creek, shows entity 'Duke Energy Carolinas, LLC' for units 1 and 2. The WUNC article at https://www.wunc.org/environment/2026-01-29/duke-energy-considers-rockingham-county-site-for-potential-peaker-gas-plants says only 'Duke Energy'. No filing I opened names the owner of the Belews Creek turbines, so no change is proposed. Duke's 2026 plan, chapter 4 at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/04-chapter-4-execution-plan-web.pdf?rev=56ce823ceecb4af5899db9bfcab72269, lists Belews Creek CTs 6 and 7 among the Duke Energy Carolinas and Duke Energy Progress system additions without naming which company will hold them.",
+      "record_id": "L100001080696:G100001090616:qa-owner-s-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001090616",
+      "concern_type": "location",
+      "question": "Is the Belews Creek turbine point in the right place?",
+      "finding": "GEM's point is 36.51300, -80.07100, about 25 km north of the Belews Creek steam station. Duke's 2026 plan puts the turbines at the existing Belews Creek station near its on-site gas line.",
+      "recommendation": "Move the point to the Belews Creek steam station at 36.2811, -80.0603, the point EIA gives for plant 8042, keep it approximate, and set the city to Walnut Cove.",
+      "refs": {
+        "links": [
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-i-nat-gas-and-low-car-fuels-web.pdf?rev=7f18bcfdb1a443348ba0539af98f63c8",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-i-nat-gas-and-low-car-fuels-web.pdf?rev=7f18bcfdb1a443348ba0539af98f63c8",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA-860M October 2026, sheet Operating, plant 8042 Belews Creek, latitude 36.2811, longitude -80.0603."
+        }
+      ],
+      "gem_plant_id": "L100001080696",
+      "plant_name": "Belews Creek Combustion Turbine power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Appendix I of the 2026 plan at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-i-nat-gas-and-low-car-fuels-web.pdf?rev=7f18bcfdb1a443348ba0539af98f63c8, bullet 'Belews Creek CTs 6 & 7', says the turbines would be 'located at Belews Creek in an area near the existing 24-inch gas line on-site'. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 8042 Belews Creek, gives latitude 36.2811 and longitude -80.0603. The state air permit list gives the station address as 3195 Pine Hall Road, Walnut Cove. The satellite picture at GEM's current point shows forest and fields with no plant.",
+      "record_id": "L100001080696:G100001090616:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001090330",
+      "concern_type": "Fuel",
+      "question": "Should the Buck turbines list diesel as a back-up fuel?",
+      "finding": "The Public Staff proposed order says the two new turbines use natural gas as the primary fuel and can burn ultra-low sulfur diesel as a back-up fuel. GEM lists natural gas only.",
+      "recommendation": "Add 'fossil liquids: diesel' to Fuel on GT1 and GT2 with the proposed order as the source.",
+      "refs": {
+        "links": [
+          "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb",
+          "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797"
+        ]
+      },
+      "proposed_value": {
+        "Fuel": "fossil gas: natural gas, fossil liquids: diesel"
+      },
+      "gem_plant_id": "L100000104073",
+      "plant_name": "Buck Steam Station",
+      "country": "United States",
+      "unit_name": "GT1",
+      "fields": {},
+      "researcher_notes": "Open the order at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb and find the sentence 'will use natural gas as its primary fuel source and will be capable of utilizing ultra-low sulfur diesel (ULSD) as a back-up fuel source'. The application at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797 says the same. GEM lists back-up fuels on other Duke turbines, such as Smith unit 7, which shows natural gas and diesel.",
+      "record_id": "L100000104073:G100001090330:qa-fuel-1"
+    },
+    {
+      "gem_unit_id": "G100000401655",
+      "concern_type": "Status",
+      "question": "Is the Buck Duke Energy resource plan entry fully covered by units GT1 and GT2?",
+      "finding": "Duke Energy's 2025 resource plan, Chapter 4 at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/04-chapter-4-execution-plan-web.pdf?rev=9e388352b1934768bcd088f33fe07839, lists 'Buck CTs 3 & 4' as entered into the interconnection study in June 2024 and with a preliminary state notice in July 2025, and plans an air permit filing. These are the two new turbines already in GT1 and GT2. The plan also lists upgrades to the existing Buck combined cycle unit.",
+      "recommendation": "Leave the existing combined cycle unit as it is. Add the resource plan link to the status sources of GT1 and GT2.",
+      "refs": {
+        "links": [
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/04-chapter-4-execution-plan-web.pdf?rev=9e388352b1934768bcd088f33fe07839"
+        ]
+      },
+      "gem_plant_id": "L100000104073",
+      "plant_name": "Buck Steam Station",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "In Chapter 4, the paragraph on near-term natural gas actions says 'Buck CTs 3 & 4: Entered DISIS (June 2024) and filed pre-CPCN (July 2025); developing air permit'. Table 4-8 says 'File CPCN for Buck CTs 3 & 4'. Open the Chapter 4 file and look at its page 4 and page 20. The state air permit list for facility 8000004 shows a 2026 application for a combined cycle turbine upgrade, application 8000004.26A, but none for new peakers.",
+      "record_id": "L100000104073:G100000401655:qa-status-2",
+      "checks": [
+        37,
+        38,
+        43,
+        50
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001090617",
+      "concern_type": "location",
+      "question": "Should unit 1's point move from Davidson County to the Davie County site?",
+      "finding": "Unit 1 is placed at 35.83536, -80.41757 in Davidson County, with the city spelled 'Lexinton'. Duke now says both combined cycle plants go on its roughly 1,665 acre tract in eastern Davie County, and only the gas storage goes in Davidson County.",
+      "recommendation": "Give unit 1 the same point as unit 2 (35.83460, -80.45165), set the city to Advance and the county to Davie, and fix the spelling. Keep both approximate until a permit gives the exact plant site.",
+      "refs": {
+        "links": [
+          "https://www.selc.org/?p=44762",
+          "https://www.duke-energy.com/our-company/grid-infrastructure/north-carolina/davie-davidson-cc"
+        ]
+      },
+      "proposed_value": {
+        "Latitude": "35.83460",
+        "Longitude": "-80.45165",
+        "City": "Advance"
+      },
+      "gem_plant_id": "L100001080698",
+      "plant_name": "Davie-Davidson Combined-Cycle Project",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Location:\n- The press release at https://www.selc.org/?p=44762 says the plants would sit on 'Duke Energy's roughly 1,665-acre property on US/NC Highway 801 South in eastern Davie County, along the Yadkin River'.\n- Duke's project page at https://www.duke-energy.com/our-company/grid-infrastructure/north-carolina/davie-davidson-cc lists 'Davie County: Natural Gas Generation' and 'Davidson County: Fuel Storage and Reliability Facilities'.\n- I looked at satellite pictures of both points. Both are forest with no plant yet. Unit 2's point is on the Davie bank of the Yadkin River. Unit 1's point is about 3 km east in Davidson County. Imagery date is unknown.\n- I could not find an exact address or parcel for the plant, so I did not add a coordinate.",
+      "record_id": "L100001080698:G100001090617:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100001090002",
+      "concern_type": "location",
+      "question": "Is this Dominion plan placeholder really in North Carolina?",
+      "finding": "The 2025 plan names no site and no state for this resource. The plan only says the system is the Dominion zone of the PJM grid, which covers Virginia and parts of North Carolina.",
+      "recommendation": "Leave the point and the blank city as they are, and keep it approximate. Dominion's 2026 plan, filed October 15, 2026 in case E-100 Sub 220, also names no site or state for new gas.",
+      "refs": {
+        "links": [
+          "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2025-integrated-resource-plan-update.pdf?rev=c656e4bd80184dbc80d4531cb6e9e975"
+        ]
+      },
+      "gem_plant_id": "L100001080158",
+      "plant_name": "Dominion Energy VA and NC 2025 IRP power station 4",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Location:\n- Open https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2025-integrated-resource-plan-update.pdf?rev=c656e4bd80184dbc80d4531cb6e9e975 and go to page 64. A bullet says 'Two 2x1 Combined Cycle generation resources are built within the DOM Zone but outside of the Commonwealth of Virginia'. That is the case for one alternative portfolio, and it does not name North Carolina.\n- Pages 57 and 60 list the resource without any site.\n- I could not fill City because no document places the resource. A satellite look at the point would show nothing about a plant that does not yet have a site, so I skipped it. The Virginia batch also covers the Dominion plan.",
+      "record_id": "L100001080158:G100001090002:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100001090004",
+      "concern_type": "location",
+      "question": "Is this Dominion plan placeholder really in North Carolina?",
+      "finding": "The 2025 plan names no site and no state for this resource. The plan only says the system is the Dominion zone of the PJM grid, which covers Virginia and parts of North Carolina.",
+      "recommendation": "Leave the point and the blank city as they are, and keep it approximate. Dominion's 2026 plan, filed October 15, 2026 in case E-100 Sub 220, also names no site or state for new gas.",
+      "refs": {
+        "links": [
+          "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2025-integrated-resource-plan-update.pdf?rev=c656e4bd80184dbc80d4531cb6e9e975"
+        ]
+      },
+      "gem_plant_id": "L100001080160",
+      "plant_name": "Dominion Energy VA and NC 2025 IRP power station 6",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Location:\n- Open https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2025-integrated-resource-plan-update.pdf?rev=c656e4bd80184dbc80d4531cb6e9e975 and go to page 64. A bullet says 'Two 2x1 Combined Cycle generation resources are built within the DOM Zone but outside of the Commonwealth of Virginia'. That is the case for one alternative portfolio, and it does not name North Carolina.\n- Pages 57 and 60 list the resource without any site.\n- I could not fill City because no document places the resource. A satellite look at the point would show nothing about a plant that does not yet have a site, so I skipped it. The Virginia batch also covers the Dominion plan.",
+      "record_id": "L100001080160:G100001090004:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100001094171",
+      "concern_type": "location",
+      "question": "Can this 2040 plan placeholder be given a site or city?",
+      "finding": "The 2025 Carolinas plan selects 1,365 MW of combined cycle between 2035 and 2040 but names no site, and I found no document that places it.",
+      "recommendation": "Leave the point approximate and the city blank. Duke's 2026 plan also leaves the sixth combined cycle unsited, chapter 4 Table 4-10.",
+      "refs": {
+        "links": [
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/03-chapter-3-portfolio-dev-and-eval-web.pdf?rev=c4ca537b9cfa45ce9254299f87d7dda2",
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/04-chapter-4-execution-plan-web.pdf?rev=9e388352b1934768bcd088f33fe07839"
+        ]
+      },
+      "gem_plant_id": "L100001083364",
+      "plant_name": "Duke Energy 2025 IRP CC power station 6",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Location:\n- Open https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/03-chapter-3-portfolio-dev-and-eval-web.pdf?rev=c4ca537b9cfa45ce9254299f87d7dda2, page 4, the paragraph that starts 'However, the model does select'. It gives the capacity and years only.\n- The plan's Chapter 4 at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/04-chapter-4-execution-plan-web.pdf?rev=9e388352b1934768bcd088f33fe07839 names sites for the near term units CC1 to CC5 only.\n- I could not fill City, so it stays blank. Satellite imagery was skipped because no site exists to look at.",
+      "record_id": "L100001083364:G100001094171:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094182",
+      "concern_type": "other",
+      "question": "Is the Oil and Gas Watch facility 'power station 6' at 350 MW this plant?",
+      "finding": "The Oil and Gas Watch page for facility 29ad0172-f0f0-40e2-bce0-7739bb04493c shows no facility fields, and its data address refused the request. The brief gives it as 350 MW, which does not match the 1,284 MW turbine addition here.",
+      "recommendation": "Do not copy the facility id onto this plant. The 350 MW figure does not match, so leave Other IDs blank unless a person opens the page and confirms.",
+      "refs": {},
+      "gem_plant_id": "L100001083368",
+      "plant_name": "Duke Energy 2025 IRP power station 8",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The page is at https://oilandgaswatch.org/facility/29ad0172-f0f0-40e2-bce0-7739bb04493c. I tried the plain fetch, the verifier and the page loader. All returned the page without facility fields, and the page's data address answered 'Access denied' or 'Forbidden table'. The Duke plan at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-c-quantitative-analysis-web.pdf?rev=c25f9a8848254a98a81c88da8e043513, Table C-49 on page 98, shows 1,284 MW of turbines in 2040, which is the size GEM has.",
+      "record_id": "L100001083368:G100001094182:qa-other-1"
+    },
+    {
+      "gem_unit_id": "G100001094182",
+      "concern_type": "location",
+      "question": "Can this unsited 2040 turbine placeholder be given a site?",
+      "finding": "Duke's 2025 plan adds the 2040 turbine without naming a site, a county or a state. Its 2026 plan also leaves the 2040 and 2041 turbines unsited. GEM's point at 35.94438, -77.96667 is a placeholder.",
+      "recommendation": "Leave the point and the blank City as they are. Revisit when Duke files a certificate application naming a site.",
+      "refs": {
+        "links": [
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-c-quantitative-analysis-web.pdf?rev=c25f9a8848254a98a81c88da8e043513"
+        ]
+      },
+      "gem_plant_id": "L100001083368",
+      "plant_name": "Duke Energy 2025 IRP power station 8",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I read Appendix C at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-c-quantitative-analysis-web.pdf?rev=c25f9a8848254a98a81c88da8e043513, Table C-49 on page 98, and the plan chapters and found no address, parcel or site reference. No air permit or queue entry names this unit, and the North Carolina air permit harvest found no match. So no point could be built from a document.",
+      "record_id": "L100001083368:G100001094182:qa-location-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001090646",
+      "concern_type": "Status",
+      "question": "Should Fayetteville NetZero be cancelled after the economic development head said it will not be built?",
+      "finding": "A May 2026 CityView article quotes the head of the Fayetteville Cumberland County Economic Development Corporation saying the Dunn Road project is not going to be built. No statement from the developer and no second publisher was found.",
+      "recommendation": "Keep announced for now. Ask the project manager to change it to cancelled if the developer or the city confirms, since a single quote from an outside official is not the developer's own decision.",
+      "refs": {
+        "links": [
+          "https://www.cityviewnc.com/stories/data-center-proposal-emerges-as-county-holds-hearing-on-moratorium/"
+        ]
+      },
+      "gem_plant_id": "L100001080717",
+      "plant_name": "Fayetteville NetZero Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open https://www.cityviewnc.com/stories/data-center-proposal-emerges-as-county-holds-hearing-on-moratorium/ and find the paragraph starting 'Plans circulated for Energy Storage Solutions of Rocky Mount'. It names the 300 MW data center on Dunn Road. The article was published May 21, 2026 and updated August 7, 2026. No gas plant, turbine or air permit is described in it. A search for a second report returned only a data center listing site and a petition, neither of which is a usable source. Fayetteville enacted a 180-day data center moratorium in December 2026 per a CityView headline, which I did not open.",
+      "record_id": "L100001080717:G100001090646:qa-status-1",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001090637",
+      "concern_type": "Status",
+      "question": "Is the Gastonia Energy Center project still alive?",
+      "finding": "I found no public document, news story or filing for this project. The Vitis Energy home page, last changed December 8, 2026, lists only battery, solar and a general thermal line, and does not name Gastonia.",
+      "recommendation": "Ask the project manager to treat this as a candidate for shelved or cancelled. If no source turns up, set the status to shelved with the inferred rule once two years pass from a dated report, and leave the entry in place until then.",
+      "refs": {
+        "links": [
+          "https://vitisenergy.com/"
+        ]
+      },
+      "gem_plant_id": "L100001080712",
+      "plant_name": "Gastonia Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "What I opened: the Vitis page at https://vitisenergy.com/ shows no Gastonia project. Saved copies of the same page from August 2024 and December 2025 at https://web.archive.org/web/20251205110305/https://vitisenergy.com/ also show no mention of Gastonia. The existing source at https://futuregrid.io/genprojects/gastonia-energy-center/ returned an error on every route and has no saved copy. No Gaston County queue entry matched. The Duke interconnection harvest and the North Carolina air permit harvest found no match. The Sierra Club list that says terminated was not used as a source. I found no date for when the project was announced, so the undated announced step could not be dated.",
+      "record_id": "L100001080712:G100001090637:qa-status-1",
+      "checks": [
+        10,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001090637",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Can the undated announced step for Gastonia Energy Center be dated?",
+      "finding": "I searched and found no dated document that names the project.",
+      "recommendation": "Leave the step undated. Date it if a source is found, such as a Gaston County planning record or a Vitis release.",
+      "refs": {
+        "links": [
+          "https://vitisenergy.com/"
+        ]
+      },
+      "gem_plant_id": "L100001080712",
+      "plant_name": "Gastonia Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I searched the web for Gastonia Energy Center with Vitis Energy and NTE Energy, opened the Vitis home page at https://vitisenergy.com/ and its saved copies from 2024 and 2025, tried the futuregrid.io page that carries the project, and read the harvested Gaston County and Gastonia local records. None gave a date.",
+      "record_id": "L100001080712:G100001090637:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100001094213",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Google Lenoir drop from Amalia Llano's 377.45 MW to the 359.7 MW in the permit renewal application?",
+      "finding": "Amalia Llano set 377.45 MW on December 1, 2026 from issued permit 09733T11. The renewal application received in December 2025 cuts Building 4A from thirty-six to thirty-four 2,750 kW generators and drops its seven 1,750 kW generators, 17.75 MW less, which gives 359.7 MW and 154 generators. The renewal has not been issued yet.",
+      "recommendation": "Change capacity to 359.7 MW and the engine count to 154, since the application is the company's newest plan for the site. Add the application to the Capacity Data Source and keep the permit link already there.",
+      "refs": {
+        "links": [
+          "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=591517&dbid=0&repo=AirQuality",
+          "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=570935&dbid=0&repo=AirQuality"
+        ]
+      },
+      "gem_plant_id": "L100001083380",
+      "plant_name": "Google Lenoir Data Center power station",
+      "country": "United States",
+      "unit_name": "EG1-163",
+      "fields": {},
+      "researcher_notes": "Application: https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=591517&dbid=0&repo=AirQuality, narrative section 1.2, the paragraph that starts 'Subsequent to issuance of Permit 09733T11, Tapaha completed their evaluation of Building 4A's energy needs and reduced the number of generators', and the paragraph 'The reduction of two (2) 2,750 kilowatt generators, seven (7) 1,750 kilowatt generators'.\nPermit 09733T11: https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=570935&dbid=0&repo=AirQuality, the equipment list with EG-1 through EG-163.\nTapaha Dynamics is the name the Division of Air Quality uses for the Google Lenoir site, facility 1400204. The 560 kW fire pump engine in the application is not counted. The renewal shows as in progress on the state's list of applications under review.",
+      "record_id": "L100001083380:G100001094213:qa-capacity-mw-1",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001017872",
+      "concern_type": "Status",
+      "question": "Should unit 6 timepoint 2 stay announced although EIA shows unit 6 operating?",
+      "finding": "EIA shows unit 6 at 909.5 MW operating on natural gas since 2012. Duke says unit 6 can burn 100 percent coal or gas today and is assumed to go gas-only in 2040.",
+      "recommendation": "Leave timepoint 2 as announced with start year 2040. The EIA row describes the coal and gas unit that GEM carries as timepoint 1, which is already operating.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-f-coal-web.pdf?rev=873e5656d8284153b91c6a0192ad2d5b",
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-c-quantitative-analysis-web.pdf?rev=c25f9a8848254a98a81c88da8e043513"
+        ]
+      },
+      "gem_plant_id": "L100000104075",
+      "plant_name": "James E. Rogers Energy Complex",
+      "country": "United States",
+      "unit_name": "Unit 6, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 2721, generator 6. It shows nameplate 909.5 MW, energy source NG, operating month 12 and year 2012, status OP. EIA does not show a future gas-only conversion. Appendix F of the Duke plan at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-f-coal-web.pdf?rev=873e5656d8284153b91c6a0192ad2d5b is the only source for the 2040 change. A second independent publisher for the 2040 change was not found. Duke's Appendix C at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-c-quantitative-analysis-web.pdf?rev=c25f9a8848254a98a81c88da8e043513, page 47, repeats the same plan assumption.",
+      "record_id": "L100000104075:G100001017872:qa-status-1",
+      "checks": [
+        10,
+        37,
+        38
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000101608",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does a document state a carbon capture value for Cliffside unit 5 and unit 6 timepoint 1?",
+      "finding": "I searched and found no document that mentions carbon capture at Rogers. The database says no for both units.",
+      "recommendation": "Keep the value no and add no Data Source. A source can be added if Duke or a permit ever mentions carbon capture at this plant.",
+      "refs": {
+        "links": [
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-f-coal-web.pdf?rev=873e5656d8284153b91c6a0192ad2d5b"
+        ]
+      },
+      "sibling_unit_ids": [
+        "G100000101609"
+      ],
+      "gem_plant_id": "L100000104075",
+      "plant_name": "James E. Rogers Energy Complex",
+      "country": "United States",
+      "fields": {},
+      "researcher_notes": "I opened Appendix F of the 2025 plan at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-f-coal-web.pdf?rev=873e5656d8284153b91c6a0192ad2d5b, the Duke plant page at https://www.duke-energy.com/our-company/about-us/power-plants/rogers-energy-complex, and the air permit review of March 5, 2026 at https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=611076&dbid=0&repo=AirQuality. None mention carbon capture. This also covers unit G100000101609.",
+      "record_id": "L100000104075:G100000101608:qa-validation-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000101609",
+      "concern_type": "Turbine/Engine Technology",
+      "question": "Is unit 6 timepoint 1 supercritical as the database says?",
+      "finding": "EIA names the technology as natural gas steam turbine and Duke's plant page does not say supercritical. Duke's Appendix F table lists unit 5 as subcritical but has no row for unit 6.",
+      "recommendation": "Keep supercritical for now, since the coal tracker's value is not contradicted. Ask the coal team for the page that shows it.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-f-coal-web.pdf?rev=a539378756a7432c8673f0ad197c6851"
+        ]
+      },
+      "proposed_value": {
+        "Turbine/Engine Technology": "supercritical"
+      },
+      "checks": [
+        7
+      ],
+      "gem_plant_id": "L100000104075",
+      "plant_name": "James E. Rogers Energy Complex",
+      "country": "United States",
+      "fields": {},
+      "researcher_notes": "EIA-860M for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 2721, generator 6 reads 'Natural Gas Steam Turbine'. I searched Duke's 2025 and 2026 Carolinas Resource Plans: Appendix F of the 2026 plan at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-f-coal-web.pdf?rev=a539378756a7432c8673f0ad197c6851 lists Cliffside 5 as subcritical in Table F-1 but has no row for unit 6, because unit 6 is assumed to run on gas only from 2040. Duke's plant page does not use the word supercritical. No document found states the boiler type of unit 6.",
+      "record_id": "L100000104075:G100000101609:qa-turbine-engine-technology-3"
+    },
+    {
+      "gem_unit_id": "G100001090645",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a dated pre-construction step for Kingsboro that I could not find?",
+      "finding": "I searched the county, news reports and the air permit harvest and found no document giving the date a permit application was filed for this project. The existing note says a zoning permit was approved in September 2025.",
+      "recommendation": "Since the project is now cancelled, add the cancellation milestone only. Leave the pre-construction step undated unless Edgecombe County minutes from fall 2025 show an application date.",
+      "refs": {
+        "links": [
+          "https://www.datacenterdynamics.com/en/news/north-carolina-ai-data-center-proposal-withdrawn-as-county-officials-mull-moratorium/",
+          "https://www.bisnow.com/news/national/data-center-development/north-carolina-data-center-canceled-as-county-debates-moratorium-135338",
+          "https://www.wunc.org/2025-12-02/proposed-edgecombe-county-data-center-draws-criticism-during-county-meeting"
+        ]
+      },
+      "gem_plant_id": "L100001080716",
+      "plant_name": "Kingsboro NetZero Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Searched: the harvested North Carolina air permit list (no facility matched), the harvested queue file (no entry matched), the Data Center Dynamics article at https://www.datacenterdynamics.com/en/news/north-carolina-ai-data-center-proposal-withdrawn-as-county-officials-mull-moratorium/, the Bisnow article at https://www.bisnow.com/news/national/data-center-development/north-carolina-data-center-canceled-as-county-debates-moratorium-135338 and the WUNC story at https://www.wunc.org/2025-12-02/proposed-edgecombe-county-data-center-draws-criticism-during-county-meeting. None gives an application date.",
+      "record_id": "L100001080716:G100001090645:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001090645",
+      "concern_type": "other",
+      "question": "Should Backup Power for Kingsboro stay as no?",
+      "finding": "No document describes the units' duty. The WUNC story at https://www.wunc.org/2025-12-02/proposed-edgecombe-county-data-center-draws-criticism-during-county-meeting says the gas turbines would power the site behind the meter, which suggests routine power, not backup.",
+      "recommendation": "Leave Backup Power as no and cite the WUNC story at https://www.wunc.org/2025-12-02/proposed-edgecombe-county-data-center-draws-criticism-during-county-meeting, paragraph under 'Energy Storage Solutions plans to bring its own power'.",
+      "refs": {
+        "links": [
+          "https://www.wunc.org/2025-12-02/proposed-edgecombe-county-data-center-draws-criticism-during-county-meeting"
+        ]
+      },
+      "proposed_value": {
+        "Backup Power": "no"
+      },
+      "gem_plant_id": "L100001080716",
+      "plant_name": "Kingsboro NetZero Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The story says the site would be powered onsite 'behind-the-meter' and that 'We're principally looking at natural gas right now'. This is a plan statement, not a permit.",
+      "record_id": "L100001080716:G100001090645:qa-backup-power-2",
+      "concern_type_raw": "Backup Power"
+    },
+    {
+      "gem_unit_id": "G100001090645",
+      "concern_type": "Status",
+      "question": "Should the Edgecombe County moratorium be recorded for Kingsboro?",
+      "finding": "The County Board voted in June 2026 to hold a hearing on a 24 month data center moratorium, per the Data Center Dynamics article.",
+      "recommendation": "No change beyond the cancelled status. Recheck Edgecombe County minutes in 2027 if the developer returns.",
+      "refs": {
+        "links": [
+          "https://www.datacenterdynamics.com/en/news/north-carolina-ai-data-center-proposal-withdrawn-as-county-officials-mull-moratorium/"
+        ]
+      },
+      "gem_plant_id": "L100001080716",
+      "plant_name": "Kingsboro NetZero Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Source: https://www.datacenterdynamics.com/en/news/north-carolina-ai-data-center-proposal-withdrawn-as-county-officials-mull-moratorium/",
+      "record_id": "L100001080716:G100001090645:qa-status-3",
+      "checks": [
+        10,
+        38,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094177",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does a document tie unit 18 to the Lincoln site and date its announcement?",
+      "finding": "I searched Duke's 2025 Carolinas Resource Plan chapters and appendices, the harvested air permit files for Lincoln, the interconnection queue and a web search. No document names Lincoln for a new turbine. The plan's Table C-15 describes only a generic 428 MW turbine.",
+      "recommendation": "Leave the Status Detail as is and ask the previous researcher which plan page placed unit 18 at Lincoln. If none, move unit 18 to a plan placeholder or remove it.",
+      "refs": {},
+      "gem_plant_id": "L100000401861",
+      "plant_name": "Lincoln Combustion power station",
+      "country": "United States",
+      "unit_name": "18",
+      "fields": {},
+      "researcher_notes": "Open https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-c-quantitative-analysis-web.pdf and go to Table C-15, CT Modeling Assumptions, which gives 428 MW and first selection year 2030. The plan was filed with the Commission in October 2025 according to the brief, but it does not name Lincoln, so I could not date an announcement step for this unit.",
+      "record_id": "L100000401861:G100001094177:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001094177",
+      "concern_type": "existence",
+      "question": "Is unit 18 a real project at Lincoln or a plan placeholder?",
+      "finding": "The plan models a generic 428 MW turbine and does not name a site. The state note also calls such lines portfolio lines, not projects.",
+      "recommendation": "Ask the unit's last researcher for the plan page that names Lincoln. If none is found, treat it as a placeholder.",
+      "refs": {},
+      "gem_plant_id": "L100000401861",
+      "plant_name": "Lincoln Combustion power station",
+      "country": "United States",
+      "unit_name": "18",
+      "fields": {},
+      "researcher_notes": "Equipment maker, owner share and start year could not be confirmed for the same reason.\n\nThe newer plan: Duke's 2026 Carolinas Resource Plan, chapter 4, Table 4-10 on page 21 at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/04-chapter-4-execution-plan-web.pdf?rev=56ce823ceecb4af5899db9bfcab72269 lists the near-term turbines by site: Marshall, Buck, Smith, Belews Creek and an unsited turbine 8 of 427 MW. Lincoln is not named for a new turbine in either the 2025 or the 2026 plan.",
+      "record_id": "L100000401861:G100001094177:qa-existence-2"
+    },
+    {
+      "gem_unit_id": "G100000106696",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "What source states the steam technology of Marshall Unit 1?",
+      "finding": "I searched for a document that says whether Marshall Unit 1 is subcritical and found none. Duke's 2025 resource plan Appendix F Table F-1 at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-f-coal-web.pdf?rev=873e5656d8284153b91c6a0192ad2d5b lists only Units 3 and 4. The commission application at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=076f9f20-58a1-433e-8623-352175aff1f2 describes Units 1 and 2 as 350 MW steam units but gives no boiler pressure class.",
+      "recommendation": "Leave subcritical as it is. I found nothing that states it, so ask the coal team for the source they used.",
+      "refs": {
+        "links": [
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-f-coal-web.pdf?rev=873e5656d8284153b91c6a0192ad2d5b",
+          "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=076f9f20-58a1-433e-8623-352175aff1f2"
+        ]
+      },
+      "gem_plant_id": "L100000104082",
+      "plant_name": "Marshall Steam Station",
+      "country": "United States",
+      "fields": {},
+      "researcher_notes": "Looked in the commission application E-7 Sub 1297, all 13 documents of the 2025 Carolinas Resource Plan, the Duke plant page and a web search. Nothing was found.",
+      "record_id": "L100000104082:G100000106696:qa-validation-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000106697",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "What source states the steam technology of Marshall Unit 2?",
+      "finding": "I searched for a document that says whether Marshall Unit 2 is subcritical and found none. Duke's 2025 resource plan Appendix F Table F-1 at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-f-coal-web.pdf?rev=873e5656d8284153b91c6a0192ad2d5b lists only Units 3 and 4. The commission application at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=076f9f20-58a1-433e-8623-352175aff1f2 describes Units 1 and 2 as 350 MW steam units but gives no boiler pressure class.",
+      "recommendation": "Leave subcritical as it is. I found nothing that states it, so ask the coal team for the source they used.",
+      "refs": {
+        "links": [
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-f-coal-web.pdf?rev=873e5656d8284153b91c6a0192ad2d5b",
+          "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=076f9f20-58a1-433e-8623-352175aff1f2"
+        ]
+      },
+      "gem_plant_id": "L100000104082",
+      "plant_name": "Marshall Steam Station",
+      "country": "United States",
+      "fields": {},
+      "researcher_notes": "Looked in the commission application E-7 Sub 1297, all 13 documents of the 2025 Carolinas Resource Plan, the Duke plant page and a web search. Nothing was found.",
+      "record_id": "L100000104082:G100000106697:qa-validation-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000106696",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "What source shows Marshall Unit 1 has no carbon capture?",
+      "finding": "I searched for a document that states carbon capture on Marshall Unit 1 and found none. The 2025 resource plan at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-f-coal-web.pdf?rev=873e5656d8284153b91c6a0192ad2d5b and the commission application at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=076f9f20-58a1-433e-8623-352175aff1f2 never mention carbon capture at Marshall. Duke's plan describes carbon capture only as something it is in the early stages of evaluating.",
+      "recommendation": "Keep CCS attachment as no. A document that proves a negative does not exist, so the reviewer can cite the Duke application, which lists the existing equipment and names none.",
+      "refs": {
+        "links": [
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-f-coal-web.pdf?rev=873e5656d8284153b91c6a0192ad2d5b",
+          "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=076f9f20-58a1-433e-8623-352175aff1f2"
+        ]
+      },
+      "gem_plant_id": "L100000104082",
+      "plant_name": "Marshall Steam Station",
+      "country": "United States",
+      "fields": {},
+      "researcher_notes": "Looked in the commission application, the 2025 resource plan and its appendices, and the permit texts for the facility. Nothing was found.",
+      "record_id": "L100000104082:G100000106696:qa-validation-3",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000106697",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "What source shows Marshall Unit 2 has no carbon capture?",
+      "finding": "I searched for a document that states carbon capture on Marshall Unit 2 and found none. The 2025 resource plan at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-f-coal-web.pdf?rev=873e5656d8284153b91c6a0192ad2d5b and the commission application at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=076f9f20-58a1-433e-8623-352175aff1f2 never mention carbon capture at Marshall. Duke's plan describes carbon capture only as something it is in the early stages of evaluating.",
+      "recommendation": "Keep CCS attachment as no. A document that proves a negative does not exist, so the reviewer can cite the Duke application, which lists the existing equipment and names none.",
+      "refs": {
+        "links": [
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-f-coal-web.pdf?rev=873e5656d8284153b91c6a0192ad2d5b",
+          "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=076f9f20-58a1-433e-8623-352175aff1f2"
+        ]
+      },
+      "gem_plant_id": "L100000104082",
+      "plant_name": "Marshall Steam Station",
+      "country": "United States",
+      "fields": {},
+      "researcher_notes": "Looked in the commission application, the 2025 resource plan and its appendices, and the permit texts for the facility. Nothing was found.",
+      "record_id": "L100000104082:G100000106697:qa-validation-4",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000106698",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "What source shows Marshall Unit 3 has no carbon capture?",
+      "finding": "I searched for a document that states carbon capture on Marshall Unit 3 and found none. The 2025 resource plan at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-f-coal-web.pdf?rev=873e5656d8284153b91c6a0192ad2d5b and the commission application at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=076f9f20-58a1-433e-8623-352175aff1f2 never mention carbon capture at Marshall. Duke's plan describes carbon capture only as something it is in the early stages of evaluating.",
+      "recommendation": "Keep CCS attachment as no. A document that proves a negative does not exist, so the reviewer can cite the Duke application, which lists the existing equipment and names none.",
+      "refs": {
+        "links": [
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-f-coal-web.pdf?rev=873e5656d8284153b91c6a0192ad2d5b",
+          "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=076f9f20-58a1-433e-8623-352175aff1f2"
+        ]
+      },
+      "gem_plant_id": "L100000104082",
+      "plant_name": "Marshall Steam Station",
+      "country": "United States",
+      "fields": {},
+      "researcher_notes": "Looked in the commission application, the 2025 resource plan and its appendices, and the permit texts for the facility. Nothing was found.",
+      "record_id": "L100000104082:G100000106698:qa-validation-5",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000106699",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "What source shows Marshall Unit 4 has no carbon capture?",
+      "finding": "I searched for a document that states carbon capture on Marshall Unit 4 and found none. The 2025 resource plan at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-f-coal-web.pdf?rev=873e5656d8284153b91c6a0192ad2d5b and the commission application at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=076f9f20-58a1-433e-8623-352175aff1f2 never mention carbon capture at Marshall. Duke's plan describes carbon capture only as something it is in the early stages of evaluating.",
+      "recommendation": "Keep CCS attachment as no. A document that proves a negative does not exist, so the reviewer can cite the Duke application, which lists the existing equipment and names none.",
+      "refs": {
+        "links": [
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-f-coal-web.pdf?rev=873e5656d8284153b91c6a0192ad2d5b",
+          "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=076f9f20-58a1-433e-8623-352175aff1f2"
+        ]
+      },
+      "gem_plant_id": "L100000104082",
+      "plant_name": "Marshall Steam Station",
+      "country": "United States",
+      "fields": {},
+      "researcher_notes": "Looked in the commission application, the 2025 resource plan and its appendices, and the permit texts for the facility. Nothing was found.",
+      "record_id": "L100000104082:G100000106699:qa-validation-6",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001028194",
+      "concern_type": "Status",
+      "question": "Are the Environmental Integrity Project and Sierra Club proposed labels for Marshall out of date?",
+      "finding": "The August 2026 construction monitor report at https://www.scstatehouse.gov/reports/ORS/ORS%20-%20Marshall%20Project%20-%20CM%20MPR%20-%20FINAL.pdf says site grading and leveling is in process and the main contractor mobilizes in September 2026. Duke's annual report at https://s201.q4cdn.com/583395453/files/doc_downloads/2026/Duke-Energy-2025-Annual-Report-vFINAL.pdf says preliminary construction is ongoing.",
+      "recommendation": "Leave the status as construction.",
+      "refs": {
+        "links": [
+          "https://www.scstatehouse.gov/reports/ORS/ORS%20-%20Marshall%20Project%20-%20CM%20MPR%20-%20FINAL.pdf",
+          "https://s201.q4cdn.com/583395453/files/doc_downloads/2026/Duke-Energy-2025-Annual-Report-vFINAL.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000104082",
+      "plant_name": "Marshall Steam Station",
+      "country": "United States",
+      "unit_name": "CT1",
+      "fields": {},
+      "researcher_notes": "I found no groundbreaking date.",
+      "record_id": "L100000104082:G100001028194:qa-status-7",
+      "checks": [
+        10,
+        37,
+        38,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094214",
+      "concern_type": "Status",
+      "question": "Should New Hill Digital Campus move from pre-construction to shelved?",
+      "finding": "Natelli Investments withdrew its Apex annexation and rezoning requests in March 2026 (ABC11 https://abc11.com/post/data-center-developer-pulls-back-apex-now/18685708/, Bisnow https://www.bisnow.com/news/raleigh-durham/data-center/massive-raleigh-area-data-center-scrapped-133584, Indy Week https://indyweek.com/news/apex-data-center-application-withdrawn-by-developer/). The developer says it might return if Apex changes its zoning rules for data centers.",
+      "recommendation": "Change the status to shelved, since the developer withdrew its applications in March 2026 and says it may return. Move it to cancelled only if the developer says it has dropped the site.",
+      "refs": {
+        "links": [
+          "https://abc11.com/post/data-center-developer-pulls-back-apex-now/18685708/",
+          "https://www.bisnow.com/news/raleigh-durham/data-center/massive-raleigh-area-data-center-scrapped-133584",
+          "https://indyweek.com/news/apex-data-center-application-withdrawn-by-developer/"
+        ]
+      },
+      "proposed_value": {
+        "Status": "shelved"
+      },
+      "gem_plant_id": "L100001083381",
+      "plant_name": "New Hill Digital Campus power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Amalia Llano's edit of December 1, 2026 set pre-construction. The withdrawal is dated March 5, 2026, so her note may not have seen it. No air permit exists for the fleet. The Duke queue rows named in the brief are leads only and were not read.",
+      "record_id": "L100001083381:G100001094214:qa-status-1",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001028198",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Roxboro block capacity change from 1,360 MW to 1,365 MW?",
+      "finding": "The November 2026 monitor report at https://www.scstatehouse.gov/reports/ORS/DN%202026-30-E%20ORS%20-%20Person%20CMR%20for%20November%202026.pdf says each block has a total capacity of 1,365 MW. The commission notice at https://www.duke-energy.com/-/media/pdfs/our-company/notices/roxboro-cpcn-bill-insert-public-notice-e2-sub-1318.pdf?rev=47dfca0bd02d424ab10de2b0b99ad68b says 1,360 MW.",
+      "recommendation": "Leave 1,360 MW unless the 2025 certificate order or the air permit gives 1,365 MW.",
+      "refs": {
+        "links": [
+          "https://www.scstatehouse.gov/reports/ORS/DN%202026-30-E%20ORS%20-%20Person%20CMR%20for%20November%202026.pdf",
+          "https://www.duke-energy.com/-/media/pdfs/our-company/notices/roxboro-cpcn-bill-insert-public-notice-e2-sub-1318.pdf?rev=47dfca0bd02d424ab10de2b0b99ad68b"
+        ]
+      },
+      "gem_plant_id": "L100000104086",
+      "plant_name": "Roxboro Steam Plant",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "The two figures differ by 5 MW. I did not find a nameplate figure on a permit.",
+      "record_id": "L100000104086:G100001028198:qa-capacity-mw-1",
+      "checks": [
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001028199",
+      "concern_type": "Owner(s)",
+      "question": "Should the Roxboro block 2 owner shares sum to 100 percent?",
+      "finding": "The database shows 83 percent and 16 percent for block 2 and 84 and 16 for block 1. The commission notice at https://www.duke-energy.com/-/media/pdfs/our-company/notices/roxboro-cpcn-bill-insert-public-notice-e2-sub-1318.pdf?rev=47dfca0bd02d424ab10de2b0b99ad68b says Duke would own about 1,135 MW and the cooperatives 225 MW of 1,360 MW.",
+      "recommendation": "Set both blocks to 83.5 and 16.5 rounded as the team prefers, for example 84 and 16.",
+      "refs": {
+        "links": [
+          "https://www.duke-energy.com/-/media/pdfs/our-company/notices/roxboro-cpcn-bill-insert-public-notice-e2-sub-1318.pdf?rev=47dfca0bd02d424ab10de2b0b99ad68b"
+        ]
+      },
+      "gem_plant_id": "L100000104086",
+      "plant_name": "Roxboro Steam Plant",
+      "country": "United States",
+      "unit_name": "CC2",
+      "fields": {},
+      "researcher_notes": "Math from the notice: 1,135 over 1,360 is 83.5 percent.",
+      "record_id": "L100000104086:G100001028199:qa-owner-s-2",
+      "checks": [
+        10,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001090332",
+      "concern_type": "Status",
+      "question": "Should unit 7 stay pre-construction after the permit denial?",
+      "finding": "The Commission denied the certificate without prejudice on September 18, 2026. Duke Energy Progress filed a new application for 255 MW on December 3, 2026.",
+      "recommendation": "Leave the status as pre-construction and change capacity to 255 MW. Check docket E-2 Sub 1420 again after the Commission rules.",
+      "refs": {
+        "links": [
+          "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8355c31e-be1a-47e7-b46a-0e21d722f5f1",
+          "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=a250a453-86cb-4695-8e32-03e913cdead9"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "255"
+      },
+      "gem_plant_id": "L100000401885",
+      "plant_name": "Sherwood H Smith Jr energy complex",
+      "country": "United States",
+      "unit_name": "7",
+      "fields": {},
+      "researcher_notes": "Order: https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8355c31e-be1a-47e7-b46a-0e21d722f5f1, decision paragraph. New application: https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=a250a453-86cb-4695-8e32-03e913cdead9. Duke could also appeal; its motion at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=74bc7b94-9117-415a-be90-f1a0c8e64d6d asked for until November 18, 2026 to decide. The Environmental Integrity Project page at https://oilandgaswatch.org/facility/402c543f-4fda-4abf-ab2a-a9591c793888 could not be read because it is drawn by scripts. It most likely lists the plant as proposed because of this unit. The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the other seven units as operating, so GEM is right for them.",
+      "record_id": "L100000401885:G100001090332:qa-status-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001090651",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Tarboro capacity be 72.6 MW of gas engines instead of 300 MW?",
+      "finding": "A review of the Tarboro zoning papers by Aterio says the campus has 72.6 MW of on-site gas generation, 22 units of 3.3 MW each. No document found gives 300 MW of gas generation for Tarboro.",
+      "recommendation": "Change capacity to 72.6 MW, Number Of Engines to 22 and Capacity Per Engine to 3.3, with the Aterio review as the source.",
+      "refs": {
+        "links": [
+          "https://www.aterio.io/blog/tarboro-net-zero-carbon-capture-data-center-north-carolina",
+          "https://img1.wsimg.com/blobby/go/2e434bf2-5297-4284-9765-8cafdb6c80c3/downloads/c711e937-1f9c-47a4-9ab8-ad7820aa2627/Tarboro%20Data%20Center%20Project.pdf?ver=1769632964451",
+          "https://cms5.revize.com/revize/tarboronc/Document%20Center/Agenda%20%26%20Minutes/2025/Agenda/8-18-25a.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "72.6"
+      },
+      "gem_plant_id": "L100001080720",
+      "plant_name": "Tarboro NetZero Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open the Aterio article at https://www.aterio.io/blog/tarboro-net-zero-carbon-capture-data-center-north-carolina and go to the paragraph 'There is no solar plant at Tarboro'. It says 72.6 MW of on-site natural gas and hydrogen generation, 22 units of 3.3 MW each. Aterio is a data center research site, so the value stays a lead until the town record or an air permit gives the generator count. The town denied the special use permit in September 2025.",
+      "record_id": "L100001080720:G100001090651:qa-capacity-mw-1",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001090651",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does the Tarboro project have any air permit yet?",
+      "finding": "No air permit for Tarboro appears in the harvested North Carolina air quality records, and the project has no approved local permit.",
+      "recommendation": "Leave as is. Check the state air permit list again if the court appeal succeeds.",
+      "refs": {
+        "links": [
+          "https://www.aterio.io/blog/tarboro-net-zero-carbon-capture-data-center-north-carolina"
+        ]
+      },
+      "gem_plant_id": "L100001080720",
+      "plant_name": "Tarboro NetZero Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I searched the harvested state air permit list and applications list under the plant name and the developer name and found nothing. The Town denied the special use permit in September 2025 and the appeal in Edgecombe County Superior Court has no reported ruling, so no air permit application is expected.",
+      "record_id": "L100001080720:G100001090651:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100000402112",
+      "concern_type": "Status Detail",
+      "question": "Should the Status Detail date for the Supreme Court denial be corrected to January 12, 2026?",
+      "finding": "The Supreme Court docket for case 24-917 shows Duke's petition denied on January 12, 2026. The database line is dated 5/26/26.",
+      "recommendation": "Add a note that the denial was January 12, 2026. Leave the old text in place and have a person clean up the date.",
+      "refs": {
+        "links": [
+          "https://www.supremecourt.gov/docket/docketfiles/html/public/24-917.html"
+        ]
+      },
+      "gem_plant_id": "L100000402425",
+      "plant_name": "Reidsville energy center",
+      "country": "United States",
+      "unit_name": "CC_set",
+      "fields": {},
+      "researcher_notes": "Open the docket at https://www.supremecourt.gov/docket/docketfiles/html/public/24-917.html. The entry for the petition reads 'Petition DENIED'. A Carolina Journal story at https://www.carolinajournal.com/supreme-court-will-not-hear-duke-energys-appeal-in-anti-monopoly-case/ covers the same ruling.",
+      "record_id": "L100000402425:G100000402112:qa-status-detail-1",
+      "checks": [
+        7,
+        24,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402112",
+      "concern_type": "existence",
+      "question": "Do the five 33 MW Duke queue requests near Reidsville belong to this plant?",
+      "finding": "Duke's 2024 cluster study report calls each of the five 33 MW requests at the Ernest Switching Station an uprate to an existing gas plant in Rockingham County. That fits the five Rockingham County turbines, not the unbuilt Reidsville plant.",
+      "recommendation": "Leave Reidsville as it is. The uprates are noted on the Rockingham County CT Station question.",
+      "refs": {
+        "links": [
+          "https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2024_DEC_Definitive_Interconnection_System_Impact_Study_Cluster_(Phase_2)_Report.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2024_DEC_Definitive_Interconnection_System_Impact_Study_Cluster_(Phase_2)_Report.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Duke 2024 cluster report, entries for ID 957437 to 957511 at the Ernest Switching Station."
+        }
+      ],
+      "gem_plant_id": "L100000402425",
+      "plant_name": "Reidsville energy center",
+      "country": "United States",
+      "unit_name": "CC_set",
+      "fields": {},
+      "researcher_notes": "Open the report at https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2024_DEC_Definitive_Interconnection_System_Impact_Study_Cluster_(Phase_2)_Report.pdf. The entries for 957437, 957447, 957509, 957510 and 957511 each read 'a proposed 33 MW uprate to an existing Natural Gas Generating Facility connecting to the Ernest Switching Station 230 kV in Rockingham County, NC'. Reidsville was never built, so it cannot be uprated.",
+      "record_id": "L100000402425:G100000402112:qa-existence-2"
+    },
+    {
+      "gem_unit_id": "G100000402112",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a dated shelved step for Reidsville beyond the May 2023 EIA listing?",
+      "finding": "I found no document that announces the shelving. The earliest dated listing I could open is the May 2023 EIA file.",
+      "recommendation": "Use May 2023 for the shelved milestone unless a person finds an earlier source.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/archive/xls/may_generator2023.xlsx",
+          "https://www.ca4.uscourts.gov/opinions/222168R1.U.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000402425",
+      "plant_name": "Reidsville energy center",
+      "country": "United States",
+      "unit_name": "CC_set",
+      "fields": {},
+      "researcher_notes": "I searched court opinions, EIA monthly files, Utility Dive and general news. The state commission docket system needs a real browser and was not searched here. The Fourth Circuit opinion at https://www.ca4.uscourts.gov/opinions/222168R1.U.pdf dates the transmission suspension to May 2019.",
+      "record_id": "L100000402425:G100000402112:qa-validation-3"
+    },
+    {
+      "gem_unit_id": "G100000403518",
+      "concern_type": "other",
+      "question": "Is the 88.4 MW gas uprate request 977565 at the Ripp Switching Station for this plant?",
+      "finding": "Duke's 2025 cluster study report describes request 977565 as an 88.4 MW uprate to an existing gas plant at the Ripp Switching Station in Cleveland County, but does not name the plant. Request 977564 at the same station is a new 810 MW gas plant and is added as a new plant.",
+      "recommendation": "Leave the capacity of Cleveland County generating facility and of Kings Mountain energy center as they are. Raise the capacity of whichever plant an owner filing or permit names for the uprate.",
+      "refs": {
+        "links": [
+          "https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2025_DEC_Cluster_Study_(Phase_1)_Report_rev1.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2025_DEC_Cluster_Study_(Phase_1)_Report_rev1.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Duke 2025 cluster report, entries for ID 977564 and ID 977565."
+        }
+      ],
+      "gem_plant_id": "L100000402282",
+      "plant_name": "Cleveland County generating facility",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The report is at https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2025_DEC_Cluster_Study_(Phase_1)_Report_rev1.pdf. Its entry reads 'ID 977565 is a proposed 88.4 MW uprate to an existing Natural Gas Generating Facility connecting to the Ripp Switching Station 230 kV in Cleveland County, NC'. The entry for 977564 reads 'a proposed 810 MW Natural Gas Generating Facility' at the same station. The statewide search read the commission dockets and local news for an uprate at Cleveland County generating facility and Kings Mountain energy center and found none. GEM has only these two gas plants in the county.",
+      "record_id": "L100000402282:G100000403518:qa-other-1"
+    },
+    {
+      "gem_unit_id": "G100000401656",
+      "concern_type": "other",
+      "question": "Should Dan River capacity change for the 28 MW uprate request 956974?",
+      "finding": "Duke's 2024 cluster study report calls request 956974 a 28 MW uprate to the existing gas plant at the Dan River station, not a new unit. The five 33 MW requests at the Ernest Switching Station are uprates of the Rockingham County turbines, not of Dan River.",
+      "recommendation": "Leave Dan River at its current capacity and raise it by 28 MW once Duke reports the uprate in service.",
+      "refs": {
+        "links": [
+          "https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2024_DEC_Definitive_Interconnection_System_Impact_Study_Cluster_(Phase_2)_Report.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2024_DEC_Definitive_Interconnection_System_Impact_Study_Cluster_(Phase_2)_Report.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Duke 2024 cluster report, entry for ID 956974: a proposed 28 MW uprate to an existing natural gas facility."
+        }
+      ],
+      "gem_plant_id": "L100000104076",
+      "plant_name": "Dan River Steam Station",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "Open the report at https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2024_DEC_Definitive_Interconnection_System_Impact_Study_Cluster_(Phase_2)_Report.pdf. The entry reads 'ID 956974 is a proposed 28 MW uprate to an existing Natural Gas Generating Facility' at the Dan River station, and the table of requests lists it at 'Dan River CC 100 kV'. The entries for 957437, 957447, 957509, 957510 and 957511 read 'a proposed 33 MW uprate to an existing Natural Gas Generating Facility connecting to the Ernest Switching Station 230 kV in Rockingham County'.",
+      "record_id": "L100000104076:G100000401656:qa-other-1"
+    },
+    {
+      "gem_unit_id": "G100000402727",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there any dated mothballed step for the Rockingham units?",
+      "finding": "No source shows the units were ever mothballed. The EIA table lists standby status and the state air permit review shows emissions every year from 2020 to 2024.",
+      "recommendation": "Take the units from mothballed to operating, and note that no mothball date exists. I searched the EIA-860M table, Duke's 2025 resource plan and the state air permit files, and found no mothball date.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-b-decdep-system-overview-web.pdf?rev=5f5c850e6b4647f8abba8a9384d8e327",
+          "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=568933&dbid=0&repo=AirQuality"
+        ]
+      },
+      "gem_plant_id": "L100000401863",
+      "plant_name": "Rockingham County CT Station",
+      "country": "United States",
+      "unit_name": "CT1",
+      "fields": {},
+      "researcher_notes": "Documents opened: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-b-decdep-system-overview-web.pdf?rev=5f5c850e6b4647f8abba8a9384d8e327, https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=568933&dbid=0&repo=AirQuality.",
+      "record_id": "L100000401863:G100000402727:qa-validation-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000402727",
+      "concern_type": "Capacity (MW)",
+      "question": "Should capacity change after Duke's planned 35 MW uprate of each unit?",
+      "finding": "Duke's Table B-11 on page 16 of https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-b-decdep-system-overview-web.pdf?rev=5f5c850e6b4647f8abba8a9384d8e327 lists a 35 MW uprate for each unit, finishing between November 2025 and November 2028. Table B-13 lists 214 MW winter after the uprate.",
+      "recommendation": "Leave capacity at 196.0 MW until each uprate is reported complete, then raise it. Check again after the next EIA release.",
+      "refs": {
+        "links": [
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-b-decdep-system-overview-web.pdf?rev=5f5c850e6b4647f8abba8a9384d8e327",
+          "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=548395&dbid=0&repo=AirQuality",
+          "https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2024_DEC_Definitive_Interconnection_System_Impact_Study_Cluster_(Phase_2)_Report.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "214"
+      },
+      "verifications": [
+        {
+          "url": "https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2024_DEC_Definitive_Interconnection_System_Impact_Study_Cluster_(Phase_2)_Report.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Duke 2024 cluster report, entry 'ID 957437 is a proposed 33 MW uprate to an existing Natural Gas Generating Facility connecting to the Ernest Switching Station 230 kV in Rockingham County, NC'; the same text for 957447, 957509, 957510 and 957511."
+        }
+      ],
+      "gem_plant_id": "L100000401863",
+      "plant_name": "Rockingham County CT Station",
+      "country": "United States",
+      "unit_name": "CT1",
+      "fields": {},
+      "researcher_notes": "The 2025 air permit application at https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=548395&dbid=0&repo=AirQuality describes the turbine hardware upgrade that allows the extra output.\n\nDuke's 2024 cluster study report at https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2024_DEC_Definitive_Interconnection_System_Impact_Study_Cluster_(Phase_2)_Report.pdf lists five requests, 957437, 957447, 957509, 957510 and 957511, each 'a proposed 33 MW uprate to an existing Natural Gas Generating Facility connecting to the Ernest Switching Station 230 kV in Rockingham County'. Five uprates of 33 MW match the five Rockingham turbines and the plan's uprate of about 35 MW each.",
+      "record_id": "L100000401863:G100000402727:qa-capacity-mw-2",
+      "checks": [
+        37
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000414067",
+      "concern_type": "Fuel",
+      "question": "Should Rosemary list natural gas as a fuel as well as fuel oil?",
+      "finding": "The 2022 air permit says both combustion turbines burn 'natural gas/No. 2 fuel oil'. GEM and the EIA table list fuel oil only.",
+      "recommendation": "Add 'fossil gas: natural gas' to the fuel of unit G785 with the air permit as the source.",
+      "refs": {
+        "links": [
+          "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=81971&dbid=0&repo=AirQuality"
+        ]
+      },
+      "proposed_value": {
+        "Fuel": "fossil liquids: fuel oil, fossil gas: natural gas"
+      },
+      "gem_plant_id": "L100000409223",
+      "plant_name": "Rosemary Power Station",
+      "country": "United States",
+      "unit_name": "G785",
+      "fields": {},
+      "researcher_notes": "Open the permit at https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=81971&dbid=0&repo=AirQuality and go to Section 1, the table of permitted emission sources. Source ES1-CT1 reads 'One General Electric, Frame 7 natural gas/No. 2 fuel oil-fired combined cycle combustion turbine (1,136 million Btu per hour heat input when firing natural gas...'. Source ES2-CT2 is a Frame 6 turbine described the same way. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists energy source code DFO only, so the EIA does not show gas. Dominion's 2026 resource plan lists Rosemary as a light oil peaking unit. The air permit is the only document found that names gas.",
+      "record_id": "L100000409223:G100000414067:qa-fuel-1"
+    },
+    {
+      "gem_unit_id": "G100000403536",
+      "concern_type": "identity",
+      "question": "Are the Duke queue requests at the Buck and Woodleaf stations in Rowan County new units at Rowan power station?",
+      "finding": "No document ties any of the five Rowan County gas requests to Rowan power station or its owner Southern Power. Requests 17301 and 956971 are at Buck, and the 1,620 MW request 977726 at the Woodleaf Switching Station is a new gas plant in Duke's 2025 cluster report.",
+      "recommendation": "Leave Rowan power station unchanged. Request 977726 is added as its own plant, Woodleaf Switching Station gas power station; move it under Rowan power station only if a Southern Power filing names an expansion there.",
+      "refs": {},
+      "proposed_value": {},
+      "gem_plant_id": "L100000402288",
+      "plant_name": "Rowan power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Queue entries 17301, 63826, 956971, 977563 and 977726 are on the Duke rows of https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx. Entries 17301 and 956971 name Buck as the point of interconnection and entry 63826 and 977726 name Woodleaf. Entry 977563 gives no point. I could not tie any of them to Southern Power. The workbook is a spreadsheet, so the rows are quoted here. Request 977726 is a new 1,620 MW gas plant at the Woodleaf Switching Station per Duke's 2025 cluster study report at https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2025_DEC_Cluster_Study_(Phase_1)_Report_rev1.pdf; it is added as its own new plant, Woodleaf Switching Station gas power station.",
+      "record_id": "L100000402288:G100000403536:qa-identity-1"
+    },
+    {
+      "gem_unit_id": "G100000402788",
+      "concern_type": "existence",
+      "question": "Do the Duke queue entries at the Wayne County substation describe new gas units?",
+      "finding": "The Berkeley Lab queue workbook at https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx lists Duke entries PP00017, PP00018, PP00021, PP00022 and PP00023 and 957692 to 957699 as gas, 5 to 10 MW each, at the Wayne County plant substation. The EIA-860M table for October 2026 lists no new generator at plant 7538.",
+      "recommendation": "Leave as is. Check Duke's own queue posting by hand; these are likely small solar or storage requests with the fuel mislabeled, and each is below 20 MW.",
+      "refs": {},
+      "gem_plant_id": "L100000401886",
+      "plant_name": "Wayne County power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I could not open Duke's own queue page to see the technology of each entry. The entries are leads only, and no document names a gas unit.",
+      "record_id": "L100000401886:G100000402788:qa-existence-1"
+    },
+    {
+      "gem_plant_id": "L100000104072",
+      "plant_name": "Belews Creek Steam Station",
+      "concern_type": "conversion-link",
+      "question": "Should Belews Creek units 1 and 2 get a second timepoint for a 100 percent gas conversion by 2035, as comment thread 1799 asks?",
+      "finding": "No. Duke's 2026 Carolinas Resource Plan retires both coal units by the end of 2039 and replaces them with combustion turbines and possibly nuclear at the same station. The units can already burn up to 50 percent natural gas, which GEM shows by listing coal and gas as fuels.",
+      "recommendation": "Do not add a gas conversion timepoint. Keep both fuels on the coal units, reply on thread 1799 with the two Duke documents named below, and leave the thread open for the next update as Jenny Martos suggested.",
+      "researcher_notes": "The thread cited a 2022 Winston-Salem Journal article at https://journalnow.com/news/local/dukes-belews-creek-plant-will-be-one-of-last-to-burn-coal/article_34c8c8de-8b6e-11ec-a919-77077d0bb42d.html, which says 'By 2035, Duke Energy officials say Belews Creek will shift to 100% natural gas production.' Duke's newer plans say otherwise.\n- Appendix K of the 2026 plan at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-k-transmission-web.pdf?rev=27ebc351b6bb46f8b9c280b25924c6ca, in the Belews Creek section, says the plan is to 'replace the retiring Belews Creek coal generation with CT generators and potentially new nuclear generation at the current Belews Creek Station by 2040', and calls the units 'supercritical coal units, which are also capable of 50% natural gas co-firing'.\n- Appendix F of the 2026 plan at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-f-coal-web.pdf?rev=a539378756a7432c8673f0ad197c6851, Table F-1, lists Belews Creek 1 and 2 at 1,110 MW, supercritical, 50 percent gas co-firing, latest retirement 2040, and the text gives the latest retirement as year-end 2039.\n- Appendix I of the 2026 plan at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-i-nat-gas-and-low-car-fuels-web.pdf?rev=7f18bcfdb1a443348ba0539af98f63c8 names the replacement turbines, Belews Creek CTs 6 and 7, 428 MW each for 2032. GEM has them as Belews Creek Combustion Turbine power station.\n- The 2025 Appendix K and the 2025 South Carolina plan update say the same.",
+      "refs": {
+        "links": [
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-k-transmission-web.pdf?rev=27ebc351b6bb46f8b9c280b25924c6ca",
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-f-coal-web.pdf?rev=a539378756a7432c8673f0ad197c6851",
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-i-nat-gas-and-low-car-fuels-web.pdf?rev=7f18bcfdb1a443348ba0539af98f63c8",
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-k-transmission-web.pdf?rev=f831797a620a4526a0fdcd77d5791614",
+          "https://journalnow.com/news/local/dukes-belews-creek-plant-will-be-one-of-last-to-burn-coal/article_34c8c8de-8b6e-11ec-a919-77077d0bb42d.html",
+          "https://www.duke-energy.com/-/media/pdfs/our-company/2025-sc-irp-update.pdf?rev=a875232d16a04d48b5e2a32193300f3c",
+          "https://www.whqr.org/2026-01-29/duke-energy-considers-rockingham-county-site-for-potential-peaker-gas-plants"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-k-transmission-web.pdf?rev=27ebc351b6bb46f8b9c280b25924c6ca",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Duke 2026 Carolinas Resource Plan, Appendix K, Belews Creek section: replacement of the retiring coal generation with combustion turbines and potentially nuclear by 2040; units capable of 50 percent gas co-firing."
+        },
+        {
+          "url": "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-f-coal-web.pdf?rev=a539378756a7432c8673f0ad197c6851",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Duke 2026 Carolinas Resource Plan, Appendix F, Table F-1: Belews Creek 1 and 2, 1,110 MW, Supercritical, 50 percent co-firing; text gives latest retirement at year-end 2039."
+        },
+        {
+          "url": "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-i-nat-gas-and-low-car-fuels-web.pdf?rev=7f18bcfdb1a443348ba0539af98f63c8",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Duke 2026 Carolinas Resource Plan, Appendix I, bullet 'Belews Creek CTs 6 & 7': 428 MW units planned for 2032."
+        },
+        {
+          "url": "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-k-transmission-web.pdf?rev=f831797a620a4526a0fdcd77d5791614",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Duke 2025 Carolinas resource plan Appendix K (transmission), Belews Creek retirement paragraph: coal units \"also capable of 50% natural gas co-firing\" and the plan to replace them with combustion turbines and nuclear by 2040."
+        },
+        {
+          "url": "https://journalnow.com/news/local/dukes-belews-creek-plant-will-be-one-of-last-to-burn-coal/article_34c8c8de-8b6e-11ec-a919-77077d0bb42d.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Journal Now article of 2022: \"By 2035, Duke Energy officials say Belews Creek will shift to 100% natural gas production.\""
+        },
+        {
+          "url": "https://www.duke-energy.com/-/media/pdfs/our-company/2025-sc-irp-update.pdf?rev=a875232d16a04d48b5e2a32193300f3c",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "2025 Duke South Carolina IRP update, Table 4-9 near-term actions: \"Plan to keep Belews CT in 2024 DISIS for potential siting of CT5 and/or CT6\"."
+        }
+      ],
+      "gem_unit_id": "G100000100736",
+      "sibling_unit_ids": [
+        "G100000100737"
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nc:G100000100736:qa-conversion-link-1",
+      "irp": true
+    },
+    {
+      "gem_plant_id": "L100000104072",
+      "plant_name": "Belews Creek Steam Station",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Which document supports Belews Creek's owner and location, which the validation report says have no data source?",
+      "finding": "The EIA-860M table for October 2026 lists Belews Creek, plant 8042, under Duke Energy Carolinas, LLC at 36.2811, -80.0603 in Stokes County. GEM has Duke Energy Carolinas LLC at 100 percent and a point about 250 meters away.",
+      "recommendation": "Add https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx to the Owners Data Source and the Location Data Source of Belews Creek Steam Station. Leave the owner and the point as they are.",
+      "researcher_notes": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, and filter Plant ID to 8042. Generators 1 and 2 show Entity Name 'Duke Energy Carolinas, LLC', County Stokes, Latitude 36.2811 and Longitude -80.0603. I searched Duke's 2026 plan and the state air permit list for a street address too; the permit list gives 3195 Pine Hall Road, Walnut Cove. This coal plant is outside the gas and oil export, so the source is proposed in this question rather than as an edit.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA-860M October 2026, sheet Operating, plant 8042 Belews Creek: Entity Name Duke Energy Carolinas, LLC; Latitude 36.2811; Longitude -80.0603; County Stokes."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nc:plant:qa-validation-2"
+    },
+    {
+      "gem_plant_id": "L100000104072",
+      "gem_unit_id": "G100000100736",
+      "plant_name": "Belews Creek Steam Station",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Which documents support Belews Creek unit 1's capacity, technology and carbon capture values, which the validation report says have no data source?",
+      "finding": "The EIA-860M table for October 2026 lists generator 1 at 1,245.6 MW nameplate and 1,110 MW net summer, in service since August 1974, and Duke's 2026 plan lists it as a 1,110 MW supercritical unit. I searched both Duke plans, Duke's plant page and the state air permit files for carbon capture at Belews Creek and found none.",
+      "recommendation": "Add the 2026 plan's Appendix F at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-f-coal-web.pdf?rev=a539378756a7432c8673f0ad197c6851 as the Technology Data Source and the EIA table as the Capacity Data Source, and tell the coal tracker team that EIA's nameplate is 1,245.6 MW against GEM's 1,080 MW. Leave CCS as no without a source, since no document mentions carbon capture at the plant.",
+      "researcher_notes": "EIA: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 8042, generator 1: Nameplate Capacity 1245.6, Net Summer Capacity 1110, Technology 'Natural Gas Steam Turbine', operating month and year August 1974. Duke's 2026 plan, Appendix F at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-f-coal-web.pdf?rev=a539378756a7432c8673f0ad197c6851, Table F-1, row 'Belews Creek 1': 1,110 MW, Supercritical, 50 percent natural gas co-firing capability. Carbon capture: I searched Appendices F, I and K of the 2026 plan, Appendix F of the 2025 plan, Duke's Belews Creek plant page and the harvested state air permit files, and found no mention of carbon capture. This coal unit is outside the gas and oil export, so the sources are proposed in this question rather than as edits.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-f-coal-web.pdf?rev=a539378756a7432c8673f0ad197c6851"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA-860M October 2026, sheet Operating, plant 8042, generator 1: nameplate 1245.6 MW, net summer 1110 MW."
+        },
+        {
+          "url": "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-f-coal-web.pdf?rev=a539378756a7432c8673f0ad197c6851",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Duke 2026 plan Appendix F, Table F-1, Belews Creek 1: 1,110 MW, Supercritical."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nc:G100000100736:qa-validation-3"
+    },
+    {
+      "gem_plant_id": "L100000104072",
+      "gem_unit_id": "G100000100737",
+      "plant_name": "Belews Creek Steam Station",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Which documents support Belews Creek unit 2's capacity, technology and carbon capture values, which the validation report says have no data source?",
+      "finding": "The EIA-860M table for October 2026 lists generator 2 at 1,245.6 MW nameplate and 1,110 MW net summer, in service since December 1975, and Duke's 2026 plan lists it as a 1,110 MW supercritical unit. I searched both Duke plans, Duke's plant page and the state air permit files for carbon capture at Belews Creek and found none.",
+      "recommendation": "Add the 2026 plan's Appendix F at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-f-coal-web.pdf?rev=a539378756a7432c8673f0ad197c6851 as the Technology Data Source and the EIA table as the Capacity Data Source, and tell the coal tracker team that EIA's nameplate is 1,245.6 MW against GEM's 1,080 MW. Leave CCS as no without a source, since no document mentions carbon capture at the plant.",
+      "researcher_notes": "EIA: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 8042, generator 2: Nameplate Capacity 1245.6, Net Summer Capacity 1110, Technology 'Natural Gas Steam Turbine', operating month and year December 1975. Duke's 2026 plan, Appendix F at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-f-coal-web.pdf?rev=a539378756a7432c8673f0ad197c6851, Table F-1, row 'Belews Creek 2': 1,110 MW, Supercritical, 50 percent natural gas co-firing capability. Carbon capture: I searched Appendices F, I and K of the 2026 plan, Appendix F of the 2025 plan, Duke's Belews Creek plant page and the harvested state air permit files, and found no mention of carbon capture. This coal unit is outside the gas and oil export, so the sources are proposed in this question rather than as edits.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-f-coal-web.pdf?rev=a539378756a7432c8673f0ad197c6851"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA-860M October 2026, sheet Operating, plant 8042, generator 2: nameplate 1245.6 MW, net summer 1110 MW."
+        },
+        {
+          "url": "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/appendix-f-coal-web.pdf?rev=a539378756a7432c8673f0ad197c6851",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Duke 2026 plan Appendix F, Table F-1, Belews Creek 2: 1,110 MW, Supercritical."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nc:G100000100737:qa-validation-4"
+    },
+    {
+      "gem_plant_id": "L100000402128",
+      "plant_name": "Anson County generation facility",
+      "concern_type": "other",
+      "question": "Should Anson County generation facility keep six units when the cooperative's notice speaks of twelve turbines?",
+      "finding": "Yes. The state air permit review says the plant has six Pratt and Whitney FT8 Swift-Pac sets, and each set is two turbines driving one generator. Twelve turbines and six generators describe the same plant, and GEM's six units of 57 MW match the six generators EIA lists.",
+      "recommendation": "Keep the six existing units. Add only the two new 445 MW turbines from the expansion notice as new units.",
+      "researcher_notes": "Open the permit review at https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=568831&dbid=0&repo=AirQuality. Section 2.0 on page 2 says the plant has 'six simple cycle' units of 'Pratt and Whitney FT-8 combustion turbine (CT) sets, commonly known as Swift-Pacs', and that 'Each FT-8 Swift-Pac consists of two turbines (designated A and B) which each drive a single electric generator'. The equipment table on page 5 lists ES-1A and ES-1B through ES-6A and ES-6B, 'Twelve Pratt & Whitney FT8 Swift-Pac' turbines with one generator per pair. The cooperative's notice of preliminary plans at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=9cfc21a3-08eb-4659-94ed-20eb5dec102d speaks of 12 dual-fuel simple cycle turbines at the existing plant. That commission file returned a server error when opened again on December 10, 2026; the two scope-wide searches read and checked it earlier the same day. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 56249, lists generators 1 to 6 at 57.3 MW each.",
+      "refs": {
+        "links": [
+          "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=568831&dbid=0&repo=AirQuality",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=568831&dbid=0&repo=AirQuality",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Division of Air Quality permit review for the Anson plant, section 2.0 page 2 and the equipment table on page 5: six FT8 Swift-Pac sets, twelve turbines, one generator per pair."
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA-860M October 2026, sheet Operating, plant 56249, generators 1 to 6 at 57.3 MW."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nc:plant:qa-unit-count-5",
+      "concern_type_raw": "unit count"
+    },
+    {
+      "gem_plant_id": "L100001083364",
+      "plant_name": "Duke Energy 2025 IRP CC power station 6",
+      "concern_type": "Start year",
+      "question": "Should the Duke combined cycle placeholder be restated as the sixth combined cycle of the 2026 Carolinas Resource Plan, 1,367 MW in 2034?",
+      "finding": "The 2025 plan put the sixth combined cycle (1,365 MW) in 2040. The 2026 plan, filed in South Carolina on August 14, 2026, makes six combined cycles part of its near-term action plan and puts CC6 in service by 2034 at 1,367 MW with no site yet.",
+      "recommendation": "Edit the placeholder to capacity 1,367, start year 2034 and cite chapter 4 Table 4-10 and Figure 4-1 of the 2026 plan, keep it unsited, and add a Notes line that the 2025 plan had it in 2040.",
+      "researcher_notes": "Chapter 4 Table 4-10 says to evaluate siting options for CC6, file an air permit and certificate, begin construction in 2030 and place CC6 and CT8 in service by BOY 2033, while Figure 4-1 shows CC6 under 2034. The two disagree by one year inside the plan. Table 3-9 on page 21 lists 1,367 MW added in 2034. Person County CC1 and CC2, Anderson County CC3 and Davie and Davidson CC4 and CC5 are the other five. The 2026 plan was filed in South Carolina, not North Carolina. The North Carolina commission issued its order on the 2025 plan on November 16, 2026 in docket E-100 Sub 207; the Buck certificate order at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=eab93dc4-9b12-4333-b2dc-ae795efb4cec cites 'the 2026 CPIRP Order issued by the Commission in Docket No. E-100, Sub 207 on November 16, 2026' on page 11.",
+      "refs": {
+        "links": [
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/04-chapter-4-execution-plan-web.pdf?rev=56ce823ceecb4af5899db9bfcab72269",
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/03-chapter-3-portfolio-dev-and-eval-web.pdf?rev=2e3051d047614ece8c9354c00f3c5fbc",
+          "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=eab93dc4-9b12-4333-b2dc-ae795efb4cec"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/04-chapter-4-execution-plan-web.pdf?rev=56ce823ceecb4af5899db9bfcab72269",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Chapter 4 Table 4-10 and Figure 4-1, page 21 and 22: CC6 by BOY 2034 with no site, CT8 by BOY 2033; Belews Creek CTs 6 and 7 by BOY 2032."
+        },
+        {
+          "url": "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/03-chapter-3-portfolio-dev-and-eval-web.pdf?rev=2e3051d047614ece8c9354c00f3c5fbc",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Chapter 3 Table 3-9 page 21 and Figure 3-8 page 29: six combined cycles of 1,367 MW in 2029 to 2034; CT 427 MW in 2040 and 2,137 MW in 2041."
+        },
+        {
+          "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=eab93dc4-9b12-4333-b2dc-ae795efb4cec",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Commission order of November 17, 2026 in docket E-7 Sub 1330, page 11, cites the order on the 2025 plan issued November 16, 2026 in docket E-100 Sub 207."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nc:plant:qa-start-year-6"
+    },
+    {
+      "gem_plant_id": "L100001083368",
+      "plant_name": "Duke Energy 2025 IRP power station 8",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the 1,284 MW 2040 turbine placeholder be cut to the one 427 MW turbine the 2026 plan puts in 2040?",
+      "finding": "The 2026 plan has no 1,284 MW block in 2040. Its Recommended Portfolio has one 427 MW turbine in 2040 and 2,137 MW in 2041, both without a site, and it now names Belews Creek turbines 6 and 7 (428 MW each, 2032) and an unsited CT8 (427 MW, 2033) in the near-term plan.",
+      "recommendation": "Edit the placeholder to capacity 427 and start year 2040 with the 2026 plan as source, and add the new placeholder Duke Energy 2026 IRP CT power station 1 for the 2,137 MW in 2041.",
+      "researcher_notes": "The 2025 plan's Appendix K said the current plan is to replace the Belews Creek coal units with combustion turbines and nuclear at the Belews Creek station by 2040. GEM already holds Belews Creek Combustion Turbine power station for turbines 6 and 7. Whether the 2040 and 2041 turbines go to Belews Creek is not stated in the 2026 plan, so the placeholder stays unsited. The North Carolina commission issued its order on the 2025 plan on November 16, 2026 in docket E-100 Sub 207; the Buck certificate order at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=eab93dc4-9b12-4333-b2dc-ae795efb4cec cites 'the 2026 CPIRP Order issued by the Commission in Docket No. E-100, Sub 207 on November 16, 2026' on page 11.",
+      "refs": {
+        "links": [
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/03-chapter-3-portfolio-dev-and-eval-web.pdf?rev=2e3051d047614ece8c9354c00f3c5fbc",
+          "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/04-chapter-4-execution-plan-web.pdf?rev=56ce823ceecb4af5899db9bfcab72269",
+          "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=eab93dc4-9b12-4333-b2dc-ae795efb4cec"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/04-chapter-4-execution-plan-web.pdf?rev=56ce823ceecb4af5899db9bfcab72269",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Chapter 4 Table 4-10 and Figure 4-1, page 21 and 22: CC6 by BOY 2034 with no site, CT8 by BOY 2033; Belews Creek CTs 6 and 7 by BOY 2032."
+        },
+        {
+          "url": "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2026/03-chapter-3-portfolio-dev-and-eval-web.pdf?rev=2e3051d047614ece8c9354c00f3c5fbc",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Chapter 3 Table 3-9 page 21 and Figure 3-8 page 29: six combined cycles of 1,367 MW in 2029 to 2034; CT 427 MW in 2040 and 2,137 MW in 2041."
+        },
+        {
+          "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=eab93dc4-9b12-4333-b2dc-ae795efb4cec",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Commission order of November 17, 2026 in docket E-7 Sub 1330, page 11, cites the order on the 2025 plan issued November 16, 2026 in docket E-100 Sub 207."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nc:plant:qa-capacity-mw-7"
+    },
+    {
+      "gem_plant_id": "L100001080158",
+      "plant_name": "Dominion Energy VA and NC 2025 IRP power station 4",
+      "concern_type": "other",
+      "question": "Should the two Dominion placeholders be restated to the 2026 plan's 8,965 MW of generic gas?",
+      "finding": "The 2026 plan (case E-100 Sub 220, filed October 15, 2026) builds two 3,083 MW combined cycle blocks (2034 and 2036) and three 933 MW turbine pairs (2035, 2039 and 2041). It names no site and no state, and its locational model uses only Virginia nodes. The 2025 update that GEM's placeholders came from had generic 1,466 MW combined cycles and 882 MW turbines.",
+      "recommendation": "Keep both placeholders unsited, add a Notes line to each giving the 2026 preferred plan totals (8,965 MW gas, combined cycle 2034 and 2036, turbines 2035, 2039 and 2041), and restate the capacities only if the tab's equal-split rule for the two states is confirmed.",
+      "researcher_notes": "Plan evidence: Table 5-6 page 58 gives natural gas 8,965 MW in the Company Preferred Plan. Appendix 1 page 4 table gives years: CC 3,083 in 2034 and 2036, CT 933 in 2035, 2039 and 2041. Other portfolios give 3,083 MW (forced retirements, one block 2034), 7,099 (forced full storage), 8,965 (Virginia staff without targets, North Carolina Public Staff build limits), 4,949 (data center restriction) and 10,793 (selected model inputs). The plan says the new gas resources would require the Company to seek the reliability exception in the Virginia Clean Economy Act. Dominion's 2026 plan has no gas unit in North Carolina by name. GEM's Rosemary Power Station (180 MW oil, Halifax County) is the only North Carolina gas or oil unit the plan lists, as a light oil peaking unit with no retirement date.",
+      "refs": {
+        "links": [
+          "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=f31ae3af-d8c5-4ae0-b34d-9591ed5eb221"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=f31ae3af-d8c5-4ae0-b34d-9591ed5eb221",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Dominion Energy 2026 IRP, case E-100 Sub 220. Page 58 'Company Preferred Plan' table 5-6: Natural Gas 8,965. Page 57 table 5-4 lists 'Two 2x1 CC' 3,083 MW and '2X Advanced CT' 933 MW with no site. Appendix 1 tables list each portfolio's yearly build."
+        },
+        {
+          "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=01ef0078-a950-4cdf-853d-19fc0137f16c",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Replacement 2025 IRP update filed in Sub 204: 'Natural Gas Fired (MW)' 8,510 in the preferred plan, with generic 1,466 MW CC and 882 MW CT lines."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nc:plant:qa-other-8",
+      "irp": true
+    },
+    {
+      "gem_plant_id": "L100001080160",
+      "plant_name": "Dominion Energy VA and NC 2025 IRP power station 6",
+      "concern_type": "other",
+      "question": "Should this second Dominion placeholder (1,466 MW, 2037) be moved to a year and size in the 2026 plan?",
+      "finding": "The 2026 preferred plan has no 1,466 MW block. Its gas additions are 3,083 MW combined cycle blocks in 2034 and 2036 and 933 MW turbine pairs in 2035, 2039 and 2041.",
+      "recommendation": "Apply the same decision as for power station 4, and if the capacities are restated use the 2036 combined cycle block share and cite Appendix 1 of the 2026 plan.",
+      "researcher_notes": "See the note on power station 4 for the table pages. No portfolio in the 2026 plan places gas in North Carolina by name.",
+      "refs": {
+        "links": [
+          "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=f31ae3af-d8c5-4ae0-b34d-9591ed5eb221"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=f31ae3af-d8c5-4ae0-b34d-9591ed5eb221",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Dominion Energy 2026 IRP, Appendix 1 page 4 'Company Preferred Portfolio: Expansion Plan Summary (MW additions)': CC 3,083 in 2034 and 2036; CT 933 in 2035, 2039, 2041."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nc:plant:qa-other-9",
+      "irp": true
+    },
+    {
+      "gem_plant_id": "",
+      "plant_name": "Duke Energy Progress Novo Nordisk Clayton power station",
+      "concern_type": "scope",
+      "question": "Should the 51.3 MW emergency generator fleet at the Novo Nordisk plant in Clayton be added?",
+      "finding": "The permit review for facility 5100226 lists 30 diesel emergency generators that add up to 51.325 MW, just over the 50 MW bar. They back up a drug factory, not a data center, so the Backup Power box does not apply.",
+      "recommendation": "Add the plant as proposed, as a captive plant serving the factory with industry type other and no Backup Power box. Reject the add only if the team keeps emergency fleets at industrial sites out of the tracker.",
+      "researcher_notes": "Open the permit review at https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality, Table 5.1. It lists ES-1 to ES-7 at 625 kW, ES-8 to ES-11 at 600 kW, ES-12 and ES-13 at 1,500 kW, ES-14 to ES-17 at 1,750 to 1,800 kW, ES-18 to ES-26 at 2,500 kW and ES-27 to ES-30 at 3,000 kW, which add up to 51,325 kW. The review calls them emergency backup generators for the pharmaceutical plant. The manual's backup rule is written for data centers, and the vocabulary keeps the Backup Power box for data center units. Duke's queue requests 897247 and 897773, 40.5 MW of diesel at the Glen Laurel Industrial substation, are the grid connection for part of the fleet.",
+      "refs": {
+        "links": [
+          "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=577483&dbid=0&repo=AirQuality",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Division of Air Quality permit review, Table 5.1: 30 diesel emergency generators, 51,325 kW in all, for the pharmaceutical plant in Clayton."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-nc:plant:qa-scope-10"
+    }
+  ]
+}

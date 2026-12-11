@@ -1,0 +1,132 @@
+{
+ "meta": {
+  "plant_id": "L100000402150",
+  "plant_name": "Kings Mountain energy center",
+  "state": "North Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:52:57-05:00",
+  "done": true,
+  "urls_attempted": 10,
+  "urls_verified": 10
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402075",
+   "unit_name": "KMEC",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 59325, generators KMEC1 and KMEC2, both read '(OP) Operating', owner 'Carolina Power Partners, LLC', operating August 2018, nameplate 310.2 MW and 233.7 MW.\n- Neither generator has a planned retirement year. The Planned and Retired sheets hold no row for this plant.\n- A DOE Section 202(c) listing also names the plant as a Duke Energy Carolinas specified resource, so it is running.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2018,
+       "period": "August",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA lists both generators as operating since August 2018"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.power-eng.com/gas/turbines/nte-energy-closes-financing-on-475-mw-north-carolina-gas-plant/",
+      "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=345973&dbid=0&repo=AirQuality"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-eng.com/gas/turbines/nte-energy-closes-financing-on-475-mw-north-carolina-gas-plant/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=345973&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power:\n- A Power Engineering article from 2016 at https://www.power-eng.com/gas/turbines/nte-energy-closes-financing-on-475-mw-north-carolina-gas-plant/ says the plant 'will sell its capacity to nine municipal and state-owned utilities in North and South Carolina'. That is long-term grid supply, not standby power for a site.\n- The air permit at https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=345973&dbid=0&repo=AirQuality (page 4, section 1, row ES-1) describes 'One nominal 475 Megawatt (MW) natural gas-fired combined-cycle combustion turbine' for electricity generation, with SIC code 4911, electric services. The only standby units are a small diesel emergency generator and fire pump.\n- So no, the unit is not backup power."
+    }
+   },
+   "not_found": [
+    "Planned retire (no retirement, mothballing or owner change found)"
+   ],
+   "notes": "Still operating per EIA October 2026. No retirement, mothballing or sale found. Backup Power stays no, now with a source."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "October 2026 EIA-860M file, read with python."
+  },
+  {
+   "url": "https://www.power-eng.com/gas/turbines/nte-energy-closes-financing-on-475-mw-north-carolina-gas-plant/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Offtake by nine utilities."
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=345973&dbid=0&repo=AirQuality",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Air permit 10400T04 issued November 2022."
+  },
+  {
+   "url": "https://duke-energy.com/our-company/about-us/power-plants/belews-creek-steam-station",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Co-firing up to 50 percent."
+  },
+  {
+   "url": "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-f-coal-web.pdf",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Belews Creek 2040 retirement, 50 percent co-firing."
+  },
+  {
+   "url": "https://www.power-technology.com/projects/kings-mountain-energy-centre-north-carolina/",
+   "used_for": [
+    "context"
+   ],
+   "outcome": "verified",
+   "note": "Mitsubishi M501GAC turbine."
+  }
+ ]
+}

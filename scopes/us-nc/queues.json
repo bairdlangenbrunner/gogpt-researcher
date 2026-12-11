@@ -1,0 +1,125 @@
+{
+ "_about": "Queue settings for pull_queues.py --state NC. name is the State/Province value in the GEM export. North Carolina has two queues: PJM (the northeast corner served by Dominion Energy North Carolina, read from the PJM serial queue XML) and Duke Energy's own queue for Duke Energy Carolinas and Duke Energy Progress, which sits behind the OATI OASIS site (oasis.oati.com/DUK answers a 455 byte stub and needs a person's sign-in for the queue postings), so it is read from the Berkeley Lab Queued Up file (lbnl_entities maps market DUKE to the file's entity Duke; the file's North Carolina rows were 409 on 2026-12-10 and the file runs about a year behind, so Duke's posted queue is still checked by hand for newer requests). TVA has one North Carolina row in the same file. NCEMC, ElectriCities and the municipal utilities buy from Duke or PJM and file no queue of their own. owner and shared_owner only matter for MISO, which does not reach North Carolina, so both are empty. pjm_states is the PJM State values kept. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer; every match still says check, and a county-only match is never a known match. Written 2026-12-10 before the first run; the run that checks the patterns fills in what each matched.",
+ "state": "NC",
+ "name": "North Carolina",
+ "markets": [
+  "PJM",
+  "DUKE",
+  "TVA"
+ ],
+ "lbnl_entities": {
+  "DUKE": "Duke",
+  "TVA": "TVA"
+ },
+ "owner": "",
+ "shared_owner": "",
+ "pjm_states": [
+  "NC"
+ ],
+ "known": {
+  "L100000104086": [
+   "roxboro",
+   "semora"
+  ],
+  "L100000104073": [
+   "buck (cc|comb|steam|plant)",
+   "buck station",
+   "spencer"
+  ],
+  "L100000104082": [
+   "marshall"
+  ],
+  "L100001080696": [
+   "belews"
+  ],
+  "L100000401885": [
+   "richmond county (cts?|turb)",
+   "sherwood",
+   "hamlet",
+   "richmond co"
+  ],
+  "L100000402129": [
+   "ncemc.*hamlet",
+   "hamlet (plant|gen)"
+  ],
+  "L100000401861": [
+   "lincoln (ct|comb)",
+   "lincoln c"
+  ],
+  "L100000104075": [
+   "rogers",
+   "cliffside"
+  ],
+  "L100000401863": [
+   "rockingham (co|county)"
+  ],
+  "L100000402128": [
+   "anson"
+  ],
+  "L100000402282": [
+   "cleveland (co|county)"
+  ],
+  "L100000402150": [
+   "kings mountain"
+  ],
+  "L100000402288": [
+   "rowan (co|county|cts?)",
+   "plant rowan"
+  ],
+  "L100000401883": [
+   "sutton"
+  ],
+  "L100000104080": [
+   "h\\.? ?f\\.? lee",
+   "lee (cc|steam|plant)",
+   "goldsboro"
+  ],
+  "L100000104076": [
+   "dan river"
+  ],
+  "L100000104071": [
+   "asheville"
+  ],
+  "L100000401886": [
+   "wayne county"
+  ],
+  "L100000409223": [
+   "rosemary"
+  ],
+  "L100000401946": [
+   "butler[- ]warner"
+  ],
+  "L100001080698": [
+   "davie",
+   "davidson"
+  ],
+  "L100001083380": [
+   "lenoir",
+   "tapaha"
+  ]
+ },
+ "known_names": {
+  "L100000104086": "Roxboro Steam Plant",
+  "L100000104073": "Buck Steam Station",
+  "L100000104082": "Marshall Steam Station",
+  "L100001080696": "Belews Creek Combustion Turbine power station",
+  "L100000401885": "Sherwood H Smith Jr energy complex",
+  "L100000402129": "Hamlet Generating Facility",
+  "L100000401861": "Lincoln Combustion power station",
+  "L100000104075": "James E. Rogers Energy Complex",
+  "L100000401863": "Rockingham County CT Station",
+  "L100000402128": "Anson County generation facility",
+  "L100000402282": "Cleveland County generating facility",
+  "L100000402150": "Kings Mountain energy center",
+  "L100000402288": "Rowan power station",
+  "L100000401883": "L V Sutton Combined Cycle power station",
+  "L100000104080": "Lee Steam Plant",
+  "L100000104076": "Dan River Steam Station",
+  "L100000104071": "Asheville Plant",
+  "L100000401886": "Wayne County power station",
+  "L100000409223": "Rosemary Power Station",
+  "L100000401946": "Butler-Warner generation plant",
+  "L100001080698": "Davie-Davidson Combined-Cycle Project",
+  "L100001083380": "Google Lenoir Data Center power station"
+ }
+}

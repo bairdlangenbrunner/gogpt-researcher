@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "plant_id": "L100000104080",
+  "plant_name": "Lee Steam Plant",
+  "state": "North Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:52:57-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402060",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=631421&dbid=0&repo=AirQuality"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=631421&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 58215 'Lee Combined Cycle Plant', generators 1A, 1B, 1C (221.0 MW each) and ST1 (405.0 MW), all '(OP) Operating', operating December 2012, 1,068 MW in total, owner 'Duke Energy Progress - (NC)'. No planned retirement.\n- The air permit at https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=631421&dbid=0&repo=AirQuality (permit 01812T54, April 2026, section 1 table) lists 'Lee IC Unit No. 1A, 1B, 1C ... simple/combined-cycle internal combustion turbines ... and a common steam turbine'.\n- The database's location code EIA 2709 is the old coal plant; the combined cycle has its own EIA plant code 58215.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2012,
+       "period": "December",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA lists the block as operating since December 2012"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=631421&dbid=0&repo=AirQuality",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=631421&dbid=0&repo=AirQuality",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- The air permit at https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=631421&dbid=0&repo=AirQuality (section 1 table) lists three gas and oil fired turbines with heat recovery and a common steam turbine, a combined cycle block of an electric utility. The EIA-860M file lists plant 58215 under sector 'Electric Utility'.\n- That is grid generation, not standby power. The permit's small engines (propane generator, screener and crusher engines) are separate."
+    },
+    "Conversion/replacement?": {
+     "value": "replacement",
+     "refs": [
+      "https://turbomachinerymag.com/view/gas-fired-combined-cycle-to-replace-north-carolina-coal-plant",
+      "https://prnewswire.com/news-releases/progress-energy-carolinas-to-retire-lee-coal-fired-power-plant-sept-15-169752796.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://turbomachinerymag.com/view/gas-fired-combined-cycle-to-replace-north-carolina-coal-plant",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://prnewswire.com/news-releases/progress-energy-carolinas-to-retire-lee-coal-fired-power-plant-sept-15-169752796.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Conversion/replacement:\n- The old Reuters link no longer opens. A Turbomachinery Magazine article from September 2012 at https://turbomachinerymag.com/view/gas-fired-combined-cycle-to-replace-north-carolina-coal-plant says Progress Energy Carolinas will close the coal-fired H.F. Lee plant on Sept. 15 (382 MW of coal) and that a 'new, 920-MW natural gas-fueled combined-cycle facility' is being built between the Lee plant and the Wayne County Energy Complex.\n- A Progress Energy press release at https://prnewswire.com/news-releases/progress-energy-carolinas-to-retire-lee-coal-fired-power-plant-sept-15-169752796.html carries the same announcement.\n- So the combined cycle replaces the three coal units. The value stays replacement."
+    }
+   },
+   "not_found": [
+    "Planned retire (no retirement, mothballing or owner change found)"
+   ],
+   "notes": "Still operating. Capacity 1,068 MW matches EIA. Units 10 to 14 in the same permit belong to the Wayne County plant, which GEM already lists."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "October 2026 EIA-860M file."
+  },
+  {
+   "url": "https://edocs.deq.nc.gov/AirQuality/ElectronicFile.aspx?docid=631421&dbid=0&repo=AirQuality",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Permit 01812T54, April 2026."
+  },
+  {
+   "url": "https://turbomachinerymag.com/view/gas-fired-combined-cycle-to-replace-north-carolina-coal-plant",
+   "used_for": [
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Replacement source for the dead Reuters link."
+  },
+  {
+   "url": "https://prnewswire.com/news-releases/progress-energy-carolinas-to-retire-lee-coal-fired-power-plant-sept-15-169752796.html",
+   "used_for": [
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Loads and passes the check for Lee and 920."
+  },
+  {
+   "url": "https://www.reuters.com/article/marketsNews/idUSN0222027920091002",
+   "used_for": [
+    "Conversion/replacement?"
+   ],
+   "outcome": "dead",
+   "note": "Dead on the live site. Wayback lookup for the exact address was run, see the saved-copy result in the brief; replacement link supplied. The existing link stays in the database."
+  }
+ ]
+}

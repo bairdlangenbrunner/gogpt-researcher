@@ -1,0 +1,565 @@
+{
+ "meta": {
+  "plant_id": "L100000104073",
+  "plant_name": "Buck Steam Station",
+  "state": "North Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T18:00:00-05:00",
+  "done": true,
+  "urls_attempted": 9,
+  "urls_verified": 9
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401655",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a last check that the combined cycle unit is still running, and it is.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the sheet named Operating. Plant ID 2720 (Buck), generators CT11, CT12 and ST10 are listed there with unit code CC1, technology 'Natural Gas Fired Combined Cycle', operating month 11 and operating year 2011. The three nameplates, 185.3, 185.3 and 327.3 MW, add up to the 698 MW GEM holds.\n- The same file's Retired sheet lists only the old coal units 3 to 6 and the old gas turbines 7 to 9, not these three generators. No retirement, mothballing or owner change for the combined cycle unit is shown in the file, in the Public Staff proposed order at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb, or in the Salisbury Post article at https://www.salisburypost.com/2025/07/25/powering-on-duke-energy-signals-plans-for-two-rowan-county-generation-units/.\n\nWhy the Oil and Gas Watch site says proposed:\n- The site's facility page for Buck Steam Station (https://oilandgaswatch.org/facility/f9ed9ab6-ea7d-40b5-9746-440261883026) is drawn by script and I could not read its record. The most likely reason is the two new turbines that Duke Energy Carolinas has proposed beside the existing plant, which are described in the other two units of this plant. They are separate from the running combined cycle unit, so the status of this unit stays operating.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2011,
+       "period": "November",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table gives operating month 11 and operating year 2011 for all three generators."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power is no.\n\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, lists generators CT11, CT12 and ST10 under the sector 'Electric Utility' with balancing authority DUK, which means they sell to the grid.\n- The Public Staff proposed order at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb, in the section that begins 'EVIDENCE AND CONCLUSIONS FOR FINDINGS OF FACT NOS. 7-11', calls the existing plant 'one 2x1 combined-cycle facility' on the utility's system. Nothing says it is a backup source for a single customer."
+    }
+   },
+   "not_found": [],
+   "notes": "The combined cycle unit is still operating. The EIA table for October 2026 shows no retirement, mothballing or owner change. Duke Energy's own resource plan is covered in the plant questions."
+  },
+  {
+   "gem_unit_id": "G100001090330",
+   "unit_name": "GT1",
+   "findings": {
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=b1a52896-6e90-4048-9976-c3e6f5c20015",
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797",
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb"
+     ],
+     "verifications": [
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=b1a52896-6e90-4048-9976-c3e6f5c20015",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Status:\n- Duke Energy Carolinas filed its application for a certificate of public convenience and necessity for the two Buck turbines on November 21, 2025. Open the Public Staff proposed order at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb and read the sentence that begins 'DEC witness Smith described the Proposed Facility' in the section 'EVIDENCE AND CONCLUSIONS FOR FINDINGS OF FACT NOS. 7-11'. The application itself is at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797.\n- The notice of preliminary plans was filed July 24, 2025, at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=b1a52896-6e90-4048-9976-c3e6f5c20015.\n- A state approval docket is a step past announced, so the status moves to pre-construction. The proposed order at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb asks the Commission to grant the certificate. I found no signed Commission order in the filings I could read, so construction has not started and the unit is not yet approved.\n- This is a change from announced. It rests on the state docket and on Duke Energy's own filings, so it is not rated as confirmed by two independent publishers.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "July",
+       "sources": [
+        "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=b1a52896-6e90-4048-9976-c3e6f5c20015",
+        "https://www.salisburypost.com/2025/07/25/powering-on-duke-energy-signals-plans-for-two-rowan-county-generation-units/"
+       ],
+       "note": "Duke Energy Carolinas filed its notice of preliminary plans for two 425 MW simple-cycle turbines at Buck with the Commission on July 24, 2025."
+      },
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "November",
+       "sources": [
+        "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb"
+       ],
+       "note": "The Public Staff proposed order says Duke Energy Carolinas filed its application for a certificate of public convenience and necessity on November 21, 2025. No air permit application for the new turbines has been filed yet."
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "Duke Energy Carolinas first announced the two Buck turbines on July 24, 2025, with a preliminary notice to the Utilities Commission. It applied for the state certificate on November 21, 2025. In October 2026 the Public Staff proposed that the Commission grant the certificate, with commercial operation targeted for January 2030.",
+     "refs": [
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=b1a52896-6e90-4048-9976-c3e6f5c20015",
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797",
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb",
+      "https://www.salisburypost.com/2025/07/25/powering-on-duke-energy-signals-plans-for-two-rowan-county-generation-units/"
+     ],
+     "verifications": [
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=b1a52896-6e90-4048-9976-c3e6f5c20015",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.salisburypost.com/2025/07/25/powering-on-duke-energy-signals-plans-for-two-rowan-county-generation-units/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status Detail text to add above the existing text.\n\nWhy:\n- The July 24, 2025 notice is at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=b1a52896-6e90-4048-9976-c3e6f5c20015 and the Salisbury Post article of July 25, 2025 at https://www.salisburypost.com/2025/07/25/powering-on-duke-energy-signals-plans-for-two-rowan-county-generation-units/ reports the same announcement. It says Duke Energy 'took steps on Thursday' with 'a preliminary filing'.\n- The November 21, 2025 application date and the January 2030 target are in the Public Staff proposed order at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb, in the evidence for findings of fact 7 to 11 and 18. The sentence reads 'critically needed by January 2030'.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "July",
+       "sources": [
+        "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=b1a52896-6e90-4048-9976-c3e6f5c20015",
+        "https://www.salisburypost.com/2025/07/25/powering-on-duke-energy-signals-plans-for-two-rowan-county-generation-units/"
+       ],
+       "note": "Duke Energy Carolinas filed its notice of preliminary plans for two 425 MW simple-cycle turbines at Buck with the Commission on July 24, 2025."
+      }
+     ]
+    },
+    "Start year": {
+     "value": "2030",
+     "refs": [
+      "https://www.duke-energy.com/info/buck",
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797",
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.duke-energy.com/info/buck",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Start year:\n- Open the Duke Energy project page at https://www.duke-energy.com/info/buck. It says 'The units are expected to begin commercial operation in 2030, pending regulatory approval'.\n- The application at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797 says the facility 'is planned to achieve commercial operation in 2030'. The Public Staff proposed order at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb says the units are needed by January 2030.\n- GEM shows 2029. The year 2030 is the projected year. The human should add a new scheduled event with Event Year 2030 and Source Year 2026, and leave the old 2029 entry as it is."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE Vernova HA.03",
+     "refs": [
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb"
+     ],
+     "verifications": [
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Turbine model:\n- Open the Public Staff proposed order at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb and find the paragraph in the evidence for findings of fact 7 to 11 that starts 'DEC witness Smith described the Proposed Facility'. It says he 'stated that the turbines are GE Vernova HA.03 CTs'. The page and its text show only this one mention, so I could not check the model against a second paper.\n- Duke Energy's 2025 resource plan, Chapter 4, at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/04-chapter-4-execution-plan-web.pdf?rev=9e388352b1934768bcd088f33fe07839 says Duke signed a framework agreement with GE Vernova for equipment, which fits."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.wfae.org/business/2026-03-24/duke-energy-plans-to-build-peaker-plant-for-high-electricity-demand",
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.wfae.org/business/2026-03-24/duke-energy-plans-to-build-peaker-plant-for-high-electricity-demand",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power is no.\n\n- Open the WFAE article of March 24, 2026 at https://www.wfae.org/business/2026-03-24/duke-energy-plans-to-build-peaker-plant-for-high-electricity-demand. It says the two 425 MW turbines 'are not meant to run continuously, but rather during peak load hours'. They are grid peaking units.\n- The Public Staff proposed order at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb describes natural gas as the primary fuel with ultra-low sulfur diesel as a back-up fuel. That is a fuel back-up and not a back-up power role."
+    }
+   },
+   "not_found": [
+    "Latest Activity",
+    "Number Of Engines",
+    "Capacity Per Engine"
+   ],
+   "notes": "The status moves to pre-construction because the state approval application was filed November 21, 2025. The project is moving, with a Public Staff proposed order in October 2026, so Latest Activity is left alone. A frame turbine is one turbine per unit, so engine counts do not apply. Capacity of about 425 MW per unit is unchanged. I found no air permit application for these turbines in the state's list of applications under review."
+  },
+  {
+   "gem_unit_id": "G100001090331",
+   "unit_name": "GT2",
+   "findings": {
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=b1a52896-6e90-4048-9976-c3e6f5c20015",
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797",
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb"
+     ],
+     "verifications": [
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=b1a52896-6e90-4048-9976-c3e6f5c20015",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Status:\n- Duke Energy Carolinas filed its application for a certificate of public convenience and necessity for the two Buck turbines on November 21, 2025. Open the Public Staff proposed order at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb and read the sentence that begins 'DEC witness Smith described the Proposed Facility' in the section 'EVIDENCE AND CONCLUSIONS FOR FINDINGS OF FACT NOS. 7-11'. The application itself is at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797.\n- The notice of preliminary plans was filed July 24, 2025, at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=b1a52896-6e90-4048-9976-c3e6f5c20015.\n- A state approval docket is a step past announced, so the status moves to pre-construction. The proposed order at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb asks the Commission to grant the certificate. I found no signed Commission order in the filings I could read, so construction has not started and the unit is not yet approved.\n- This is a change from announced. It rests on the state docket and on Duke Energy's own filings, so it is not rated as confirmed by two independent publishers.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "July",
+       "sources": [
+        "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=b1a52896-6e90-4048-9976-c3e6f5c20015",
+        "https://www.salisburypost.com/2025/07/25/powering-on-duke-energy-signals-plans-for-two-rowan-county-generation-units/"
+       ],
+       "note": "Duke Energy Carolinas filed its notice of preliminary plans for two 425 MW simple-cycle turbines at Buck with the Commission on July 24, 2025."
+      },
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "November",
+       "sources": [
+        "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb"
+       ],
+       "note": "The Public Staff proposed order says Duke Energy Carolinas filed its application for a certificate of public convenience and necessity on November 21, 2025. No air permit application for the new turbines has been filed yet."
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "Duke Energy Carolinas first announced the two Buck turbines on July 24, 2025, with a preliminary notice to the Utilities Commission. It applied for the state certificate on November 21, 2025. In October 2026 the Public Staff proposed that the Commission grant the certificate, with commercial operation targeted for January 2030.",
+     "refs": [
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=b1a52896-6e90-4048-9976-c3e6f5c20015",
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797",
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb",
+      "https://www.salisburypost.com/2025/07/25/powering-on-duke-energy-signals-plans-for-two-rowan-county-generation-units/"
+     ],
+     "verifications": [
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=b1a52896-6e90-4048-9976-c3e6f5c20015",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.salisburypost.com/2025/07/25/powering-on-duke-energy-signals-plans-for-two-rowan-county-generation-units/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status Detail text to add above the existing text.\n\nWhy:\n- The July 24, 2025 notice is at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=b1a52896-6e90-4048-9976-c3e6f5c20015 and the Salisbury Post article of July 25, 2025 at https://www.salisburypost.com/2025/07/25/powering-on-duke-energy-signals-plans-for-two-rowan-county-generation-units/ reports the same announcement. It says Duke Energy 'took steps on Thursday' with 'a preliminary filing'.\n- The November 21, 2025 application date and the January 2030 target are in the Public Staff proposed order at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb, in the evidence for findings of fact 7 to 11 and 18. The sentence reads 'critically needed by January 2030'.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "July",
+       "sources": [
+        "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=b1a52896-6e90-4048-9976-c3e6f5c20015",
+        "https://www.salisburypost.com/2025/07/25/powering-on-duke-energy-signals-plans-for-two-rowan-county-generation-units/"
+       ],
+       "note": "Duke Energy Carolinas filed its notice of preliminary plans for two 425 MW simple-cycle turbines at Buck with the Commission on July 24, 2025."
+      }
+     ]
+    },
+    "Start year": {
+     "value": "2030",
+     "refs": [
+      "https://www.duke-energy.com/info/buck",
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797",
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.duke-energy.com/info/buck",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Start year:\n- Open the Duke Energy project page at https://www.duke-energy.com/info/buck. It says 'The units are expected to begin commercial operation in 2030, pending regulatory approval'.\n- The application at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797 says the facility 'is planned to achieve commercial operation in 2030'. The Public Staff proposed order at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb says the units are needed by January 2030.\n- GEM shows 2029. The year 2030 is the projected year. The human should add a new scheduled event with Event Year 2030 and Source Year 2026, and leave the old 2029 entry as it is."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE Vernova HA.03",
+     "refs": [
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb"
+     ],
+     "verifications": [
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Turbine model:\n- Open the Public Staff proposed order at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb and find the paragraph in the evidence for findings of fact 7 to 11 that starts 'DEC witness Smith described the Proposed Facility'. It says he 'stated that the turbines are GE Vernova HA.03 CTs'. The page and its text show only this one mention, so I could not check the model against a second paper.\n- Duke Energy's 2025 resource plan, Chapter 4, at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/04-chapter-4-execution-plan-web.pdf?rev=9e388352b1934768bcd088f33fe07839 says Duke signed a framework agreement with GE Vernova for equipment, which fits."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.wfae.org/business/2026-03-24/duke-energy-plans-to-build-peaker-plant-for-high-electricity-demand",
+      "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.wfae.org/business/2026-03-24/duke-energy-plans-to-build-peaker-plant-for-high-electricity-demand",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power is no.\n\n- Open the WFAE article of March 24, 2026 at https://www.wfae.org/business/2026-03-24/duke-energy-plans-to-build-peaker-plant-for-high-electricity-demand. It says the two 425 MW turbines 'are not meant to run continuously, but rather during peak load hours'. They are grid peaking units.\n- The Public Staff proposed order at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb describes natural gas as the primary fuel with ultra-low sulfur diesel as a back-up fuel. That is a fuel back-up and not a back-up power role."
+    }
+   },
+   "not_found": [
+    "Latest Activity",
+    "Number Of Engines",
+    "Capacity Per Engine"
+   ],
+   "notes": "The status moves to pre-construction because the state approval application was filed November 21, 2025. The project is moving, with a Public Staff proposed order in October 2026, so Latest Activity is left alone. A frame turbine is one turbine per unit, so engine counts do not apply. Capacity of about 425 MW per unit is unchanged. I found no air permit application for these turbines in the state's list of applications under review."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001090330",
+   "concern_type": "Fuel",
+   "question": "Should the Buck turbines list diesel as a back-up fuel?",
+   "finding": "The Public Staff proposed order says the two new turbines use natural gas as the primary fuel and can burn ultra-low sulfur diesel as a back-up fuel. GEM lists natural gas only.",
+   "recommendation": "Add 'fossil liquids: diesel' to Fuel on both new Buck turbines if the team records back-up fuels for peakers. Otherwise leave Fuel as it is.",
+   "note": "Open the order at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb and find the sentence 'will use natural gas as its primary fuel source and will be capable of utilizing ultra-low sulfur diesel (ULSD) as a back-up fuel source'. The application at https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797 says the same. I did not stage the change because it was not one of the tasks and the manual's rule on back-up fuels is not in the brief.",
+   "refs": [
+    "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb",
+    "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797"
+   ],
+   "proposed_value": {
+    "Fuel": "fossil gas: natural gas, fossil liquids: diesel"
+   }
+  },
+  {
+   "gem_unit_id": "G100000401655",
+   "concern_type": "Status",
+   "question": "Is the Buck Duke Energy resource plan entry fully covered by units GT1 and GT2?",
+   "finding": "Duke Energy's 2025 resource plan, Chapter 4 at https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/04-chapter-4-execution-plan-web.pdf?rev=9e388352b1934768bcd088f33fe07839, lists 'Buck CTs 3 & 4' as entered into the interconnection study in June 2024 and with a preliminary state notice in July 2025, and plans an air permit filing. These are the two new turbines already in GT1 and GT2. The plan also lists upgrades to the existing Buck combined cycle unit.",
+   "recommendation": "Leave the existing combined cycle unit as it is. Add the resource plan link to the status sources of GT1 and GT2.",
+   "note": "In Chapter 4, the paragraph on near-term natural gas actions says 'Buck CTs 3 & 4: Entered DISIS (June 2024) and filed pre-CPCN (July 2025); developing air permit'. Table 4-8 says 'File CPCN for Buck CTs 3 & 4'. Open the Chapter 4 file and look at its page 4 and page 20. The state air permit list for facility 8000004 shows a 2026 application for a combined cycle turbine upgrade, application 8000004.26A, but none for new peakers.",
+   "refs": [
+    "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/04-chapter-4-execution-plan-web.pdf?rev=9e388352b1934768bcd088f33fe07839"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Duke Energy Carolinas LLC",
+   "role": "owner",
+   "lookup_result": "Already the owner on all three units in GEM. No owner change found, so no new entity lookup was needed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M for October 2026, read with pandas; the Operating sheet lists CT11, CT12 and ST10 for plant 2720."
+  },
+  {
+   "url": "https://www.duke-energy.com/info/buck",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Duke Energy Buck project page, 2030 commercial operation."
+  },
+  {
+   "url": "https://www.salisburypost.com/2025/07/25/powering-on-duke-energy-signals-plans-for-two-rowan-county-generation-units/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Salisbury Post of July 25, 2025."
+  },
+  {
+   "url": "https://www.wfae.org/business/2026-03-24/duke-energy-plans-to-build-peaker-plant-for-high-electricity-demand",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "WFAE of March 24, 2026."
+  },
+  {
+   "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=b1a52896-6e90-4048-9976-c3e6f5c20015",
+   "used_for": [
+    "Status",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Notice of preliminary plans, July 24, 2025."
+  },
+  {
+   "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=8dec5c22-10c6-49c8-be1d-0a0cec8bb797",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Certificate application, 2030 operation."
+  },
+  {
+   "url": "https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=c8f764db-4cdc-41a6-91c3-32e2a4919bdb",
+   "used_for": [
+    "Status",
+    "Equipment Manufacturer/Model",
+    "Start year",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Public Staff proposed order of October 8, 2026."
+  },
+  {
+   "url": "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/04-chapter-4-execution-plan-web.pdf?rev=9e388352b1934768bcd088f33fe07839",
+   "used_for": [
+    "Plan check"
+   ],
+   "outcome": "verified",
+   "note": "Duke 2025 Carolinas Resource Plan, Chapter 4."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/f9ed9ab6-ea7d-40b5-9746-440261883026",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "Page is drawn by script. Tried a plain fetch, which returned the script shell, and a rendered fetch, which timed out. Logged in the access ledger as partial."
+  }
+ ]
+}

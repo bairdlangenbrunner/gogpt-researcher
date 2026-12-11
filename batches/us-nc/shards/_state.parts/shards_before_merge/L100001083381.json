@@ -1,0 +1,150 @@
+{
+ "meta": {
+  "plant_id": "L100001083381",
+  "plant_name": "New Hill Digital Campus power station",
+  "state": "North Carolina",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T09:55:00-05:00",
+  "done": true,
+  "urls_attempted": 8,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094214",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "Natelli Investments withdrew its annexation and rezoning applications in March 2026, and reports say the project is no longer moving forward. The developer says it might revisit it if Apex allows data centers. https://abc11.com/post/data-center-developer-pulls-back-apex-now/18685708/",
+     "refs": [
+      "https://abc11.com/post/data-center-developer-pulls-back-apex-now/18685708/",
+      "https://www.bisnow.com/news/raleigh-durham/data-center/massive-raleigh-area-data-center-scrapped-133584"
+     ],
+     "verifications": [
+      {
+       "url": "https://abc11.com/post/data-center-developer-pulls-back-apex-now/18685708/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.bisnow.com/news/raleigh-durham/data-center/massive-raleigh-area-data-center-scrapped-133584",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://indyweek.com/news/apex-data-center-application-withdrawn-by-developer/",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Open the ABC11 story at https://abc11.com/post/data-center-developer-pulls-back-apex-now/18685708/ (headline 'Data center developer pulls back from Apex for now'). It says the developer 'withdrew its application to build on farmland in the New Hill community but says it might revisit the project if the town allows data centers'.\n- The Bisnow story at https://www.bisnow.com/news/raleigh-durham/data-center/massive-raleigh-area-data-center-scrapped-133584 says the project 'is no longer moving forward' and that the plans were pulled by Natelli Investments.\n- The Indy Week story at https://indyweek.com/news/apex-data-center-application-withdrawn-by-developer/ is dated March 5, 2026 and is headed 'Apex Data Center Application Withdrawn By Developer'."
+    },
+    "Number Of Engines": {
+     "value": "80",
+     "refs": [
+      "https://www.bisnow.com/news/raleigh-durham/data-center/massive-raleigh-area-data-center-scrapped-133584"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bisnow.com/news/raleigh-durham/data-center/massive-raleigh-area-data-center-scrapped-133584",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Bisnow story at https://www.bisnow.com/news/raleigh-durham/data-center/massive-raleigh-area-data-center-scrapped-133584 says the project 'would have included several 70-foot buildings and about 80 3 MW generators'. This matches the database."
+    },
+    "Capacity Per Engine": {
+     "value": "3.0",
+     "refs": [
+      "https://www.bisnow.com/news/raleigh-durham/data-center/massive-raleigh-area-data-center-scrapped-133584"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bisnow.com/news/raleigh-durham/data-center/massive-raleigh-area-data-center-scrapped-133584",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Same Bisnow sentence: about 80 generators of 3 MW each. This matches the database (240 MW in total)."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model (no generator maker named in the news stories read)",
+    "Operator(s)",
+    "Start year",
+    "Status change (see question)"
+   ],
+   "notes": "The developer withdrew the town applications in March 2026. No newer report was found. The newest report is under a year old, so Latest Activity is left alone."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094214",
+   "concern_type": "Status",
+   "question": "Should New Hill Digital Campus move from pre-construction to shelved?",
+   "finding": "Natelli Investments withdrew its Apex annexation and rezoning requests in March 2026 (ABC11 https://abc11.com/post/data-center-developer-pulls-back-apex-now/18685708/, Bisnow https://www.bisnow.com/news/raleigh-durham/data-center/massive-raleigh-area-data-center-scrapped-133584, Indy Week https://indyweek.com/news/apex-data-center-application-withdrawn-by-developer/). The developer says it might return if Apex changes its zoning rules for data centers.",
+   "recommendation": "Change the status to shelved. Move to cancelled only if the developer confirms it has dropped the site. The human should also check for any new filing before changing it.",
+   "note": "Amalia Llano's edit of December 1, 2026 set pre-construction. The withdrawal is dated March 5, 2026, so her note may not have seen it. No air permit exists for the fleet. The Duke queue rows named in the brief are leads only and were not read. The Belews Creek comment thread is answered in the Marshall file.",
+   "refs": [
+    "https://abc11.com/post/data-center-developer-pulls-back-apex-now/18685708/",
+    "https://www.bisnow.com/news/raleigh-durham/data-center/massive-raleigh-area-data-center-scrapped-133584",
+    "https://indyweek.com/news/apex-data-center-application-withdrawn-by-developer/"
+   ],
+   "proposed_value": {
+    "Status": "shelved"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://abc11.com/post/data-center-developer-pulls-back-apex-now/18685708/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read on screen; says withdrew application."
+  },
+  {
+   "url": "https://www.bisnow.com/news/raleigh-durham/data-center/massive-raleigh-area-data-center-scrapped-133584",
+   "used_for": [
+    "Status Detail",
+    "Number Of Engines",
+    "Capacity Per Engine"
+   ],
+   "outcome": "verified",
+   "note": "80 3 MW generators."
+  },
+  {
+   "url": "https://indyweek.com/news/apex-data-center-application-withdrawn-by-developer/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and the headline and March 5, 2026 date were read; the verifier did not match the word withdrew."
+  },
+  {
+   "url": "https://www.wunc.org/environment/2026-03-05/proposed-data-center-new-hill-digital-campus-wake-county-apex",
+   "used_for": [
+    "Number Of Engines"
+   ],
+   "outcome": "not relevant",
+   "note": "The verifier did not find the word generators."
+  }
+ ]
+}
