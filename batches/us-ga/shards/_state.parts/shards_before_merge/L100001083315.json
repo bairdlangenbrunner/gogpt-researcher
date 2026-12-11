@@ -1,0 +1,140 @@
+{
+ "meta": {
+  "plant_id": "L100001083315",
+  "plant_name": "Stanton Springs Data Center",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T23:49:50-05:00",
+  "done": true,
+  "urls_attempted": 7,
+  "urls_verified": 7
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094093",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://air.gaepd.org/Permits/View/ON-28974"
+     ],
+     "verifications": [
+      {
+       "url": "https://air.gaepd.org/Permits/View/ON-28974",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status check:\n- The newest Georgia air permit for Morning Hornet, LLC is number 7374-217-0072-S-01-5, issued December 20, 2023. Its review narrative at https://air.gaepd.org/Permits/View/ON-28974 says the facility 'is equipped with diesel-fired emergency generators' and lists most as installed in 2018 to 2022.\n- No retirement, mothballing or sale shows up, and the harvest found no newer permit."
+    },
+    "Start year": {
+     "value": "2020",
+     "refs": [
+      "https://cleanview.co/data-centers/georgia/1385/stanton-springs-data-center",
+      "https://air.gaepd.org/Permits/View/ON-26267"
+     ],
+     "verifications": [
+      {
+       "url": "https://cleanview.co/data-centers/georgia/1385/stanton-springs-data-center",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://air.gaepd.org/Permits/View/ON-26267",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Start year:\n- Open the Cleanview page at https://cleanview.co/data-centers/georgia/1385/stanton-springs-data-center. It lists the Stanton Springs data center campus, developed by Meta, as operational in 2020.\n- The Georgia permit review at https://air.gaepd.org/Permits/View/ON-26267 (application 26267) lists the first generators with an installation date of 2018, so the site was being built before 2020.\n- Cleanview is a tracker, not an owner source, so I rate this medium. I did not find Meta's own statement of the opening year.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2020,
+       "period": "",
+       "sources": [
+        "https://cleanview.co/data-centers/georgia/1385/stanton-springs-data-center"
+       ],
+       "note": "Cleanview lists the first building as operational in 2020",
+       "period_note": "No month, quarter or half was given by the source."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "Newest permit read, December 2023. It allows 90 engines and a fire pump in four groups. The brief's count of 90 matches the permit summary, but the groups add to 89 engines plus one fire pump, so I did not stage an engine count. Capacity of 319.0 MW is an approximation from fuel input of about 2,491 million BTU per hour and was not changed."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094093",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which engine make and model do the Stanton Springs generators use?",
+   "finding": "I read the Georgia permit narratives for applications 26267, 26629, 27205, 27403, 28220 and 28974. They give heat input per engine (28.4 and 10.0 million BTU per hour) and say some groups were changed to a different 'make and model', but they never name a maker or model.",
+   "recommendation": "Leave Equipment Manufacturer/Model as not found. Look at the application forms in the air permit file for Morning Hornet, LLC, facility 217-00072, if a model is wanted.",
+   "note": "Where I looked:\n- Narratives at https://air.gaepd.org/Permits/View/ON-26267, ON-26629, ON-27205, ON-27403, ON-28220 and ON-28974 (same address pattern).\n- The permit itself at https://air.gaepd.org/Permits/View/OP-28974.\n- The permit search page for 'Morning Hornet' at https://air.gaepd.org/Permits/Search?Name=Morning%20Hornet lists no newer permit.\n- Cleanview and news searches gave no engine maker. The newer ATL2 Data Center permit names Baudouin engines, but that is a different facility.",
+   "refs": [
+    "https://air.gaepd.org/Permits/View/ON-28974",
+    "https://air.gaepd.org/Permits/View/OP-28974"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://air.gaepd.org/Permits/View/ON-28974",
+   "used_for": [
+    "Status",
+    "Number Of Engines"
+   ],
+   "outcome": "verified",
+   "note": "Permit narrative dated August 24, 2023."
+  },
+  {
+   "url": "https://air.gaepd.org/Permits/View/OP-28974",
+   "used_for": [
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "verified",
+   "note": "Permit text names no engine make."
+  },
+  {
+   "url": "https://air.gaepd.org/Permits/View/ON-26267",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Installation 2018 for first generators; also states generators used only for emergency backup power."
+  },
+  {
+   "url": "https://cleanview.co/data-centers/georgia/1385/stanton-springs-data-center",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Tracker page, operational 2020."
+  },
+  {
+   "url": "https://www.areadevelopment.com/newsItems/3-9-2018/facebook-data-center-stanton-springs-georgia.shtml",
+   "used_for": [],
+   "outcome": "verified",
+   "note": "March 2018 announcement that buildings would be operational in 2020; a plan, not proof, so not cited."
+  }
+ ]
+}

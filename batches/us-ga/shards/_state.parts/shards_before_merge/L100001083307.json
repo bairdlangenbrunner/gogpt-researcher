@@ -1,0 +1,185 @@
+{
+ "meta": {
+  "plant_id": "L100001083307",
+  "plant_name": "QTS Fayetteville I Data Center power station",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T23:59:00-05:00",
+  "done": true,
+  "urls_attempted": 8,
+  "urls_verified": 8
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094082",
+   "unit_name": "EG001-2035",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "580.0",
+     "refs": [
+      "https://air.gaepd.org/Permits/View/ON-29366"
+     ],
+     "verifications": [
+      {
+       "url": "https://air.gaepd.org/Permits/View/ON-29366",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity:\n- Open the narrative at https://air.gaepd.org/Permits/View/ON-29366 and go to page 2, the Updated Equipment List. It lists generators EG001 through EG229, each 'rated at 2.5 MWe', and generators EG230 through EG235, each 'rated at 1.25 MWe (Caterpillar C32)'.\n- That is 229 times 2.5 MW plus 6 times 1.25 MW, which is 580.0 MW. GEM shows 578.8 MW, which fits only 5 of the 1.25 MW engines. Amalia Llano set 578.8 MW on December 1, 2026. The permit lists 6.\n- Fire pumps are not counted. The pending application 30027 adds more generators, see the question."
+    },
+    "Number Of Engines": {
+     "value": "235",
+     "refs": [
+      "https://air.gaepd.org/Permits/View/ON-29366"
+     ],
+     "verifications": [
+      {
+       "url": "https://air.gaepd.org/Permits/View/ON-29366",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Number of engines:\n- The narrative at https://air.gaepd.org/Permits/View/ON-29366 says on page 1 that the first permit had 205 generators, the second added two for 207, and application 29366 adds 28 more. That is 235 diesel emergency generators.\n- Capacity per engine is left blank because the sizes differ, 2.5 MW for most and 1.25 MW for six."
+    },
+    "Status Detail": {
+     "value": "2023: Project Excalibur began construction in 2023. The first air permit for the emergency generators was issued October 11, 2023.\nhttps://air.gaepd.org/Permits/View/ON-29366\nhttps://baxtel.com/data-center/qts-fayetteville",
+     "refs": [
+      "https://air.gaepd.org/Permits/View/ON-29366",
+      "https://baxtel.com/data-center/qts-fayetteville"
+     ],
+     "verifications": [
+      {
+       "url": "https://air.gaepd.org/Permits/View/ON-29366",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://baxtel.com/data-center/qts-fayetteville",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Construction step:\n- A Baxtel data center page at https://baxtel.com/data-center/qts-fayetteville says 'The project, known as \"Project Excalibur\", started construction in 2023'. A Bisnow article at https://www.bisnow.com/news/atlanta/data-center/qts-project-excalibur-to-span-7m-sf-in-fayetteville-115472 says the project was 'slated to start construction in 2023'.\n- The permit narrative at https://air.gaepd.org/Permits/View/ON-29366 says the first permit was issued 'on October 11, 2023'.\n- No document gives a month for the start of work, so the milestone has a year only.",
+     "milestones": [
+      {
+       "status": "construction",
+       "year": 2023,
+       "period": "",
+       "period_note": "No month or quarter was found in the Baxtel page, the Bisnow article or the permit narrative.",
+       "sources": [
+        "https://baxtel.com/data-center/qts-fayetteville",
+        "https://air.gaepd.org/Permits/View/ON-29366"
+       ],
+       "note": "Baxtel says the project started construction in 2023."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Latest Activity (project is moving, so left alone)",
+    "Backup Power (already yes, with permit sources)"
+   ],
+   "notes": "Backup Power stays yes: the narrative at https://air.gaepd.org/Permits/View/ON-29366 calls all of the generators 'emergency generators as backup'. The permit allows either Caterpillar 3516C or MTU DS2250 engines for the 2.5 MW units, and GEM names only Caterpillar. Start year 2032 matches the full build-out date in the Bisnow article."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094082",
+   "concern_type": "Capacity (MW)",
+   "question": "Should the QTS Fayetteville fleet be 235 generators at 580.0 MW, plus application 30027?",
+   "finding": "The newest issued permit narrative at https://air.gaepd.org/Permits/View/ON-29366 lists 229 generators at 2.5 MW and 6 at 1.25 MW, which is 580.0 MW, against 578.8 MW in GEM. A newer application, number 30027, for 'Installation of additional emergency generators' appeared on the public advisory at https://epd.georgia.gov/document/document/pa0126-4/download and as a proposed permit on the advisory at https://epd.georgia.gov/document/document/pa0926-4/download with comments due October 23, 2026.",
+   "recommendation": "Change the capacity to 580.0 MW and 235 engines. Then read permit 7374-113-0073-S-01-3 once EPD posts it and add its generators to the total.",
+   "note": "I could not read application 30027. The permit search at https://air.gaepd.org/Permits/Search?Name=QTS%20FAYETTEVILLE%20I lists only permits S-01-0, S-01-1 and S-01-2, and the narrative addresses ON-30027 and OP-30027 return not found. I checked the live search on December 10, 2026.",
+   "refs": [
+    "https://air.gaepd.org/Permits/View/ON-29366",
+    "https://epd.georgia.gov/document/document/pa0126-4/download",
+    "https://epd.georgia.gov/document/document/pa0926-4/download"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "580.0"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "QTS Fayetteville I LLC",
+   "role": "owner",
+   "lookup_result": "Entity exists on 1 unit in the United States. Reuse it."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://air.gaepd.org/Permits/View/ON-29366",
+   "used_for": [
+    "Capacity (MW)",
+    "Number Of Engines",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Narrative for permit S-01-2."
+  },
+  {
+   "url": "https://air.gaepd.org/Permits/View/OP-29366",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Permit S-01-2."
+  },
+  {
+   "url": "https://baxtel.com/data-center/qts-fayetteville",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Page states construction started in 2023."
+  },
+  {
+   "url": "https://www.bisnow.com/news/atlanta/data-center/qts-project-excalibur-to-span-7m-sf-in-fayetteville-115472",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Full build-out 2032."
+  },
+  {
+   "url": "https://epd.georgia.gov/document/document/pa0126-4/download",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Application 30027."
+  },
+  {
+   "url": "https://epd.georgia.gov/document/document/pa0926-4/download",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Proposed permit for 30027."
+  },
+  {
+   "url": "https://air.gaepd.org/Permits/View/ON-30027",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "failed",
+   "note": "Returned not found."
+  }
+ ]
+}

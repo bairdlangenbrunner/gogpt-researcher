@@ -1,0 +1,165 @@
+{
+ "meta": {
+  "plant_id": "L100000401611",
+  "plant_name": "MPC Generating power station",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T00:10:00-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402334",
+   "unit_name": "1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://epd.georgia.gov/document/document/pa1023-1/download",
+      "https://epd.georgia.gov/document/document/pa0924-4/download",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://epd.georgia.gov/document/document/pa1023-1/download",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://epd.georgia.gov/document/document/pa0924-4/download",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power:\n- Two Georgia Environmental Protection Division public advisories, https://epd.georgia.gov/document/document/pa1023-1/download (October 2023, renewal, application 28913) and https://epd.georgia.gov/document/document/pa0924-4/download (September 2024, application 779265), both list MPC Generating LLC in Walton County with the proposed permit type 'Peak Power Generation'. So the units serve the grid as peaking plants and are not backup units.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 7764 generators 1 and 2 as operating natural gas combustion turbines, sector IPP Non-CHP."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Operator(s)"
+   ],
+   "notes": "Unit is still operating. The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) shows plant 7764, generator 1, status operating, no planned retirement. The nameplate there is 185.4 MW against 185.0 MW in the database, within rounding. No sale or mothballing was found."
+  },
+  {
+   "gem_unit_id": "G100000402335",
+   "unit_name": "2",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://epd.georgia.gov/document/document/pa1023-1/download",
+      "https://epd.georgia.gov/document/document/pa0924-4/download",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://epd.georgia.gov/document/document/pa1023-1/download",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://epd.georgia.gov/document/document/pa0924-4/download",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power:\n- Two Georgia Environmental Protection Division public advisories, https://epd.georgia.gov/document/document/pa1023-1/download (October 2023, renewal, application 28913) and https://epd.georgia.gov/document/document/pa0924-4/download (September 2024, application 779265), both list MPC Generating LLC in Walton County with the proposed permit type 'Peak Power Generation'. So the units serve the grid as peaking plants and are not backup units.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 7764 generators 1 and 2 as operating natural gas combustion turbines, sector IPP Non-CHP."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Operator(s)"
+   ],
+   "notes": "Unit is still operating. The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) shows plant 7764, generator 2, status operating, no planned retirement. The nameplate there is 200.7 MW against 201.0 MW in the database, within rounding. No sale or mothballing was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402334",
+   "concern_type": "existence",
+   "question": "Does Southern queue entry 26-IC-1492 describe a new unit at MPC Generating?",
+   "finding": "The Southern interconnection queue lists a 50 MW natural gas and ultra-low sulfur diesel combustion turbine, in service August 2028, connecting at the Monroe CT Substation 230 kV bus. The entry does not name MPC Generating.",
+   "recommendation": "Leave as is for now. Ask the Georgia Power or Oglethorpe project manager whether the Monroe CT Substation belongs to MPC Generating or to the nearby Walton County Energy Facility, then add a unit if it is MPC.",
+   "note": "The queue page is https://www.southerncompany.info/power-bi/transmission-policy-services/index.html and is drawn by scripts, so the row could not be checked in the verifier. A second entry, IC-011 at East Social Circle to Walnut Grove, is a withdrawn 620 MW combined cycle on a different line and is not this plant. The air permit narrative at https://air.gaepd.org/Permits/View/ON-28913 says MPC Generating and Walton County Power are one source for permitting, and Oglethorpe Power bought Walton County in 2024, so the substation may serve either plant.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://epd.georgia.gov/document/document/pa1023-1/download",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://epd.georgia.gov/document/document/pa0924-4/download",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://air.gaepd.org/Permits/View/ON-28913",
+   "used_for": [
+    "Backup Power",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Read; describes permit renewal and joint source status, no duty statement."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 7764 rows read."
+  },
+  {
+   "url": "https://epd.georgia.gov/document/document/tv-779265-nar/download",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "dead",
+   "note": "404 live and no Wayback copy through the verifier; replaced by the advisories."
+  },
+  {
+   "url": "https://www.southerncompany.info/power-bi/transmission-policy-services/index.html",
+   "used_for": [
+    "queue"
+   ],
+   "outcome": "blocked",
+   "note": "Page is built by scripts; used the harvest's quoted row only."
+  }
+ ]
+}

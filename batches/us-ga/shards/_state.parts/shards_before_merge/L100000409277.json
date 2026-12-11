@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "plant_id": "L100000409277",
+  "plant_name": "W R Clayton Plant",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T19:00:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414103",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Latest Activity",
+    "Cancellation year",
+    "Status Detail",
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 lists unit 1 of W R Clayton Plant (plant 7968) on the Canceled or Postponed sheet as a natural gas combustion turbine of 180.0 MW. That agrees with GEM. I found no report of activity, no cancellation date and no document on backup duty. A web search for a MEAG Power Clayton project returned nothing, and the Georgia air permit harvest found no permit for this plant. Nothing suggests a revival, so the status stays as it is."
+  },
+  {
+   "gem_unit_id": "G100000414102",
+   "unit_name": "2",
+   "findings": {},
+   "not_found": [
+    "Latest Activity",
+    "Cancellation year",
+    "Status Detail",
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 lists unit 2 of W R Clayton Plant (plant 7968) on the Canceled or Postponed sheet as a natural gas combustion turbine of 180.0 MW. That agrees with GEM. I found no report of activity, no cancellation date and no document on backup duty. A web search for a MEAG Power Clayton project returned nothing, and the Georgia air permit harvest found no permit for this plant. Nothing suggests a revival, so the status stays as it is."
+  },
+  {
+   "gem_unit_id": "G100000414101",
+   "unit_name": "3",
+   "findings": {},
+   "not_found": [
+    "Latest Activity",
+    "Cancellation year",
+    "Status Detail",
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 lists unit 3 of W R Clayton Plant (plant 7968) on the Canceled or Postponed sheet as a natural gas combustion turbine of 153.0 MW. That agrees with GEM. I found no report of activity, no cancellation date and no document on backup duty. A web search for a MEAG Power Clayton project returned nothing, and the Georgia air permit harvest found no permit for this plant. Nothing suggests a revival, so the status stays as it is."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Monroe",
+   "refs": [
+    "https://www.google.com/maps/search/?api=1&query=33.81944,-83.69444",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=33.81944,-83.69444",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Canceled or Postponed sheet, plant 7968, lists W R Clayton Plant in Walton County at 33.819444, -83.69444. Geocoding the nearest city puts Monroe, Walton County, about 3.2 km away. The file does not state a city, so the city is from the location, not a document."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Plant 7968, generators 1, 2 and 3 on the Canceled or Postponed sheet, 180, 180 and 153 MW, natural gas combustion turbines."
+  },
+  {
+   "url": "https://www.southerncompany.info/power-bi/transmission-policy-services/index.html",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The Walton County queue entries 26-IC-1492 (50 MW, active) and IC-011 (620 MW combined cycle, withdrawn) could not be tied to this plant by name, so they are not used."
+  },
+  {
+   "url": "https://air.gaepd.org/Permits",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The harvest found no air permit facility for this plant."
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "meta": {
+  "plant_id": "L100000401677",
+  "plant_name": "Mid-Georgia cogeneration facility",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-11T00:10:00-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401779",
+   "unit_name": "CC01",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.harbert.net/news/august-2026-harbert-management-corporation-acquires-317-mw-cogeneration-power-plant",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.harbert.net/news/august-2026-harbert-management-corporation-acquires-317-mw-cogeneration-power-plant",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power:\n- The Harbert press release at https://www.harbert.net/news/august-2026-harbert-management-corporation-acquires-317-mw-cogeneration-power-plant from August 25, 2026 says the plant 'has operated under a long-term power purchase agreement with Georgia Power and has secured a new 20-year power purchase agreement'. So it sells to the grid and is not a backup unit.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists Plant 55040, generators CT1, CT2 and ST1 as operating combined cycle, sector IPP CHP."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Operator(s)"
+   ],
+   "notes": "The unit is still operating. The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) shows plant 55040, generators CT1, CT2 and ST1, status operating, 106.5 + 106.5 + 110.0 = 323.0 MW, no planned retirement. The Harbert press release (https://www.harbert.net/news/august-2026-harbert-management-corporation-acquires-317-mw-cogeneration-power-plant) says the plant has a new 20-year power purchase agreement with Georgia Power beginning in 2028. The owner changed in August 2026, see the question on owner."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401779",
+   "concern_type": "Owner(s)",
+   "question": "Should the owner change from Rockland Capital to Harbert?",
+   "finding": "A Harbert Management press release from August 25, 2026 says Harbert acquired Mid-Georgia Cogen at Kathleen. Rockland Capital's own page says it exited this plant in August 2026.",
+   "recommendation": "Change the owner to the Harbert entity that holds the plant once it is named, for example in the Georgia Public Service Commission or Federal Energy Regulatory Commission filings. Until then keep Rockland Capital LP and add a note about the sale.",
+   "note": "Sources:\n- Harbert press release: https://www.harbert.net/news/august-2026-harbert-management-corporation-acquires-317-mw-cogeneration-power-plant says 'announced the acquisition of Mid-Georgia Cogen, a 317 MW dual-fuel, combined-cycle cogeneration facility located in Kathleen, Georgia'.\n- Utility Dive: https://www.utilitydive.com/news/harbert-acquires-cogenerating-heat-power-plant-in-georgia/828833/ reports the same sale.\n- Rockland Capital: https://rocklandcapital.com/natural-gas-cogeneration/ lists Mid-Georgia under its sold plants with 'Date Exited: August 2026'.\n- Neither source names the buying company that holds the plant, and the closing date is not stated, so I did not stage a change. The EIA-860M table lists the entity as SEPG MGA, LLC, which predates this sale.\n- The press release says 317 MW and the database says 323 MW, the EIA nameplate total. Keep 323 MW.",
+   "refs": [
+    "https://www.harbert.net/news/august-2026-harbert-management-corporation-acquires-317-mw-cogeneration-power-plant",
+    "https://www.utilitydive.com/news/harbert-acquires-cogenerating-heat-power-plant-in-georgia/828833/",
+    "https://rocklandcapital.com/natural-gas-cogeneration/"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Harbert Management Corporation [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Plant 55040 rows read."
+  },
+  {
+   "url": "https://www.harbert.net/news/august-2026-harbert-management-corporation-acquires-317-mw-cogeneration-power-plant",
+   "used_for": [
+    "Backup Power",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.utilitydive.com/news/harbert-acquires-cogenerating-heat-power-plant-in-georgia/828833/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://rocklandcapital.com/natural-gas-cogeneration/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Existing owner source; now lists plant as exited."
+  },
+  {
+   "url": "https://air.gaepd.org/Permits/View/OP-",
+   "used_for": [
+    "Permit"
+   ],
+   "outcome": "not relevant",
+   "note": "The harvest address was cut short and returned 404, so it holds no document. The plant's status and owner rest on the energy agency file and the Harbert and Rockland Capital pages above."
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+  "_about": "Queue settings for pull_queues.py --state GA and scopes/us-ga/pull_queues_georgia.py. name is the State/Province value in the GEM export. Georgia has no regional market. Southern is the Southern Company Power BI report of active, inactive, in-service and surplus generator requests (Georgia Power, Alabama Power, Mississippi Power), read by pull_queues_georgia.py, which reuses the Mississippi reader; pull_queues.py has no reader for it and writes NO READER for Southern, so run pull_queues_georgia.py for this scope. Georgia Transmission (with MEAG and Dalton) posts its own requests (GTC-GI-nnn) inside the OATI OASIS application and TVA covers a small part of north Georgia: no reader for either, each is read by hand and answered in coverage.json under queues, key market <name>. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer; every match still says check. Set 2026-12-10 from plant names, so correct them from the first run's points of interconnection.",
+  "state": "GA",
+  "name": "Georgia",
+  "markets": [
+    "Southern",
+    "Georgia Transmission",
+    "TVA"
+  ],
+  "owner": "",
+  "shared_owner": "",
+  "pjm_states": [],
+  "known": {
+    "L100000103845": [
+      "bowen"
+    ],
+    "L100000103848": [
+      "wansley"
+    ],
+    "L100000409254": [
+      "wansley"
+    ],
+    "L100000402107": [
+      "wansley"
+    ],
+    "L100000103850": [
+      "yates"
+    ],
+    "L100000401979": [
+      "mcintosh"
+    ],
+    "L100000103843": [
+      "mcintosh"
+    ],
+    "L100000103842": [
+      "mcdonough",
+      "atkinson"
+    ],
+    "L100000409266": [
+      "mcmanus"
+    ],
+    "L100000401980": [
+      "robins"
+    ],
+    "L100001026077": [
+      "smarr"
+    ],
+    "L100000401593": [
+      "smarr"
+    ],
+    "L100000402160": [
+      "talbot",
+      "box springs"
+    ],
+    "L100001064457": [
+      "enon grove"
+    ],
+    "L100000402283": [
+      "dahlberg"
+    ],
+    "L100000402285": [
+      "addison"
+    ],
+    "L100000402157": [
+      "doyle"
+    ],
+    "L100000402158": [
+      "hartwell"
+    ],
+    "L100000402159": [
+      "hawk road"
+    ],
+    "L100000402156": [
+      "chattahoochee energy"
+    ],
+    "L100000402161": [
+      "thomas a",
+      "t\\.? ?a\\.? smith"
+    ],
+    "L100000401610": [
+      "effingham"
+    ],
+    "L100000401612": [
+      "walton county power"
+    ],
+    "L100000401592": [
+      "sewell creek"
+    ],
+    "L100000409274": [
+      "plant wilson",
+      "wilson"
+    ],
+    "L100000401677": [
+      "mid-?georgia",
+      "kathleen"
+    ],
+    "L100000401527": [
+      "baconton"
+    ],
+    "L100000407388": [
+      "sowega"
+    ],
+    "L100000401624": [
+      "tenaska georgia"
+    ],
+    "L100000409277": [
+      "clayton"
+    ],
+    "L100001083307": [
+      "qts",
+      "fayetteville"
+    ],
+    "L100001083305": [
+      "dcb"
+    ],
+    "L100001083306": [
+      "dcb"
+    ],
+    "L100001080994": [
+      "voltagrid"
+    ],
+    "L100001083315": [
+      "stanton springs",
+      "morning hornet"
+    ],
+    "L100001083310": [
+      "atl06",
+      "microsoft"
+    ],
+    "L100001083312": [
+      "fty01",
+      "microsoft"
+    ],
+    "L100001083313": [
+      "cco06",
+      "microsoft"
+    ],
+    "L100000401609": [
+      "al sandersville"
+    ],
+    "L100000401613": [
+      "washington county"
+    ],
+    "L100000103839": [
+      "international paper"
+    ]
+  }
+}

@@ -102,30 +102,41 @@ Location (`work/location_us-ga.md`): 26 plants are weak or missing, namely the 2
 - **Data centers.** Metro Atlanta is one of the largest data center markets in the country. Already in GEM: DCB East and West, Microsoft ATL06, CCO06 and FTY01, QTS Fayetteville I, Stanton Springs and VoltaGrid. The EPD facility list also shows Amazon Data Services (ATL057, ATL068, ATL078), Google (097-00061, 097-00073), Microsoft and others. `data_center_fleets.py --state Georgia` must read them all and every site at 50 MW summed nameplate or more is an add or a coverage answer.
 - **Southern's large load.** Southern said about 17 GW of contracted large load across Alabama, Georgia and Mississippi by mid-2026. That drives the placeholders and the new gas.
 
-## Access, probed 2026-11-24
+## Stage status
 
-What worked, and how:
+Stage A finished 2026-12-10 (the tests and the access proof were run; the access proof is in `batches/us-ga/access_proof.json`). Built: `ga_lib.py`, `harvest_permits.py`, `harvest_psc.py`, `harvest_local.py`, `pull_queues_georgia.py`, `sos_lookup.py`, `queues.json`, `irp_plans.json`, `coverage.json` (21 sources, 19 proven, 2 behind a person) and four offline test files with saved samples in `tests/fixtures/harvest_ga/`. Not yet run in full: the three harvesters (see "What a full run fetches" below). The one rule the Stage A probe changed: docket 56003 is the demand-side management application, and the roughly 10 GW certification is in dockets 56298 and 56310 (order filed 2025-12-30).
 
-- **EPD air permits (`air.gaepd.org`)**: open, no sign-in, no CAPTCHA, plain curl works. The search is a GET: `/Permits/Search?Name=<partial name>&Permit=<number>&DateFrom=&DateTo=`. The result table lists facility ID, name, permit number, issue date, a Narrative link and a type. The search page embeds `const facilities = [...]` with all 6,972 facilities (ID and name), a complete list that a script can walk. `/Permits/View/OP-<id>` returns the permit PDF and `/Permits/View/ON-<id>` returns the narrative PDF directly (application summary and emission calculations). Proven on QTS Fayetteville I (facility 113-00073): three permits, the amendment of 10/17/2024 reads "construction and operation of 28 additional diesel-fired emergency generators and two additional diesel-fired fire pumps". A script (not a hand search) is the route: loop every GEM plant name, every data center name from the facility list and every county code, save the PDFs under `scopes/us-ga/work/permits/`. New host row written to `docs/reference/site_access.md`.
-- **PSC FACTS (`psc.ga.gov`)**: pages open through `fetch.py`. The docket table fills from JSON at `/search/service-facts-docket/?docketId=<n>&sortDirection=DESC&sortColumn=&searchText=&pageSize=<n>` (`resultsCount`, `resultsItems` with `documentId`, description, filer and dates). A document page is `/search/facts-document/?documentId=<id>` and the file is at `services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/<documentId>/<attachmentId>`. `fetch.py` opened the 2025 plan file (a 104 MB zip). Plain curl timed out on the document paths earlier, so use `fetch.py` or `harvest_lib.get`. The advanced search needs a script to find other dockets: scan docket numbers around 55000 to 56100 and read the titles from each docket page. This is also a new host row.
-- **Georgia Power filings page**: `fetch.py` returns 200, and the plan PDF links are on the page (the guessed PDF path was 404).
-- **Southern Company queue**: `southerncompany.info` serves a bot-challenge stub to curl. `fetch.py` clears it with real Chrome and returns the report page ("Active OATT Generator Interconnection Requests"). `scopes/us-ms/pull_queues_mississippi.py` decodes the Power BI report through `querydata` and keeps rows by state. Reuse its `fetch_southern()` and change the state test to Georgia. The report lists active, inactive, in-service and surplus tables, and the state field is on the newer rows only, so also match by transmission owner and county.
-- **Oglethorpe, MEAG and Georgia Transmission**: `opc.com`, `meagpower.org` and `gatransmission.com` return 200. The Georgia Transmission and Oglethorpe interconnection queues are not found yet. Look under `gatransmission.com` and `oasis.oati.com` (Southern's OASIS) in Stage A.
-- **SEC**: `data.sec.gov/submissions/CIK0000041091.json` (Georgia Power) opens through `fetch.py` with its declared user agent. The EDGAR browse page returned a 503 once, so use the submissions JSON and the Archives paths. Southern Company is CIK 92122.
-- **Local records**: Fayette, Coweta, Newton, Effingham and Douglas county sites return 200. `heardcountyga.gov`, `monroecountyga.gov` and `talbotcountyga.gov` returned no connection, so the addresses are probably wrong. Find the real ones (Heard is Enon Grove, Monroe is Smarr and Talbot is Talbot County Energy) and retry through the ladder and Wayback before calling any a wall.
-- **News**: `georgiarecorder.com` and `ajc.com` return 200.
-- **Georgia Secretary of State** (`ecorp.sos.ga.gov/BusinessSearch`): `fetch.py` returns the 16 KB page, so the 403 from plain curl was only the bot filter. The search form is unproven (a CAPTCHA may sit behind it). Test with a render route before calling it a wall.
-- **ECHO**: the facility search page returns 200. The data service route is untested.
-- **EPA RBLC**: `rblc.epa.gov` did not connect and `cdxapps.epa.gov` returned a 144 byte stub. Find the current address (likely under `cdxapps.epa.gov/rblc`) in Stage A.
+## Access, probed 2026-11-24 and again 2026-12-10
 
-## Human walls (expected)
+What worked, and how. Every attempt is in `scopes/us-ga/access_attempts.jsonl`.
 
-Each becomes a `human_wall` sentence in `coverage.json`. No script signs in with Baird's credentials.
+- **EPD air permits (`air.gaepd.org`)**: open, no sign-in, no CAPTCHA, plain curl works. The search is a GET: `/Permits/Search?Name=<partial name>&Permit=<number>&DateFrom=&DateTo=&p=<page>`, 25 rows a page with a "Total: N" line. The `Permit` box matches the permit number as text, and a permit number starts with the SIC code, so `Permit=4911` lists power plants and `Permit=7374` lists data centers. Searching by facility ID does not work, so search by name. The first three digits of a facility ID are the federal county code (odd numbers, 041 and 203 skipped). `/Permits/View/OP-<id>` is the permit PDF and `/Permits/View/ON-<id>` is the narrative PDF. QTS Fayetteville I (113-00073) is the proof: the 10/17/2024 amendment adds 28 diesel emergency generators and a fire pump.
+- **EPD public notices**: `https://epd.georgia.gov/permitting-public-advisories-and-public-notices` lists only the newest few. Every weekly notice is a PDF at `https://epd.georgia.gov/document/document/pa<MMYY>-<n>[a|b]/download`. The host answers 429 when asked quickly, so the harvester walks slowly and waits.
+- **PSC FACTS (`psc.ga.gov`)**: plain curl works. The docket page has title, industry, date and status. The filing list is JSON at `/search/service-facts-docket/?docketId=<n>&sortDirection=DESC&sortColumn=Filed&searchText=&pageSize=500&pageNumber=1` (without `sortColumn` and `pageNumber` the body is empty, and `searchText` finds nothing). A filing page is `/search/facts-document/?documentId=<id>`, and its attachments are at `services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/<document>/<attachment>`. Docket numbers run in one series for every industry to about 57200. Seeds: 56002 (2025 plan, 229 filings, workbook 221233), 56298 and 56310 (certification and the all-source request for proposals), 56003 (demand-side plan) and 55378 (2023 update).
+- **Southern Company queue**: the public page frames a Power BI report. `pull_queues_georgia.py` reuses the Mississippi reader and keeps rows whose location ends in GA (the file has typos such as "Talbot Couty, GA"). Active 268, inactive 1039, completed 83 and surplus 13 rows in all; 834 Georgia entries, 152 gas or oil, 39 needing an answer.
+- **Georgia Transmission and TVA queues**: both sit inside the OATI OASIS framed application. No reader (see the walls below).
+- **Georgia Power pages**: the integrated resource plan and regulatory filings pages on georgiapower.com return 404. The PSC copy of the plan is used.
+- **Oglethorpe, MEAG and Georgia Transmission sites**: `opc.com` (browser agent needed), `meagpower.org` and `gatransmission.com` return 200. Oglethorpe's 2025 annual report names Smarr at 1,425 MW, Talbot unit 7 at 240 MW, a possible 713 MW combined cycle for 2033 and a possible 209 MW turbine for 2031.
+- **SEC**: `data.sec.gov/submissions/CIK0000041091.json` works with the declared user agent. Oglethorpe is CIK 788816.
+- **Local records**: 13 CivicClerk tenants answer an open JSON call (details in the `harvest_local.py` docstring), and 28 more bodies have an index page the ladder reads. Corrected addresses: `heardcountyga.com`, `monroecoga.org`, `talbotcountyga.org`, `murraycountyga.org`, `jacksoncountygov.com`, `cityofsouthfultonga.gov`.
+- **Secretary of State**: the search works. `ecorp.sos.ga.gov/BusinessSearch` needs a Chrome-fingerprint client for its Cloudflare check, and the search is a post (`search.SearchType`, `search.SearchValue`, `search.SearchCriteria`) with no CAPTCHA. `sos_lookup.py` does it; VoltaGrid LLC, control number 26059860, is the test.
+- **ECHO**: `echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=GA&p_sic=4911` returns JSON, so it is a second facility list.
+- **News**: Georgia Recorder, Utility Dive, Savannah Morning News, the Atlanta Journal-Constitution and the Atlanta Business Chronicle open through the fetch ladder.
 
-- RBLC, if no current address exists: Baird exports the Georgia table in a browser.
-- The Secretary of State search, if a CAPTCHA stops it: Baird looks up the named LLCs by hand.
-- County records not posted online (Heard, Monroe, Talbot and small cities, if nothing is found): an email to the clerk, drafted for Baird.
+## Human walls
+
+Each is a `human_wall` sentence in `coverage.json`. No script signs in with Baird's credentials.
+
+- **Georgia Transmission and TVA queues**: the OASIS application is framed with no public file. Tried: the fetch ladder, a render (certificate error page), guessed document folders (404), Wayback (only templates and business practices, no queue), and interconnection.fyi (lead only). A person opens the queue in a browser and exports it, or asks the owner for the list. The Southern queue covers Georgia Power's own system.
+- **EPA RBLC**: the old address gives 404 and the new dashboard (`cdxoarapps.epa.gov/oar-rblc/`) is a script application with no data address found. Baird exports the Georgia table in a browser.
+- **Local bodies no script reads**: Clayton County (Sucuri challenge), Warner Robins and Bainbridge (client challenge page), and the bodies with no site found (Palmetto, Kathleen, Camilla, Baconton, Port Wentworth, Pike County, the Douglas and Coweta development authorities). The full list is in the harvest's not-scripted section. An email to the clerk, drafted for Baird.
 - Anything behind a Georgia Power customer sign-in.
+
+## What a full run fetches
+
+- `harvest_permits.py`: the facility list and about 94 facilities with power or data center permits since 2023-01-01, the permit and narrative PDFs for each, and the weekly public notices from January 2023 (about 40 notices a year, slowed by the 429 limit). Estimate 60 to 90 minutes.
+- `harvest_psc.py`: a scan of dockets 55000 to 58000 (about 3,000 pages, 8 at a time), the key dockets, and up to 150 filings. Estimate 40 to 60 minutes. The 2025 plan zip is 104 MB and `irp_plans.py` cannot read zips, so unzip it into `scopes/us-ga/work/` first.
+- `harvest_local.py`: 41 bodies with up to 30 files each. Estimate 30 to 45 minutes.
 
 ## Manual rules the run leans on
 

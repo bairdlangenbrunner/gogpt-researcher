@@ -1,0 +1,148 @@
+{
+ "meta": {
+  "plant_id": "L100000407388",
+  "plant_name": "Sowega power station",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T23:49:50-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409459",
+   "unit_name": "CTG2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status check:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists generator CTG2 at plant 7768 as (OP) Operating, nameplate 49.8 MW, operating year 1999.\n- No retirement, mothballing or planned retirement is listed. The Georgia Title V permit issued December 5, 2024 still covers two operating combustion turbines."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://air.gaepd.org/Permits/View/VF-746069"
+     ],
+     "verifications": [
+      {
+       "url": "https://air.gaepd.org/Permits/View/VF-746069",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power:\n- Open the Georgia air permit at https://air.gaepd.org/Permits/View/VF-746069 and go to page 1. It covers the 'operation of natural gas-fired power plant, consisting of two combustion turbines nominally rated at 47.5 MW each'. Section 1.3 on page 1 says 'SOWEGA Power Plant generates electricity for sale.'\n- The units sell power, so they are not backup power. The value no stands."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating per EIA-860M October 2026. Backup Power no is supported by the December 2024 Georgia permit, which says the plant generates electricity for sale. The permit rates the turbines at 47.5 MW and EIA at 49.8 MW; GEM shows 50.0 MW and I did not change it."
+  },
+  {
+   "gem_unit_id": "G100000409458",
+   "unit_name": "CTG3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status check:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists generator CTG3 at plant 7768 as (OP) Operating, nameplate 49.8 MW, operating year 1999.\n- No retirement, mothballing or planned retirement is listed. The Georgia Title V permit issued December 5, 2024 still covers two operating combustion turbines."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://air.gaepd.org/Permits/View/VF-746069"
+     ],
+     "verifications": [
+      {
+       "url": "https://air.gaepd.org/Permits/View/VF-746069",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power:\n- Open the Georgia air permit at https://air.gaepd.org/Permits/View/VF-746069 and go to page 1. It covers the 'operation of natural gas-fired power plant, consisting of two combustion turbines nominally rated at 47.5 MW each'. Section 1.3 on page 1 says 'SOWEGA Power Plant generates electricity for sale.'\n- The units sell power, so they are not backup power. The value no stands."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating per EIA-860M October 2026. Backup Power no is supported by the December 2024 Georgia permit, which says the plant generates electricity for sale. The permit rates the turbines at 47.5 MW and EIA at 49.8 MW; GEM shows 50.0 MW and I did not change it."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "Georgia Energy Cooperative [100%]",
+   "refs": [
+    "https://air.gaepd.org/Permits/View/VF-746069"
+   ],
+   "verifications": [
+    {
+     "url": "https://air.gaepd.org/Permits/View/VF-746069",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Owner:\n- The Georgia permit at https://air.gaepd.org/Permits/View/VF-746069 page 1 says 'Parent/Holding Company: SOWEGA Power Holdings LLC/Georgia Energy Cooperative'. That matches the owner GEM shows, so this re-verifies it."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 7768 rows CTG2 and CTG3, Operating sheet."
+  },
+  {
+   "url": "https://air.gaepd.org/Permits/View/VF-746069",
+   "used_for": [
+    "Backup Power",
+    "Owner(s)",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Title V permit issued 2024-12-05; the harvest index had a broken link, found the file through the permit search page (VF- address)."
+  },
+  {
+   "url": "https://www.southerncompany.info/power-bi/transmission-policy-services/index.html",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The four Southern queue entries (26-IC-1482, 26-IC-1461, IC-071, IC-072, IC-090) name only Mitchell County and a substation, not this plant, so they are not evidence for a unit here. Statewide queue readers cover them."
+  }
+ ]
+}

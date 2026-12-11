@@ -1,0 +1,150 @@
+{
+ "meta": {
+  "plant_id": "L100001083312",
+  "plant_name": "Microsoft Corporation FTY01 Facility Data Center power",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094088",
+   "unit_name": "GN1-GN63",
+   "findings": {
+    "Status Detail": {
+     "value": "August 2022: Construction of the first emergency generators (GN1 to GN21) at the Douglasville data center began, per the Georgia air permit narrative. Buildings 2 and 3 are listed for 2025 and 2026.\n\nhttps://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29541",
+     "refs": [
+      "https://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29541"
+     ],
+     "verifications": [
+      {
+       "url": "https://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29541",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The permit narrative equipment list is the source of the construction date. See the notes on this unit.",
+     "milestones": [
+      {
+       "status": "construction",
+       "year": 2022,
+       "period": "August",
+       "sources": [
+        "https://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29541"
+       ],
+       "note": "The permit narrative equipment list gives a construction date of August 2022 for the building 1 generators (GN1 to GN21). Buildings 2 and 3 are listed for 2025 and 2026."
+      }
+     ]
+    },
+    "Number Of Engines": {
+     "value": "63",
+     "refs": [
+      "https://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29541",
+      "https://permitsearch.gaepd.org/permit.aspx?id=PDF-OP-29541"
+     ],
+     "verifications": [
+      {
+       "url": "https://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29541",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://permitsearch.gaepd.org/permit.aspx?id=PDF-OP-29541",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The permit lists 63 emergency generators for this unit, numbered GN1 to GN63."
+    },
+    "Fuel": {
+     "value": "fossil liquids: diesel",
+     "refs": [
+      "https://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29541",
+      "https://permitsearch.gaepd.org/permit.aspx?id=PDF-OP-29541"
+     ],
+     "verifications": [
+      {
+       "url": "https://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29541",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://permitsearch.gaepd.org/permit.aspx?id=PDF-OP-29541",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The permit narrative says all generators are diesel fueled, with renewable hydrocarbon diesel as an alternative."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Start year",
+    "Latest Activity",
+    "Operator(s)",
+    "CHP"
+   ],
+   "notes": "Status, capacity, fuel, technology, owner and backup power match the newest air permit.\n\nGeorgia Environmental Protection Division air permit narrative dated February 11, 2025, for Application 29541 (open https://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29541). Under 'Purpose of Application' it adds twenty 3,000 kW emergency generators and one 500 kW generator at building 3. The 'Equipment List' table shows GN1 at 500 kW, GN2 to GN21 at 3,000 kW, GN22 at 500 kW, GN23 to GN42 at 3,000 kW, GN43 at 500 kW and the last 20 at 3,000 kW. That is 60 x 3 MW plus 3 x 0.5 MW, or 181.5 MW, which matches Amalia Llano's value. The newest amendment, number 7376-097-0097-S-01-2, was issued April 15, 2025 (https://permitsearch.gaepd.org/permit.aspx?id=PDF-OP-29541).\n\nEquipment Manufacturer/Model:\n- The permit says the emission rates came from the generator manufacturer but does not name the make or model. A web search for the make found nothing for this site. The value stays not found.\n\nCapacity Per Engine:\n- Left blank because the fleet mixes 3,000 kW and 500 kW engines.\n\nStart year and Latest Activity:\n- The first generators are listed as installed in 2023, but the unit is one fleet marked as construction by Amalia Llano, so no start year was set. Latest Activity is left alone because the project is moving.\n\nThe Southern Company queue entry 26-IC-1433 (https://www.southerncompany.info/power-bi/transmission-policy-services/index.html) is a 103 MW diesel synchronous motor in Douglas County that connects at Villa Rica Primary substation. The permit address is 1601 North River Road in Douglasville and the permit gives no 103 MW figure, so I do not treat the queue entry as this plant. I did not stage it."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094088",
+   "concern_type": "source",
+   "question": "Should the Palmetto construction blog be dropped as a Status source here?",
+   "finding": "The existing Status source https://local.microsoft.com/blog/palmetto-datacenter-construction-update/ describes the Palmetto data center, not Douglasville. It does not contain the word Douglasville.",
+   "recommendation": "Move that link to the Palmetto plant (CCO06) if it is not already there, and keep the Douglasville news article for this plant.",
+   "note": "The check on the page text for Douglasville failed. The other existing status link, a BLDUP article from May 6, 2026 at https://www.bldup.com/posts/microsoft-advances-vertical-construction-on-douglasville-data-center-campus-amid-surging-ai-demand, passes but is paywalled past its headline.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://permitsearch.gaepd.org/permit.aspx?id=PDF-ON-29541",
+   "used_for": [
+    "Status Detail",
+    "Number Of Engines",
+    "Fuel",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Permit narrative read in full as text."
+  },
+  {
+   "url": "https://permitsearch.gaepd.org/permit.aspx?id=PDF-OP-29541",
+   "used_for": [
+    "Fuel",
+    "Number Of Engines"
+   ],
+   "outcome": "verified",
+   "note": "Newest permit amendment."
+  },
+  {
+   "url": "https://local.microsoft.com/blog/palmetto-datacenter-construction-update/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Loads but is about Palmetto."
+  }
+ ]
+}

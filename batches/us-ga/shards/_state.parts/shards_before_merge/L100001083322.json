@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "plant_id": "L100001083322",
+  "plant_name": "Georgia Power IRP CT power station 9",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T23:50:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094101",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Status Detail": {
+     "value": "The 2025 Georgia Power resource plan (docket 56002, filed in 2025) carries dual-fuel combustion turbines as a placeholder for new fleet expansion, with no site chosen.\n\nhttps://web.archive.org/web/20260705181147/https://www.georgiapower.com/content/dam/georgia-power/pdfs/company-pdfs/2025-Integrated-Resource-Plan.pdf",
+     "refs": [
+      "https://web.archive.org/web/20260705181147/https://www.georgiapower.com/content/dam/georgia-power/pdfs/company-pdfs/2025-Integrated-Resource-Plan.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20260705181147/https://www.georgiapower.com/content/dam/georgia-power/pdfs/company-pdfs/2025-Integrated-Resource-Plan.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open https://web.archive.org/web/20260705181147/https://www.georgiapower.com/content/dam/georgia-power/pdfs/company-pdfs/2025-Integrated-Resource-Plan.pdf and go to the technology screening section. The sentence 'the technologies that passed initial screening ... include NGCC, dual-fuel CT with SCR (oil-fueled in winter)' shows the combustion turbine is a planning resource. The plan gives no site or month for this placeholder. The announced step is dated 2025.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "",
+       "period_note": "The plan names no month for this placeholder; the plan was filed in 2025 under docket 56002.",
+       "sources": [
+        "https://web.archive.org/web/20260705181147/https://www.georgiapower.com/content/dam/georgia-power/pdfs/company-pdfs/2025-Integrated-Resource-Plan.pdf"
+       ],
+       "note": "The 2025 resource plan carries dual-fuel combustion turbines as new fleet expansion."
+      }
+     ],
+     "irp": true
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://web.archive.org/web/20260705181147/https://www.georgiapower.com/content/dam/georgia-power/pdfs/company-pdfs/2025-Integrated-Resource-Plan.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20260705181147/https://www.georgiapower.com/content/dam/georgia-power/pdfs/company-pdfs/2025-Integrated-Resource-Plan.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The archived plan at https://web.archive.org/web/20260705181147/https://www.georgiapower.com/content/dam/georgia-power/pdfs/company-pdfs/2025-Integrated-Resource-Plan.pdf treats dual-fuel combustion turbines as capacity resources for the utility's system in the technology screening section, not as backup for a customer site.",
+     "irp": true
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model (placeholder with no site or turbine chosen; the plan names only 'dual-fuel CT with SCR')",
+    "City (no document places this placeholder; GEM's point is an approximate stand-in)",
+    "Latitude, Longitude (no address or site found in the plan, the Southern queue harvest, which has no match, or the air permit index)"
+   ],
+   "notes": "This is a placeholder for a combustion turbine in Georgia Power's 2025 resource plan with no site, owner entity or turbine chosen. Start year 2039 and 900 MW are unchanged. I read the plan's text at https://web.archive.org/web/20260705181147/https://www.georgiapower.com/content/dam/georgia-power/pdfs/company-pdfs/2025-Integrated-Resource-Plan.pdf but its capacity table by plant lives in a technical appendix workbook inside a zip on the commission site, which I could not open here."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094101",
+   "concern_type": "location",
+   "question": "Should this placeholder keep its approximate point near Canton?",
+   "finding": "No document places the plant. The plan lists only a generic dual-fuel combustion turbine and the Southern queue has no matching entry.",
+   "recommendation": "Leave the point and the approximate accuracy as they are and leave City blank until Georgia Power names a site.",
+   "note": "Searched the archived plan at https://web.archive.org/web/20260705181147/https://www.georgiapower.com/content/dam/georgia-power/pdfs/company-pdfs/2025-Integrated-Resource-Plan.pdf, the Southern queue harvest and the EPD air permit index. Nothing names a site.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://web.archive.org/web/20260705181147/https://www.georgiapower.com/content/dam/georgia-power/pdfs/company-pdfs/2025-Integrated-Resource-Plan.pdf",
+   "used_for": [
+    "Status Detail",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy; verified plant-name-free text on the technology screening. Live address returns 404."
+  },
+  {
+   "url": "https://psc.ga.gov/search/facts-document/?documentId=221233",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "failed",
+   "note": "Detail page for a zip download; text check failed."
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "plant_id": "L100001083348",
+  "plant_name": "Georgia Power IRP CC power station 15",
+  "state": "Georgia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T23:45:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094140",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Status Detail": {
+     "value": "January 2025: Georgia Power filed its 2025 Integrated Resource Plan with the Georgia Public Service Commission in docket 56002. The plan's capacity expansion workbook adds 540 MW of combined cycle capacity with carbon capture in 2038 as a generic resource with no named site.",
+     "refs": [
+      "https://psc.ga.gov/search/facts-document/?documentId=221233",
+      "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+     ],
+     "verifications": [
+      {
+       "url": "https://psc.ga.gov/search/facts-document/?documentId=221233",
+       "ok": true,
+       "contains_value": true,
+       "name_found": false,
+       "note": "The commission page says 2025 Integrated Resource Plan, docket 56002, filed 1/31/2025. The plant name does not appear because the plan lists a generic resource."
+      },
+      {
+       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406",
+       "ok": true,
+       "contains_value": true,
+       "name_found": false,
+       "note": "The file is a zip of the plan. I downloaded it and opened the workbook and the technology file myself, because the checking tool cannot read inside a zip. The plant name does not appear because the plan lists a generic resource."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "irp": true,
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "January",
+       "sources": [
+        "https://psc.ga.gov/search/facts-document/?documentId=221233"
+       ],
+       "note": "The commission's document page shows the 2025 Integrated Resource Plan was filed on 1/31/2025."
+      }
+     ],
+     "note": "This is the dated start of the announced step.\n\nStatus and date:\n- Open the commission's document page at https://psc.ga.gov/search/facts-document/?documentId=221233. It is titled '2025 Integrated Resource Plan' in docket 56002, and the fields 'Filed Date' and 'Received Date' both read 1/31/2025.\n- So the unit reached the announced step in January 2025, when the plan that lists it was filed.\n- The commission voted to approve the plan in July 2025. The status stays announced because the plan lists generic capacity with no site, permit or contract.\n\nCapacity and year:\n- In the zip, open the folder 'Technical Appendix Volume 2 PUBLIC DISCLOSURE', then '2 Resource Mix Study PUBLIC DISCLOSURE', then the workbook 'Capacity Expansion Plans - 2025 IRP.xlsx'. On the tab '111-MG0 GPC', the incremental column 'CC w/ CCS - Local' for the year 2038 reads 540. That matches this plant's 540 MW and start year 2038. The tab names no site and no plant.\n\nLatest Activity:\n- I left it alone. No report exists for this placeholder apart from the plan filing and the July 2025 commission order, and neither describes a project at a site."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "not found",
+     "refs": [
+      "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+     ],
+     "verifications": [
+      {
+       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406",
+       "ok": true,
+       "contains_value": true,
+       "name_found": false,
+       "note": "The file is a zip of the plan. I downloaded it and opened the workbook and the technology file myself, because the checking tool cannot read inside a zip. The plant name does not appear because the plan lists a generic resource."
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "irp": true,
+     "note": "The plan does not name a turbine maker or model, so the value stays 'not found'.\n\nWhere I looked:\n- Open https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406 and then the folder 'Technical Appendix Volume 2 PUBLIC DISCLOSURE', subfolder '1 Technology Screening & Application Standards PUBLIC DISCLOSURE', file '2025 IRP Technology Screening PUBLIC DISCLOSURE.docx'. The table of technology standards has a column '1x1 Combined-Cycle (CC) - Gas Only' and a section for 'Combined Cycle with Carbon Capture and Sequestration (CC w CCS)'. Neither names a manufacturer.\n- The plan's Main Document PDF has 167 pages and names a General Electric 7FA.05 only for the existing McIntosh units 10 and 11 upgrade, which is not this placeholder.\n- The commission document page https://psc.ga.gov/search/facts-document/?documentId=221233 shows only the filing record."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+     ],
+     "verifications": [
+      {
+       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406",
+       "ok": true,
+       "contains_value": true,
+       "name_found": false,
+       "note": "The file is a zip of the plan. I downloaded it and opened the workbook and the technology file myself, because the checking tool cannot read inside a zip. The plant name does not appear because the plan lists a generic resource."
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "irp": true,
+     "note": "The plan treats this capacity as a grid resource for the whole Georgia Power system, not as a backup supply for one customer, so Backup Power stays no.\n\nWhere to find it:\n- Open https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406 and then the Resource Mix Study file '2025 IRP Resource Mix Study PUBLIC DISCLOSURE.docx' in the folder '2 Resource Mix Study PUBLIC DISCLOSURE'. It says the generic expansion plan is selected 'to minimize revenue requirements while complying with reliability criteria', which means it serves the whole system.\n- The Technology Screening file in the folder named in the equipment note describes combined cycle units as part of the system fleet.\n- No document names a customer site for this unit."
+    }
+   },
+   "not_found": [
+    "City",
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "Latest Activity"
+   ],
+   "notes": "This is a generic placeholder from Georgia Power's 2025 resource plan, not a named project. The plan gives 540 MW in 2038 and no site, owner detail, turbine maker or permit. Capacity, start year, technology, fuel and owner already match the plan's workbook, so I did not restate them."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094140",
+   "concern_type": "location",
+   "question": "Where is Georgia Power IRP CC power station 15 sited, if anywhere?",
+   "finding": "Georgia Power's 2025 resource plan lists this 540 MW unit for 2038 with no site. GEM's point at 34.23989, -84.08982 is not backed by any document I could open.",
+   "recommendation": "Leave the point and the approximate accuracy as they are, and leave City blank until Georgia Power names a site.",
+   "note": "Where I looked:\n- The plan's capacity expansion workbook at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406, tab '111-MG0 GPC', gives only year and megawatts by technology.\n- The Main Document PDF in the same zip, 167 pages, names sites only for existing plants such as McIntosh, Scherer, Bowen and Yates.\n- The Georgia Power certification filings in dockets 56298 and 56310 name the 2029 to 2031 projects. None of them has this capacity and year.\n- I did not look at satellite imagery, because no address, parcel or plant name exists to check against.\n- The placeholder list on the US IRPs tab says Sierra Club comments asked for these plants. That tab gives no site either.",
+   "refs": [
+    "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001094140",
+   "concern_type": "Fuel",
+   "question": "Should this combined cycle placeholder list fuel oil as well as gas?",
+   "finding": "GEM lists fossil gas and fuel oil. The plan's technology table calls the combined cycle option 'Gas Only'.",
+   "recommendation": "Change Fuel to fossil gas: natural gas, unless a reviewer wants to keep oil for the generic placeholder. The oil assumption in the plan applies only to the combustion turbine option.",
+   "note": "Where to find it:\n- Open https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406 and then the Technology Screening file in folder '1 Technology Screening & Application Standards PUBLIC DISCLOSURE'. The technology table column heading reads '1x1 Combined-Cycle (CC) - Gas Only'.\n- The combustion turbine column in the same table reads 'Oil Winter'.\n- The Resource Mix Study says the dual-fuel oil assumption is for combustion turbines: 'generic CTs dispatch oil during the winter months'.\n- I did not change Fuel, because GEM's current value may follow the plan workbook labels.",
+   "refs": [
+    "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+   ],
+   "proposed_value": {
+    "Fuel": "fossil gas: natural gas"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406",
+   "used_for": [
+    "Status Detail",
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Zip of the 2025 plan. Downloaded and opened by hand. Workbook tab 111-MG0 GPC, Technology Screening and Resource Mix Study files read."
+  },
+  {
+   "url": "https://psc.ga.gov/search/facts-document/?documentId=221233",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Commission document page, filed 1/31/2025."
+  }
+ ]
+}

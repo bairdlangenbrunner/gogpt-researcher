@@ -41,6 +41,10 @@ Scope tag `us-ga`. This note covers the US state, never the country of Georgia. 
 
 - Whether the placeholders become real projects or stay placeholders.
 - The missing numbers, combined cycle 3, 6, 7 and 8 and combustion turbine 1 to 3, which the IRP tab says were treated as shelved or excluded.
-- The address of the EPD public notice page, the Georgia Transmission and Oglethorpe queue, and the EPA RBLC database.
-- Whether the Georgia Secretary of State business search can be read by a script.
-- The Heard, Monroe and Talbot county sites did not connect on the first try.
+- The Georgia Transmission and TVA queues have no public file. A person exports them from the OASIS application, or the sweep uses the Southern queue and interconnection.fyi numbers as leads only.
+- The EPA RBLC table for Georgia needs a person to export it.
+- Docket 56003 is the demand-side plan, not the certification. The roughly 10 GW certification is in dockets 56298 and 56310, with the order filed 2025-12-30.
+- The EPD public notice page lists only the newest notices. Older weeks are PDFs at `epd.georgia.gov/document/document/pa<MMYY>-<n>/download`.
+- The Georgia Secretary of State search works through `scopes/us-ga/sos_lookup.py`.
+- Local bodies no script reads are listed in the not-scripted section of the local records harvest. Heard, Monroe and Talbot counties have the corrected sites `heardcountyga.com`, `monroecoga.org` and `talbotcountyga.org`.
+- Leads to settle: Amazon Data Services ATL057, ATL068, ATL078 and ATL089, the two Google sites, Aligned ATL01, Vantage GA1 and GA2, Edged Atlanta, Project Lighthouse, Walton Bainbridge Power Facility, Genpower McIntosh, Bobby C. Smith Jr. Energy Facility, Rumble Road Energy Facility, Live Oaks Power Plant, Paul Creek Energy Center and County Line Power, all with EPD facility IDs in the permit harvest.

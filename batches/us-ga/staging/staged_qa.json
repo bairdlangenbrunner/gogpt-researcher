@@ -1,0 +1,1752 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "Georgia",
+      "postal": "ga",
+      "kind": "state",
+      "slug": "georgia",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-11T00:28:29-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 75
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100001094079",
+      "concern_type": "Owner(s)",
+      "question": "Should the owner be DCB Atlanta West, LLC instead of Lda?",
+      "finding": "The permit at https://air.gaepd.org/Permits/View/OP-29723 names the applicant as 'DCB Atlanta West, LLC'. GEM shows 'DCB Atlanta West Lda'. Lda is a Portuguese company suffix.",
+      "recommendation": "Change the owner to DCB Atlanta West, LLC [100%] if the entity system has or can take that name.",
+      "refs": {
+        "links": [
+          "https://air.gaepd.org/Permits/View/OP-29723"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "DCB Atlanta West, LLC [100%]"
+      },
+      "gem_plant_id": "L100001083305",
+      "plant_name": "DCB Atlanta West Data Center power station",
+      "country": "United States",
+      "unit_name": "EG01-EG76",
+      "fields": {},
+      "researcher_notes": "entity_lookup.py found neither spelling locally. Source: https://air.gaepd.org/Permits/View/OP-29723, first page, applicant line.",
+      "record_id": "L100001083305:G100001094079:qa-owner-s-1",
+      "checks": [
+        10,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001074189",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Enon Grove go from four units of 425 MW to the eight turbines of the October 2026 permit revision?",
+      "finding": "A state notice of October 2026 lists application 30400, 'Installation of eight (8) simple-cycle turbines. Revision of Application No. 29699', which was for four. The owner says the plant could generate up to 2,000 MW, and two Southern Company queue requests at the Tenaska Georgia substation total 2,005 MW for December 2031, but no document gives a rating per turbine.",
+      "recommendation": "Keep the four units until the narrative for application 30400 is posted, then replace them with eight units at the rating it states, about 250 MW each if it gives only the 2,000 MW total.",
+      "refs": {
+        "links": [
+          "https://tenaskaenongrove.com/blog/case_study/update-on-enon-grove-generating-station/",
+          "https://epd.georgia.gov/document/document/pa1026-4/download"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001064457",
+      "plant_name": "Enon Grove Generating Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Sources:\n- State notice at https://epd.georgia.gov/document/document/pa1026-4/download, Heard County, Tenaska Enon Grove Generating Station, application 30400.\n- Earlier notice at https://epd.georgia.gov/document/document/pa0525-3/download listed four turbines for application 29699.\n- Owner update at https://tenaskaenongrove.com/blog/case_study/update-on-enon-grove-generating-station/ says 'the plant would be able to generate up to 2,000 megawatts (MW) of power'.\n- The queue values come from the public copy at interconnection.fyi and Southern's own report, which cannot be cited. The Tenaska purchase agreement in the certification order is for the existing Tenaska Georgia plant, not Enon Grove.",
+      "record_id": "L100001064457:G100001074189:qa-capacity-mw-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001074189",
+      "concern_type": "location",
+      "question": "Can the Enon Grove site point be made exact?",
+      "finding": "The only address found is 'Enon Grove Road, Franklin, 30217' in the EPD notice. The geocoder found no match for it. The owner's site shows only a rendering with no coordinates.",
+      "recommendation": "Leave the point as approximate. Revisit after the Heard County Special Use Permit packet, which should carry a site plan, is published.",
+      "refs": {
+        "links": [
+          "https://epd.georgia.gov/document/document/pa1026-4/download"
+        ]
+      },
+      "gem_plant_id": "L100001064457",
+      "plant_name": "Enon Grove Generating Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Sources searched: the EPD notice at https://epd.georgia.gov/document/document/pa1026-4/download, the owner's site at https://tenaskaenongrove.com/, its news and FAQ pages, and the geocoder. No parcel number or coordinates were found. No satellite look was done because no better point exists.",
+      "record_id": "L100001064457:G100001074189:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001094129",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a dated announcement for this placeholder combined cycle unit?",
+      "finding": "I searched and found no document that dates this unit's announcement or names a site, turbine, or city. The commission filing and the 2025 plan list it only as a future resource without a site.",
+      "recommendation": "Leave the unit as it is. Resolve it to a named project only if the 2025 certification filings or a queue entry name one.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083338",
+      "plant_name": "Georgia Power IRP CC power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Searched: the Georgia Power resource plan filing at https://psc.ga.gov/search/facts-document/?documentId=221233 (a bundle of files; the verifier could not find '630' in the page text), the harvested copies of the plan and the certification filings, the Georgia Power queue listing for this county-less plant, and a web search for a 630 MW combined cycle unit with a 2037 date. None named this unit. The statewide resource-plan review covers the plan tables in full.",
+      "record_id": "L100001083338:G100001094129:qa-validation-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094129",
+      "concern_type": "location",
+      "question": "Where is the Georgia Power placeholder combined cycle plant 1 sited?",
+      "finding": "No document places it. GEM's point is a placeholder.",
+      "recommendation": "Leave the point as it is and keep the plant as a placeholder.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083338",
+      "plant_name": "Georgia Power IRP CC power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Searched the plan, certification filings and queue harvest. No address or county appears.",
+      "record_id": "L100001083338:G100001094129:qa-location-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094134",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document name the turbine maker for this planned combined cycle?",
+      "finding": "I read the Georgia Power 2025 integrated resource plan files and the technology screening document. They describe a generic 1x1 combined cycle, gas only, and name no turbine maker or model.",
+      "recommendation": "Leave Equipment Manufacturer/Model as not found until the utility files an air permit or certificate request for a real site.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083343",
+      "plant_name": "Georgia Power IRP CC power station 10",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked: the zip at https://psc.ga.gov/search/facts-document/?documentId=221233 (Technical Appendix Volume 2, folder 1 Technology Screening and Application Standards, which lists '1x1 Combined-Cycle (CC) - Gas Only', and folder 2 Resource Mix Study). The filings at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221826/102953 and the plan documents saved from the same docket also name no maker. Nothing was found.",
+      "record_id": "L100001083343:G100001094134:qa-validation-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094134",
+      "concern_type": "location",
+      "question": "Can this planned plant be placed at a real site?",
+      "finding": "The plan names no site for this resource. GEM's point is a placeholder near Atlanta in Fulton County.",
+      "recommendation": "Leave the point and the City blank until a site is named in an air permit, a certificate request or a county record.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083343",
+      "plant_name": "Georgia Power IRP CC power station 10",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked: the plan workbook at https://psc.ga.gov/search/facts-document/?documentId=221233 (no site column), the reverse geocode of GEM's point (Atlanta in Fulton County), and the harvested permit and local records for Georgia. None names this resource. Pin link: https://www.google.com/maps/search/?api=1&query=33.78336,-84.49655",
+      "record_id": "L100001083343:G100001094134:qa-location-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094134",
+      "concern_type": "Fuel",
+      "question": "Should the fuel be natural gas only for this combined cycle?",
+      "finding": "The plan's technology screening lists the combined cycle as '1x1 Combined-Cycle (CC) - Gas Only'. The dual fuel with oil in winter applies to the combustion turbines. The database shows natural gas and fuel oil.",
+      "recommendation": "Change Fuel to 'fossil gas: natural gas' unless a reviewer knows of a plan for oil backup at this unit.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "proposed_value": {
+        "Fuel": "fossil gas: natural gas"
+      },
+      "gem_plant_id": "L100001083343",
+      "plant_name": "Georgia Power IRP CC power station 10",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open https://psc.ga.gov/search/facts-document/?documentId=221233, then Technical Appendix Volume 2, folder 1 Technology Screening and Application Standards, the Word file 2025 IRP Technology Screening. The heading '1x1 Combined-Cycle (CC) - Gas Only' is in the technology list. The Resource Mix Study says 'dual-fuel CT with SCR (oil-fueled in winter)' for the turbines only.",
+      "record_id": "L100001083343:G100001094134:qa-fuel-3",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094134",
+      "concern_type": "notes_cleanup",
+      "question": "Should the old Status Detail text about combustion turbines be removed?",
+      "finding": "The existing Status Detail says dual-fuel combustion turbines with selective catalytic reduction are available from 2029. This unit is a combined cycle, so the sentence describes a different technology.",
+      "recommendation": "Remove the old sentence by hand, or keep it if it is wanted as background.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083343",
+      "plant_name": "Georgia Power IRP CC power station 10",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The new Status Detail line was added above it and the old text was left as is. The old sentence comes from the Resource Mix Study at https://psc.ga.gov/search/facts-document/?documentId=221233.",
+      "record_id": "L100001083343:G100001094134:qa-notes-cleanup-4",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094135",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document name the turbine maker for this planned combined cycle?",
+      "finding": "I read the Georgia Power 2025 integrated resource plan files and the technology screening document. They describe a generic 1x1 combined cycle, gas only, and name no turbine maker or model.",
+      "recommendation": "Leave Equipment Manufacturer/Model as not found until the utility files an air permit or certificate request for a real site.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083344",
+      "plant_name": "Georgia Power IRP CC power station 11",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked: the zip at https://psc.ga.gov/search/facts-document/?documentId=221233 (Technical Appendix Volume 2, folder 1 Technology Screening and Application Standards, which lists '1x1 Combined-Cycle (CC) - Gas Only', and folder 2 Resource Mix Study). The filings at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221826/102953 and the plan documents saved from the same docket also name no maker. Nothing was found.",
+      "record_id": "L100001083344:G100001094135:qa-validation-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094135",
+      "concern_type": "location",
+      "question": "Can this planned plant be placed at a real site?",
+      "finding": "The plan names no site for this resource. GEM's point is a placeholder near Brookhaven in DeKalb County.",
+      "recommendation": "Leave the point and the City blank until a site is named in an air permit, a certificate request or a county record.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083344",
+      "plant_name": "Georgia Power IRP CC power station 11",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked: the plan workbook at https://psc.ga.gov/search/facts-document/?documentId=221233 (no site column), the reverse geocode of GEM's point (Brookhaven in DeKalb County), and the harvested permit and local records for Georgia. None names this resource. Pin link: https://www.google.com/maps/search/?api=1&query=33.89714,-84.32276",
+      "record_id": "L100001083344:G100001094135:qa-location-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094135",
+      "concern_type": "Fuel",
+      "question": "Should the fuel be natural gas only for this combined cycle?",
+      "finding": "The plan's technology screening lists the combined cycle as '1x1 Combined-Cycle (CC) - Gas Only'. The dual fuel with oil in winter applies to the combustion turbines. The database shows natural gas and fuel oil.",
+      "recommendation": "Change Fuel to 'fossil gas: natural gas' unless a reviewer knows of a plan for oil backup at this unit.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "proposed_value": {
+        "Fuel": "fossil gas: natural gas"
+      },
+      "gem_plant_id": "L100001083344",
+      "plant_name": "Georgia Power IRP CC power station 11",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open https://psc.ga.gov/search/facts-document/?documentId=221233, then Technical Appendix Volume 2, folder 1 Technology Screening and Application Standards, the Word file 2025 IRP Technology Screening. The heading '1x1 Combined-Cycle (CC) - Gas Only' is in the technology list. The Resource Mix Study says 'dual-fuel CT with SCR (oil-fueled in winter)' for the turbines only.",
+      "record_id": "L100001083344:G100001094135:qa-fuel-3",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094135",
+      "concern_type": "notes_cleanup",
+      "question": "Should the old Status Detail text about combustion turbines be removed?",
+      "finding": "The existing Status Detail says dual-fuel combustion turbines with selective catalytic reduction are available from 2029. This unit is a combined cycle, so the sentence describes a different technology.",
+      "recommendation": "Remove the old sentence by hand, or keep it if it is wanted as background.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083344",
+      "plant_name": "Georgia Power IRP CC power station 11",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The new Status Detail line was added above it and the old text was left as is. The old sentence comes from the Resource Mix Study at https://psc.ga.gov/search/facts-document/?documentId=221233.",
+      "record_id": "L100001083344:G100001094135:qa-notes-cleanup-4",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094136",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document name the turbine maker for this planned combined cycle?",
+      "finding": "I read the Georgia Power 2025 integrated resource plan files and the technology screening document. They describe a generic 1x1 combined cycle, gas only, and name no turbine maker or model.",
+      "recommendation": "Leave Equipment Manufacturer/Model as not found until the utility files an air permit or certificate request for a real site.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083345",
+      "plant_name": "Georgia Power IRP CC power station 12",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked: the zip at https://psc.ga.gov/search/facts-document/?documentId=221233 (Technical Appendix Volume 2, folder 1 Technology Screening and Application Standards, which lists '1x1 Combined-Cycle (CC) - Gas Only', and folder 2 Resource Mix Study). The filings at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221826/102953 and the plan documents saved from the same docket also name no maker. Nothing was found.",
+      "record_id": "L100001083345:G100001094136:qa-validation-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094136",
+      "concern_type": "location",
+      "question": "Can this planned plant be placed at a real site?",
+      "finding": "The plan names no site for this resource. GEM's point is a placeholder near Cobb County.",
+      "recommendation": "Leave the point and the City blank until a site is named in an air permit, a certificate request or a county record.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083345",
+      "plant_name": "Georgia Power IRP CC power station 12",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked: the plan workbook at https://psc.ga.gov/search/facts-document/?documentId=221233 (no site column), the reverse geocode of GEM's point (Cobb County), and the harvested permit and local records for Georgia. None names this resource. Pin link: https://www.google.com/maps/search/?api=1&query=33.98624,-84.61799",
+      "record_id": "L100001083345:G100001094136:qa-location-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094136",
+      "concern_type": "Fuel",
+      "question": "Should the fuel be natural gas only for this combined cycle?",
+      "finding": "The plan's technology screening lists the combined cycle as '1x1 Combined-Cycle (CC) - Gas Only'. The dual fuel with oil in winter applies to the combustion turbines. The database shows natural gas and fuel oil.",
+      "recommendation": "Change Fuel to 'fossil gas: natural gas' unless a reviewer knows of a plan for oil backup at this unit.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "proposed_value": {
+        "Fuel": "fossil gas: natural gas"
+      },
+      "gem_plant_id": "L100001083345",
+      "plant_name": "Georgia Power IRP CC power station 12",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open https://psc.ga.gov/search/facts-document/?documentId=221233, then Technical Appendix Volume 2, folder 1 Technology Screening and Application Standards, the Word file 2025 IRP Technology Screening. The heading '1x1 Combined-Cycle (CC) - Gas Only' is in the technology list. The Resource Mix Study says 'dual-fuel CT with SCR (oil-fueled in winter)' for the turbines only.",
+      "record_id": "L100001083345:G100001094136:qa-fuel-3",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094136",
+      "concern_type": "notes_cleanup",
+      "question": "Should the old Status Detail text about combustion turbines be removed?",
+      "finding": "The existing Status Detail says dual-fuel combustion turbines with selective catalytic reduction are available from 2029. This unit is a combined cycle, so the sentence describes a different technology.",
+      "recommendation": "Remove the old sentence by hand, or keep it if it is wanted as background.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083345",
+      "plant_name": "Georgia Power IRP CC power station 12",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The new Status Detail line was added above it and the old text was left as is. The old sentence comes from the Resource Mix Study at https://psc.ga.gov/search/facts-document/?documentId=221233.",
+      "record_id": "L100001083345:G100001094136:qa-notes-cleanup-4",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094137",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document name the turbine maker for this planned combined cycle?",
+      "finding": "I read the Georgia Power 2025 integrated resource plan files and the technology screening document. They describe a generic 1x1 combined cycle, gas only, and name no turbine maker or model.",
+      "recommendation": "Leave Equipment Manufacturer/Model as not found until the utility files an air permit or certificate request for a real site.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083346",
+      "plant_name": "Georgia Power IRP CC power station 13",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked: the zip at https://psc.ga.gov/search/facts-document/?documentId=221233 (Technical Appendix Volume 2, folder 1 Technology Screening and Application Standards, which lists '1x1 Combined-Cycle (CC) - Gas Only', and folder 2 Resource Mix Study). The filings at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221826/102953 and the plan documents saved from the same docket also name no maker. Nothing was found.",
+      "record_id": "L100001083346:G100001094137:qa-validation-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094137",
+      "concern_type": "location",
+      "question": "Can this planned plant be placed at a real site?",
+      "finding": "The plan names no site for this resource. GEM's point is a placeholder near Clayton County.",
+      "recommendation": "Leave the point and the City blank until a site is named in an air permit, a certificate request or a county record.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083346",
+      "plant_name": "Georgia Power IRP CC power station 13",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked: the plan workbook at https://psc.ga.gov/search/facts-document/?documentId=221233 (no site column), the reverse geocode of GEM's point (Clayton County), and the harvested permit and local records for Georgia. None names this resource. Pin link: https://www.google.com/maps/search/?api=1&query=33.58704,-84.3862",
+      "record_id": "L100001083346:G100001094137:qa-location-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094137",
+      "concern_type": "Fuel",
+      "question": "Should the fuel be natural gas only for this combined cycle?",
+      "finding": "The plan's technology screening lists the combined cycle as '1x1 Combined-Cycle (CC) - Gas Only'. The dual fuel with oil in winter applies to the combustion turbines. The database shows natural gas and fuel oil.",
+      "recommendation": "Change Fuel to 'fossil gas: natural gas' unless a reviewer knows of a plan for oil backup at this unit.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "proposed_value": {
+        "Fuel": "fossil gas: natural gas"
+      },
+      "gem_plant_id": "L100001083346",
+      "plant_name": "Georgia Power IRP CC power station 13",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open https://psc.ga.gov/search/facts-document/?documentId=221233, then Technical Appendix Volume 2, folder 1 Technology Screening and Application Standards, the Word file 2025 IRP Technology Screening. The heading '1x1 Combined-Cycle (CC) - Gas Only' is in the technology list. The Resource Mix Study says 'dual-fuel CT with SCR (oil-fueled in winter)' for the turbines only.",
+      "record_id": "L100001083346:G100001094137:qa-fuel-3",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094137",
+      "concern_type": "notes_cleanup",
+      "question": "Should the old Status Detail text about combustion turbines be removed?",
+      "finding": "The existing Status Detail says dual-fuel combustion turbines with selective catalytic reduction are available from 2029. This unit is a combined cycle, so the sentence describes a different technology.",
+      "recommendation": "Remove the old sentence by hand, or keep it if it is wanted as background.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083346",
+      "plant_name": "Georgia Power IRP CC power station 13",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The new Status Detail line was added above it and the old text was left as is. The old sentence comes from the Resource Mix Study at https://psc.ga.gov/search/facts-document/?documentId=221233.",
+      "record_id": "L100001083346:G100001094137:qa-notes-cleanup-4",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094138",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document name the turbine maker for this planned combined cycle?",
+      "finding": "I read the Georgia Power 2025 integrated resource plan files and the technology screening document. They describe a generic 1x1 combined cycle, gas only, and name no turbine maker or model.",
+      "recommendation": "Leave Equipment Manufacturer/Model as not found until the utility files an air permit or certificate request for a real site.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083347",
+      "plant_name": "Georgia Power IRP CC power station 14",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked: the zip at https://psc.ga.gov/search/facts-document/?documentId=221233 (Technical Appendix Volume 2, folder 1 Technology Screening and Application Standards, which lists '1x1 Combined-Cycle (CC) - Gas Only', and folder 2 Resource Mix Study). The filings at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221826/102953 and the plan documents saved from the same docket also name no maker. Nothing was found.",
+      "record_id": "L100001083347:G100001094138:qa-validation-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094138",
+      "concern_type": "location",
+      "question": "Can this planned plant be placed at a real site?",
+      "finding": "The plan names no site for this resource. GEM's point is a placeholder near Henry County.",
+      "recommendation": "Leave the point and the City blank until a site is named in an air permit, a certificate request or a county record.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083347",
+      "plant_name": "Georgia Power IRP CC power station 14",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked: the plan workbook at https://psc.ga.gov/search/facts-document/?documentId=221233 (no site column), the reverse geocode of GEM's point (Henry County), and the harvested permit and local records for Georgia. None names this resource. Pin link: https://www.google.com/maps/search/?api=1&query=33.44846,-84.22838",
+      "record_id": "L100001083347:G100001094138:qa-location-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094138",
+      "concern_type": "Fuel",
+      "question": "Should the fuel be natural gas only for this combined cycle?",
+      "finding": "The plan's technology screening lists the combined cycle as '1x1 Combined-Cycle (CC) - Gas Only'. The dual fuel with oil in winter applies to the combustion turbines. The database shows natural gas and fuel oil.",
+      "recommendation": "Change Fuel to 'fossil gas: natural gas' unless a reviewer knows of a plan for oil backup at this unit.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "proposed_value": {
+        "Fuel": "fossil gas: natural gas"
+      },
+      "gem_plant_id": "L100001083347",
+      "plant_name": "Georgia Power IRP CC power station 14",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open https://psc.ga.gov/search/facts-document/?documentId=221233, then Technical Appendix Volume 2, folder 1 Technology Screening and Application Standards, the Word file 2025 IRP Technology Screening. The heading '1x1 Combined-Cycle (CC) - Gas Only' is in the technology list. The Resource Mix Study says 'dual-fuel CT with SCR (oil-fueled in winter)' for the turbines only.",
+      "record_id": "L100001083347:G100001094138:qa-fuel-3",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094138",
+      "concern_type": "notes_cleanup",
+      "question": "Should the old Status Detail text about combustion turbines be removed?",
+      "finding": "The existing Status Detail says dual-fuel combustion turbines with selective catalytic reduction are available from 2029. This unit is a combined cycle, so the sentence describes a different technology.",
+      "recommendation": "Remove the old sentence by hand, or keep it if it is wanted as background.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083347",
+      "plant_name": "Georgia Power IRP CC power station 14",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The new Status Detail line was added above it and the old text was left as is. The old sentence comes from the Resource Mix Study at https://psc.ga.gov/search/facts-document/?documentId=221233.",
+      "record_id": "L100001083347:G100001094138:qa-notes-cleanup-4",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094138",
+      "concern_type": "Capacity (MW)",
+      "question": "Where does the 270 MW in 2037 come from?",
+      "finding": "The plan workbook shows 630 MW of combined cycle in 2037 on tab 111-MG0 GPC, and that 630 MW is already station 1. No 270 MW row exists for 2037.",
+      "recommendation": "Ask the project manager where 270 MW came from. If nothing supports it, treat this record as not backed by the plan and consider removing it.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001083347",
+      "plant_name": "Georgia Power IRP CC power station 14",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Row 18 of tab 111-MG0 GPC in Capacity Expansion Plans - 2025 IRP.xlsx at https://psc.ga.gov/search/facts-document/?documentId=221233 shows year 2037 and 630 MW. Other tabs for 2037 show 900, 300 and 210 MW of combined cycle, none is 270. No capacity or start year is staged for this plant.",
+      "record_id": "L100001083347:G100001094138:qa-capacity-mw-5",
+      "checks": [
+        10,
+        37
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094140",
+      "concern_type": "location",
+      "question": "Where is Georgia Power IRP CC power station 15 sited, if anywhere?",
+      "finding": "Georgia Power's 2025 resource plan lists this 540 MW unit for 2038 with no site. GEM's point at 34.23989, -84.08982 is not backed by any document I could open.",
+      "recommendation": "Leave the point and the approximate accuracy as they are, and leave City blank until Georgia Power names a site.",
+      "refs": {
+        "links": [
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001083348",
+      "plant_name": "Georgia Power IRP CC power station 15",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The plan's capacity expansion workbook at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406, tab '111-MG0 GPC', gives only year and megawatts by technology.\n- The Main Document PDF in the same zip, 167 pages, names sites only for existing plants such as McIntosh, Scherer, Bowen and Yates.\n- The Georgia Power certification filings in dockets 56298 and 56310 name the 2029 to 2031 projects. None of them has this capacity and year.\n- I did not look at satellite imagery, because no address, parcel or plant name exists to check against.\n- The placeholder list on the US IRPs tab says Sierra Club comments asked for these plants. That tab gives no site either.",
+      "record_id": "L100001083348:G100001094140:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094140",
+      "concern_type": "Fuel",
+      "question": "Should this combined cycle placeholder list fuel oil as well as gas?",
+      "finding": "GEM lists fossil gas and fuel oil. The plan's technology table calls the combined cycle option 'Gas Only'.",
+      "recommendation": "Change Fuel to fossil gas: natural gas, unless a reviewer wants to keep oil for the generic placeholder. The oil assumption in the plan applies only to the combustion turbine option.",
+      "refs": {
+        "links": [
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+        ]
+      },
+      "proposed_value": {
+        "Fuel": "fossil gas: natural gas"
+      },
+      "gem_plant_id": "L100001083348",
+      "plant_name": "Georgia Power IRP CC power station 15",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where to find it:\n- Open https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406 and then the Technology Screening file in folder '1 Technology Screening & Application Standards PUBLIC DISCLOSURE'. The technology table column heading reads '1x1 Combined-Cycle (CC) - Gas Only'.\n- The combustion turbine column in the same table reads 'Oil Winter'.\n- The Resource Mix Study says the dual-fuel oil assumption is for combustion turbines: 'generic CTs dispatch oil during the winter months'.\n- I did not change Fuel, because GEM's current value may follow the plan workbook labels.",
+      "record_id": "L100001083348:G100001094140:qa-fuel-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094141",
+      "concern_type": "location",
+      "question": "Where is Georgia Power IRP CC power station 16 sited, if anywhere?",
+      "finding": "Georgia Power's 2025 resource plan lists this 660 MW unit for 2039 with no site. GEM's point at 33.92764, -84.8602 is not backed by any document I could open.",
+      "recommendation": "Leave the point and the approximate accuracy as they are, and leave City blank until Georgia Power names a site.",
+      "refs": {
+        "links": [
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001083349",
+      "plant_name": "Georgia Power IRP CC power station 16",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The plan's capacity expansion workbook at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406, tab '111-MG0 GPC', gives only year and megawatts by technology.\n- The Main Document PDF in the same zip, 167 pages, names sites only for existing plants such as McIntosh, Scherer, Bowen and Yates.\n- The Georgia Power certification filings in dockets 56298 and 56310 name the 2029 to 2031 projects. None of them has this capacity and year.\n- I did not look at satellite imagery, because no address, parcel or plant name exists to check against.\n- The placeholder list on the US IRPs tab says Sierra Club comments asked for these plants. That tab gives no site either.",
+      "record_id": "L100001083349:G100001094141:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094141",
+      "concern_type": "Fuel",
+      "question": "Should this combined cycle placeholder list fuel oil as well as gas?",
+      "finding": "GEM lists fossil gas and fuel oil. The plan's technology table calls the combined cycle option 'Gas Only'.",
+      "recommendation": "Change Fuel to fossil gas: natural gas, unless a reviewer wants to keep oil for the generic placeholder. The oil assumption in the plan applies only to the combustion turbine option.",
+      "refs": {
+        "links": [
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+        ]
+      },
+      "proposed_value": {
+        "Fuel": "fossil gas: natural gas"
+      },
+      "gem_plant_id": "L100001083349",
+      "plant_name": "Georgia Power IRP CC power station 16",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where to find it:\n- Open https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406 and then the Technology Screening file in folder '1 Technology Screening & Application Standards PUBLIC DISCLOSURE'. The technology table column heading reads '1x1 Combined-Cycle (CC) - Gas Only'.\n- The combustion turbine column in the same table reads 'Oil Winter'.\n- The Resource Mix Study says the dual-fuel oil assumption is for combustion turbines: 'generic CTs dispatch oil during the winter months'.\n- I did not change Fuel, because GEM's current value may follow the plan workbook labels.",
+      "record_id": "L100001083349:G100001094141:qa-fuel-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094130",
+      "concern_type": "location",
+      "question": "Where is Georgia Power IRP CC power station 2 sited, if anywhere?",
+      "finding": "Georgia Power's 2025 resource plan lists this 210 MW unit for 2036 with no site. GEM's point at 33.63897, -83.99925 is not backed by any document I could open.",
+      "recommendation": "Leave the point and the approximate accuracy as they are, and leave City blank until Georgia Power names a site.",
+      "refs": {
+        "links": [
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001083339",
+      "plant_name": "Georgia Power IRP CC power station 2",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The plan's capacity expansion workbook at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406, tab '111-MG0 GPC', gives only year and megawatts by technology.\n- The Main Document PDF in the same zip, 167 pages, names sites only for existing plants such as McIntosh, Scherer, Bowen and Yates.\n- The Georgia Power certification filings in dockets 56298 and 56310 name the 2029 to 2031 projects. None of them has this capacity and year.\n- I did not look at satellite imagery, because no address, parcel or plant name exists to check against.\n- The placeholder list on the US IRPs tab says Sierra Club comments asked for these plants. That tab gives no site either.",
+      "record_id": "L100001083339:G100001094130:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094130",
+      "concern_type": "Fuel",
+      "question": "Should this combined cycle placeholder list fuel oil as well as gas?",
+      "finding": "GEM lists fossil gas and fuel oil. The plan's technology table calls the combined cycle option 'Gas Only'.",
+      "recommendation": "Change Fuel to fossil gas: natural gas, unless a reviewer wants to keep oil for the generic placeholder. The oil assumption in the plan applies only to the combustion turbine option.",
+      "refs": {
+        "links": [
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+        ]
+      },
+      "proposed_value": {
+        "Fuel": "fossil gas: natural gas"
+      },
+      "gem_plant_id": "L100001083339",
+      "plant_name": "Georgia Power IRP CC power station 2",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where to find it:\n- Open https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406 and then the Technology Screening file in folder '1 Technology Screening & Application Standards PUBLIC DISCLOSURE'. The technology table column heading reads '1x1 Combined-Cycle (CC) - Gas Only'.\n- The combustion turbine column in the same table reads 'Oil Winter'.\n- The Resource Mix Study says the dual-fuel oil assumption is for combustion turbines: 'generic CTs dispatch oil during the winter months'.\n- I did not change Fuel, because GEM's current value may follow the plan workbook labels.",
+      "record_id": "L100001083339:G100001094130:qa-fuel-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094131",
+      "concern_type": "location",
+      "question": "Where is Georgia Power IRP CC power station 4 sited, if anywhere?",
+      "finding": "Georgia Power's 2025 resource plan lists this 420 MW unit for 2034 with no site. GEM's point at 34.26133, -84.45852 is not backed by any document I could open.",
+      "recommendation": "Leave the point and the approximate accuracy as they are, and leave City blank until Georgia Power names a site.",
+      "refs": {
+        "links": [
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001083340",
+      "plant_name": "Georgia Power IRP CC power station 4",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The plan's capacity expansion workbook at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406, tab '111-MG0 GPC', gives only year and megawatts by technology.\n- The Main Document PDF in the same zip, 167 pages, names sites only for existing plants such as McIntosh, Scherer, Bowen and Yates.\n- The Georgia Power certification filings in dockets 56298 and 56310 name the 2029 to 2031 projects. None of them has this capacity and year.\n- I did not look at satellite imagery, because no address, parcel or plant name exists to check against.\n- The placeholder list on the US IRPs tab says Sierra Club comments asked for these plants. That tab gives no site either.",
+      "record_id": "L100001083340:G100001094131:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094131",
+      "concern_type": "Fuel",
+      "question": "Should this combined cycle placeholder list fuel oil as well as gas?",
+      "finding": "GEM lists fossil gas and fuel oil. The plan's technology table calls the combined cycle option 'Gas Only'.",
+      "recommendation": "Change Fuel to fossil gas: natural gas, unless a reviewer wants to keep oil for the generic placeholder. The oil assumption in the plan applies only to the combustion turbine option.",
+      "refs": {
+        "links": [
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+        ]
+      },
+      "proposed_value": {
+        "Fuel": "fossil gas: natural gas"
+      },
+      "gem_plant_id": "L100001083340",
+      "plant_name": "Georgia Power IRP CC power station 4",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where to find it:\n- Open https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406 and then the Technology Screening file in folder '1 Technology Screening & Application Standards PUBLIC DISCLOSURE'. The technology table column heading reads '1x1 Combined-Cycle (CC) - Gas Only'.\n- The combustion turbine column in the same table reads 'Oil Winter'.\n- The Resource Mix Study says the dual-fuel oil assumption is for combustion turbines: 'generic CTs dispatch oil during the winter months'.\n- I did not change Fuel, because GEM's current value may follow the plan workbook labels.",
+      "record_id": "L100001083340:G100001094131:qa-fuel-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094132",
+      "concern_type": "location",
+      "question": "Where is Georgia Power IRP CC power station 5 sited, if anywhere?",
+      "finding": "Georgia Power's 2025 resource plan lists this 1500 MW unit for 2039 with no site. GEM's point at 33.60115, -83.90847 is not backed by any document I could open.",
+      "recommendation": "Leave the point and the approximate accuracy as they are, and leave City blank until Georgia Power names a site.",
+      "refs": {
+        "links": [
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001083341",
+      "plant_name": "Georgia Power IRP CC power station 5",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The plan's capacity expansion workbook at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406, tab '111-MG0 GPC', gives only year and megawatts by technology.\n- The Main Document PDF in the same zip, 167 pages, names sites only for existing plants such as McIntosh, Scherer, Bowen and Yates.\n- The Georgia Power certification filings in dockets 56298 and 56310 name the 2029 to 2031 projects. None of them has this capacity and year.\n- I did not look at satellite imagery, because no address, parcel or plant name exists to check against.\n- The placeholder list on the US IRPs tab says Sierra Club comments asked for these plants. That tab gives no site either.",
+      "record_id": "L100001083341:G100001094132:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094132",
+      "concern_type": "Fuel",
+      "question": "Should this combined cycle placeholder list fuel oil as well as gas?",
+      "finding": "GEM lists fossil gas and fuel oil. The plan's technology table calls the combined cycle option 'Gas Only'.",
+      "recommendation": "Change Fuel to fossil gas: natural gas, unless a reviewer wants to keep oil for the generic placeholder. The oil assumption in the plan applies only to the combustion turbine option.",
+      "refs": {
+        "links": [
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+        ]
+      },
+      "proposed_value": {
+        "Fuel": "fossil gas: natural gas"
+      },
+      "gem_plant_id": "L100001083341",
+      "plant_name": "Georgia Power IRP CC power station 5",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where to find it:\n- Open https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406 and then the Technology Screening file in folder '1 Technology Screening & Application Standards PUBLIC DISCLOSURE'. The technology table column heading reads '1x1 Combined-Cycle (CC) - Gas Only'.\n- The combustion turbine column in the same table reads 'Oil Winter'.\n- The Resource Mix Study says the dual-fuel oil assumption is for combustion turbines: 'generic CTs dispatch oil during the winter months'.\n- I did not change Fuel, because GEM's current value may follow the plan workbook labels.",
+      "record_id": "L100001083341:G100001094132:qa-fuel-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094133",
+      "concern_type": "location",
+      "question": "Where is Georgia Power IRP CC power station 9 sited, if anywhere?",
+      "finding": "Georgia Power's 2025 resource plan lists this 210 MW unit for 2038 with no site. GEM's point at 33.77321, -83.85368 is not backed by any document I could open.",
+      "recommendation": "Leave the point and the approximate accuracy as they are, and leave City blank until Georgia Power names a site.",
+      "refs": {
+        "links": [
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001083342",
+      "plant_name": "Georgia Power IRP CC power station 9",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The plan's capacity expansion workbook at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406, tab '111-MG0 GPC', gives only year and megawatts by technology.\n- The Main Document PDF in the same zip, 167 pages, names sites only for existing plants such as McIntosh, Scherer, Bowen and Yates.\n- The Georgia Power certification filings in dockets 56298 and 56310 name the 2029 to 2031 projects, and none of them has this capacity and year.\n- I did not look at satellite imagery, because no address, parcel or plant name exists to check against.\n- The placeholder list on the US IRPs tab says Sierra Club comments asked for these plants. That tab gives no site either.",
+      "record_id": "L100001083342:G100001094133:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094133",
+      "concern_type": "Fuel",
+      "question": "Should this combined cycle placeholder list fuel oil as well as gas?",
+      "finding": "GEM lists fossil gas and fuel oil. The plan's technology table calls the combined cycle option 'Gas Only'.",
+      "recommendation": "Change Fuel to fossil gas: natural gas, unless a reviewer wants to keep oil for the generic placeholder. The oil assumption in the plan applies only to the combustion turbine option.",
+      "refs": {
+        "links": [
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+        ]
+      },
+      "proposed_value": {
+        "Fuel": "fossil gas: natural gas"
+      },
+      "gem_plant_id": "L100001083342",
+      "plant_name": "Georgia Power IRP CC power station 9",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where to find it:\n- Open https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406 and then the Technology Screening file in folder '1 Technology Screening & Application Standards PUBLIC DISCLOSURE'. The technology table column heading reads '1x1 Combined-Cycle (CC) - Gas Only'.\n- The combustion turbine column in the same table reads 'Oil Winter'.\n- I did not change Fuel, because GEM's current value may follow the plan workbook labels.",
+      "record_id": "L100001083342:G100001094133:qa-fuel-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094102",
+      "concern_type": "location",
+      "question": "Where is Georgia Power IRP CT power station 10 sited, if anywhere?",
+      "finding": "Georgia Power's 2025 resource plan lists this 600 MW unit for 2040 with no site. GEM's point at 34.22222, -84.12344 is not backed by any document I could open.",
+      "recommendation": "Leave the point and the approximate accuracy as they are, and leave City blank until Georgia Power names a site.",
+      "refs": {
+        "links": [
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001083323",
+      "plant_name": "Georgia Power IRP CT power station 10",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The plan's capacity expansion workbook at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406, tab '111-MG0 GPC', gives only year and megawatts by technology.\n- The Main Document PDF in the same zip, 167 pages, names sites only for existing plants such as McIntosh, Scherer, Bowen and Yates.\n- The Georgia Power certification filings in dockets 56298 and 56310 name the 2029 to 2031 projects, and none of them has this capacity and year.\n- I did not look at satellite imagery, because no address, parcel or plant name exists to check against.\n- The placeholder list on the US IRPs tab says Sierra Club comments asked for these plants. That tab gives no site either.",
+      "record_id": "L100001083323:G100001094102:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094104",
+      "concern_type": "location",
+      "question": "Where is Georgia Power IRP CT power station 11 sited, if anywhere?",
+      "finding": "Georgia Power's 2025 resource plan lists this 390 MW unit for 2042 with no site. GEM's point at 33.91074, -84.89792 is not backed by any document I could open.",
+      "recommendation": "Leave the point and the approximate accuracy as they are, and leave City blank until Georgia Power names a site.",
+      "refs": {
+        "links": [
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001083324",
+      "plant_name": "Georgia Power IRP CT power station 11",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The plan's capacity expansion workbook at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406, tab '111-MG0 GPC', gives only year and megawatts by technology.\n- The Main Document PDF in the same zip, 167 pages, names sites only for existing plants such as McIntosh, Scherer, Bowen and Yates.\n- The Georgia Power certification filings in dockets 56298 and 56310 name the 2029 to 2031 projects, and none of them has this capacity and year.\n- I did not look at satellite imagery, because no address, parcel or plant name exists to check against.\n- The placeholder list on the US IRPs tab says Sierra Club comments asked for these plants. That tab gives no site either.",
+      "record_id": "L100001083324:G100001094104:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094105",
+      "concern_type": "location",
+      "question": "Where is Georgia Power IRP CT power station 12 sited, if anywhere?",
+      "finding": "Georgia Power's 2025 resource plan lists this 150 MW unit for 2043 with no site. GEM's point at 33.32182, -84.74896 is not backed by any document I could open.",
+      "recommendation": "Leave the point and the approximate accuracy as they are, and leave City blank until Georgia Power names a site.",
+      "refs": {
+        "links": [
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001083325",
+      "plant_name": "Georgia Power IRP CT power station 12",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The plan's capacity expansion workbook at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406, tab '111-MG0 GPC', gives only year and megawatts by technology.\n- The Main Document PDF in the same zip, 167 pages, names sites only for existing plants such as McIntosh, Scherer, Bowen and Yates.\n- The Georgia Power certification filings in dockets 56298 and 56310 name the 2029 to 2031 projects, and none of them has this capacity and year.\n- I did not look at satellite imagery, because no address, parcel or plant name exists to check against.\n- The placeholder list on the US IRPs tab says Sierra Club comments asked for these plants. That tab gives no site either.",
+      "record_id": "L100001083325:G100001094105:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094107",
+      "concern_type": "location",
+      "question": "Where is Georgia Power IRP CT power station 13 sited, if anywhere?",
+      "finding": "Georgia Power's 2025 resource plan lists this 240 MW unit for 2044 with no site. GEM's point at 33.66998, -84.03892 is not backed by any document I could open.",
+      "recommendation": "Leave the point and the approximate accuracy as they are, and leave City blank until Georgia Power names a site.",
+      "refs": {
+        "links": [
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001083327",
+      "plant_name": "Georgia Power IRP CT power station 13",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The plan's capacity expansion workbook at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221233/102406, tab '111-MG0 GPC', gives only year and megawatts by technology.\n- The Main Document PDF in the same zip, 167 pages, names sites only for existing plants such as McIntosh, Scherer, Bowen and Yates.\n- The Georgia Power certification filings in dockets 56298 and 56310 name the 2029 to 2031 projects, and none of them has this capacity and year.\n- I did not look at satellite imagery, because no address, parcel or plant name exists to check against.\n- The placeholder list on the US IRPs tab says Sierra Club comments asked for these plants. That tab gives no site either.",
+      "record_id": "L100001083327:G100001094107:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094096",
+      "concern_type": "location",
+      "question": "Should the point for IRP CT power station 4 stay approximate?",
+      "finding": "The 2025 plan lists this combustion turbine only as a generic resource in the workbook at https://psc.ga.gov/search/facts-document/?documentId=221233. No address, county or site is given, so the point at 33.81111,-84.18277 could not be checked.",
+      "recommendation": "Leave the coordinates as they are and keep the location approximate until a certification or air permit filing names a site.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083317",
+      "plant_name": "Georgia Power IRP CT power station 4",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I searched the plan's Main Document, the Resource Mix Study workbook, the Technology Screening document and the certification filings. None names a site for this resource. No satellite look was done because there is no stated parcel to look at.",
+      "record_id": "L100001083317:G100001094096:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094097",
+      "concern_type": "location",
+      "question": "Should the point for IRP CT power station 5 stay approximate?",
+      "finding": "The 2025 plan lists this combustion turbine only as a generic resource in the workbook at https://psc.ga.gov/search/facts-document/?documentId=221233. No address, county or site is given, so the point at 33.93532,-84.53951 could not be checked.",
+      "recommendation": "Leave the coordinates as they are and keep the location approximate until a certification or air permit filing names a site.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083318",
+      "plant_name": "Georgia Power IRP CT power station 5",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I searched the plan's Main Document, the Resource Mix Study workbook, the Technology Screening document and the certification filings. None names a site for this resource. No satellite look was done because there is no stated parcel to look at.",
+      "record_id": "L100001083318:G100001094097:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094098",
+      "concern_type": "location",
+      "question": "Should the point for IRP CT power station 6 stay approximate?",
+      "finding": "The 2025 plan lists this combustion turbine only as a generic resource in the workbook at https://psc.ga.gov/search/facts-document/?documentId=221233. No address, county or site is given, so the point at 34.04890,-84.04387 could not be checked.",
+      "recommendation": "Leave the coordinates as they are and keep the location approximate until a certification or air permit filing names a site.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083319",
+      "plant_name": "Georgia Power IRP CT power station 6",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I searched the plan's Main Document, the Resource Mix Study workbook, the Technology Screening document and the certification filings. None names a site for this resource. No satellite look was done because there is no stated parcel to look at.",
+      "record_id": "L100001083319:G100001094098:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094099",
+      "concern_type": "location",
+      "question": "Should the point for IRP CT power station 7 stay approximate?",
+      "finding": "The 2025 plan lists this combustion turbine only as a generic resource in the workbook at https://psc.ga.gov/search/facts-document/?documentId=221233. No address, county or site is given, so the point at 33.56677,-84.37235 could not be checked.",
+      "recommendation": "Leave the coordinates as they are and keep the location approximate until a certification or air permit filing names a site.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083320",
+      "plant_name": "Georgia Power IRP CT power station 7",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I searched the plan's Main Document, the Resource Mix Study workbook, the Technology Screening document and the certification filings. None names a site for this resource. No satellite look was done because there is no stated parcel to look at.",
+      "record_id": "L100001083320:G100001094099:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094100",
+      "concern_type": "location",
+      "question": "Should the point for IRP CT power station 8 stay approximate?",
+      "finding": "The 2025 plan lists this combustion turbine only as a generic resource in the workbook at https://psc.ga.gov/search/facts-document/?documentId=221233. No address, county or site is given, so the point at 33.44672,-84.21717 could not be checked.",
+      "recommendation": "Leave the coordinates as they are and keep the location approximate until a certification or air permit filing names a site.",
+      "refs": {
+        "links": [
+          "https://psc.ga.gov/search/facts-document/?documentId=221233"
+        ]
+      },
+      "gem_plant_id": "L100001083321",
+      "plant_name": "Georgia Power IRP CT power station 8",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I searched the plan's Main Document, the Resource Mix Study workbook, the Technology Screening document and the certification filings. None names a site for this resource. No satellite look was done because there is no stated parcel to look at.",
+      "record_id": "L100001083321:G100001094100:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094101",
+      "concern_type": "location",
+      "question": "Should this placeholder keep its approximate point near Canton?",
+      "finding": "No document places the plant. The plan lists only a generic dual-fuel combustion turbine and the Southern queue has no matching entry.",
+      "recommendation": "Leave the point and the approximate accuracy as they are and leave City blank until Georgia Power names a site.",
+      "refs": {},
+      "gem_plant_id": "L100001083322",
+      "plant_name": "Georgia Power IRP CT power station 9",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Searched the archived plan at https://web.archive.org/web/20260705181147/https://www.georgiapower.com/content/dam/georgia-power/pdfs/company-pdfs/2025-Integrated-Resource-Plan.pdf, the Southern queue harvest and the EPD air permit index. Nothing names a site.",
+      "record_id": "L100001083322:G100001094101:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100001094064",
+      "concern_type": "existence",
+      "question": "Is McIntosh unit 13 a real second unit when the commission certified only unit 12?",
+      "finding": "The state's June 2026 preliminary determination for application 959863 covers up to two combined cycle units at Plant McIntosh. The December 2025 order and the application certify only McIntosh Unit 12, and Southern Company's September 2026 quarterly report lists only Unit 12 among projects under construction.",
+      "recommendation": "Keep unit 13 at pre-construction on the air permit and shelve it if Georgia Power's 2032 to 2033 certification does not name it.",
+      "refs": {
+        "links": [
+          "https://epd.georgia.gov/document/document/959863-pd/download",
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223493/104713"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223493/104713",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Georgia Power's all-source certification application of July 2025, docket 56298, Table 1.3.3 COP Thermal Projects on document page 3 (file page 14): Bowen Units 7-8 1,561 MW winter and 1,482 MW summer; Wansley Units 10-11 1,531 and 1,453; McIntosh Unit 12 797 and 757."
+        }
+      ],
+      "gem_plant_id": "L100000401979",
+      "plant_name": "McIntosh Combined Cycle Facility",
+      "country": "United States",
+      "unit_name": "13",
+      "fields": {},
+      "researcher_notes": "Sources: the preliminary determination at https://epd.georgia.gov/document/document/959863-pd/download (cover page and first paragraph, up to two units); the application at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223493/104713 (Table 1.3.3, document page 3). The Southern Company queue holds two 722 MW requests on the McCall Road to West McIntosh line, 24C-IC-1259 and 24C-IC-1260, each with a 63 MW increment, which fits two permitted units. The two newer requests at the South McIntosh substation, 26-IC-1409 and 26-IC-1413, are a separate add in this batch.",
+      "record_id": "L100000401979:G100001094064:qa-existence-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001074289",
+      "concern_type": "Capacity (MW)",
+      "question": "Should McIntosh unit 12 go from 797 MW to Southern Company's nameplate figure of 757 MW?",
+      "finding": "Southern Company's September 2026 quarterly report lists Plant McIntosh Unit 12 at an approximate nameplate capacity of 757 MW. GEM's 797 MW is the winter rating in Georgia Power's certification application, which gives 757 MW for summer.",
+      "recommendation": "Change unit 12 to 757 MW and add the quarterly report to Capacity Data Source.",
+      "refs": {
+        "links": [
+          "https://www.sec.gov/Archives/edgar/data/92122/000009212226000069/so-20260930.htm",
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223493/104713"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000069/so-20260930.htm",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southern Company quarterly report for September 30, 2026, table of projects under construction with Approximate Nameplate Capacity: Plant Bowen Unit 7 741, Unit 8 741, Plant Wansley Unit 10 727, Unit 11 727, Plant McIntosh Unit 12 757. Fetched with the declared SEC user agent."
+        },
+        {
+          "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223493/104713",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Georgia Power's all-source certification application of July 2025, docket 56298, Table 1.3.3 COP Thermal Projects on document page 3 (file page 14): Bowen Units 7-8 1,561 MW winter and 1,482 MW summer; Wansley Units 10-11 1,531 and 1,453; McIntosh Unit 12 797 and 757."
+        }
+      ],
+      "gem_plant_id": "L100000401979",
+      "plant_name": "McIntosh Combined Cycle Facility",
+      "country": "United States",
+      "unit_name": "12",
+      "fields": {},
+      "researcher_notes": "Where to find each figure:\n- Southern Company quarterly report for September 30, 2026 at https://www.sec.gov/Archives/edgar/data/92122/000009212226000069/so-20260930.htm, table of projects under construction, Combined Cycle row 'Plant McIntosh Unit 12 757 Fourth quarter 2030'.\n- Certification application at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223493/104713, Table 1.3.3 on document page 3: McIntosh Unit 12, 797 MW winter and 757 MW summer.",
+      "record_id": "L100000401979:G100001074289:qa-capacity-mw-2",
+      "checks": [
+        10,
+        37
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094088",
+      "concern_type": "source",
+      "question": "Should the Palmetto construction blog be dropped as a Status source here?",
+      "finding": "The existing Status source https://local.microsoft.com/blog/palmetto-datacenter-construction-update/ describes the Palmetto data center, not Douglasville. It does not contain the word Douglasville.",
+      "recommendation": "Move that link to the Palmetto plant (CCO06) if it is not already there, and keep the Douglasville news article for this plant.",
+      "refs": {},
+      "gem_plant_id": "L100001083312",
+      "plant_name": "Microsoft Corporation FTY01 Facility Data Center power",
+      "country": "United States",
+      "unit_name": "GN1-GN63",
+      "fields": {},
+      "researcher_notes": "The check on the page text for Douglasville failed. The other existing status link, a BLDUP article from May 6, 2026 at https://www.bldup.com/posts/microsoft-advances-vertical-construction-on-douglasville-data-center-campus-amid-surging-ai-demand, passes but is paywalled past its headline.",
+      "record_id": "L100001083312:G100001094088:qa-source-1"
+    },
+    {
+      "gem_unit_id": "G100001055155",
+      "concern_type": "Status",
+      "question": "Has construction started on Bowen Units 7 and 8?",
+      "finding": "A Georgia Power release at https://www.georgiapower.com/news-hub/press-releases/georgia-power-and-doe-celebrate-the-energy-future-of-plant-bowen.html says that in a ceremony on a Tuesday in July 2026 the company 'marked the start of construction of two new combined-cycle natural gas units'. The Department of Energy notice at https://www.energy.gov/documents/georgia-power-company-bowen-units-7-8-combined-cycle-and-substation-project-notice dated December 1, 2026 says 'Construction is anticipated to start in January 2027'.",
+      "recommendation": "Leave Units 7 and 8 as pre-construction until a document gives the start of site work. Ask the project manager whether the July 2026 ceremony counts as construction start.",
+      "refs": {
+        "links": [
+          "https://www.georgiapower.com/news-hub/press-releases/georgia-power-and-doe-celebrate-the-energy-future-of-plant-bowen.html",
+          "https://www.energy.gov/documents/georgia-power-company-bowen-units-7-8-combined-cycle-and-substation-project-notice",
+          "https://www.bv.com/news/georgia-power-breaks-ground-on-new-natural-gas-fired-generation-facility-at-plant-bowen"
+        ]
+      },
+      "gem_plant_id": "L100000103845",
+      "plant_name": "Plant Bowen",
+      "country": "United States",
+      "unit_name": "CT7",
+      "fields": {},
+      "researcher_notes": "The Black and Veatch release at https://www.bv.com/news/georgia-power-breaks-ground-on-new-natural-gas-fired-generation-facility-at-plant-bowen says the company was chosen as the construction contractor in December 2025 and that about 1,000 construction workers are expected on site. A television report from July 28, 2026 at https://www.wrdw.com/2026/07/28/georgia-power-breaks-ground-natural-gas-expansion-plant-bowen/ also calls the event a groundbreaking. The manual does not date construction by a ceremonial groundbreaking.",
+      "record_id": "L100000103845:G100001055155:qa-status-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001055155",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Bowen units CT7 and CT8 go from 780.5 MW to Southern Company's nameplate figure of 741 MW each?",
+      "finding": "Southern Company's September 2026 quarterly report lists Plant Bowen Unit 7 and Unit 8 at an approximate nameplate capacity of 741 MW each, in the table of projects under construction. GEM's 780.5 MW is half of the 1,561 MW winter rating in Georgia Power's certification application, and the December 2025 order's 1,482 MW is the summer rating.",
+      "recommendation": "Change CT7 and CT8 to 741 MW each and add the quarterly report to Capacity Data Source. Leave CT9 and CT10 at 780.5 MW and pre-construction until Georgia Power certifies them, and shelve them if the 2032 to 2033 certification does not name them.",
+      "refs": {
+        "links": [
+          "https://www.sec.gov/Archives/edgar/data/92122/000009212226000069/so-20260930.htm",
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223493/104713",
+          "https://air.gaepd.org/Permits/View/PI-905935",
+          "https://www.energy.gov/documents/georgia-power-company-bowen-units-7-8-combined-cycle-and-substation-project-notice",
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224953/106187"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000069/so-20260930.htm",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southern Company quarterly report for September 30, 2026, table of projects under construction with Approximate Nameplate Capacity: Plant Bowen Unit 7 741, Unit 8 741, Plant Wansley Unit 10 727, Unit 11 727, Plant McIntosh Unit 12 757. Fetched with the declared SEC user agent."
+        },
+        {
+          "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223493/104713",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Georgia Power's all-source certification application of July 2025, docket 56298, Table 1.3.3 COP Thermal Projects on document page 3 (file page 14): Bowen Units 7-8 1,561 MW winter and 1,482 MW summer; Wansley Units 10-11 1,531 and 1,453; McIntosh Unit 12 797 and 757."
+        }
+      ],
+      "gem_plant_id": "L100000103845",
+      "plant_name": "Plant Bowen",
+      "country": "United States",
+      "unit_name": "CT7",
+      "fields": {},
+      "researcher_notes": "Where to find each figure:\n- Southern Company quarterly report for September 30, 2026 at https://www.sec.gov/Archives/edgar/data/92122/000009212226000069/so-20260930.htm, table 'Resource/Project, Approximate Nameplate Capacity (MW), Actual/Projected COD', Combined Cycle rows: 'Plant Bowen Unit 7 741 Fourth quarter 2029' and 'Plant Bowen Unit 8 741 Second quarter 2030'.\n- Certification application at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223493/104713, Table 1.3.3 on document page 3: Bowen Units 7-8, 1,561 MW winter and 1,482 MW summer.\n- Certification order at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224953/106187: 'Bowen Unit 7-8 | CC | 1,482 | 11/1/2029'.\n- Air permit at https://air.gaepd.org/Permits/View/PI-905935: four combined cycle units at Bowen, which is why CT9 and CT10 exist in GEM. The Southern Company queue holds four 722 MW Bartow County requests that fit four units.\n- Department of Energy notice at https://www.energy.gov/documents/georgia-power-company-bowen-units-7-8-combined-cycle-and-substation-project-notice: 'each rated at approximately 750 MW', a round figure that is not used.",
+      "record_id": "L100000103845:G100001055155:qa-capacity-mw-2",
+      "checks": [
+        10,
+        37
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094082",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the QTS Fayetteville fleet be 235 generators at 580.0 MW, plus application 30027?",
+      "finding": "The newest issued permit narrative at https://air.gaepd.org/Permits/View/ON-29366 lists 229 generators at 2.5 MW and 6 at 1.25 MW, which is 580.0 MW, against 578.8 MW in GEM. A newer application, number 30027, for 'Installation of additional emergency generators' appeared on the public advisory at https://epd.georgia.gov/document/document/pa0126-4/download and as a proposed permit on the advisory at https://epd.georgia.gov/document/document/pa0926-4/download with comments due October 23, 2026.",
+      "recommendation": "Change the capacity to 580.0 MW and 235 engines. Then read permit 7374-113-0073-S-01-3 once EPD posts it and add its generators to the total.",
+      "refs": {
+        "links": [
+          "https://air.gaepd.org/Permits/View/ON-29366",
+          "https://epd.georgia.gov/document/document/pa0126-4/download",
+          "https://epd.georgia.gov/document/document/pa0926-4/download"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "580.0"
+      },
+      "gem_plant_id": "L100001083307",
+      "plant_name": "QTS Fayetteville I Data Center power station",
+      "country": "United States",
+      "unit_name": "EG001-2035",
+      "fields": {},
+      "researcher_notes": "I could not read application 30027. The permit search at https://air.gaepd.org/Permits/Search?Name=QTS%20FAYETTEVILLE%20I lists only permits S-01-0, S-01-1 and S-01-2, and the narrative addresses ON-30027 and OP-30027 return not found. I checked the live search on December 10, 2026.",
+      "record_id": "L100001083307:G100001094082:qa-capacity-mw-1",
+      "checks": [
+        10,
+        39,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001031329",
+      "concern_type": "Status",
+      "question": "Is unit 2 really in construction when EIA still shows it as planned?",
+      "finding": "The owner's project page at https://opc.com/newgeneration/monroecounty/ says onsite work began in September 2025 for the two-unit plant, and the air permit at https://permitsearch.gaepd.org/permit.aspx?id=PDF-PI-29663 covers two combined cycle turbines. The EIA-860M file for October 2026 still shows both units as planned with approvals not initiated, and lists 459.0 MW and 345.0 MW instead of 712.5 MW each.",
+      "recommendation": "Leave both units as construction and treat the energy agency figures as out of date.",
+      "refs": {
+        "links": [
+          "https://opc.com/newgeneration/monroecounty/",
+          "https://wgxa.tv/news/local/smarr-combined-cycle-plant-in-monroe-county-set-to-power-800000-georgia-homes-by-2029-555-ray-hartley-road-forsyth-groundbreaking-oglethorpe-power-wholesale-power-supply-natural-gas-hydro-coal-electric-membership-cooperatives-electricity-monroe-county",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100001026077",
+      "plant_name": "Smarr Combined Cycle Energy Facility",
+      "country": "United States",
+      "unit_name": "2",
+      "fields": {},
+      "researcher_notes": "The owner pages do not split work by unit, so the construction step is read for the whole plant. A second publisher, the WGXA news report at https://wgxa.tv/news/local/smarr-combined-cycle-plant-in-monroe-county-set-to-power-800000-georgia-homes-by-2029-555-ray-hartley-road-forsyth-groundbreaking-oglethorpe-power-wholesale-power-supply-natural-gas-hydro-coal-electric-membership-cooperatives-electricity-monroe-county, covers the May 2026 groundbreaking and the 2029 date for the whole plant.",
+      "record_id": "L100001026077:G100001031329:qa-status-1",
+      "checks": [
+        10,
+        38,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001074293",
+      "concern_type": "Status",
+      "question": "Should EIP's 'proposed' status for Wansley units 10 and 11 be ignored?",
+      "finding": "Georgia Power said on April 30, 2026 that it has started construction of the two units. The Energy Impact Partners page lists the plant as proposed.",
+      "recommendation": "Leave GEM at construction. Georgia Power's own release at https://www.georgiapower.com/news-hub/press-releases/georgia-power-department-of-energy-and-elected-officials-mark-the-future-of-plant-wansley.html is the newer and stronger source.",
+      "refs": {
+        "links": [
+          "https://www.georgiapower.com/news-hub/press-releases/georgia-power-department-of-energy-and-elected-officials-mark-the-future-of-plant-wansley.html",
+          "https://www.times-georgian.com/news/local/ga-power-commences-new-additions-to-plant-wansley/article_5621f646-b220-581a-96a4-9465d4ee760d.html"
+        ]
+      },
+      "gem_plant_id": "L100000103848",
+      "plant_name": "Wansley Plant",
+      "country": "United States",
+      "unit_name": "10",
+      "fields": {},
+      "researcher_notes": "The Energy Impact Partners page at https://oilandgaswatch.org/facility/rec_d5p5qgdras57b5tdlrg0 loaded but did not show the plant name in text I could match.",
+      "record_id": "L100000103848:G100001074293:qa-status-1",
+      "checks": [
+        10,
+        37,
+        38,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001074293",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Wansley units 10 and 11 go from 765.5 MW to Southern Company's nameplate figure of 727 MW each?",
+      "finding": "Southern Company's September 2026 quarterly report lists Plant Wansley Unit 10 and Unit 11 at an approximate nameplate capacity of 727 MW each. GEM's 765.5 MW is half of the 1,531 MW winter rating in Georgia Power's certification application, which gives 1,453 MW for summer.",
+      "recommendation": "Change units 10 and 11 to 727 MW each and add the quarterly report to Capacity Data Source.",
+      "refs": {
+        "links": [
+          "https://www.sec.gov/Archives/edgar/data/92122/000009212226000069/so-20260930.htm",
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223493/104713"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000069/so-20260930.htm",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southern Company quarterly report for September 30, 2026, table of projects under construction with Approximate Nameplate Capacity: Plant Bowen Unit 7 741, Unit 8 741, Plant Wansley Unit 10 727, Unit 11 727, Plant McIntosh Unit 12 757. Fetched with the declared SEC user agent."
+        },
+        {
+          "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223493/104713",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Georgia Power's all-source certification application of July 2025, docket 56298, Table 1.3.3 COP Thermal Projects on document page 3 (file page 14): Bowen Units 7-8 1,561 MW winter and 1,482 MW summer; Wansley Units 10-11 1,531 and 1,453; McIntosh Unit 12 797 and 757."
+        }
+      ],
+      "gem_plant_id": "L100000103848",
+      "plant_name": "Wansley Plant",
+      "country": "United States",
+      "unit_name": "10",
+      "fields": {},
+      "researcher_notes": "Where to find each figure:\n- Southern Company quarterly report for September 30, 2026 at https://www.sec.gov/Archives/edgar/data/92122/000009212226000069/so-20260930.htm, table of projects under construction, Combined Cycle rows 'Plant Wansley Unit 10 727 Fourth quarter 2029' and 'Plant Wansley Unit 11 727 Second quarter 2030'.\n- Certification application at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223493/104713, Table 1.3.3 on document page 3: Wansley Units 10-11, 1,531 MW winter and 1,453 MW summer.",
+      "record_id": "L100000103848:G100001074293:qa-capacity-mw-2",
+      "checks": [
+        10,
+        37,
+        49
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001017866",
+      "concern_type": "Planned retire",
+      "question": "Does any document support a 2038 planned retirement for Yates Units 6 and 7?",
+      "finding": "I searched the 2025 resource plan workbook and the Yates dockets and found no retirement year for Units 6 and 7. The EIA table for October 2026 lists no planned retirement either.",
+      "recommendation": "Keep 2038 for now. Ask the project manager where the date came from, and replace the old resource plan link, which no longer opens, with that source.",
+      "refs": {},
+      "gem_plant_id": "L100000103850",
+      "plant_name": "Yates Steam Generating Plant",
+      "country": "United States",
+      "unit_name": "Unit 6, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Searched the 2025 resource plan workbook sheet 111-MG0 GPC, the 2023 plan update and Yates certification filings in the PSC dockets 55378 and 55931, and the EIA-860M file for October 2026.",
+      "record_id": "L100000103850:G100001017866:qa-planned-retire-1",
+      "checks": [
+        21,
+        37,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001048458",
+      "concern_type": "Planned retire",
+      "question": "Does any document support 2071 and 2072 planned retirements for Yates Units 8, 9 and 10?",
+      "finding": "The certification application has an economic table that runs to 2072, but all its values are redacted. No document states a retirement year for the units.",
+      "recommendation": "Keep the values and ask the project manager for the source. The old link in the Planned Retire box no longer opens.",
+      "refs": {
+        "links": [
+          "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217280/98445"
+        ]
+      },
+      "gem_plant_id": "L100000103850",
+      "plant_name": "Yates Steam Generating Plant",
+      "country": "United States",
+      "unit_name": "Unit 8",
+      "fields": {},
+      "researcher_notes": "Open the certification application at https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217280/98445 and find the annual table that ends with the rows for 2071 and 2072. Every column reads REDACTED.",
+      "record_id": "L100000103850:G100001048458:qa-planned-retire-2",
+      "checks": [
+        21,
+        37
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001048458",
+      "concern_type": "Capacity (MW)",
+      "sibling_unit_ids": [
+        "G100001048459",
+        "G100001048460"
+      ],
+      "question": "Should Yates units 8, 9 and 10 go from 482.8 MW to Southern Company's nameplate figure of 442 MW each?",
+      "finding": "Southern Company's September 2026 quarterly report lists Plant Yates Units 8, 9 and 10 at an approximate nameplate capacity of 442 MW each. GEM's 482.8 MW comes from an earlier source and is about 9 percent higher, the same gap seen between Southern's nameplate and the winter ratings for the Bowen, Wansley and McIntosh units.",
+      "recommendation": "Change units 8, 9 and 10 to 442 MW each and add the quarterly report to Capacity Data Source.",
+      "refs": {
+        "links": [
+          "https://www.sec.gov/Archives/edgar/data/92122/000009212226000069/so-20260930.htm"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000069/so-20260930.htm",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Southern Company quarterly report for September 30, 2026, table of projects under construction with Approximate Nameplate Capacity: Plant Bowen Unit 7 741, Unit 8 741, Plant Wansley Unit 10 727, Unit 11 727, Plant McIntosh Unit 12 757. Fetched with the declared SEC user agent."
+        }
+      ],
+      "gem_plant_id": "L100000103850",
+      "plant_name": "Yates Steam Generating Plant",
+      "country": "United States",
+      "unit_name": "Unit 8",
+      "fields": {},
+      "researcher_notes": "Where to find it: Southern Company quarterly report for September 30, 2026 at https://www.sec.gov/Archives/edgar/data/92122/000009212226000069/so-20260930.htm, table 'Resource/Project, Approximate Nameplate Capacity (MW), Actual/Projected COD', Combustion Turbine rows 'Plant Yates Unit 8 (b) 442 First quarter 2027', 'Plant Yates Unit 9 (b) 442 Second quarter 2027' and 'Plant Yates Unit 10 (b) 442 Third quarter 2027'.",
+      "record_id": "L100000103850:G100001048458:qa-capacity-mw-3",
+      "checks": [
+        10,
+        37,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402137",
+      "concern_type": "source",
+      "question": "Is the old Retired Year Data Source link on these units still needed?",
+      "finding": "The Retired Year Data Source box holds the Georgia Power plan address, but all three units are operating and have no retired year. The filed plan copy shows only a planned end date of 2057.",
+      "recommendation": "Leave the box as it is and keep the link. Use the filed plan copy as the live source for Planned retire.",
+      "refs": {
+        "links": [
+          "https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000103842",
+      "plant_name": "McDonough Steam Generating Plant",
+      "country": "United States",
+      "unit_name": "G104",
+      "fields": {},
+      "researcher_notes": "Replacement copy: https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf, Attachment C, table C.1.",
+      "record_id": "L100000103842:G100000402137:qa-source-1"
+    },
+    {
+      "gem_unit_id": "G100000403522",
+      "concern_type": "existence",
+      "question": "Are Dahlberg units 11 to 16 real projects GEM should hold?",
+      "finding": "A reference list shows six terminated 74 MW Dahlberg units numbered 11 to 16. The Southern Power fact sheet at https://www.southernpowercompany.com/content/dam/southernpower/pdfs/fact-sheets/PlantDahlberg_factsheet.pdf says the site could hold 16 units but only 10 were built. The Southern interconnection queue entries listed in the brief at https://www.southerncompany.info/power-bi/transmission-policy-services/index.html are all withdrawn or terminated.",
+      "recommendation": "Do not add units 11 to 16. They were never built and every queue entry for the site is withdrawn.",
+      "refs": {
+        "links": [
+          "https://www.southernpowercompany.com/content/dam/southernpower/pdfs/fact-sheets/PlantDahlberg_factsheet.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000402283",
+      "plant_name": "Dahlberg power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The energy agency's October 2026 generator file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists only generators 1 to 10 for plant 7709, on the Operating sheet, and none on the Planned, Retired or Canceled sheets. Searched the Southern Company queue harvest for Dahlberg requests, which are all withdrawn or terminated, and the state Air Permit Search, which shows no permit for more than ten turbines. No filing that names units 11 to 16 was found.",
+      "record_id": "L100000402283:G100000403522:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001017945",
+      "concern_type": "Other IDs (unit)",
+      "question": "Should the unit ID in Other IDs read EIA: GEN9 instead of EIA: 9?",
+      "finding": "The EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this generator as GEN9, not 9.",
+      "recommendation": "Change Other IDs (unit) from EIA: 9 to EIA: GEN9.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Other IDs (unit)": "EIA: GEN9"
+      },
+      "gem_plant_id": "L100000103839",
+      "plant_name": "International Paper Savannah Mill",
+      "country": "United States",
+      "unit_name": "Unit 9, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Sheet Operating, plant 50398, column Generator ID.",
+      "record_id": "L100000103839:G100001017945:qa-other-ids-unit-1"
+    },
+    {
+      "gem_unit_id": "G100000414239",
+      "concern_type": "existence",
+      "question": "Is Southern queue entry 26-IC-1431 a new 50 MW unit at McManus?",
+      "finding": "The Southern interconnection queue lists entry 26-IC-1431 as a 50 MW synchronous motor (diesel) at the McManus 115 kV bus, queued March 2026, in service October 2029. I found no permit, filing or news that says what equipment it is.",
+      "recommendation": "Leave it out for now and recheck the Southern queue page and the Georgia air permit search for McManus in mid 2027.",
+      "refs": {},
+      "gem_plant_id": "L100000409266",
+      "plant_name": "McManus power station",
+      "country": "United States",
+      "unit_name": "3A",
+      "fields": {},
+      "researcher_notes": "Queue page: https://www.southerncompany.info/power-bi/transmission-policy-services/index.html. A synchronous motor is not clearly a generator. The Georgia air permit search at https://air.gaepd.org/Permits/Search?Name=McManus%20Combustion shows no application newer than January 2023. The other McManus queue entries are withdrawn combined cycle and turbine requests from 2007 onward.",
+      "record_id": "L100000409266:G100000414239:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100000401779",
+      "concern_type": "Owner(s)",
+      "question": "Should the owner change from Rockland Capital to Harbert?",
+      "finding": "A Harbert Management press release from August 25, 2026 says Harbert acquired Mid-Georgia Cogen at Kathleen. Rockland Capital's own page says it exited this plant in August 2026.",
+      "recommendation": "Change the owner to the Harbert entity that holds the plant once it is named, for example in the Georgia Public Service Commission or Federal Energy Regulatory Commission filings. Until then keep Rockland Capital LP and add a note about the sale.",
+      "refs": {
+        "links": [
+          "https://www.harbert.net/news/august-2026-harbert-management-corporation-acquires-317-mw-cogeneration-power-plant",
+          "https://www.utilitydive.com/news/harbert-acquires-cogenerating-heat-power-plant-in-georgia/828833/",
+          "https://rocklandcapital.com/natural-gas-cogeneration/"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Harbert Management Corporation [100%]"
+      },
+      "gem_plant_id": "L100000401677",
+      "plant_name": "Mid-Georgia cogeneration facility",
+      "country": "United States",
+      "unit_name": "CC01",
+      "fields": {},
+      "researcher_notes": "Sources:\n- Harbert press release: https://www.harbert.net/news/august-2026-harbert-management-corporation-acquires-317-mw-cogeneration-power-plant says 'announced the acquisition of Mid-Georgia Cogen, a 317 MW dual-fuel, combined-cycle cogeneration facility located in Kathleen, Georgia'.\n- Utility Dive: https://www.utilitydive.com/news/harbert-acquires-cogenerating-heat-power-plant-in-georgia/828833/ reports the same sale.\n- Rockland Capital: https://rocklandcapital.com/natural-gas-cogeneration/ lists Mid-Georgia under its sold plants with 'Date Exited: August 2026'.\n- Neither source names the buying company that holds the plant, and the closing date is not stated, so I did not stage a change. The EIA-860M table lists the entity as SEPG MGA, LLC, which predates this sale.\n- The press release says 317 MW and the database says 323 MW, the EIA nameplate total. Keep 323 MW.",
+      "record_id": "L100000401677:G100000401779:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402334",
+      "concern_type": "existence",
+      "question": "Is Southern queue request 26-IC-1492 at the Monroe CT Substation new capacity at MPC Generating?",
+      "finding": "The public copy of the Southern Company queue lists 26-IC-1492: 50 MW of gas, Monroe CT Substation 230 kV bus, queued April 3, 2026, in service August 2028, and Southern's report calls the machine a 429 MVA combustion turbine on gas and diesel. MPC Generating is the Monroe Power Company turbine site at Monroe, and a 50 MW request against a 429 MVA machine reads as added output at an existing turbine site, but the row names no plant.",
+      "recommendation": "Leave MPC Generating as it is and add a unit or a capacity change only when an air permit or an Oglethorpe filing names work at the Monroe site.",
+      "refs": {
+        "links": [
+          "https://www.interconnection.fyi/project/southern-company-26-ic-1492"
+        ]
+      },
+      "gem_plant_id": "L100000401611",
+      "plant_name": "MPC Generating power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Queue copy: https://www.interconnection.fyi/project/southern-company-26-ic-1492. The air permit narrative at https://air.gaepd.org/Permits/View/ON-28913 says MPC Generating and Walton County Power are one source for permitting, and Doyle sits nearby in Walton County, so the substation could serve any of the three; the Doyle and Walton County permits and notices searched show no new turbine. Oglethorpe's approved 209 MW turbine at an existing site is staged as Doyle unit 6 on Georgia Transmission request GI-233.",
+      "record_id": "L100000401611:G100000402334:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100000402953",
+      "concern_type": "CCS attachment?",
+      "question": "Is CCS attachment 'yes' correct for Robins unit 1?",
+      "finding": "The Robins units are simple-cycle combustion turbines. The Georgia environmental agency's 2025 permit narrative at https://www.epa.gov/system/files/documents/2025-01/4911-153-0040-v-05-1narrative.pdf describes turbines burning natural gas or fuel oil and mentions no carbon capture. The existing CCS source links are a battery storage news story and a Georgia Power resource plan that no longer opens, and neither supports carbon capture here.",
+      "recommendation": "Change CCS attachment to no, or blank it, unless someone can show a carbon capture document for this plant. I could not find a replacement link because no document states carbon capture at Robins.",
+      "refs": {
+        "links": [
+          "https://www.epa.gov/system/files/documents/2025-01/4911-153-0040-v-05-1narrative.pdf"
+        ]
+      },
+      "proposed_value": {
+        "CCS attachment?": "no"
+      },
+      "gem_plant_id": "L100000401980",
+      "plant_name": "Robins power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "CCS attachment is not in this batch's list of fields, so I did not stage a value. I searched the permit narrative and the web for carbon capture at Robins and found nothing.",
+      "record_id": "L100000401980:G100000402953:qa-ccs-attachment-1"
+    },
+    {
+      "gem_unit_id": "G100000402954",
+      "concern_type": "CCS attachment?",
+      "question": "Is CCS attachment 'yes' correct for Robins unit 2?",
+      "finding": "The Robins units are simple-cycle combustion turbines. The Georgia environmental agency's 2025 permit narrative at https://www.epa.gov/system/files/documents/2025-01/4911-153-0040-v-05-1narrative.pdf describes turbines burning natural gas or fuel oil and mentions no carbon capture. The existing CCS source links are a battery storage news story and a Georgia Power resource plan that no longer opens, and neither supports carbon capture here.",
+      "recommendation": "Change CCS attachment to no, or blank it, unless someone can show a carbon capture document for this plant. I could not find a replacement link because no document states carbon capture at Robins.",
+      "refs": {
+        "links": [
+          "https://www.epa.gov/system/files/documents/2025-01/4911-153-0040-v-05-1narrative.pdf"
+        ]
+      },
+      "proposed_value": {
+        "CCS attachment?": "no"
+      },
+      "gem_plant_id": "L100000401980",
+      "plant_name": "Robins power station",
+      "country": "United States",
+      "unit_name": "2",
+      "fields": {},
+      "researcher_notes": "CCS attachment is not in this batch's list of fields, so I did not stage a value. I searched the permit narrative and the web for carbon capture at Robins and found nothing.",
+      "record_id": "L100000401980:G100000402954:qa-ccs-attachment-2"
+    },
+    {
+      "gem_unit_id": "G100000402318",
+      "concern_type": "Owner(s)",
+      "question": "Is Smarr EMC still the right owner, or is it Oglethorpe Power Corporation?",
+      "finding": "The EIA-860M table for October 2026 lists Oglethorpe Power Corporation as the entity for both units. The 2017 Georgia air permit names Smarr EMC as the parent company.",
+      "recommendation": "Ask the project manager whether Oglethorpe Power Corporation owns the units, with Smarr EMC as its member system. Leave Smarr EMC [100%] as is until a document states the owner.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://air.gaepd.org/Permits/View/OP-41428"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Oglethorpe Power Corporation [100%]"
+      },
+      "gem_plant_id": "L100000401593",
+      "plant_name": "Smarr energy center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Owner:\n- The EIA-860M file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx reads: plant 7829, entity name 'Oglethorpe Power Corporation', generators 1 and 2.\n- The Georgia permit at https://air.gaepd.org/Permits/View/OP-41428 page 1 reads: 'Parent/Holding Company: Smarr EMC'.\n- I did not find a closed sale or a document that states the holder of the units, so I did not change the owner.",
+      "record_id": "L100000401593:G100000402318:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094093",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Which engine make and model do the Stanton Springs generators use?",
+      "finding": "I read the Georgia permit narratives for applications 26267, 26629, 27205, 27403, 28220 and 28974. They give heat input per engine (28.4 and 10.0 million BTU per hour) and say some groups were changed to a different 'make and model', but they never name a maker or model.",
+      "recommendation": "Leave Equipment Manufacturer/Model as not found. Look at the application forms in the air permit file for Morning Hornet, LLC, facility 217-00072, if a model is wanted.",
+      "refs": {
+        "links": [
+          "https://air.gaepd.org/Permits/View/ON-28974",
+          "https://air.gaepd.org/Permits/View/OP-28974"
+        ]
+      },
+      "gem_plant_id": "L100001083315",
+      "plant_name": "Stanton Springs Data Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- Narratives at https://air.gaepd.org/Permits/View/ON-26267, ON-26629, ON-27205, ON-27403, ON-28220 and ON-28974 (same address pattern).\n- The permit itself at https://air.gaepd.org/Permits/View/OP-28974.\n- The permit search page for 'Morning Hornet' at https://air.gaepd.org/Permits/Search?Name=Morning%20Hornet lists no newer permit.\n- Cleanview and news searches gave no engine maker. The newer ATL2 Data Center permit names Baudouin engines, but that is a different facility.",
+      "record_id": "L100001083315:G100001094093:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000402339",
+      "concern_type": "Owner(s)",
+      "question": "Is SEPG Operating Services LLC the right owner of unit 1 when units 2 to 4 show Washington County Power LLC?",
+      "finding": "GEM lists SEPG Operating Services LLC at 100 percent for unit 1 and Washington County Power LLC for units 2, 3 and 4. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists all four generators at plant 55332 under the one entity 'CAMS (Georgia) Washington County Power'. The Georgia air permit advisory at https://epd.georgia.gov/document/document/pa1126-3/download names Washington County Power, LLC as the facility.",
+      "recommendation": "Check how unit 1's owner was entered. If no document shows a separate owner for unit 1, change it to Washington County Power LLC [100%] to match the other three units.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://epd.georgia.gov/document/document/pa1126-3/download"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Washington County Power LLC [100%]"
+      },
+      "gem_plant_id": "L100000401613",
+      "plant_name": "Washington County power (GA) station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The energy agency file names the owner entity of plant 55332 as 'CAMS (Georgia) Washington County Power' for all four generators. The state advisories of October 2024 and November 2026 name Washington County Power, LLC as the facility. No document found names SEPG Operating Services LLC as an owner of any one turbine; that name reads as an operator.",
+      "record_id": "L100000401613:G100000402339:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_plant_id": "L100000409254",
+      "plant_name": "Wansley Combined Cycle power station",
+      "concern_type": "Capacity (MW)",
+      "question": "Do queue requests 25-IC-1333A and 25-IC-1333B mean the Wansley combined cycle plant is being uprated by 129 MW per block?",
+      "finding": "Two Southern Company requests at the Wansley CC Substation, 129 MW each, are marked as incremental to a grandfathered request with a total interconnection service of 715 MW, one for 2031 and one for 2034, both with a signed agreement. GEM holds the plant as two operating units of 620 MW. The rows give no project name.",
+      "recommendation": "Ask Southern Power or Georgia Power for the scope of the increase and add the added megawatts as a planned uprate note only after a document names it.",
+      "researcher_notes": "The values are from the Southern Company queue report read by the harvest, and the note on each row states the 715 MW total. No public copy of these two rows was found on interconnection.fyi.",
+      "refs": {},
+      "verifications": [],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ga:plant:qa-capacity-status-1",
+      "concern_type_raw": "capacity_status"
+    },
+    {
+      "gem_plant_id": "L100000401613",
+      "plant_name": "Washington County power (GA) station",
+      "concern_type": "Capacity (MW)",
+      "question": "Does the modification of two turbines at Washington County Power change their capacity?",
+      "finding": "The November 2026 advisory lists application 1029488 for \"Modification of 2 existing combustion turbines (Source codes: T1, T4) burning natural gas\" at Washington County Power, LLC in Sandersville. GEM lists four units at 199 MW. The notice gives no new rating.",
+      "recommendation": "When the draft permit narrative for application 1029488 is posted, read whether the rating of T1 and T4 changes and update units 1 and 4 only if it states a new megawatt figure.",
+      "researcher_notes": "No permit or narrative for 1029488 is on the Air Permit Search yet. The notice does not say which GEM units T1 and T4 are.",
+      "refs": {
+        "links": [
+          "https://epd.georgia.gov/document/document/pa1126-3/download"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://epd.georgia.gov/document/document/pa1126-3/download",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The advisory of November 2026, Washington County section, lists the application with the quoted modification."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ga:plant:qa-capacity-2",
+      "concern_type_raw": "capacity"
+    },
+    {
+      "gem_plant_id": "L100000402159",
+      "plant_name": "Hawk Road Facility power station",
+      "concern_type": "Capacity (MW)",
+      "question": "Does the turbine upgrade at Hawk Road Energy Facility change the capacity of units CT1 to CT3?",
+      "finding": "Application 1008409 installs a turbine performance upgrade package on three simple cycle turbines. The proposed Title V permit notice of November 2026 says NOx rises by about 38.95 tons per year, which points to more output. GEM lists each unit at 165 MW.",
+      "recommendation": "Read the narrative of the final permit for application 1008409 when it is posted and update units CT1, CT2 and CT3 only if it states a new megawatt rating.",
+      "researcher_notes": "The notices are in the weekly advisories of September and November 2026, Heard County. No narrative is on the Air Permit Search yet.",
+      "refs": {
+        "links": [
+          "https://epd.georgia.gov/document/document/pa1126-1a/download"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://epd.georgia.gov/document/document/pa1126-1a/download",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The advisory of November 2026, Heard County, Title V significant modifications, lists the facility with the quoted upgrade and the NOx increase."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ga:plant:qa-capacity-3",
+      "concern_type_raw": "capacity"
+    },
+    {
+      "gem_plant_id": "L100000402160",
+      "plant_name": "Talbot County Energy power station",
+      "concern_type": "Capacity (MW)",
+      "question": "Does the turbine upgrade on Talbot units 2, 3 and 4, or Oglethorpe's figure of about 240 MW for unit 7, change any Talbot capacity?",
+      "finding": "A Georgia Environmental Protection Division advisory of September 2026 lists application 1021096 to install a Siemens Si3D performance upgrade on turbines T2, T3 and T4, with no new rating. Oglethorpe's project page and its 2025 annual report give about 240 MW for unit 7, while GEM's 256 MW matches the state's preliminary determination for that unit.",
+      "recommendation": "Keep every Talbot capacity as it is. Change units 2 to 4 only when the permit narrative for application 1021096 states a new megawatt rating, and keep unit 7 at the permit's 256 MW.",
+      "researcher_notes": "The Air Permit Search lists a 2026 pre-construction determination for Talbot (document 929141) from March 2026 for an earlier application; it was not read here. The notice names the units T2, T3 and T4 and does not state which GEM units those are. Unit 7: the preliminary determination at https://epd.georgia.gov/document/document/929141-pd/download describes a 256 MW simple-cycle turbine. The owner's page at https://opc.com/newgeneration/talbotcounty/ and the annual report say about 240 MW, which reads as a net or grid output figure; GEM records nameplate.",
+      "refs": {
+        "links": [
+          "https://epd.georgia.gov/document/document/pa0926-2/download",
+          "https://epd.georgia.gov/document/document/929141-pd/download",
+          "https://opc.com/newgeneration/talbotcounty/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://epd.georgia.gov/document/document/pa0926-2/download",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The advisory of September 2026, Talbot County section, lists Talbot Energy Facility, application 1021096, with the quoted upgrade."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ga:plant:qa-capacity-4",
+      "concern_type_raw": "capacity"
+    }
+  ]
+}
